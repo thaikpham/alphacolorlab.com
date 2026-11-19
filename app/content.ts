@@ -1038,6 +1038,7 @@ export const decodeConsole = {
     all: "Tất cả",
     missing: "Còn thiếu",
     noMissing: "Không còn mục nào thiếu.",
+    groups: { exposure: "Phơi sáng", af: "AF", color: "Màu & da", display: "Hiển thị", other: "Khác" },
     cell: (name: string, camera: string, confirmed: number, total: number) =>
       `${name} trên ${camera}: ${confirmed}/${total} giá trị đã xác nhận`,
     absent: "Không có trên máy này",
@@ -1323,6 +1324,9 @@ export const codecSettingLabels: Record<string, string> = {
   isoAutoMinSSSpeed: "ISO tự động: mức tốc độ",
   meteringSpotSize: "Kích thước vùng đo điểm",
   softSkinLevel: `Mức ${glossary.softSkin.term.toLowerCase()}`,
+  isoUpper: "ISO trần (ISO AUTO Max hoặc ISO đặt tay)",
+  wbShiftAuto: "Chỉnh màu A-B/G-M (AWB)",
+  wbShiftCTemp: "Chỉnh màu A-B/G-M (C.Temp)",
 };
 
 // Đọc file .DAT đã lưu trên máy (app/components/DatImport.tsx, lib/datImport.ts). Chỉ đọc; ảnh ZV-E10 mới nạp được vào ô M1–M4.

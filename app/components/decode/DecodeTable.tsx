@@ -6,6 +6,7 @@ import { Fragment, useState } from "react";
 import { cameraModels, codecSettingLabels, decodeConsole } from "@/app/content";
 import type { TableCell, TableRow } from "@/lib/decode/table";
 import { ROUNDS_CAP } from "@/lib/decode/cap";
+import { groupDecodeRows } from "@/lib/decode/groups";
 import type { ModelSummary } from "@/lib/decode/matrix";
 import type { ValueStatus } from "@/lib/decode/status";
 import type { DecodeModel } from "@/lib/decode/types";
@@ -216,42 +217,49 @@ export function DecodeTable({
               ))}
             </tr>
           </thead>
-          <tbody className="divide-y divide-separator">
-            {visible.map((row) => {
-              const isOpen = open === row.settingId;
-              const hintId = `decode-row-${row.settingId}-hint`;
-              return (
-                <Fragment key={row.settingId}>
-                  <tr>
-                    <th scope="row" className="py-1 pr-2 text-left font-normal">
-                      <button
-                        type="button"
-                        aria-expanded={isOpen}
-                        aria-describedby={hintId}
-                        onClick={() => setOpen(isOpen ? null : row.settingId)}
-                        className="min-h-11 w-full text-left text-callout text-label"
-                      >
-                        {rowLabel(row)}
-                      </button>
-                      <span id={hintId} hidden>{t.detailsOf(rowLabel(row))}</span>
-                    </th>
-                    {cameraModels.map((c) => (
-                      <td key={c.id} className="px-1 py-1 text-center align-middle">
-                        <CellBadge cell={row.cells[c.id]} name={rowLabel(row)} camera={c.name} />
-                      </td>
-                    ))}
-                  </tr>
-                  {isOpen && (
+          {groupDecodeRows(visible).map((group) => (
+            <tbody key={group.key} className="divide-y divide-separator">
+              <tr className="border-b-0">
+                <th scope="colgroup" colSpan={4} className="pb-1 pt-5 text-left text-title3 font-medium">
+                  {t.groups[group.key]}
+                </th>
+              </tr>
+              {group.rows.map((row) => {
+                const isOpen = open === row.settingId;
+                const hintId = `decode-row-${row.settingId}-hint`;
+                return (
+                  <Fragment key={row.settingId}>
                     <tr>
-                      <td colSpan={4} className="pb-3">
-                        <RowDetail row={row} focused={focus.includes(row.settingId)} onToggle={onToggleFocus} />
-                      </td>
+                      <th scope="row" className="py-1 pr-2 text-left font-normal">
+                        <button
+                          type="button"
+                          aria-expanded={isOpen}
+                          aria-describedby={hintId}
+                          onClick={() => setOpen(isOpen ? null : row.settingId)}
+                          className="min-h-11 w-full text-left text-callout text-label"
+                        >
+                          {rowLabel(row)}
+                        </button>
+                        <span id={hintId} hidden>{t.detailsOf(rowLabel(row))}</span>
+                      </th>
+                      {cameraModels.map((c) => (
+                        <td key={c.id} className="px-1 py-1 text-center align-middle">
+                          <CellBadge cell={row.cells[c.id]} name={rowLabel(row)} camera={c.name} />
+                        </td>
+                      ))}
                     </tr>
-                  )}
-                </Fragment>
-              );
-            })}
-          </tbody>
+                    {isOpen && (
+                      <tr>
+                        <td colSpan={4} className="pb-3">
+                          <RowDetail row={row} focused={focus.includes(row.settingId)} onToggle={onToggleFocus} />
+                        </td>
+                      </tr>
+                    )}
+                  </Fragment>
+                );
+              })}
+            </tbody>
+          ))}
         </table>
         {visible.length === 0 && <p className="py-3 text-footnote text-secondary">{t.noMissing}</p>}
       </div>

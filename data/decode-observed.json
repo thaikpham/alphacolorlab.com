@@ -798,7 +798,7 @@
           "test/fixtures/a7c2/run9/CAMPR04P.DAT"
         ]
       },
-      "isoAutoMax": {
+      "isoMax": {
         "20": [
           "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
           "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
@@ -850,7 +850,7 @@
           "test/fixtures/a7c2/run4/CAMPR04P.DAT"
         ]
       },
-      "isoAutoMin": {
+      "isoMin": {
         "8": [
           "test/fixtures/a7c2/CAMPR01P.DAT",
           "test/fixtures/a7c2/CAMPR02P.DAT",

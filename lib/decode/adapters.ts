@@ -361,8 +361,9 @@ function a7c2Adapters(): Codec[] {
     a7cSimple("live-view-display", "liveViewDisplay"),
     a7cSimple("wb", "wb"),
     a7cSimple("dro", "dro", { auto: "dro-auto" }),
-    a7cNumber("isoAutoMin", A7C2_NUMERIC.isoAutoMin),
-    a7cNumber("isoAutoMax", A7C2_NUMERIC.isoAutoMax),
+    // Cùng hàng với ISO AUTO Min/Max của ZV-E10 (id danh mục isoMin/isoMax)
+    a7cNumber("isoMin", A7C2_NUMERIC.isoAutoMin),
+    a7cNumber("isoMax", A7C2_NUMERIC.isoAutoMax),
     a7cNumber("iso", A7C2_NUMERIC.iso),
     a7cNumber("isoUpper", A7C2_NUMERIC.isoUpper),
     a7cNumber("wbKelvin", A7C2_NUMERIC.wbKelvin),
