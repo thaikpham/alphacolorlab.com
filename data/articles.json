@@ -12768,14 +12768,14 @@
           {
             "t": "tldr",
             "items": [
-              "Bài này đặt 19 mục menu cho [[ZV-E10]] và [[A6400]], chia bốn chương: phơi sáng, lấy nét, màu và da, màn hình.",
-              "Bước 3 chỉ có trên A6400. Các bước 7, 11, 17 và 18 không lưu trong bộ M1–M4, nên cần cài tay một lần.",
-              "Bảng cuối bài liệt kê giá trị của cả 19 bước để bạn đối chiếu với máy."
+              "Bài này đặt 20 mục menu cho [[ZV-E10]] và [[A6400]], chia bốn chương: phơi sáng, lấy nét, màu và da, màn hình.",
+              "Bước 3 chỉ có trên A6400. Các bước 7, 11, 17, 18 và 19 không lưu trong bộ M1–M4, nên cần cài tay một lần.",
+              "Bảng cuối bài liệt kê giá trị của cả 20 bước để bạn đối chiếu với máy."
             ]
           },
           {
             "t": "p",
-            "text": "Cài tay là đặt các mục menu bằng tay để máy chụp đúng ý bạn ngay từ đầu. Mỗi chương có một bảng gồm tên trên máy, giá trị và đường dẫn MENU, rồi ghi chú cho từng bước. Bảng tóm tắt ở cuối liệt kê giá trị của cả 19 bước."
+            "text": "Cài tay là đặt các mục menu bằng tay để máy chụp đúng ý bạn ngay từ đầu. Mỗi chương có một bảng gồm tên trên máy, giá trị và đường dẫn MENU, rồi ghi chú cho từng bước. Bảng tóm tắt ở cuối liệt kê giá trị của cả 20 bước."
           },
           {
             "t": "h",
@@ -13043,7 +13043,7 @@
           },
           {
             "t": "p",
-            "text": "Chương này chỉnh độ sáng và chất lượng hiển thị của màn hình, cùng cách hiện ảnh Live View."
+            "text": "Chương này chỉnh độ sáng và chất lượng hiển thị của màn hình, nhiệt độ tự tắt nguồn, cùng cách hiện ảnh Live View."
           },
           {
             "t": "figure",
@@ -13075,13 +13075,19 @@
                 "MENU → Cài đặt → Chất lượng hiển thị"
               ],
               [
-                "19. Hiển thị Live View",
+                "19. Nhiệt độ tự tắt nguồn",
+                "Auto Pwr OFF Temp.: High",
+                "Cao",
+                "MENU → Cài đặt → Nhiệt độ tự tắt nguồn"
+              ],
+              [
+                "20. Hiển thị Live View",
                 "Live View Display: Setting Effect ON",
                 "Bật hiệu ứng cài đặt",
                 "MENU → Cài đặt máy ảnh2 → Hiển thị Live View"
               ]
             ],
-            "caption": "Ba bước của chương Màn hình"
+            "caption": "Bốn bước của chương Màn hình"
           },
           {
             "t": "p",
@@ -13090,6 +13096,10 @@
           {
             "t": "p",
             "text": "**Chất lượng hiển thị:** Tốn pin hơn mức Tiêu chuẩn. Khi máy nóng, máy có thể tự khóa về Tiêu chuẩn. Không lưu trong bộ M1–M4: cài tay một lần."
+          },
+          {
+            "t": "p",
+            "text": "**Nhiệt độ tự tắt nguồn:** Cao giúp máy quay được lâu hơn trước khi tự tắt vì nóng. Thân máy có thể nóng khi chạm vào. Không lưu trong bộ M1–M4: cài tay một lần."
           },
           {
             "t": "p",
@@ -13103,7 +13113,7 @@
           },
           {
             "t": "p",
-            "text": "Bảng dưới đây liệt kê giá trị của 19 bước. Bước 3 chỉ có trên A6400, còn ZV-E10 bỏ qua bước này."
+            "text": "Bảng dưới đây liệt kê giá trị của 20 bước. Bước 3 chỉ có trên A6400, còn ZV-E10 bỏ qua bước này."
           },
           {
             "t": "table",
@@ -13185,11 +13195,15 @@
                 "Cao"
               ],
               [
-                "19. Hiển thị Live View",
+                "19. Nhiệt độ tự tắt nguồn",
+                "Cao"
+              ],
+              [
+                "20. Hiển thị Live View",
                 "Bật hiệu ứng cài đặt"
               ]
             ],
-            "caption": "Giá trị của 19 bước trên ZV-E10 và A6400"
+            "caption": "Giá trị của 20 bước trên ZV-E10 và A6400"
           },
           {
             "t": "faq",
@@ -13200,7 +13214,7 @@
               },
               {
                 "q": "Những bước nào không lưu được trong bộ M1–M4?",
-                "a": "Bước 7, bước 11, bước 17 và bước 18 không lưu được trong bộ M1–M4, nên cần cài tay một lần. Các bước còn lại ghi được vào bộ M1–M4. Riêng bước 3 không có trên ZV-E10, nên không ghi được trên máy đó."
+                "a": "Bước 7, bước 11, bước 17, bước 18 và bước 19 không lưu được trong bộ M1–M4, nên cần cài tay một lần. Các bước còn lại ghi được vào bộ M1–M4. Riêng bước 3 không có trên ZV-E10, nên không ghi được trên máy đó."
               },
               {
                 "q": "Vì sao bước 4 chọn Đồng bộ sau cho ảnh có vệt chuyển động?",
@@ -13228,14 +13242,14 @@
           {
             "t": "tldr",
             "items": [
-              "Bài này đặt 17 mục menu cho [[A7C II]], chia thành bốn chương: phơi sáng, lấy nét, màu và da, màn hình.",
+              "Bài này đặt 18 mục menu cho [[A7C II]], chia thành bốn chương: phơi sáng, lấy nét, màu và da, màn hình.",
               "Bước 1 dùng vòng chế độ, không có đường dẫn MENU. Bước 6 và 7 chỉ có trên ZV-E10 và A6400, nên bỏ qua.",
-              "Bảng cuối bài liệt kê giá trị của cả 17 bước để bạn đối chiếu với máy."
+              "Bảng cuối bài liệt kê giá trị của cả 18 bước để bạn đối chiếu với máy."
             ]
           },
           {
             "t": "p",
-            "text": "Cài tay là đặt các mục menu bằng tay để máy chụp đúng ý bạn ngay từ đầu. Mỗi chương có một bảng gồm tên trên máy, giá trị và đường dẫn MENU, rồi ghi chú cho từng bước. Bảng tóm tắt ở cuối liệt kê giá trị của cả 17 bước."
+            "text": "Cài tay là đặt các mục menu bằng tay để máy chụp đúng ý bạn ngay từ đầu. Mỗi chương có một bảng gồm tên trên máy, giá trị và đường dẫn MENU, rồi ghi chú cho từng bước. Bảng tóm tắt ở cuối liệt kê giá trị của cả 18 bước."
           },
           {
             "t": "h",
@@ -13483,7 +13497,7 @@
           },
           {
             "t": "p",
-            "text": "Chương này chỉnh độ sáng và chất lượng hiển thị của màn hình, cùng cách hiện ảnh Live View."
+            "text": "Chương này chỉnh độ sáng và chất lượng hiển thị của màn hình, nhiệt độ tự tắt nguồn, cùng cách hiện ảnh Live View."
           },
           {
             "t": "table",
@@ -13507,13 +13521,19 @@
                 "MENU → Cài đặt → Ống ngắm/màn hình → Chất lượng hiển thị"
               ],
               [
-                "19. Hiển thị Live View",
+                "19. Nhiệt độ tự tắt nguồn",
+                "Auto Pwr OFF Temp.: High",
+                "Cao",
+                "MENU → Cài đặt → Tùy chọn nguồn → Nhiệt độ tự tắt nguồn"
+              ],
+              [
+                "20. Hiển thị Live View",
                 "Live View Display: Setting Effect ON",
                 "Bật hiệu ứng cài đặt",
                 "MENU → Chụp → Hiển thị khi chụp → Cài đặt hiển thị Live View → Hiển thị Live View"
               ]
             ],
-            "caption": "Ba bước của chương Màn hình"
+            "caption": "Bốn bước của chương Màn hình"
           },
           {
             "t": "p",
@@ -13522,6 +13542,10 @@
           {
             "t": "p",
             "text": "**Chất lượng hiển thị:** Tốn pin hơn mức Tiêu chuẩn. Khi máy nóng, máy có thể tự khóa về Tiêu chuẩn."
+          },
+          {
+            "t": "p",
+            "text": "**Nhiệt độ tự tắt nguồn:** Cao giúp máy quay được lâu hơn trước khi tự tắt vì nóng. Thân máy có thể nóng khi chạm vào."
           },
           {
             "t": "p",
@@ -13535,7 +13559,7 @@
           },
           {
             "t": "p",
-            "text": "Bảng dưới đây liệt kê giá trị của 17 bước. Bước 6 và bước 7 không có trên A7C II, nên không nằm trong bảng."
+            "text": "Bảng dưới đây liệt kê giá trị của 18 bước. Bước 6 và bước 7 không có trên A7C II, nên không nằm trong bảng."
           },
           {
             "t": "table",
@@ -13609,11 +13633,15 @@
                 "Cao"
               ],
               [
-                "19. Hiển thị Live View",
+                "19. Nhiệt độ tự tắt nguồn",
+                "Cao"
+              ],
+              [
+                "20. Hiển thị Live View",
                 "Bật hiệu ứng cài đặt"
               ]
             ],
-            "caption": "Giá trị của 17 bước trên A7C II"
+            "caption": "Giá trị của 18 bước trên A7C II"
           },
           {
             "t": "faq",
