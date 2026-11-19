@@ -8,6 +8,7 @@ import type { DecodeModel, Localized } from "./types.ts";
 import { getCatalog } from "./catalog.ts";
 import { observedFiles, statusRows } from "./status.ts";
 import type { LocalFindings, MatrixRow, ValueStatus } from "./status.ts";
+import { PICTURE_PROFILE_IDS } from "./groups.ts";
 
 export type TableValue = {
   valueId: string;
@@ -90,9 +91,7 @@ export const CODEC_SETTING_IDS: readonly string[] = [
   "shutter",
   "iso",
   "pictureProfile",
-  "ppGamma",
-  "ppColorMode",
-  "ppLevels",
+  ...PICTURE_PROFILE_IDS,
   "wbKelvin",
 ];
 

@@ -105,6 +105,29 @@ test("A7C II: CAMPR01P và 02P đọc được; codeOf có mã cho mọi valueId
   }
 });
 
+test("ZV-E10: PP1 đọc đúng từ file máy thật (enum Gamma/Detail B&W; số Độ bão hoà và Mức đen có dấu như decodeDat)", () => {
+  const byId = new Map(adaptersFor("zve10").map((a) => [a.settingId, a] as const));
+  const signed8 = (r: number) => (r >= 128 ? r - 256 : r);
+  for (const f of ["CAMPR01P", "CAMPR04P"]) {
+    const bytes = load(`test/fixtures/zve10/${f}.DAT`);
+    const pp1 = (decodeDat(bytes) as unknown as { pp1: Record<string, string | number> }).pp1;
+    assert.strictEqual(byId.get("ppGamma")!.read(bytes)?.valueId, pp1.gamma, `${f} ppGamma`);
+    assert.strictEqual(byId.get("ppDetailBw")!.read(bytes)?.valueId, pp1.detail_bw, `${f} ppDetailBw`);
+    assert.strictEqual(byId.get("ppSaturation")!.read(bytes)?.raw, pp1.saturation, `${f} ppSaturation`);
+    assert.strictEqual(signed8(byId.get("ppBlackLevel")!.read(bytes)?.raw as number), pp1.black_level, `${f} ppBlackLevel`);
+  }
+});
+
+test("A7C II: PP1 đọc đúng từ file máy thật (enum Gamma/Detail B&W; số Điểm Knee là phần trăm nhân 100)", () => {
+  const byId = new Map(adaptersFor("a7c2").map((a) => [a.settingId, a] as const));
+  for (const n of ["CAMPR01P", "CAMPR02P"]) {
+    const bytes = load(`test/fixtures/a7c2/${n}.DAT`);
+    assert.strictEqual(byId.get("ppGamma")!.read(bytes)?.valueId, "Movie", `${n} ppGamma`);
+    assert.strictEqual(byId.get("ppDetailBw")!.read(bytes)?.valueId, "Type3", `${n} ppDetailBw`);
+    assert.strictEqual(byId.get("ppKneePoint")!.read(bytes)?.raw, 9500, `${n} ppKneePoint`);
+  }
+});
+
 test("ZV-E10: buildSet rồi đọc lại bằng adapter ra đúng giá trị đã chọn (header từ public/dat)", () => {
   const sys = "pal";
   const headers = [1, 2, 3, 4].map((i) => load(`public/dat/zve10-${sys}-m${i}.dat`));

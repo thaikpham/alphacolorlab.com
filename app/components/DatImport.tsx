@@ -5,7 +5,7 @@ import { importDat, toSlotSettings, type ImportResult, type SlotImport } from "@
 import { PP_FIELDS, type DecodedSettings } from "@/lib/zve10/dat.ts";
 import { A7C2_SETTINGS } from "@/lib/a7c2/settings.ts";
 import { FOCUS_AREA_LABELS, METERING_LABELS, FACE_PRIORITY_LABELS, SOFT_SKIN_LABELS, AUTO_REVIEW_LABELS } from "@/lib/presetSummary";
-import { datImport as T } from "../content";
+import { codecSettingLabels, datImport as T } from "../content";
 
 const VALUE_LABELS: Record<string, Record<string, string>> = {
   focusArea: FOCUS_AREA_LABELS,
@@ -117,7 +117,7 @@ function Body({ item, onUse }: { item: Item; onUse?: (r: SlotImport) => void }) 
     return (
       <>
         <p className="rounded-control bg-fill p-3 text-footnote text-label">{T.a6400Note}</p>
-        <Rows rows={Object.entries(r.decoded.fields).map(([key, f]) => ({ key, name: label[key] ?? key, value: f.value, unconfirmed: f.value !== null && !f.confirmed }))} />
+        <Rows rows={Object.entries(r.decoded.fields).map(([key, f]) => ({ key, name: label[key] ?? codecSettingLabels[key] ?? key, value: f.value, unconfirmed: f.value !== null && !f.confirmed }))} />
       </>
     );
   }

@@ -636,7 +636,20 @@
           "test/fixtures/a6400/dot1/CAMPR03P.DAT"
         ]
       },
-      "ppLevels": {
+      "ppBlackGammaLevel": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "2": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "253": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ]
+      },
+      "ppBlackLevel": {
         "0": [
           "test/fixtures/a6400/dot1/CAMPR01P.DAT",
           "test/fixtures/a6400/dot1/CAMPR04P.DAT",
@@ -646,6 +659,212 @@
           "test/fixtures/a6400/dot1/CAMPR02P.DAT"
         ],
         "251": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ]
+      },
+      "ppColorPhase": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "2": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "253": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ]
+      },
+      "ppDepthB": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "3": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "255": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ]
+      },
+      "ppDepthC": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "3": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "252": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ]
+      },
+      "ppDepthG": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "2": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ],
+        "253": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ]
+      },
+      "ppDepthM": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "5": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ],
+        "251": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthR": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "1": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ],
+        "254": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthY": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "1": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "250": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ]
+      },
+      "ppDetailCrisp": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "2": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ],
+        "4": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailHilight": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "1": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ],
+        "3": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailLevel": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "3": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ],
+        "254": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailLimit": {
+        "3": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ],
+        "5": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "7": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ]
+      },
+      "ppDetailVh": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "1": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ],
+        "255": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ]
+      },
+      "ppKneeAutoMax": {
+        "2": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "3": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ],
+        "4": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ]
+      },
+      "ppKneePoint": {
+        "4": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ],
+        "8": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ]
+      },
+      "ppKneeSlope": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "2": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "254": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ]
+      },
+      "ppSaturation": {
+        "0": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "12": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ],
+        "244": [
           "test/fixtures/a6400/dot1/CAMPR03P.DAT"
         ]
       },
@@ -958,7 +1177,57 @@
           "test/fixtures/a7c2/run4/CAMPR04P.DAT"
         ]
       },
-      "ppLevels": {
+      "ppBlackGammaLevel": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppBlackLevel": {
         "0": [
           "test/fixtures/a7c2/CAMPR01P.DAT",
           "test/fixtures/a7c2/CAMPR02P.DAT",
@@ -1008,6 +1277,812 @@
           "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
           "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
           "test/fixtures/a7c2/run10e/CAMPR03P.DAT"
+        ]
+      },
+      "ppColorPhase": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthB": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthC": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthG": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthM": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthR": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthY": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailCrisp": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailHilight": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailLevel": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailLimit": {
+        "7": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailVh": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneeAutoMax": {
+        "10000": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneePoint": {
+        "9500": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneeSlope": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppSaturation": {
+        "0": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ],
+        "3": [
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT"
+        ],
+        "-1": [
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT"
+        ],
+        "-2": [
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT"
         ]
       },
       "shootMode": {
@@ -1408,7 +2483,41 @@
           "test/fixtures/zve10/CAMPR01P.DAT"
         ]
       },
-      "ppLevels": {
+      "ppBlackGammaLevel": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT"
+        ],
+        "249": [
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "255": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppBlackLevel": {
         "0": [
           "test/fixtures/auto-review/CAMPR01P.DAT",
           "test/fixtures/auto-review/CAMPR02P.DAT",
@@ -1440,6 +2549,508 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppColorPhase": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthB": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "2": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthC": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "1": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthG": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "1": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthM": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthR": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "255": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDepthY": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "255": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailCrisp": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "3": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailHilight": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "2": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailLevel": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailLimit": {
+        "5": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ],
+        "7": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailVh": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneeAutoMax": {
+        "4": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneePoint": {
+        "8": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneeSlope": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "1": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppSaturation": {
+        "0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT"
+        ],
+        "6": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ],
+        "12": [
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
         ]
       },
       "shutter": {
@@ -1617,6 +3228,17 @@
           "test/fixtures/a6400/sample/CAMPR01P.DAT"
         ]
       },
+      "ppBlackGammaRange": {
+        "Middle": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "Narrow": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ]
+      },
       "ppColorMode": {
         "Cinema": [
           "test/fixtures/a6400/dot1/CAMPR02P.DAT"
@@ -1629,6 +3251,30 @@
           "test/fixtures/a6400/sample/CAMPR01P.DAT"
         ],
         "Pro": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ]
+      },
+      "ppDetailBw": {
+        "Type1": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ],
+        "Type3": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "Type4": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
+        ]
+      },
+      "ppDetailMode": {
+        "Auto": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "Manual": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
           "test/fixtures/a6400/dot1/CAMPR03P.DAT"
         ]
       },
@@ -1645,6 +3291,30 @@
         ],
         "Still": [
           "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ]
+      },
+      "ppKneeAutoSens": {
+        "High": [
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT"
+        ],
+        "Low": [
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT"
+        ],
+        "Mid": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ]
+      },
+      "ppKneeMode": {
+        "Auto": [
+          "test/fixtures/a6400/dot1/CAMPR01P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR03P.DAT",
+          "test/fixtures/a6400/dot1/CAMPR04P.DAT",
+          "test/fixtures/a6400/sample/CAMPR01P.DAT"
+        ],
+        "Manual": [
+          "test/fixtures/a6400/dot1/CAMPR02P.DAT"
         ]
       },
       "pre-af": {
@@ -2335,6 +4005,56 @@
           "test/fixtures/a7c2/run2/CAMPR04P.DAT"
         ]
       },
+      "ppBlackGammaRange": {
+        "Middle": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
       "ppColorMode": {
         "Cinema": [
           "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
@@ -2389,6 +4109,106 @@
           "test/fixtures/a7c2/run10e/CAMPR03P.DAT"
         ]
       },
+      "ppDetailBw": {
+        "Type3": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailMode": {
+        "Auto": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
       "ppGamma": {
         "Cine4": [
           "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
@@ -2441,6 +4261,106 @@
           "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
           "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
           "test/fixtures/a7c2/run10e/CAMPR03P.DAT"
+        ]
+      },
+      "ppKneeAutoSens": {
+        "Mid": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneeMode": {
+        "Auto": [
+          "test/fixtures/a7c2/CAMPR01P.DAT",
+          "test/fixtures/a7c2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10b/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10d/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run10e/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run10f2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run2/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run3/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run4/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run5/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run6/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run7/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run8/CAMPR04P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR01P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR02P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR03P.DAT",
+          "test/fixtures/a7c2/run9/CAMPR04P.DAT"
         ]
       },
       "pre-af": {
@@ -3035,6 +4955,38 @@
           "test/fixtures/values/CAMPR01P.DAT"
         ]
       },
+      "ppBlackGammaRange": {
+        "Middle": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT"
+        ],
+        "Narrow": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
       "ppColorMode": {
         "Cinema": [
           "test/fixtures/auto-review/CAMPR01P.DAT",
@@ -3071,6 +5023,70 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
         ]
       },
+      "ppDetailBw": {
+        "Type3": [
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "Type4": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT"
+        ]
+      },
+      "ppDetailMode": {
+        "Auto": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "Manual": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
       "ppGamma": {
         "Cine3": [
           "test/fixtures/auto-review/CAMPR01P.DAT",
@@ -3101,6 +5117,68 @@
           "test/fixtures/metering/CAMPR04P.DAT"
         ],
         "Still": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneeAutoSens": {
+        "Mid": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "ppKneeMode": {
+        "Auto": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "Manual": [
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",

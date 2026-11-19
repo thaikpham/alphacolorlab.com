@@ -156,6 +156,42 @@ export function DecodeTable({
 
   const visible = filter === "missing" ? rows.filter(hasMissing) : rows;
 
+  // Một hàng cài đặt, dùng chung cho hàng chính của nhóm và hàng trong nhóm con
+  const renderRow = (row: TableRow) => {
+    const isOpen = open === row.settingId;
+    const hintId = `decode-row-${row.settingId}-hint`;
+    return (
+      <Fragment key={row.settingId}>
+        <tr>
+          <th scope="row" className="py-1 pr-2 text-left font-normal">
+            <button
+              type="button"
+              aria-expanded={isOpen}
+              aria-describedby={hintId}
+              onClick={() => setOpen(isOpen ? null : row.settingId)}
+              className="min-h-11 w-full text-left text-callout text-label"
+            >
+              {rowLabel(row)}
+            </button>
+            <span id={hintId} hidden>{t.detailsOf(rowLabel(row))}</span>
+          </th>
+          {cameraModels.map((c) => (
+            <td key={c.id} className="px-1 py-1 text-center align-middle">
+              <CellBadge cell={row.cells[c.id]} name={rowLabel(row)} camera={c.name} />
+            </td>
+          ))}
+        </tr>
+        {isOpen && (
+          <tr>
+            <td colSpan={4} className="pb-3">
+              <RowDetail row={row} focused={focus.includes(row.settingId)} onToggle={onToggleFocus} />
+            </td>
+          </tr>
+        )}
+      </Fragment>
+    );
+  };
+
   return (
     <section aria-labelledby="decode-table" className="rounded-card bg-card p-4 shadow-card sm:p-5">
       <h2 id="decode-table" className="text-subhead font-semibold">{t.title}</h2>
@@ -224,40 +260,17 @@ export function DecodeTable({
                   {t.groups[group.key]}
                 </th>
               </tr>
-              {group.rows.map((row) => {
-                const isOpen = open === row.settingId;
-                const hintId = `decode-row-${row.settingId}-hint`;
-                return (
-                  <Fragment key={row.settingId}>
-                    <tr>
-                      <th scope="row" className="py-1 pr-2 text-left font-normal">
-                        <button
-                          type="button"
-                          aria-expanded={isOpen}
-                          aria-describedby={hintId}
-                          onClick={() => setOpen(isOpen ? null : row.settingId)}
-                          className="min-h-11 w-full text-left text-callout text-label"
-                        >
-                          {rowLabel(row)}
-                        </button>
-                        <span id={hintId} hidden>{t.detailsOf(rowLabel(row))}</span>
-                      </th>
-                      {cameraModels.map((c) => (
-                        <td key={c.id} className="px-1 py-1 text-center align-middle">
-                          <CellBadge cell={row.cells[c.id]} name={rowLabel(row)} camera={c.name} />
-                        </td>
-                      ))}
-                    </tr>
-                    {isOpen && (
-                      <tr>
-                        <td colSpan={4} className="pb-3">
-                          <RowDetail row={row} focused={focus.includes(row.settingId)} onToggle={onToggleFocus} />
-                        </td>
-                      </tr>
-                    )}
-                  </Fragment>
-                );
-              })}
+              {group.rows.map(renderRow)}
+              {group.subs.map((sub) => (
+                <Fragment key={sub.key}>
+                  <tr className="border-b-0">
+                    <th scope="colgroup" colSpan={4} className="pb-1 pt-3 text-left text-callout font-medium">
+                      {t.subgroups[sub.key]}
+                    </th>
+                  </tr>
+                  {sub.rows.map(renderRow)}
+                </Fragment>
+              ))}
             </tbody>
           ))}
         </table>

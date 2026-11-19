@@ -1,34 +1,34 @@
 {
   "models": {
     "a6400": {
-      "confirmed": 24,
+      "confirmed": 36,
       "located": 14,
       "pending": 11,
-      "predicted": 45,
+      "predicted": 48,
       "roundsLeft": 5,
       "settings": 16,
       "unknown": 6,
-      "values": 86
+      "values": 101
     },
     "a7c2": {
-      "confirmed": 66,
+      "confirmed": 71,
       "located": 13,
       "pending": 2,
-      "predicted": 34,
+      "predicted": 43,
       "roundsLeft": 2,
       "settings": 14,
       "unknown": 2,
-      "values": 104
+      "values": 118
     },
     "zve10": {
-      "confirmed": 56,
+      "confirmed": 65,
       "located": 15,
       "pending": 8,
-      "predicted": 19,
+      "predicted": 25,
       "roundsLeft": 2,
       "settings": 18,
       "unknown": 9,
-      "values": 92
+      "values": 107
     }
   },
   "version": 1

@@ -403,6 +403,11 @@ function zveRead(off: number, width: number, pick: ((d: DecodedSettings) => stri
 function zveCore(): Codec[] {
   const ex = PROFILE.exposure;
   const pp = (index: number) => 0x317 + 14 * index;
+  // Trường PP1: enum lấy giá trị từ decodeDat (pp1[key]) và mã từ profile.pp; trường số chỉ có raw
+  const ppEnum = (settingId: string, index: number, key: string, table: Record<string, number>): Codec =>
+    codecRow({ settingId, ...atOffset(pp(index), 1), codecValues: Object.keys(table), codeOf: tableCode(table), read: zveRead(pp(index), 1, (d) => (d.pp1[key] as string | null) ?? null) });
+  const ppNum = (settingId: string, index: number): Codec =>
+    codecRow({ settingId, ...atOffset(pp(index), 1), codecValues: [], numeric: true, read: zveRead(pp(index), 1, null) });
   const apOff: number = ex.aperture.apex_offsets[0];
   const shOff: number = ex.shutter.apex_offsets[0];
   const isoOff: number = ex.iso.offsets[0];
@@ -415,7 +420,29 @@ function zveCore(): Codec[] {
     codecRow({ settingId: "pictureProfile", ...atOffset(0x315, 1), codecValues: [], numeric: true, read: zveRead(0x315, 1, null) }),
     codecRow({ settingId: "ppGamma", ...atOffset(pp(1), 1), codecValues: GAMMAS, codeOf: tableCode(PROFILE.pp.gamma.values), read: zveRead(pp(1), 1, (d) => (d.pp1.gamma as string | null) ?? null) }),
     codecRow({ settingId: "ppColorMode", ...atOffset(pp(9), 1), codecValues: COLOR_MODES, codeOf: tableCode(PROFILE.pp.color_mode.values), read: zveRead(pp(9), 1, (d) => (d.pp1.color_mode as string | null) ?? null) }),
-    codecRow({ settingId: "ppLevels", ...atOffset(pp(0), 1), codecValues: [], numeric: true, read: zveRead(pp(0), 1, null) }),
+    codecRow({ settingId: "ppBlackLevel", ...atOffset(pp(0), 1), codecValues: [], numeric: true, read: zveRead(pp(0), 1, null) }),
+    ppEnum("ppBlackGammaRange", 2, "black_gamma_range", PROFILE.pp.black_gamma_range.values),
+    ppNum("ppBlackGammaLevel", 3),
+    ppEnum("ppKneeMode", 4, "knee_mode", PROFILE.pp.knee_mode.values),
+    ppNum("ppKneeAutoMax", 5),
+    ppEnum("ppKneeAutoSens", 6, "knee_auto_sens", PROFILE.pp.knee_auto_sens.values),
+    ppNum("ppKneePoint", 7),
+    ppNum("ppKneeSlope", 8),
+    ppNum("ppSaturation", 10),
+    ppNum("ppColorPhase", 11),
+    ppNum("ppDepthR", 12),
+    ppNum("ppDepthG", 13),
+    ppNum("ppDepthB", 14),
+    ppNum("ppDepthC", 15),
+    ppNum("ppDepthM", 16),
+    ppNum("ppDepthY", 17),
+    ppNum("ppDetailLevel", 18),
+    ppEnum("ppDetailMode", 19, "detail_mode", PROFILE.pp.detail_mode.values),
+    ppNum("ppDetailVh", 20),
+    ppEnum("ppDetailBw", 21, "detail_bw", PROFILE.pp.detail_bw.values),
+    ppNum("ppDetailLimit", 22),
+    ppNum("ppDetailCrisp", 23),
+    ppNum("ppDetailHilight", 24),
     codecRow({ settingId: "wbKelvin", ...atOffset(0x1d8, 1), codecValues: [], numeric: true, read: zveRead(0x1d8, 1, null) }),
     codecRow({
       settingId: "expComp",
@@ -446,6 +473,9 @@ function a6400Core(): Codec[] {
       },
     });
   };
+  // Trường PP1: enum lấy mã từ profile.pp (cùng ZV-E10), trường số chỉ có raw
+  const ppEnum = (settingId: string, key: A6400FieldKey, table: Record<string, number>) => row(settingId, key, { codecValues: Object.keys(table), codeOf: tableCode(table) });
+  const ppNum = (settingId: string, key: A6400FieldKey) => row(settingId, key, { numeric: true });
   return [
     row("shootMode", "mode", { codecValues: Object.keys(PROFILE.shoot_modes), codeOf: tableCode(PROFILE.shoot_modes) }),
     row("aperture", "aperture", { numeric: true }),
@@ -453,7 +483,29 @@ function a6400Core(): Codec[] {
     row("iso", "iso", { numeric: true }),
     row("ppGamma", "ppGamma", { codecValues: GAMMAS, codeOf: tableCode(PROFILE.pp.gamma.values) }),
     row("ppColorMode", "ppColorMode", { codecValues: COLOR_MODES, codeOf: tableCode(PROFILE.pp.color_mode.values) }),
-    row("ppLevels", "ppBlackLevel", { numeric: true }),
+    row("ppBlackLevel", "ppBlackLevel", { numeric: true }),
+    ppEnum("ppBlackGammaRange", "ppBlackGammaRange", PROFILE.pp.black_gamma_range.values),
+    ppNum("ppBlackGammaLevel", "ppBlackGammaLevel"),
+    ppEnum("ppKneeMode", "ppKneeMode", PROFILE.pp.knee_mode.values),
+    ppNum("ppKneeAutoMax", "ppKneeAutoMax"),
+    ppEnum("ppKneeAutoSens", "ppKneeAutoSens", PROFILE.pp.knee_auto_sens.values),
+    ppNum("ppKneePoint", "ppKneePoint"),
+    ppNum("ppKneeSlope", "ppKneeSlope"),
+    ppNum("ppSaturation", "ppSaturation"),
+    ppNum("ppColorPhase", "ppColorPhase"),
+    ppNum("ppDepthR", "ppDepthR"),
+    ppNum("ppDepthG", "ppDepthG"),
+    ppNum("ppDepthB", "ppDepthB"),
+    ppNum("ppDepthC", "ppDepthC"),
+    ppNum("ppDepthM", "ppDepthM"),
+    ppNum("ppDepthY", "ppDepthY"),
+    ppNum("ppDetailLevel", "ppDetailLevel"),
+    ppEnum("ppDetailMode", "ppDetailMode", PROFILE.pp.detail_mode.values),
+    ppNum("ppDetailVh", "ppDetailVh"),
+    ppEnum("ppDetailBw", "ppDetailBw", PROFILE.pp.detail_bw.values),
+    ppNum("ppDetailLimit", "ppDetailLimit"),
+    ppNum("ppDetailCrisp", "ppDetailCrisp"),
+    ppNum("ppDetailHilight", "ppDetailHilight"),
     row("wbKelvin", "kelvin", { numeric: true }),
   ];
 }
@@ -477,8 +529,8 @@ function a7cExposureRow(settingId: "aperture" | "shutter"): Codec {
   });
 }
 
-// Picture Profile của A7C II: mã trong A7C2_PP_CODES đều đã thấy trong file máy lưu nên xác nhận tĩnh; giá trị là PP1 (phần tử đầu)
-function a7cPpChoice(settingId: string, key: A7c2PpParam, table: Record<string, number>): Codec {
+// Picture Profile của A7C II: staticConfirmed là các nhãn xác nhận tĩnh (gamma, màu giữ nguyên); giá trị là PP1 (phần tử đầu)
+function a7cPpChoice(settingId: string, key: A7c2PpParam, table: Record<string, number>, staticConfirmed: readonly string[] = []): Codec {
   const ids = a7c2PpIds(key);
   return codecRow({
     settingId,
@@ -486,7 +538,7 @@ function a7cPpChoice(settingId: string, key: A7c2PpParam, table: Record<string, 
     owns: ids,
     codecValues: Object.keys(table),
     codeOf: tableCode(table),
-    staticConfirmed: Object.keys(table),
+    staticConfirmed,
     read(bytes) {
       const dat = a7cParse(bytes);
       if (!dat) return null;
@@ -496,8 +548,24 @@ function a7cPpChoice(settingId: string, key: A7c2PpParam, table: Record<string, 
   });
 }
 
+// Picture Profile số của A7C II: raw là phần tử PP1 (4 byte có dấu, phần trăm nhân 100), không giải mã thêm
+function a7cPpNumber(settingId: string, key: A7c2PpParam): Codec {
+  const ids = a7c2PpIds(key);
+  return codecRow({
+    settingId,
+    where: a7cWhere(ids),
+    owns: ids,
+    codecValues: [],
+    numeric: true,
+    read(bytes) {
+      const dat = a7cParse(bytes);
+      if (!dat) return null;
+      return { valueId: null, raw: readA7c2PpArray(dat, key)[0] ?? null };
+    },
+  });
+}
+
 function a7c2Core(): Codec[] {
-  const levelIds = a7c2PpIds("blackLevel");
   return [
     a7cSimple("shootMode", "shootMode"),
     a7cSimple("pictureProfile", "pictureProfile"),
@@ -505,20 +573,31 @@ function a7c2Core(): Codec[] {
     a7cSimple("isoAutoMinSSSpeed", "isoAutoMinSSSpeed"),
     a7cExposureRow("aperture"),
     a7cExposureRow("shutter"),
-    a7cPpChoice("ppGamma", "gamma", A7C2_PP_CODES.gamma),
-    a7cPpChoice("ppColorMode", "colorMode", A7C2_PP_CODES.colorMode),
-    codecRow({
-      settingId: "ppLevels",
-      where: a7cWhere(levelIds),
-      owns: levelIds,
-      codecValues: [],
-      numeric: true,
-      read(bytes) {
-        const dat = a7cParse(bytes);
-        if (!dat) return null;
-        return { valueId: null, raw: readA7c2PpArray(dat, "blackLevel")[0] ?? null };
-      },
-    }),
+    a7cPpChoice("ppGamma", "gamma", A7C2_PP_CODES.gamma, Object.keys(A7C2_PP_CODES.gamma)),
+    a7cPpChoice("ppColorMode", "colorMode", A7C2_PP_CODES.colorMode, Object.keys(A7C2_PP_CODES.colorMode)),
+    a7cPpNumber("ppBlackLevel", "blackLevel"),
+    a7cPpChoice("ppBlackGammaRange", "blackGammaRange", A7C2_PP_CODES.blackGammaRange),
+    a7cPpNumber("ppBlackGammaLevel", "blackGammaLevel"),
+    a7cPpChoice("ppKneeMode", "kneeMode", A7C2_PP_CODES.kneeMode),
+    a7cPpNumber("ppKneeAutoMax", "kneeAutoMax"),
+    a7cPpChoice("ppKneeAutoSens", "kneeAutoSens", A7C2_PP_CODES.kneeAutoSens),
+    a7cPpNumber("ppKneePoint", "kneePoint"),
+    a7cPpNumber("ppKneeSlope", "kneeSlope"),
+    a7cPpNumber("ppSaturation", "saturation"),
+    a7cPpNumber("ppColorPhase", "colorPhase"),
+    a7cPpNumber("ppDepthR", "depthR"),
+    a7cPpNumber("ppDepthG", "depthG"),
+    a7cPpNumber("ppDepthB", "depthB"),
+    a7cPpNumber("ppDepthC", "depthC"),
+    a7cPpNumber("ppDepthM", "depthM"),
+    a7cPpNumber("ppDepthY", "depthY"),
+    a7cPpNumber("ppDetailLevel", "detailLevel"),
+    a7cPpChoice("ppDetailMode", "detailMode", A7C2_PP_CODES.detailMode),
+    a7cPpNumber("ppDetailVh", "detailVH"),
+    a7cPpChoice("ppDetailBw", "detailBW", A7C2_PP_CODES.detailBW),
+    a7cPpNumber("ppDetailLimit", "detailLimit"),
+    a7cPpNumber("ppDetailCrisp", "detailCrisp"),
+    a7cPpNumber("ppDetailHilight", "detailHilight"),
   ];
 }
 
