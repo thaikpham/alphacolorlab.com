@@ -81,7 +81,7 @@ export function InfoTip({ entry }: { entry: GlossaryEntry }) {
         id={id}
         popover="auto"
         role="tooltip"
-        className="infotip fixed inset-auto m-0 w-72 space-y-1.5 rounded-control border border-separator bg-card p-3 text-left text-footnote font-normal text-label shadow-card"
+        className="infotip glass fixed inset-auto m-0 w-72 space-y-1.5 rounded-control p-3 text-left text-footnote font-normal text-label shadow-floating"
       >
         <p className="text-subhead font-semibold">{entry.term}</p>
         {entry.lines.map((l, i) => (

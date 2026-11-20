@@ -6,10 +6,11 @@ import { imageProblem, KOL_IMAGE_TYPES, KOL_LIMITS, photoNote, photoUrl, savePho
 import { InfoTip } from "./InfoTip";
 import { KolLoadState, noteTooLong, useKol } from "./KolContext";
 import { PhotoNoteEditor } from "./PhotoNoteEditor";
+import { buttonClass } from "./Button";
 
 const card = "rounded-card bg-card p-5 shadow-card sm:p-6";
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
-const secondary = "inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
+const secondary = buttonClass("secondary", "shrink-0");
 // Nút dưới mỗi ảnh mẫu: ô hẹp (3 cột trên điện thoại) nên đệm ngang nhỏ hơn secondary.
 const tile = "inline-flex h-11 w-full min-w-0 items-center justify-center rounded-full bg-fill px-2 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
 

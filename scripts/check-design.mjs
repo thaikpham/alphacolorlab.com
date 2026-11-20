@@ -22,6 +22,8 @@ const GLASS_FILES = new Set([
   "app/components/KolSetEditor.tsx",
   "app/components/LandingGraph.tsx",
   "app/components/Landing.tsx",
+  "app/components/Constellation.tsx",
+  "app/components/Button.tsx",
 ]);
 
 const RULES = [

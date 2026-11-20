@@ -8,12 +8,13 @@ import { draftIdentity, HANDLE, HANDLE_MAX, imageProblem, type IdentityDraft, KO
 import { InfoTip } from "./InfoTip";
 import { useKol } from "./KolContext";
 import { toSlug } from "@/lib/slug";
+import { buttonClass } from "./Button";
 
 // Đường dẫn /kol/sua đã thành chuyển hướng, nhưng tên này vẫn bị giữ (xem lib/legacyRedirects.ts).
 const RESERVED = "sua";
 
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
-const secondary = "inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
+const secondary = buttonClass("secondary", "shrink-0");
 
 type Draft = IdentityDraft & { linkError: boolean };
 

@@ -6,6 +6,7 @@ import { toSlug } from "@/lib/slug";
 import { SlotDashboard } from "@/app/components/SlotDashboard";
 import { InfoTip } from "@/app/components/InfoTip";
 import { adminCopy } from "./copy";
+import { buttonClass } from "@/app/components/Button";
 
 const DEFAULT_SLOT_SETTINGS: SlotDraft = {
   mode: "A",
@@ -22,8 +23,8 @@ const textBox = "block w-full rounded-control border border-separator bg-card px
 const labelCls = "text-subhead font-semibold text-label";
 const card = "rounded-card bg-card p-6 shadow-card sm:p-8";
 const bar = "rounded-card bg-card p-4 shadow-card sm:p-6";
-const secondary = "inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
-const primary = "inline-flex h-11 shrink-0 items-center rounded-full bg-accent px-6 text-subhead font-semibold text-on-accent transition-colors hover:bg-accent/90 disabled:opacity-40";
+const secondary = buttonClass("secondary", "shrink-0");
+const primary = "press inline-flex h-11 shrink-0 items-center rounded-full bg-accent px-6 text-subhead font-semibold text-on-accent hover:bg-accent/90 disabled:opacity-40";
 const chip = (on: boolean) => `inline-flex min-h-11 items-center gap-2 rounded-badge px-4 py-2 text-subhead transition ${on ? "bg-card shadow-thumb font-semibold text-label" : "font-medium text-label hover:bg-fill-strong"}`;
 const badge = "shrink-0 rounded-badge bg-fill px-2 py-0.5 text-footnote font-medium text-label";
 

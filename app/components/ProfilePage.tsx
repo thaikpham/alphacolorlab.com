@@ -16,12 +16,13 @@ import { KolCoverButton } from "./KolCoverButton";
 import { KolLoadState, KolProvider, useKol } from "./KolContext";
 import { KolPhotos } from "./KolPhotos";
 import { KolIdentityForm } from "./KolIdentityForm";
+import { buttonClass } from "./Button";
 import { KolWall } from "./KolSetModule";
 import { SetRow } from "./PresetSets";
 import { ProfileView, type ProfileExtraTab } from "./ProfileView";
 
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
-const secondary = "inline-flex h-11 items-center gap-2 rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong";
+const secondary = buttonClass("secondary");
 
 const SETS = validatePresetSets(presetSetsJson);
 const REPO_IDS: ReadonlySet<string> = new Set(SETS.map((s) => s.id));

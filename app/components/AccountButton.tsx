@@ -67,7 +67,7 @@ export function AccountButton({ previewPersonal = false }: { previewPersonal?: b
           </svg>
         )}
       </button>
-      <nav id={menuId} popover="auto" aria-label={account.menu} className="account-menu rounded-card border border-separator bg-card p-2 text-label shadow-card">
+      <nav id={menuId} popover="auto" aria-label={account.menu} className="account-menu glass rounded-card p-2 text-label shadow-floating">
         <p className="truncate px-3 pt-2 pb-3 text-subhead font-semibold">{name}</p>
         <ul className="space-y-0.5 border-t border-separator pt-2">
           <li>

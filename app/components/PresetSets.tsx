@@ -6,19 +6,21 @@ import { kolSets } from "@/app/content";
 import { useRemoteSetList, type RemoteSet } from "@/lib/kol";
 import { readSaved, toggleSaved, useSavedSets, writeSaved } from "@/lib/savedSets";
 import { Avatar } from "./ProfileShell";
+import { Button } from "./Button";
 
 /** Sưu tầm hoặc bỏ sưu tầm một bộ trên máy này (đăng nhập thì đồng bộ theo tài khoản). */
 export function SaveSetButton({ id }: { id: string }) {
   const saved = useSavedSets().includes(id);
   return (
-    <button
+    <Button
       type="button"
+      variant="secondary"
       aria-pressed={saved}
       onClick={() => writeSaved(toggleSaved(readSaved(), id))}
-      className={`inline-flex h-11 shrink-0 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors ${saved ? "bg-fill-strong" : "bg-fill hover:bg-fill-strong"}`}
+      className="shrink-0 aria-pressed:bg-fill-strong"
     >
       {saved ? kolSets.saved : kolSets.save}
-    </button>
+    </Button>
   );
 }
 

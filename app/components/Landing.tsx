@@ -46,7 +46,7 @@ export function Landing({ graph }: { graph: CGraph }) {
         <LandingGraph graph={graph} on={onGraph} />
       </div>
       {/* Avatar và menu người dùng: đúng một nút ở mọi vị trí cuộn (đồng bộ tài khoản chạy một lần) */}
-      <div className="fixed top-2 right-2 z-20 rounded-full bg-card shadow-thumb md:top-4 md:right-4">
+      <div className="fixed top-2 right-2 z-20 rounded-full glass-clear shadow-thumb md:top-4 md:right-4">
         <AccountButton previewPersonal />
       </div>
 

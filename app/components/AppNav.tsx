@@ -103,8 +103,8 @@ export function AppSidebar() {
   if (pathname === "/" || wide) return null;
   return (
     <>
-      <aside className="app-sidebar pointer-events-none fixed inset-y-0 left-0 z-50 hidden w-sidebar border-r border-separator lg:block">
-        <div className="pointer-events-auto flex h-sidebar-head flex-col border-b border-separator bg-bg px-3">
+      <aside className="app-sidebar glass pointer-events-none fixed inset-y-0 left-0 z-50 hidden w-sidebar border-r border-separator lg:block">
+        <div className="pointer-events-auto flex h-sidebar-head flex-col border-b border-separator px-3">
           <div className="flex h-14 shrink-0 items-center">
             <Logo />
           </div>
@@ -113,7 +113,7 @@ export function AppSidebar() {
       </aside>
       {/* Avatar luôn ở góc trên phải mọi màn có thanh dọc; lề phải của #main-content (--spacing-avatar-gutter) giữ chỗ cho nó */}
       {lg && (
-        <div className="fixed top-4 right-4 z-50 rounded-full bg-card shadow-thumb">
+        <div className="fixed top-4 right-4 z-50 rounded-full glass-clear shadow-thumb">
           <AccountButton />
         </div>
       )}

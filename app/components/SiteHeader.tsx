@@ -11,7 +11,7 @@ export function SiteHeader() {
   const wide = useWideBrowse(pathname);
   if (pathname === "/") return null;
   return (
-    <header className={`site-nav sticky top-0 z-50 ${wide ? "site-nav-wide" : "lg:hidden"} bg-card/80 backdrop-blur-2xl border-b border-separator`}>
+    <header className={`site-nav sticky top-0 z-50 ${wide ? "site-nav-wide" : "lg:hidden"} glass border-b border-separator`}>
       <AppNav />
     </header>
   );

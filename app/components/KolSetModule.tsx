@@ -7,11 +7,12 @@ import { validatePresetSets } from "@/lib/presetSets";
 import presetSetsJson from "@/data/preset-sets.json";
 import { KolLoadState, useKol } from "./KolContext";
 import { KolSetEditor } from "./KolSetEditor";
+import { buttonClass } from "./Button";
 
 // Id bộ đã có trong repo: bộ KOL không được trùng.
 const TAKEN: ReadonlySet<string> = new Set(validatePresetSets(presetSetsJson).map((s) => s.id));
 
-const secondary = "inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
+const secondary = buttonClass("secondary", "shrink-0");
 const card = "overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator";
 const badge = "shrink-0 rounded-badge px-2 py-1 text-footnote font-semibold";
 

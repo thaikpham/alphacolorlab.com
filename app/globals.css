@@ -165,19 +165,44 @@
   transition-duration: var(--motion-duration-ambient);
 }
 
+/* Spring: ease và thời lượng đi cặp (M2). spring-<tên> đặt cả hai; ease-spring-<tên> một mình không kèm thời lượng. */
+@utility spring-snappy {
+  transition-timing-function: var(--ease-spring-snappy);
+  transition-duration: var(--motion-spring-snappy-duration);
+}
+@utility spring-smooth {
+  transition-timing-function: var(--ease-spring-smooth);
+  transition-duration: var(--motion-spring-smooth-duration);
+}
+@utility spring-bouncy {
+  transition-timing-function: var(--ease-spring-bouncy);
+  transition-duration: var(--motion-spring-bouncy-duration);
+}
+@utility spring-sheet {
+  transition-timing-function: var(--ease-spring-sheet);
+  transition-duration: var(--motion-spring-sheet-duration);
+}
+@utility spring-morph {
+  transition-timing-function: var(--ease-spring-morph);
+  transition-duration: var(--motion-spring-morph-duration);
+}
+
 /* Kính: utility duy nhất cho kính (P4), chỉ dùng ở lớp điều hướng và lớp nổi (scripts/check-design.mjs).
-   Không có scrim: scrim light của web là 0, chỉ App dùng scrim (dark). */
+   Không có scrim: scrim light của web là 0, chỉ App dùng scrim (dark).
+   Viền sáng đi qua --tw-inset-shadow để shadow-floating/shadow-card vẫn ghép được trên cùng phần tử. */
 @utility glass {
+  --tw-inset-shadow: inset 0 1px 0 var(--glass-regular-rim), inset 0 0 0 1px var(--glass-regular-hairline);
   background-color: var(--glass-regular-tint);
   -webkit-backdrop-filter: blur(var(--glass-regular-blur)) saturate(var(--glass-regular-saturate));
   backdrop-filter: blur(var(--glass-regular-blur)) saturate(var(--glass-regular-saturate));
-  box-shadow: inset 0 1px 0 var(--glass-regular-rim), inset 0 0 0 1px var(--glass-regular-hairline);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
 }
 @utility glass-clear {
+  --tw-inset-shadow: inset 0 1px 0 var(--glass-clear-rim), inset 0 0 0 1px var(--glass-clear-hairline);
   background-color: var(--glass-clear-tint);
   -webkit-backdrop-filter: blur(var(--glass-clear-blur)) saturate(var(--glass-clear-saturate));
   backdrop-filter: blur(var(--glass-clear-blur)) saturate(var(--glass-clear-saturate));
-  box-shadow: inset 0 1px 0 var(--glass-clear-rim), inset 0 0 0 1px var(--glass-clear-hairline);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
 }
 /* L6: giảm độ trong suốt thì kính thành nền đặc card, giữ viền tóc, bỏ blur. */
 @media (prefers-reduced-transparency: reduce) {
@@ -193,6 +218,20 @@
   .glass,
   .glass-clear {
     background-color: var(--color-card);
+  }
+}
+
+/* Nhấn (M6): nút co 0.96 theo snappy khi giữ, thả về theo bouncy. Không co khi Reduce Motion (M9); màu vẫn đổi ngắn. */
+.press {
+  transition-property: transform, background-color, color;
+  transition-duration: var(--motion-spring-bouncy-duration), var(--motion-duration-micro), var(--motion-duration-micro);
+  transition-timing-function: var(--ease-spring-bouncy), var(--ease-ios), var(--ease-ios);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .press:not(:disabled):active {
+    transform: scale(var(--motion-press-button));
+    transition-duration: var(--motion-spring-snappy-duration), var(--motion-duration-micro), var(--motion-duration-micro);
+    transition-timing-function: var(--ease-spring-snappy), var(--ease-ios), var(--ease-ios);
   }
 }
 
@@ -244,7 +283,7 @@ body {
 }
 
 ::selection {
-  background: rgb(194 65 12 / 0.2);
+  background: color-mix(in oklab, var(--color-accent) 20%, transparent);
 }
 
 /* Một kiểu focus cho mọi phần tử tương tác */
@@ -293,6 +332,17 @@ html[data-scrolling] ::-webkit-scrollbar-thumb {
 }
 html[data-nav="hidden"] .site-nav {
   transform: translateY(-100%);
+}
+/* Mép mờ dưới thanh kính (ScrollEdge): nội dung cuộn qua được làm mờ dần, không cắt ngang. */
+.site-nav::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 0.75rem;
+  pointer-events: none;
+  background: linear-gradient(to bottom, color-mix(in oklab, var(--color-bg) 70%, transparent), transparent);
 }
 
 /* Ẩn marker mặc định của details */
@@ -348,18 +398,33 @@ details.disclosure > summary::-webkit-details-marker {
   }
 }
 
-/* Bảng giải thích thuật ngữ (InfoTip): hiện và ẩn mờ dần, nằm ở top layer */
-@media (prefers-reduced-motion: no-preference) {
-  .infotip {
-    transition: opacity var(--motion-duration-short) var(--ease-ios), transform var(--motion-duration-short) var(--ease-ios), overlay var(--motion-duration-short) allow-discrete, display var(--motion-duration-short) allow-discrete;
-  }
-  .infotip:not(:popover-open) {
+/* Bảng giải thích thuật ngữ (InfoTip), ở top layer: mở theo sheet spring, đóng nhanh hơn (M8). */
+.infotip {
+  transition: opacity var(--motion-duration-micro) var(--ease-ios), transform var(--motion-duration-micro) var(--ease-ios), overlay var(--motion-duration-micro) allow-discrete, display var(--motion-duration-micro) allow-discrete;
+}
+.infotip:popover-open {
+  transition: opacity var(--motion-spring-sheet-duration) var(--ease-spring-sheet), transform var(--motion-spring-sheet-duration) var(--ease-spring-sheet), overlay var(--motion-spring-sheet-duration) allow-discrete, display var(--motion-spring-sheet-duration) allow-discrete;
+}
+.infotip:not(:popover-open) {
+  opacity: 0;
+}
+@starting-style {
+  .infotip:popover-open {
     opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .infotip,
+  .infotip:popover-open {
+    transition: opacity var(--motion-duration-short) var(--ease-ios), overlay var(--motion-duration-short) allow-discrete, display var(--motion-duration-short) allow-discrete;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .infotip:not(:popover-open) {
     transform: translateY(-4px);
   }
   @starting-style {
     .infotip:popover-open {
-      opacity: 0;
       transform: translateY(-4px);
     }
   }
@@ -398,22 +463,72 @@ details.disclosure > summary::-webkit-details-marker {
     left: 0.75rem;
   }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .account-menu {
-    transform-origin: top right;
-    transition: opacity var(--motion-duration-short) var(--ease-ios), transform var(--motion-duration-short) var(--ease-ios), overlay var(--motion-duration-short) allow-discrete, display var(--motion-duration-short) allow-discrete;
+/* Menu người dùng (AccountButton): morph ra từ nút avatar theo morph (M7), đóng nhanh hơn (M8). Reduce Motion: chỉ mờ ngắn (M9). */
+.account-menu {
+  transform-origin: top right;
+  transition: opacity var(--motion-duration-micro) var(--ease-ios), transform var(--motion-duration-micro) var(--ease-ios), overlay var(--motion-duration-micro) allow-discrete, display var(--motion-duration-micro) allow-discrete;
+}
+.account-menu:popover-open {
+  transition: opacity var(--motion-spring-morph-duration) var(--ease-spring-morph), transform var(--motion-spring-morph-duration) var(--ease-spring-morph), overlay var(--motion-spring-morph-duration) allow-discrete, display var(--motion-spring-morph-duration) allow-discrete;
+}
+.account-menu:not(:popover-open) {
+  opacity: 0;
+}
+@starting-style {
+  .account-menu:popover-open {
+    opacity: 0;
   }
+}
+@media (prefers-reduced-motion: reduce) {
+  .account-menu,
+  .account-menu:popover-open {
+    transition: opacity var(--motion-duration-short) var(--ease-ios), overlay var(--motion-duration-short) allow-discrete, display var(--motion-duration-short) allow-discrete;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .account-menu:not(:popover-open) {
+    transform: scale(0.9);
+  }
+  @starting-style {
+    .account-menu:popover-open {
+      transform: scale(0.9);
+    }
+  }
+}
+
+/* Launcher (logo): mờ và phóng nhẹ, không morph */
+@media (prefers-reduced-motion: no-preference) {
   .app-launcher {
     transition: opacity var(--motion-duration-short) var(--ease-ios), transform var(--motion-duration-short) var(--ease-ios), overlay var(--motion-duration-short) allow-discrete, display var(--motion-duration-short) allow-discrete;
   }
-  :is(.account-menu, .app-launcher):not(:popover-open) {
+  .app-launcher:not(:popover-open) {
     opacity: 0;
     transform: scale(0.96);
   }
   @starting-style {
-    :is(.account-menu, .app-launcher):popover-open {
+    .app-launcher:popover-open {
       opacity: 0;
       transform: scale(0.96);
+    }
+  }
+}
+
+/* Gợi ý tìm kiếm (SearchField): hiện theo sheet spring. Listbox dùng hidden nên ẩn ngay, chỉ có chiều vào. Reduce Motion: chỉ mờ ngắn (M9). */
+.suggest {
+  transition: opacity var(--motion-duration-short) var(--ease-ios);
+}
+@starting-style {
+  .suggest {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .suggest {
+    transition: opacity var(--motion-spring-sheet-duration) var(--ease-spring-sheet), transform var(--motion-spring-sheet-duration) var(--ease-spring-sheet);
+  }
+  @starting-style {
+    .suggest {
+      transform: translateY(-6px);
     }
   }
 }
@@ -429,18 +544,71 @@ html[data-model="a7c2"] [data-model-only]:not([data-model-only~="a7c2"]) {
   display: none;
 }
 
+/* Hộp thoại: dưới 40rem trượt lên như sheet (spring sheet), từ 40rem phóng nhẹ và mờ dần. Nền mờ fade. Reduce Motion: chỉ mờ (M9). */
 dialog::backdrop {
   background: rgb(0 0 0 / 0.3);
 }
-@media (prefers-reduced-motion: no-preference) {
-  dialog {
-    animation: dialogOpen var(--motion-duration-short) var(--ease-ios) forwards;
+dialog[open]::backdrop {
+  animation: dialogFade var(--motion-duration-short) var(--ease-ios) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  dialog[open] {
+    animation: dialogFade var(--motion-duration-short) var(--ease-ios) both;
   }
-  @keyframes dialogOpen {
-    from {
-      opacity: 0;
-      transform: scale(0.95);
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] {
+    animation: dialogRise var(--motion-spring-sheet-duration) var(--ease-spring-sheet) both;
+  }
+  @media (width >= 40rem) {
+    dialog[open] {
+      animation: dialogOpen var(--motion-duration-short) var(--ease-ios) both;
     }
+  }
+}
+@keyframes dialogRise {
+  from {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+}
+@keyframes dialogOpen {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+@keyframes dialogFade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Chuyển trang (app/template.tsx, ViewTransition, P4): trang cũ mờ đi, trang mới trượt nhẹ lên và hiện dần. Trình duyệt không hỗ trợ thì đổi ngay. Reduce Motion: chỉ mờ (M9). */
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: var(--motion-duration-short);
+}
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(.page-exit) {
+    animation: var(--motion-duration-short) var(--ease-ios) both pageFadeOut;
+  }
+  ::view-transition-new(.page-enter) {
+    animation: var(--motion-duration-medium) var(--ease-ios) both pageRise;
+  }
+}
+@keyframes pageFadeOut {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes pageRise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
   }
 }
 
