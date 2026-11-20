@@ -19,7 +19,7 @@ Một trang tiếng Việt gom bốn app quanh chính bộ máy của người d
 - Người dùng mang máy ảnh và thẻ nhớ tới; Alpha Console chạy trong iframe `/console` (bản export web của App) để ghi thẻ trên Chrome/Edge máy tính.
 - Tên menu theo đúng chữ trên máy; đối chiếu Help Guide chính thức của Sony.
 - Máy bán ở Việt Nam mặc định PAL (`CAMPR0xP.DAT`).
-- Đăng nhập Google tùy chọn, chỉ để đồng bộ dữ liệu; mọi trang mở tự do.
+- Không có tài khoản hay đăng nhập (gỡ 2026-11-20): mọi trang mở tự do, dữ liệu người dùng chỉ lưu trên máy.
 
 ## Capabilities and Constraints
 - Next.js 16, React 19, Tailwind CSS v4. Không thêm thư viện UI, icon, đồ thị/3D hay motion.

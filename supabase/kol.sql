@@ -1,3 +1,6 @@
+-- REMOVED 2026-11-20: Google sign-in, comments, account sync and KOL features were removed from the site.
+-- All user data in the AUTH project was deleted (backup in schema backup_20261120). Kept for history only; do not re-run.
+
 -- KOL: người được duyệt tự đăng trang KOL và bộ M1–M4 (/kol/[handle], /tai-khoan, /bo-m1-m4).
 -- AUTH project (nqeedlgzaewccqztqvik), cùng project với community.sql. Chạy tay trong SQL editor, CHƯA áp dụng.
 -- Phụ thuộc: public.admin_emails, public.is_comment_admin() từ supabase/community.sql (chạy community.sql trước).
