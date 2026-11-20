@@ -101,7 +101,6 @@ export const alphaConsole = {
 export const consoleApp = {
   title: "Alpha Console",
   frameTitle: "Ứng dụng Alpha Console",
-  openFull: "Mở toàn màn hình",
   download: {
     title: "Tải Alpha Console",
     version: "Phiên bản",
@@ -1918,8 +1917,8 @@ export const appDownload = {
     cta: "Tải APK",
     sideload: "Lần đầu, Android sẽ hỏi. Chọn cho phép cài từ nguồn không xác định, rồi mở file APK vừa tải.",
     sha256: "SHA-256",
-    qrHint: "Quét bằng camera điện thoại để mở trang này.",
-    qrAlt: "Mã QR mở trang tải Alpha Console",
+    qrHint: "Quét bằng camera điện thoại Android để tải APK ngay.",
+    qrAlt: "Mã QR tải APK Alpha Console",
   },
   ios: {
     name: "iOS",

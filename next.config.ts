@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { legacyRedirects } from "./lib/legacyRedirects";
+import release from "./data/app-release.json" with { type: "json" };
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
@@ -29,7 +30,11 @@ const nextConfig: NextConfig = {
     ],
   },
   async redirects() {
-    return legacyRedirects();
+    return [
+      // Mã QR Android trỏ vào đây: đường dẫn cố định, chuyển tới file APK mới nhất (data/app-release.json) để điện thoại tải ngay.
+      { source: "/tai-app/android.apk", destination: release.android.file, permanent: false },
+      ...legacyRedirects(),
+    ];
   },
   // Alpha Console (bản web của app, public/console-app/) là SPA: mọi đường dẫn con không phải file tĩnh trả về index.html
   async rewrites() {

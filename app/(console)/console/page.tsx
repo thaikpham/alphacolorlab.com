@@ -26,9 +26,6 @@ export default function ConsolePage() {
         </PhoneFrame>
         <div className="mx-auto flex w-full max-w-sm flex-col gap-5">
           <AppDownloadCompact />
-          <a href={APP} className="inline-flex min-h-11 items-center justify-center rounded-control bg-fill px-5 text-callout font-semibold text-label hover:bg-fill-strong">
-            {t.openFull}
-          </a>
         </div>
       </div>
     </div>
