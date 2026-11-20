@@ -50,7 +50,7 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
                 <Link
                   key={mod.id}
                   href={`/colors/${mod.base}#mod-${mod.id}`}
-                  className="px-4 py-3 hover:bg-fill transition-colors active:bg-fill-strong flex items-center justify-between gap-2"
+                  className="press press-card px-4 py-3 hover:bg-fill transition-colors active:bg-fill-strong flex items-center justify-between gap-2"
                 >
                   <span className="min-w-0 truncate text-subhead font-semibold text-label">{mod.name}</span>
                   {base && <span className="flex-shrink-0 text-footnote text-secondary">{base.name}</span>}
@@ -77,7 +77,7 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
                 >
                   <Link
                     href={`/colors/${preset.id}`}
-                    className="flex-1 min-w-0 block"
+                    className="press press-card flex-1 min-w-0 block"
                   >
                     <div className="text-subhead font-semibold text-label">{preset.name}</div>
                     <p className="text-footnote text-secondary mt-1 line-clamp-2">

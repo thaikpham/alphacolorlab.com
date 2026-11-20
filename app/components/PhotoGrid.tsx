@@ -5,6 +5,7 @@ import { kol, kolSets } from "@/app/content";
 import { photoNote, type KolPhoto } from "@/lib/kol";
 import type { PresetSet } from "@/lib/presetSets";
 import { baseRecipe, changesOf, cleanPatch } from "@/lib/ppMods";
+import { animatedClose, openDialog } from "@/lib/dialogClose";
 
 const SWIPE = 48;
 
@@ -31,14 +32,14 @@ export function PhotoGrid({ photos, name, set }: { photos: KolPhoto[]; name: str
     for (const src of [before, after]) if (src) new Image().src = src;
   }, [before, after]);
   useEffect(() => {
-    if (shown.length === 0) dialog.current?.close();
+    if (shown.length === 0) animatedClose(dialog.current);
   }, [shown.length]);
 
   const fail = (url: string) => setFailed((f) => (f.has(url) ? f : new Set(f).add(url)));
   const openAt = (i: number, el: HTMLElement) => {
     tile.current = el;
     setOpen(i);
-    dialog.current?.showModal();
+    openDialog(dialog.current);
   };
   const go = (n: number) => {
     if (n >= 0 && n < shown.length) setOpen(shown[n]);
@@ -104,10 +105,14 @@ export function PhotoGrid({ photos, name, set }: { photos: KolPhoto[]; name: str
             swiped.current = false;
             return;
           }
-          if (e.target === dialog.current) dialog.current?.close();
+          if (e.target === dialog.current) animatedClose(dialog.current);
+        }}
+        onCancel={(e) => {
+          e.preventDefault();
+          animatedClose(dialog.current);
         }}
         onKeyDown={keys}
-        className="fixed inset-0 m-0 h-dvh max-h-none w-dvw max-w-none flex-col gap-3 border-0 bg-card p-4 text-label open:flex"
+        className="dialog-sheet fixed inset-0 m-0 h-dvh max-h-none w-dvw max-w-none flex-col gap-3 border-0 bg-card p-4 text-label open:flex"
       >
         {current !== undefined && (
           <>
@@ -137,7 +142,7 @@ export function PhotoGrid({ photos, name, set }: { photos: KolPhoto[]; name: str
                   {kol.next}
                 </button>
               </div>
-              <button type="button" onClick={() => dialog.current?.close()} className={`${navButton} justify-self-end`}>
+              <button type="button" onClick={() => animatedClose(dialog.current)} className={`${navButton} justify-self-end`}>
                 {kol.close}
               </button>
             </div>

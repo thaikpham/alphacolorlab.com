@@ -1,7 +1,9 @@
 "use client";
 
 import { indexView as T } from "@/app/content";
+import { flushSync } from "react-dom";
 import { setIndexView, useIndexView, type IndexApp, type IndexView } from "@/lib/indexView";
+import { Segmented } from "./Segmented";
 
 const VIEWS: IndexView[] = ["list", "grid"];
 
@@ -26,25 +28,22 @@ function ViewIcon({ view }: { view: IndexView }) {
 /** Danh sách / Lưới của một app (Blog hoặc Product Wiki), một hàng gọn trong menu avatar (AccountButton): tên app bên trái, hai nút icon bên phải. Lưu trên máy này (lib/indexView). */
 export function IndexViewSwitch({ app, label }: { app: IndexApp; label: string }) {
   const view = useIndexView(app);
+  // Đổi Danh sách/Lưới cross-fade qua View Transition; Reduce Motion hoặc trình duyệt chưa có thì đổi ngay.
+  const choose = (v: IndexView) => {
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !document.startViewTransition) setIndexView(app, v);
+    else document.startViewTransition(() => flushSync(() => setIndexView(app, v)));
+  };
   return (
     <div className="flex min-h-11 items-center gap-3 px-3">
       <span className="flex-1 text-subhead font-semibold text-label">{label}</span>
-      <div role="group" aria-label={`${T.label}: ${label}`} className="flex gap-0.5 rounded-control bg-fill p-0.5">
-        {VIEWS.map((v) => (
-          <button
-            key={v}
-            type="button"
-            onClick={() => setIndexView(app, v)}
-            aria-pressed={view === v}
-            aria-label={T[v]}
-            className={`relative grid h-9 w-11 place-items-center rounded-badge transition after:absolute after:-inset-y-1 after:inset-x-0 ${
-              view === v ? "bg-card shadow-thumb text-label" : "text-secondary hover:bg-fill-strong"
-            }`}
-          >
-            <ViewIcon view={v} />
-          </button>
-        ))}
-      </div>
+      <Segmented
+        label={`${T.label}: ${label}`}
+        options={VIEWS.map((v) => ({ value: v, label: <ViewIcon view={v} />, ariaLabel: T[v] }))}
+        value={view}
+        onChange={choose}
+        optionClass="h-9 w-11 after:absolute after:inset-x-0 after:-inset-y-1"
+      />
     </div>
   );
 }

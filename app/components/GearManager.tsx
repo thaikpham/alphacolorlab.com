@@ -4,6 +4,7 @@ import { useId, useRef, useState } from "react";
 import { gearManager as T } from "@/app/content";
 import { useGear, toggleGear, writeGear } from "@/lib/gear";
 import { findGear, nearGear, suggestGear, type GearHit } from "@/lib/gearCatalog";
+import { animatedClose, openDialog } from "@/lib/dialogClose";
 
 /** Quản lý túi đồ: gõ tên hoặc mã, bấm Thêm. Không giới hạn số món, không liệt kê cả catalog.
  * Món không có trong dự án thì báo "Sản phẩm này chưa được hỗ trợ". */
@@ -25,7 +26,7 @@ export function GearManager({ title }: { title: string }) {
     if (!q && !hit) return;
     if (!hit) {
       setMissing(q);
-      dialog.current?.showModal();
+      openDialog(dialog.current);
       return;
     }
     if (bag[hit.cat].includes(hit.item.id)) setLive(T.already(hit.item.name));
@@ -41,7 +42,7 @@ export function GearManager({ title }: { title: string }) {
   const addFromSuggestion = (hit: GearHit) => {
     writeGear(toggleGear(bag, hit.cat, hit.item.id));
     setLive(T.added(hit.item.name));
-    dialog.current?.close();
+    animatedClose(dialog.current);
   };
   const submit = () => add(shown && active >= 0 ? hits[active] : findGear(query));
 
@@ -125,8 +126,12 @@ export function GearManager({ title }: { title: string }) {
       <dialog
         ref={dialog}
         aria-labelledby={`${uid}-miss`}
-        onClick={(e) => e.target === dialog.current && dialog.current.close()}
-        className="m-auto w-full max-w-sm rounded-card bg-card p-6 text-label shadow-card"
+        onClick={(e) => e.target === dialog.current && animatedClose(dialog.current)}
+        onCancel={(e) => {
+          e.preventDefault();
+          animatedClose(dialog.current);
+        }}
+        className="dialog-sheet m-auto w-full max-w-sm rounded-card bg-card p-6 text-label shadow-card"
       >
         <h2 id={`${uid}-miss`} className="text-title3 font-medium">
           {T.unsupportedTitle}
@@ -157,11 +162,9 @@ export function GearManager({ title }: { title: string }) {
           <a href="/wiki" className="inline-flex h-11 items-center justify-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
             {T.productWiki}
           </a>
-          <form method="dialog">
-            <button type="submit" className="w-full inline-flex h-11 items-center justify-center rounded-full px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill">
-              {T.close}
-            </button>
-          </form>
+          <button type="button" onClick={() => animatedClose(dialog.current)} className="w-full inline-flex h-11 items-center justify-center rounded-full px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill">
+            {T.close}
+          </button>
         </div>
       </dialog>
     </section>

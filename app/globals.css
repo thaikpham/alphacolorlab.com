@@ -229,10 +229,14 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .press:not(:disabled):active {
-    transform: scale(var(--motion-press-button));
+    transform: scale(var(--press-scale, var(--motion-press-button)));
     transition-duration: var(--motion-spring-snappy-duration), var(--motion-duration-micro), var(--motion-duration-micro);
     transition-timing-function: var(--ease-spring-snappy), var(--ease-ios), var(--ease-ios);
   }
+}
+/* Thẻ co nhẹ hơn nút (card 0.98, button 0.96). */
+.press-card {
+  --press-scale: var(--motion-press-card);
 }
 
 /* Noto Sans (SIL OFL 1.1, public/fonts/OFL.txt): biến thiên 100–900, tách theo bảng chữ; trình duyệt chỉ tải phần cần. */
@@ -544,12 +548,15 @@ html[data-model="a7c2"] [data-model-only]:not([data-model-only~="a7c2"]) {
   display: none;
 }
 
-/* Hộp thoại: dưới 40rem trượt lên như sheet (spring sheet), từ 40rem phóng nhẹ và mờ dần. Nền mờ fade. Reduce Motion: chỉ mờ (M9). */
+/* Hộp thoại: dưới 40rem là sheet trượt từ đáy (spring sheet), từ 40rem phóng nhẹ và mờ dần. Đóng: data-closing (lib/dialogClose.ts) chạy hoạt ảnh ra ngắn hơn lúc mở, rồi mới close(). Nền mờ fade. Reduce Motion: chỉ mờ (M9). */
 dialog::backdrop {
   background: rgb(0 0 0 / 0.3);
 }
 dialog[open]::backdrop {
   animation: dialogFade var(--motion-duration-short) var(--ease-ios) both;
+}
+dialog[open][data-closing]::backdrop {
+  animation: dialogFadeOut var(--motion-duration-micro) var(--ease-ios) both;
 }
 @media (prefers-reduced-motion: reduce) {
   dialog[open] {
@@ -560,14 +567,45 @@ dialog[open]::backdrop {
   dialog[open] {
     animation: dialogRise var(--motion-spring-sheet-duration) var(--ease-spring-sheet) both;
   }
+  dialog[open][data-closing] {
+    animation: dialogRiseOut var(--motion-duration-micro) var(--ease-ios) both;
+  }
   @media (width >= 40rem) {
     dialog[open] {
       animation: dialogOpen var(--motion-duration-short) var(--ease-ios) both;
     }
+    dialog[open][data-closing] {
+      animation: dialogOpenOut var(--motion-duration-micro) var(--ease-ios) both;
+    }
+  }
+  @media (width < 40rem) {
+    .dialog-sheet[open] {
+      animation: dialogSheet var(--motion-spring-sheet-duration) var(--ease-spring-sheet) both;
+    }
+    .dialog-sheet[open][data-closing] {
+      animation: dialogSheetOut var(--motion-duration-short) var(--ease-ios) both;
+    }
+  }
+}
+@media (width < 40rem) {
+  .dialog-sheet {
+    inset: auto 0 0;
+    width: 100%;
+    max-width: none;
+    max-height: 90dvh;
+    margin: 0;
+    padding-bottom: max(1.5rem, var(--spacing-safe));
+    border-radius: var(--radius-sheet) var(--radius-sheet) 0 0;
   }
 }
 @keyframes dialogRise {
   from {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+}
+@keyframes dialogRiseOut {
+  to {
     opacity: 0;
     transform: translateY(3rem);
   }
@@ -578,8 +616,29 @@ dialog[open]::backdrop {
     transform: scale(0.95);
   }
 }
+@keyframes dialogOpenOut {
+  to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+@keyframes dialogSheet {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes dialogSheetOut {
+  to {
+    transform: translateY(100%);
+  }
+}
 @keyframes dialogFade {
   from {
+    opacity: 0;
+  }
+}
+@keyframes dialogFadeOut {
+  to {
     opacity: 0;
   }
 }
@@ -609,6 +668,40 @@ dialog[open]::backdrop {
   from {
     opacity: 0;
     transform: translateY(8px);
+  }
+}
+
+/* Đổ bóng từng ô khi lưới index mở lần đầu: tối đa 8 ô, mỗi ô trễ thêm một bước, không chạy khi giảm chuyển động. */
+@media (prefers-reduced-motion: no-preference) {
+  .stagger-in > :nth-child(-n + 8) {
+    animation: staggerRise var(--motion-duration-short) var(--ease-ios) backwards;
+  }
+  .stagger-in > :nth-child(2) {
+    animation-delay: var(--motion-stagger-step);
+  }
+  .stagger-in > :nth-child(3) {
+    animation-delay: calc(var(--motion-stagger-step) * 2);
+  }
+  .stagger-in > :nth-child(4) {
+    animation-delay: calc(var(--motion-stagger-step) * 3);
+  }
+  .stagger-in > :nth-child(5) {
+    animation-delay: calc(var(--motion-stagger-step) * 4);
+  }
+  .stagger-in > :nth-child(6) {
+    animation-delay: calc(var(--motion-stagger-step) * 5);
+  }
+  .stagger-in > :nth-child(7) {
+    animation-delay: calc(var(--motion-stagger-step) * 6);
+  }
+  .stagger-in > :nth-child(8) {
+    animation-delay: calc(var(--motion-stagger-step) * 7);
+  }
+}
+@keyframes staggerRise {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
   }
 }
 

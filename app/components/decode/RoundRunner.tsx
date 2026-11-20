@@ -12,6 +12,7 @@ import { labelOf, settingOf } from "@/lib/decode/catalog";
 import { addLocal, readLocal } from "@/app/components/decode/localStore";
 import { fetchPlan } from "@/app/components/decode/planClient";
 import { makeZip } from "@/lib/zve10/zip";
+import { animatedClose, openDialog } from "@/lib/dialogClose";
 
 type Screen = "backup" | "mission" | "verify";
 
@@ -54,8 +55,8 @@ export function RoundRunner({
   const supported = useSyncExternalStore(noop, isSupported, () => false);
 
   useEffect(() => {
-    if (open) dialogRef.current?.showModal();
-    else dialogRef.current?.close();
+    if (open) openDialog(dialogRef.current);
+    else animatedClose(dialogRef.current);
   }, [open]);
 
   // Đóng khi đang lập lượt: hủy yêu cầu để không cập nhật state sau khi unmount
@@ -171,7 +172,7 @@ export function RoundRunner({
 
       <dialog
         ref={dialogRef}
-        className="m-auto fixed inset-0 z-50 p-4 sm:p-6 rounded-card bg-card shadow-card w-full max-w-dialog h-fit max-h-dvh overflow-y-auto"
+        className="dialog-sheet m-auto fixed inset-0 z-50 p-4 sm:p-6 rounded-card bg-card shadow-card w-full max-w-dialog h-fit max-h-dvh overflow-y-auto"
         onClose={onDialogClose}
         onCancel={(e) => e.preventDefault()}
       >

@@ -39,7 +39,7 @@ export function ArticleIndex({ groups: all }: { groups: ArticleGroup[] }) {
           <section key={g.key}>
             <h2 className={`mb-2 text-footnote text-secondary ${cards ? "" : "px-4"}`}>{g.label}</h2>
             {cards ? (
-              <ul className={featured ? "grid grid-cols-1 gap-4 sm:grid-cols-2" : "grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5"}>
+              <ul className={`${featured ? "grid grid-cols-1 gap-4 sm:grid-cols-2" : "grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5"}${gi === 0 ? " stagger-in" : ""}`}>
                 {g.items.map((i, n) => (
                   <li key={i.href}>
                     <ArticleCard item={i} active={i.href === pathname} eager={gi === 0 && n < 2} large={featured} />
@@ -64,7 +64,7 @@ export function ArticleIndex({ groups: all }: { groups: ArticleGroup[] }) {
 function ArticleCard({ item, active, eager, large }: { item: IndexItem; active: boolean; eager: boolean; large: boolean }) {
   const img = item.image;
   return (
-    <Link href={item.href} aria-current={active ? "page" : undefined} className="group block overflow-hidden rounded-card bg-card shadow-card">
+    <Link href={item.href} aria-current={active ? "page" : undefined} className="group press press-card block overflow-hidden rounded-card bg-card shadow-card">
       {img && (
         <div className={`relative bg-card ${large ? "aspect-[16/9] sm:aspect-[4/3]" : "aspect-[3/2]"}`}>
           <Image

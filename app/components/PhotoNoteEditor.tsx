@@ -5,11 +5,12 @@ import { kol, kolSets, kolStudio } from "@/app/content";
 import { KOL_LIMITS, photoNote, type KolPhoto, type PhotoMod, type PhotoNote } from "@/lib/kol";
 import { cleanPatch, patchOf, useMods, type PpMod, type PpValues } from "@/lib/ppMods";
 import presets from "@/lib/zve10/presets";
+import { buttonClass } from "./Button";
 import { InfoTip } from "./InfoTip";
 
-const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
+const field ="h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
 const area = "mt-2 block w-full rounded-control border border-separator bg-card px-3 py-2.5 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
-const secondary = "inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
+const secondary = buttonClass("secondary", "shrink-0");
 const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
 const labelText = "text-subhead font-semibold text-label";
 

@@ -6,6 +6,7 @@ import { KolError, saveSet, SET_LIMIT_ERROR, type RemoteSet } from "@/lib/kol";
 import { cloneSlots, defaultSet, PresetError, validatePresetSets, type PresetSet, type PresetSlot } from "@/lib/presetSets";
 import { toSlug } from "@/lib/slug";
 import presetSetsJson from "@/data/preset-sets.json";
+import { buttonClass } from "./Button";
 import { InfoTip } from "./InfoTip";
 import { SlotDashboard } from "./SlotDashboard";
 
@@ -18,8 +19,8 @@ const fieldBase = "h-11 w-full rounded-control border border-separator px-3 text
 const field = `${fieldBase} bg-card`;
 // Đường dẫn bộ đã tạo: chỉ đọc, nền xám để thấy là đang khóa.
 const fieldLocked = `${fieldBase} bg-fill`;
-const primary = "inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition-colors hover:bg-accent/90 disabled:opacity-40";
-const secondary = "inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong";
+const primary = buttonClass("primary");
+const secondary = buttonClass("secondary", "shrink-0");
 const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
 const card = "rounded-card bg-card p-6 shadow-card sm:p-8";
 

@@ -3,8 +3,9 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { kolStudio } from "@/app/content";
 import { getMyKol, KolError, type KolProfile } from "@/lib/kol";
+import { buttonClass } from "./Button";
 
-const secondary = "inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
+const secondary = buttonClass("secondary", "shrink-0");
 
 type Status = "idle" | "loading" | "failed" | "ready";
 

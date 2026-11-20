@@ -4,6 +4,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { kolSets, kolStudio } from "@/app/content";
 import { deleteSet, listMySets, type RemoteSet } from "@/lib/kol";
 import { validatePresetSets } from "@/lib/presetSets";
+import { animatedClose, openDialog } from "@/lib/dialogClose";
 import presetSetsJson from "@/data/preset-sets.json";
 import { KolLoadState, useKol } from "./KolContext";
 import { KolSetEditor } from "./KolSetEditor";
@@ -82,7 +83,7 @@ export function KolSetModule({ userId, hasProfile, onEditingChange }: { userId: 
 
   const ask = (set: RemoteSet) => {
     setPending(set);
-    dialog.current?.showModal();
+    openDialog(dialog.current);
   };
 
   const remove = async () => {
@@ -96,7 +97,7 @@ export function KolSetModule({ userId, hasProfile, onEditingChange }: { userId: 
       setError(kolStudio.removeFailed);
     } finally {
       setRemoving(false);
-      dialog.current?.close();
+      animatedClose(dialog.current);
     }
   };
 
@@ -175,8 +176,12 @@ export function KolSetModule({ userId, hasProfile, onEditingChange }: { userId: 
           ref={dialog}
           aria-labelledby={`${uid}-rm`}
           onClose={() => setPending(null)}
-          onClick={(e) => e.target === dialog.current && dialog.current.close()}
-          className="m-auto w-full max-w-sm rounded-card bg-card p-6 text-label shadow-card"
+          onClick={(e) => e.target === dialog.current && animatedClose(dialog.current)}
+          onCancel={(e) => {
+            e.preventDefault();
+            animatedClose(dialog.current);
+          }}
+          className="dialog-sheet m-auto w-full max-w-sm rounded-card bg-card p-6 text-label shadow-card"
         >
           {pending && (
             <>
@@ -185,7 +190,7 @@ export function KolSetModule({ userId, hasProfile, onEditingChange }: { userId: 
               </h3>
               <p className="mt-2 text-body text-label">{kolStudio.removeBody}</p>
               <div className="mt-5 flex flex-wrap justify-end gap-2">
-                <button type="button" onClick={() => dialog.current?.close()} className={secondary}>
+                <button type="button" onClick={() => animatedClose(dialog.current)} className={secondary}>
                   {kolStudio.keep}
                 </button>
                 <button type="button" onClick={remove} disabled={removing} className="inline-flex h-11 items-center rounded-full bg-danger-fill px-5 text-subhead font-semibold text-danger transition-colors hover:opacity-80 disabled:opacity-40">
