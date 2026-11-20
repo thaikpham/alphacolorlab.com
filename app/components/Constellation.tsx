@@ -1062,7 +1062,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
       </div>}
 
       {tools && (
-        <div className="graph-legend absolute top-28 right-2 z-20 flex transition-opacity duration-300 ease-ios sm:top-2 sm:right-14 md:top-4 md:right-16">
+        <div className="graph-legend absolute top-28 right-2 z-20 flex transition-opacity duration-medium ease-ios sm:top-2 sm:right-14 md:top-4 md:right-16">
           {tools}
           <button
             type="button"
@@ -1094,7 +1094,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
       )}
 
       {legend && (
-        <div className="graph-legend absolute top-2 left-2 z-10 flex flex-wrap items-center gap-2 transition-opacity duration-300 ease-ios md:top-4 md:left-4">
+        <div className="graph-legend absolute top-2 left-2 z-10 flex flex-wrap items-center gap-2 transition-opacity duration-medium ease-ios md:top-4 md:left-4">
           <div role="group" aria-label={C.legend} className="grid grid-cols-2 rounded-card bg-card p-1 shadow-thumb sm:flex">
             {LEGEND.map((app) => (
               <button
@@ -1115,12 +1115,12 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
           </div>
         </div>
       )}
-      {legendAction && <div className="graph-legend absolute right-2 bottom-2 z-20 transition-opacity duration-300 ease-ios md:right-4 md:bottom-4">{legendAction(only)}</div>}
+      {legendAction && <div className="graph-legend absolute right-2 bottom-2 z-20 transition-opacity duration-medium ease-ios md:right-4 md:bottom-4">{legendAction(only)}</div>}
 
       {showFirstHint && (
         <p
           role="status"
-          className={`graph-hint pointer-events-none absolute transition-opacity duration-300 ease-ios ${controls ? "bottom-16" : "bottom-28"} left-1/2 z-10 inline-flex h-8 -translate-x-1/2 items-center rounded-full bg-label px-3 text-footnote font-semibold whitespace-nowrap text-card`}
+          className={`graph-hint pointer-events-none absolute transition-opacity duration-medium ease-ios ${controls ? "bottom-16" : "bottom-28"} left-1/2 z-10 inline-flex h-8 -translate-x-1/2 items-center rounded-full bg-label px-3 text-footnote font-semibold whitespace-nowrap text-card`}
         >
           {touchMode ? C.firstInteractionHint : C.firstInteractionHintMouse}
         </p>
@@ -1129,7 +1129,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
       <div
         ref={tipRef}
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 left-0 z-10 inline-flex h-8 items-center gap-1.5 rounded-full bg-label px-3 text-footnote font-semibold whitespace-nowrap text-card opacity-0 transition-opacity duration-200 ease-ios"
+        className="pointer-events-none absolute top-0 left-0 z-10 inline-flex h-8 items-center gap-1.5 rounded-full bg-label px-3 text-footnote font-semibold whitespace-nowrap text-card opacity-0 transition-opacity duration-short ease-ios"
       >
         <span ref={tipText}>{C.focusHintMouse}</span>
         <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

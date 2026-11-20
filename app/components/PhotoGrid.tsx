@@ -120,7 +120,7 @@ export function PhotoGrid({ photos, name, set }: { photos: KolPhoto[]; name: str
                   decoding="async"
                   referrerPolicy="no-referrer"
                   onError={() => fail(current.url)}
-                  className="absolute inset-0 size-full object-contain transition-opacity duration-200 ease-ios starting:opacity-0 motion-reduce:transition-none"
+                  className="absolute inset-0 size-full object-contain transition-opacity duration-short ease-ios starting:opacity-0 motion-reduce:transition-none"
                 />
               </div>
               <NotePanel photo={current} set={set} />

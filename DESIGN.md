@@ -34,6 +34,52 @@ rounded:
   card: "24px"
   control: "14px"
   badge: "8px"
+shadow:
+  card: "0 0 0 1px rgb(11 13 18 / 0.06), 0 1px 2px rgb(11 13 18 / 0.04)"
+  thumb: "0 0 0 1px rgb(11 13 18 / 0.08), 0 2px 6px rgb(11 13 18 / 0.12)"
+  floating: "0 12px 32px rgb(11 13 18 / 0.14), 0 2px 6px rgb(11 13 18 / 0.08)"
+size:
+  control: "44px (web) / 50px (app)"
+spacing:
+  toolbarGroup: "12px"
+motion:
+  spring:
+    snappy: { response: 0.3, dampingFraction: 0.86 }
+    smooth: { response: 0.45, dampingFraction: 1.0 }
+    bouncy: { response: 0.5, dampingFraction: 0.72 }
+    sheet: { response: 0.42, dampingFraction: 0.9 }
+    morph: { response: 0.38, dampingFraction: 0.82 }
+  duration:
+    micro: "120ms"
+    short: "200ms"
+    medium: "320ms"
+    long: "480ms"
+    glassTint: "180ms"
+    ambient: "6000ms"
+  press:
+    button: 0.96
+    card: 0.98
+  stagger:
+    step: "30ms"
+    maxItems: 8
+    maxTotal: "240ms"
+material:
+  glass:
+    regular:
+      blur: 24
+      saturate: 180
+      light: { tint: "rgb(255 255 255 / 0.85)", rim: "rgb(255 255 255 / 0.9)", hairline: "rgb(11 13 18 / 0.08)", scrim: "rgb(0 0 0 / 0)" }
+      dark: { tint: "rgb(28 28 30 / 0.8)", rim: "rgb(255 255 255 / 0.2)", hairline: "rgb(255 255 255 / 0.14)", scrim: "rgb(0 0 0 / 0.5)" }
+    clear:
+      blur: 16
+      saturate: 150
+      light: { tint: "rgb(255 255 255 / 0.78)", rim: "rgb(255 255 255 / 0.9)", hairline: "rgb(11 13 18 / 0.08)", scrim: "rgb(0 0 0 / 0)" }
+      dark: { tint: "rgb(28 28 30 / 0.78)", rim: "rgb(255 255 255 / 0.2)", hairline: "rgb(255 255 255 / 0.14)", scrim: "rgb(0 0 0 / 0.5)" }
+    prominent:
+      blur: 24
+      saturate: 180
+      light: { tint: "rgb(194 65 12 / 0.92)", rim: "rgb(255 255 255 / 0.35)", hairline: "rgb(255 255 255 / 0.12)", scrim: "rgb(0 0 0 / 0)" }
+      dark: { tint: "rgb(194 65 12 / 0.92)", rim: "rgb(255 255 255 / 0.3)", hairline: "rgb(255 255 255 / 0.14)", scrim: "rgb(0 0 0 / 0.5)" }
 ---
 
 # Design System: Alpha Console
@@ -119,9 +165,9 @@ Noto Sans biến thiên 100–900 (SIL OFL), file ở `public/fonts`, `@font-fac
 
 ## Elevation & Depth
 
-Ba mức: `shadow-card` (viền tóc + bóng 1–2px) cho thẻ; `shadow-thumb` cho núm segmented; `shadow-floating` cho lớp nổi. Không bóng màu, không glow tỏa ra ngoài.
+Ba mức: `shadow-card` (viền tóc + bóng 1–2px) cho thẻ; `shadow-thumb` cho núm segmented; `shadow-floating` cho lớp nổi (chỉ đi cùng kính). Không bóng màu, không glow tỏa ra ngoài.
 
-**Kính (Living Glass, 2026-11-20, `design/living-glass.md`):** chỉ ở lớp điều hướng và lớp nổi (thanh trên, thanh dọc, menu avatar, popover, gợi ý tìm kiếm, dialog, nút nổi trên đồ thị). Nội dung luôn đặc. Kính có viền sáng chức năng 1px ở mép trên (Contour rim), không glow, không gradient trang trí. `prefers-reduced-transparency` → nền đặc `card`. Chữ trên kính đạt 4.5:1 ở trường hợp xấu nhất (kiểm trong `build.mjs`).
+**Kính (Living Glass, 2026-11-20, `design/living-glass.md`):** chỉ ở lớp điều hướng và lớp nổi (thanh trên, thanh dọc, menu avatar, popover, gợi ý tìm kiếm, dialog, nút nổi trên đồ thị). Nội dung luôn đặc. Kính có viền sáng chức năng 1px ở mép trên (Contour rim), không glow, không gradient trang trí. Ba biến thể: `glass` (regular: thanh, menu), `glass-clear` (nút nổi trên đồ thị và ảnh), `glassProminent` (chỉ App, nút chính trên kính). Scrim tối nằm dưới tint chỉ ở dark; light không có scrim. `prefers-reduced-transparency` và trình duyệt không có `backdrop-filter` → nền đặc `card`. Chữ trên kính đạt 4.5:1 ở trường hợp xấu nhất (kiểm trong `build.mjs`).
 
 ## Shapes
 
@@ -222,7 +268,7 @@ Sơ đồ SVG trong bài (`figure` với `src` là `/blog/<id>-dN.svg`), đặt 
 - Tối đa khoảng 8 nhãn mỗi sơ đồ.
 
 ### Motion
-Spring từ token (`design/living-glass.md` mục M): `snappy` cho nhấn, toggle, núm segmented; `smooth` cho bố cục và đổi trạng thái; `bouncy` chỉ khi thả thứ người dùng vừa cầm; `sheet` cho menu, popover, dialog; `morph` cho nút → menu. CSS dùng `ease-spring-*` (`linear()` sinh từ token) đi cùng thời lượng của nó; `ease-ios` giữ cho chuyển màu/độ mờ. Không viết cứng thời lượng. Thoát nhanh hơn vào. Ngắt được giữa chừng. Đồ thị dùng nội suy riêng theo khung hình. `prefers-reduced-motion`: bỏ dịch chuyển và co giãn, giữ đổi độ mờ/màu ngắn.
+Spring từ token (`design/living-glass.md` mục M): `snappy` cho nhấn, toggle, núm segmented; `smooth` cho bố cục và đổi trạng thái; `bouncy` chỉ khi thả thứ người dùng vừa cầm; `sheet` cho menu, popover, dialog; `morph` cho nút → menu. CSS dùng `ease-spring-*` (`linear()` sinh từ token) đi cùng `--motion-spring-<tên>-duration`. Thời lượng là utility `duration-micro` (120ms), `duration-short` (200ms, trần khi Reduce Motion), `duration-medium` (320ms), `duration-long` (480ms), `duration-glass-tint` (180ms, đổi màu kính), `duration-ambient` (6000ms, chữ đổi sắc landing, lặp). Tailwind 4 không có namespace duration nên các utility này viết tay trong `app/globals.css`. Nhấn: nút co 0.96, thẻ 0.98. Stagger: bước 30ms, tối đa 8 mục và 240ms ở lần hiện đầu. `ease-ios` giữ cho chuyển màu/độ mờ. Không viết cứng thời lượng hay easing trong `.tsx` hay CSS (`npm run check:design`). Thoát nhanh hơn vào. Ngắt được giữa chừng. Đồ thị dùng nội suy riêng theo khung hình. `prefers-reduced-motion`: bỏ dịch chuyển và co giãn, giữ đổi độ mờ/màu ngắn.
 
 ## Do's and Don'ts
 

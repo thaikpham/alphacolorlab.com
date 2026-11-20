@@ -67,13 +67,61 @@
   --radius-card: 24px;
   --radius-control: 14px;
   --radius-badge: 8px;
+  --radius-sheet: 32px; /* Sheet và dialog kính (góc ngoài). */
 
   /* Bóng */
   --shadow-card: 0 0 0 1px rgb(11 13 18 / 0.06), 0 1px 2px rgb(11 13 18 / 0.04);
   --shadow-thumb: 0 0 0 1px rgb(11 13 18 / 0.08), 0 2px 6px rgb(11 13 18 / 0.12);
+  --shadow-floating: 0 12px 32px rgb(11 13 18 / 0.14), 0 2px 6px rgb(11 13 18 / 0.08); /* Lớp nổi: menu, popover, dialog, nút nổi trên đồ thị. Chỉ dùng cùng kính. */
 
   /* Chuyển động */
   --ease-ios: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring-snappy: linear(0, 0.0144, 0.0521, 0.1059, 0.1699, 0.2399, 0.3121, 0.3842, 0.454, 0.5204, 0.5823, 0.6394, 0.6912, 0.7378, 0.7792, 0.8158, 0.8477, 0.8753, 0.8991, 0.9193, 0.9364, 0.9507, 0.9626, 0.9724, 0.9803, 0.9867, 0.9917, 0.9957, 0.9987, 1.0009, 1.0026, 1.0037, 1.0044, 1.0048, 1.005, 1.005, 1.0048, 1.0046, 1.0043, 1.004, 1.0036, 1.0032, 1.0029, 1.0025, 1.0022, 1.0019, 1.0017, 1.0014, 1.0012, 1); /* Nhấn, toggle, núm segmented. */
+  --ease-spring-smooth: linear(0, 0.0157, 0.0555, 0.1106, 0.1747, 0.243, 0.3122, 0.3799, 0.4447, 0.5055, 0.5618, 0.6133, 0.6601, 0.7022, 0.7399, 0.7734, 0.8031, 0.8292, 0.8522, 0.8724, 0.8899, 0.9052, 0.9185, 0.93, 0.94, 0.9486, 0.956, 0.9624, 0.9679, 0.9726, 0.9767, 0.9801, 0.9831, 0.9856, 0.9878, 0.9896, 0.9912, 0.9925, 0.9937, 0.9946, 0.9955, 0.9961, 0.9967, 0.9972, 0.9977, 0.998, 0.9983, 0.9986, 0.9988, 1); /* Bố cục, đổi trạng thái. */
+  --ease-spring-bouncy: linear(0, 0.0192, 0.0694, 0.1408, 0.2253, 0.3164, 0.4092, 0.4998, 0.5855, 0.6643, 0.7352, 0.7976, 0.8513, 0.8968, 0.9343, 0.9646, 0.9884, 1.0065, 1.0198, 1.0289, 1.0346, 1.0376, 1.0384, 1.0376, 1.0357, 1.0329, 1.0297, 1.0261, 1.0226, 1.0191, 1.0158, 1.0128, 1.0101, 1.0077, 1.0057, 1.0039, 1.0025, 1.0013, 1.0004, 0.9997, 0.9992, 0.9989, 0.9987, 0.9986, 0.9985, 0.9986, 0.9986, 0.9987, 0.9989, 1); /* Chỉ khi thả thứ người dùng vừa cầm. */
+  --ease-spring-sheet: linear(0, 0.0132, 0.0477, 0.0969, 0.1558, 0.2202, 0.2872, 0.3543, 0.4198, 0.4826, 0.5417, 0.5966, 0.6472, 0.6932, 0.7347, 0.7718, 0.8049, 0.8341, 0.8597, 0.8821, 0.9015, 0.9182, 0.9326, 0.9448, 0.9552, 0.9639, 0.9713, 0.9774, 0.9825, 0.9866, 0.99, 0.9928, 0.995, 0.9967, 0.9981, 0.9991, 0.9999, 1.0005, 1.0009, 1.0012, 1.0014, 1.0015, 1.0015, 1.0015, 1.0015, 1.0014, 1.0013, 1.0012, 1.0011, 1); /* Menu, popover, dialog. */
+  --ease-spring-morph: linear(0, 0.0141, 0.051, 0.1042, 0.1681, 0.2383, 0.3113, 0.3845, 0.4559, 0.524, 0.5877, 0.6466, 0.7002, 0.7484, 0.7912, 0.8289, 0.8618, 0.8901, 0.9143, 0.9347, 0.9518, 0.9658, 0.9773, 0.9865, 0.9937, 0.9993, 1.0035, 1.0066, 1.0087, 1.0101, 1.0108, 1.0111, 1.011, 1.0106, 1.0101, 1.0094, 1.0086, 1.0078, 1.007, 1.0062, 1.0054, 1.0047, 1.004, 1.0034, 1.0029, 1.0024, 1.002, 1.0016, 1.0013, 1); /* Nút → menu, nút → sheet, nhóm toolbar đổi nút. */
+
+  /* Thời lượng */
+  --motion-duration-micro: 120ms;
+  --motion-duration-short: 200ms; /* Trần cho Reduce Motion (M9). */
+  --motion-duration-medium: 320ms;
+  --motion-duration-long: 480ms;
+  --motion-duration-glass-tint: 180ms; /* Đổi màu tint kính. */
+  --motion-duration-ambient: 6000ms; /* Chữ đổi sắc của landing (lặp vô hạn). */
+  --motion-spring-snappy-duration: 419ms;
+  --motion-spring-smooth-duration: 661ms;
+  --motion-spring-bouncy-duration: 804ms;
+  --motion-spring-sheet-duration: 560ms;
+  --motion-spring-morph-duration: 522ms;
+  --motion-stagger-step: 30ms;
+  --motion-stagger-max-total: 240ms;
+  --motion-press-button: 0.96; /* Co khi nhấn nút (snappy). */
+  --motion-press-card: 0.98; /* Co khi nhấn thẻ (snappy). */
+
+  /* Kính (sáng) */
+  --glass-regular-blur: 24px; /* Thanh, menu, popover, dialog. Viền tóc: light là ink, dark là trắng. Scrim: lớp tối dưới kính, chỉ dark. */
+  --glass-regular-saturate: 180%;
+  --glass-regular-tint: rgb(255 255 255 / 0.85);
+  --glass-regular-rim: rgb(255 255 255 / 0.9);
+  --glass-regular-hairline: rgb(11 13 18 / 0.08);
+  --glass-regular-scrim: rgb(0 0 0 / 0);
+  --glass-clear-blur: 16px; /* Nút nổi trên đồ thị, ảnh. Vẫn đạt 4.5:1 cho chữ. */
+  --glass-clear-saturate: 150%;
+  --glass-clear-tint: rgb(255 255 255 / 0.78);
+  --glass-clear-rim: rgb(255 255 255 / 0.9);
+  --glass-clear-hairline: rgb(11 13 18 / 0.08);
+  --glass-clear-scrim: rgb(0 0 0 / 0);
+  --glass-prominent-blur: 24px; /* Nút chính trên kính (chữ on-accent). Chỉ App (glassProminent). */
+  --glass-prominent-saturate: 180%;
+  --glass-prominent-tint: rgb(194 65 12 / 0.92);
+  --glass-prominent-rim: rgb(255 255 255 / 0.35);
+  --glass-prominent-hairline: rgb(255 255 255 / 0.12);
+  --glass-prominent-scrim: rgb(0 0 0 / 0);
+
+  /* Khoảng cách và cỡ */
+  --spacing-toolbar-group: 12px; /* Khoảng cách cố định giữa các nhóm nút kính (L3). */
+  --spacing-control: 44px; /* Chiều cao nút và ô chạm. Web: --spacing-control. App: TS và Swift. */
   /* tokens:end */
 
   /* Màu thương hiệu Google: chỉ logo G (GoogleG) trong menu avatar. */
@@ -95,6 +143,57 @@
   --spacing-stage-phone: calc(100dvh - 3.5rem - env(safe-area-inset-bottom)); /* sân khấu đồ thị dưới lg: trừ thanh trên cùng h-14 và vùng an toàn đáy */
   --spacing-navbar: 3.5rem; /* mép trên của phần dính khi cuộn (mục lục bài): dưới thanh h-14; lg+ không có thanh thì 0 (xem media dưới) */
   --spacing-avatar-gutter: 4.5rem; /* lề phải lg+ khi có thanh dọc: chừa chỗ cho nút avatar cố định góc trên phải (right-4 + 44px = 3.75rem, chừa thêm 0.75rem) */
+}
+
+/* Thời lượng: nguồn là --motion-duration-* trong @theme (tokens.json). Tailwind 4 không có namespace duration nên viết tay. */
+@utility duration-micro {
+  transition-duration: var(--motion-duration-micro);
+}
+@utility duration-short {
+  transition-duration: var(--motion-duration-short);
+}
+@utility duration-medium {
+  transition-duration: var(--motion-duration-medium);
+}
+@utility duration-long {
+  transition-duration: var(--motion-duration-long);
+}
+@utility duration-glass-tint {
+  transition-duration: var(--motion-duration-glass-tint);
+}
+@utility duration-ambient {
+  transition-duration: var(--motion-duration-ambient);
+}
+
+/* Kính: utility duy nhất cho kính (P4), chỉ dùng ở lớp điều hướng và lớp nổi (scripts/check-design.mjs).
+   Không có scrim: scrim light của web là 0, chỉ App dùng scrim (dark). */
+@utility glass {
+  background-color: var(--glass-regular-tint);
+  -webkit-backdrop-filter: blur(var(--glass-regular-blur)) saturate(var(--glass-regular-saturate));
+  backdrop-filter: blur(var(--glass-regular-blur)) saturate(var(--glass-regular-saturate));
+  box-shadow: inset 0 1px 0 var(--glass-regular-rim), inset 0 0 0 1px var(--glass-regular-hairline);
+}
+@utility glass-clear {
+  background-color: var(--glass-clear-tint);
+  -webkit-backdrop-filter: blur(var(--glass-clear-blur)) saturate(var(--glass-clear-saturate));
+  backdrop-filter: blur(var(--glass-clear-blur)) saturate(var(--glass-clear-saturate));
+  box-shadow: inset 0 1px 0 var(--glass-clear-rim), inset 0 0 0 1px var(--glass-clear-hairline);
+}
+/* L6: giảm độ trong suốt thì kính thành nền đặc card, giữ viền tóc, bỏ blur. */
+@media (prefers-reduced-transparency: reduce) {
+  .glass,
+  .glass-clear {
+    background-color: var(--color-card);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+/* Trình duyệt không có backdrop-filter: dùng nền đặc card. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass,
+  .glass-clear {
+    background-color: var(--color-card);
+  }
 }
 
 /* Noto Sans (SIL OFL 1.1, public/fonts/OFL.txt): biến thiên 100–900, tách theo bảng chữ; trình duyệt chỉ tải phần cần. */
@@ -186,9 +285,11 @@ html[data-scrolling] ::-webkit-scrollbar-thumb {
     scrollbar-color: var(--color-tertiary) transparent;
   }
 }
-/* Nav trượt lên khi cuộn xuống, hiện lại khi cuộn lên */
-.site-nav {
-  transition: transform 0.35s var(--ease-ios);
+/* Nav trượt lên khi cuộn xuống, hiện lại khi cuộn lên. Chỉ trượt khi không bật Reduce Motion (M9). */
+@media (prefers-reduced-motion: no-preference) {
+  .site-nav {
+    transition: transform var(--motion-duration-medium) var(--ease-ios);
+  }
 }
 html[data-nav="hidden"] .site-nav {
   transform: translateY(-100%);
@@ -211,7 +312,7 @@ details.disclosure > summary::-webkit-details-marker {
     block-size: 0;
     overflow-x: visible;
     overflow-y: clip;
-    transition: block-size 0.4s var(--ease-ios), content-visibility 0.4s var(--ease-ios) allow-discrete;
+    transition: block-size var(--motion-duration-medium) var(--ease-ios), content-visibility var(--motion-duration-medium) var(--ease-ios) allow-discrete;
   }
   details.disclosure[open]::details-content {
     block-size: auto;
@@ -243,14 +344,14 @@ details.disclosure > summary::-webkit-details-marker {
 }
 @media (prefers-reduced-motion: no-preference) {
   .toc-row {
-    transition: transform 0.35s var(--ease-ios), color 0.35s var(--ease-ios), font-weight 0.35s var(--ease-ios);
+    transition: transform var(--motion-duration-medium) var(--ease-ios), color var(--motion-duration-medium) var(--ease-ios), font-weight var(--motion-duration-medium) var(--ease-ios);
   }
 }
 
 /* Bảng giải thích thuật ngữ (InfoTip): hiện và ẩn mờ dần, nằm ở top layer */
 @media (prefers-reduced-motion: no-preference) {
   .infotip {
-    transition: opacity 0.18s var(--ease-ios), transform 0.18s var(--ease-ios), overlay 0.18s allow-discrete, display 0.18s allow-discrete;
+    transition: opacity var(--motion-duration-short) var(--ease-ios), transform var(--motion-duration-short) var(--ease-ios), overlay var(--motion-duration-short) allow-discrete, display var(--motion-duration-short) allow-discrete;
   }
   .infotip:not(:popover-open) {
     opacity: 0;
@@ -300,10 +401,10 @@ details.disclosure > summary::-webkit-details-marker {
 @media (prefers-reduced-motion: no-preference) {
   .account-menu {
     transform-origin: top right;
-    transition: opacity 0.24s var(--ease-ios), transform 0.24s var(--ease-ios), overlay 0.24s allow-discrete, display 0.24s allow-discrete;
+    transition: opacity var(--motion-duration-short) var(--ease-ios), transform var(--motion-duration-short) var(--ease-ios), overlay var(--motion-duration-short) allow-discrete, display var(--motion-duration-short) allow-discrete;
   }
   .app-launcher {
-    transition: opacity 0.24s var(--ease-ios), transform 0.24s var(--ease-ios), overlay 0.24s allow-discrete, display 0.24s allow-discrete;
+    transition: opacity var(--motion-duration-short) var(--ease-ios), transform var(--motion-duration-short) var(--ease-ios), overlay var(--motion-duration-short) allow-discrete, display var(--motion-duration-short) allow-discrete;
   }
   :is(.account-menu, .app-launcher):not(:popover-open) {
     opacity: 0;
@@ -333,7 +434,7 @@ dialog::backdrop {
 }
 @media (prefers-reduced-motion: no-preference) {
   dialog {
-    animation: dialogOpen 0.22s var(--ease-ios) forwards;
+    animation: dialogOpen var(--motion-duration-short) var(--ease-ios) forwards;
   }
   @keyframes dialogOpen {
     from {
@@ -354,7 +455,7 @@ dialog::backdrop {
 }
 @media (prefers-reduced-motion: no-preference) {
   .hue-text {
-    animation: hue-pan 6s linear infinite;
+    animation: hue-pan var(--motion-duration-ambient) linear infinite;
   }
   @keyframes hue-pan {
     from { background-position: 0% 50%; filter: hue-rotate(0deg); }
@@ -398,7 +499,12 @@ dialog::backdrop {
   opacity: 0;
   pointer-events: none;
   visibility: hidden;
-  transition: opacity 0.3s, visibility 0s 0.3s;
+  transition: opacity var(--motion-duration-short), visibility 0s var(--motion-duration-short);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .landing-page:not([data-graph="on"]) .graph-legend {
+    transition: opacity var(--motion-duration-medium), visibility 0s var(--motion-duration-medium);
+  }
 }
 
 /* Thanh điều hướng dọc (AppSidebar, lg+): khi có nó (mọi trang trừ landing, /admin và Blog/Wiki ở Lưới), nội dung lùi sang phải đúng bề rộng thanh, còn lề phải `--spacing-avatar-gutter` giữ chỗ cho nút avatar góc trên phải.

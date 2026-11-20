@@ -39,7 +39,7 @@ export function LandingGraph({ graph, on }: { graph: CGraph; on: boolean }) {
         <div
           ref={field}
           onKeyDown={(e) => e.key === "Escape" && setSearching(false)}
-          className="graph-legend absolute inset-x-4 top-44 z-10 flex justify-end transition-opacity duration-300 ease-ios sm:top-20 sm:left-auto sm:w-80"
+          className="graph-legend absolute inset-x-4 top-44 z-10 flex justify-end transition-opacity duration-medium ease-ios sm:top-20 sm:left-auto sm:w-80"
         >
           <SearchField />
         </div>
