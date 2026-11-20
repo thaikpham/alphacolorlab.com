@@ -178,7 +178,7 @@ export function KolIdentityForm({ userId, onDone, onCancel }: { userId: string; 
                 onChange={(e) => set({ linkError: false, links: d.links.map((x, j) => (j === i ? e.target.value : x)) })}
                 className={field}
               />
-              <button type="button" aria-label={T.removeLink} onClick={() => set({ links: d.links.filter((_, j) => j !== i) })} className="grid size-11 shrink-0 place-items-center rounded-full text-label transition-colors hover:bg-fill">
+              <button type="button" aria-label={T.removeLink} onClick={() => set({ links: d.links.filter((_, j) => j !== i) })} className="grid size-11 shrink-0 place-items-center rounded-full text-label transition-colors duration-micro ease-ios hover:bg-fill">
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
                   <path d="M3.5 3.5l7 7M10.5 3.5l-7 7" />
                 </svg>
@@ -237,7 +237,7 @@ export function KolIdentityForm({ userId, onDone, onCancel }: { userId: string; 
           <button type="submit" disabled={!canSave} className={secondary}>
             {T.save}
           </button>
-          <button type="button" onClick={onCancel} disabled={writing} className="inline-flex h-11 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill disabled:opacity-40">
+          <button type="button" onClick={onCancel} disabled={writing} className="inline-flex h-11 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill disabled:opacity-40">
             {T.cancel}
           </button>
         </div>

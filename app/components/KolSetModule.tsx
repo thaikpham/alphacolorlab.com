@@ -193,7 +193,7 @@ export function KolSetModule({ userId, hasProfile, onEditingChange }: { userId: 
                 <button type="button" onClick={() => animatedClose(dialog.current)} className={secondary}>
                   {kolStudio.keep}
                 </button>
-                <button type="button" onClick={remove} disabled={removing} className="inline-flex h-11 items-center rounded-full bg-danger-fill px-5 text-subhead font-semibold text-danger transition-colors hover:opacity-80 disabled:opacity-40">
+                <button type="button" onClick={remove} disabled={removing} className="inline-flex h-11 items-center rounded-full bg-danger-fill px-5 text-subhead font-semibold text-danger transition-colors duration-micro ease-ios hover:opacity-80 disabled:opacity-40">
                   {kolStudio.removeConfirm}
                 </button>
               </div>

@@ -68,7 +68,7 @@ material:
     regular:
       blur: 24
       saturate: 180
-      light: { tint: "rgb(255 255 255 / 0.85)", rim: "rgb(255 255 255 / 0.9)", hairline: "rgb(11 13 18 / 0.08)", scrim: "rgb(0 0 0 / 0)" }
+      light: { tint: "rgb(255 255 255 / 0.8)", rim: "rgb(255 255 255 / 0.9)", hairline: "rgb(11 13 18 / 0.08)", scrim: "rgb(0 0 0 / 0)" }
       dark: { tint: "rgb(28 28 30 / 0.8)", rim: "rgb(255 255 255 / 0.2)", hairline: "rgb(255 255 255 / 0.14)", scrim: "rgb(0 0 0 / 0.5)" }
     clear:
       blur: 16

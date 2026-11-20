@@ -65,7 +65,7 @@ export function Landing({ graph }: { graph: CGraph }) {
             ))}
           </div>
         </div>
-        <button type="button" onClick={start} className="mt-10 inline-flex h-12 items-center gap-2 rounded-full bg-accent px-7 text-callout font-semibold text-on-accent transition-colors hover:bg-accent/90">
+        <button type="button" onClick={start} className="mt-10 press inline-flex h-12 items-center gap-2 rounded-full bg-accent px-7 text-callout font-semibold text-on-accent transition-colors duration-micro ease-ios hover:bg-accent/90">
           {landing.start}
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M8 3v10M4.5 9.5L8 13l3.5-3.5" />

@@ -81,7 +81,7 @@ export function IntroCard({ bio, links, empty, footer, children }: { bio?: strin
             <ul className="mt-4 flex flex-wrap gap-2">
               {links.map((url) => (
                 <li key={url}>
-                  <a href={url} target="_blank" rel="noopener noreferrer nofollow ugc" className="inline-flex h-11 items-center gap-2 rounded-full bg-fill px-4 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
+                  <a href={url} target="_blank" rel="noopener noreferrer nofollow ugc" className="inline-flex h-11 items-center gap-2 rounded-full bg-fill px-4 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong">
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
                       <path d="M6.5 9.5l3-3M7 4.5l1-1a2.8 2.8 0 014 4l-1 1M9 11.5l-1 1a2.8 2.8 0 01-4-4l1-1" />
                     </svg>

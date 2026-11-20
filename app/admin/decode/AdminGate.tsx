@@ -19,8 +19,8 @@ type Phase =
   | { kind: "error" };
 
 const BTN_ACCENT =
-  "h-11 px-4 rounded-full bg-accent text-on-accent text-subhead font-semibold transition hover:bg-accent/90 active:scale-98";
-const BTN_FILL = "h-11 px-4 rounded-full bg-fill text-label text-subhead font-semibold transition hover:bg-fill-strong";
+  "h-11 px-4 rounded-full bg-accent text-on-accent text-subhead font-semibold transition duration-micro ease-ios hover:bg-accent/90 active:scale-98";
+const BTN_FILL = "h-11 px-4 rounded-full bg-fill text-label text-subhead font-semibold transition duration-micro ease-ios hover:bg-fill-strong";
 
 function Panel({ text, children }: { text: string; children?: ReactNode }) {
   return (

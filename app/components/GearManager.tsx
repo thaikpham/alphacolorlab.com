@@ -111,7 +111,7 @@ export function GearManager({ title }: { title: string }) {
             ))}
           </ul>
         </div>
-        <button type="submit" className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
+        <button type="submit" className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
             <path d="M8 3v10M3 8h10" />
           </svg>
@@ -148,7 +148,7 @@ export function GearManager({ title }: { title: string }) {
                     <button
                       type="button"
                       onClick={() => addFromSuggestion(s)}
-                      className="w-full rounded-control border border-separator bg-card px-3 py-2.5 text-left text-callout font-medium text-label transition-colors hover:bg-fill"
+                      className="w-full rounded-control border border-separator bg-card px-3 py-2.5 text-left text-callout font-medium text-label transition-colors duration-micro ease-ios hover:bg-fill"
                     >
                       {s.item.name}
                     </button>
@@ -159,10 +159,10 @@ export function GearManager({ title }: { title: string }) {
           ) : null;
         })()}
         <div className="mt-5 flex flex-col gap-2">
-          <a href="/wiki" className="inline-flex h-11 items-center justify-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
+          <a href="/wiki" className="inline-flex h-11 items-center justify-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong">
             {T.productWiki}
           </a>
-          <button type="button" onClick={() => animatedClose(dialog.current)} className="w-full inline-flex h-11 items-center justify-center rounded-full px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill">
+          <button type="button" onClick={() => animatedClose(dialog.current)} className="w-full inline-flex h-11 items-center justify-center rounded-full px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill">
             {T.close}
           </button>
         </div>

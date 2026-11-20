@@ -74,7 +74,7 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
         </div>
         <p className="mb-6 text-body">{productSummary(product)}</p>
         {guided && (
-          <Link href={`/console?model=${guided}`} className="mb-6 inline-flex h-11 items-center rounded-full bg-accent/10 px-5 text-subhead font-semibold text-accent-text transition-colors hover:bg-accent/15">
+          <Link href={`/console?model=${guided}`} className="mb-6 inline-flex h-11 items-center rounded-full bg-accent/10 px-5 text-subhead font-semibold text-accent-text transition-colors duration-micro ease-ios hover:bg-accent/15">
             {alphaConsole.productCta}
           </Link>
         )}

@@ -1028,7 +1028,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
 
   // Nút zoom nhỏ gọn (chấm 32px) nhưng vùng chạm vẫn 44px
   const roundButton = "group grid size-11 place-items-center rounded-full text-label";
-  const roundFace = "grid size-8 place-items-center rounded-full glass-clear shadow-thumb transition-colors group-hover:bg-fill group-active:bg-fill-strong";
+  const roundFace = "grid size-8 place-items-center rounded-full glass-clear shadow-thumb transition-colors duration-micro ease-ios group-hover:bg-fill group-active:bg-fill-strong";
 
   return (
     <div ref={boxRef} className="relative overflow-hidden bg-bg h-full">
@@ -1079,7 +1079,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
             }}
             className="group grid h-11 place-items-center rounded-full px-1.5 text-label"
           >
-            <span className="flex h-8 items-center gap-2 rounded-full glass-clear px-2.5 shadow-thumb transition-colors group-hover:bg-fill group-active:bg-fill-strong">
+            <span className="flex h-8 items-center gap-2 rounded-full glass-clear px-2.5 shadow-thumb transition-colors duration-micro ease-ios group-hover:bg-fill group-active:bg-fill-strong">
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M2 5V2h3M9 2h3v3M12 9v3H9M5 12H2V9" />
               </svg>
@@ -1106,7 +1106,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
                   setZoomed(false);
                   setOnly(only === app ? null : app);
                 }}
-                className={`inline-flex h-11 items-center gap-2 rounded-full px-3 text-footnote font-semibold text-label transition-colors ${only === app ? "bg-fill-strong" : "hover:bg-fill"}`}
+                className={`inline-flex h-11 items-center gap-2 rounded-full px-3 text-footnote font-semibold text-label transition-colors duration-micro ease-ios ${only === app ? "bg-fill-strong" : "hover:bg-fill"}`}
               >
                 <span aria-hidden="true" className={`size-2.5 rounded-full ${LEGEND_DOT[app]}`} />
                 {nav.apps.find((a) => a.href === `/${app}`)!.label}

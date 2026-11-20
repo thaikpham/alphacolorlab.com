@@ -50,7 +50,7 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
                 <Link
                   key={mod.id}
                   href={`/colors/${mod.base}#mod-${mod.id}`}
-                  className="press press-card px-4 py-3 hover:bg-fill transition-colors active:bg-fill-strong flex items-center justify-between gap-2"
+                  className="press press-card px-4 py-3 hover:bg-fill transition-colors duration-micro ease-ios active:bg-fill-strong flex items-center justify-between gap-2"
                 >
                   <span className="min-w-0 truncate text-subhead font-semibold text-label">{mod.name}</span>
                   {base && <span className="flex-shrink-0 text-footnote text-secondary">{base.name}</span>}
@@ -73,7 +73,7 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
               return (
                 <div
                   key={preset.id}
-                  className={`px-4 py-3 hover:bg-fill transition-colors active:bg-fill-strong flex items-center justify-between gap-2 ${isActive ? "bg-fill" : ""}`}
+                  className={`px-4 py-3 hover:bg-fill transition-colors duration-micro ease-ios active:bg-fill-strong flex items-center justify-between gap-2 ${isActive ? "bg-fill" : ""}`}
                 >
                   <Link
                     href={`/colors/${preset.id}`}
@@ -94,7 +94,7 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
                         onClick={() => writeCart(toggle(cart, preset.id))}
                         aria-pressed="true"
                         aria-label={colorBank.cart.removeButton(preset.name, place.slot)}
-                        className="relative flex-shrink-0 px-2.5 h-9 rounded-full bg-accent/10 text-accent-text text-footnote font-semibold whitespace-nowrap transition hover:bg-accent/15 after:absolute after:inset-x-0 after:-inset-y-1"
+                        className="relative flex-shrink-0 px-2.5 h-9 rounded-full bg-accent/10 text-accent-text text-footnote font-semibold whitespace-nowrap transition duration-micro ease-ios hover:bg-accent/15 after:absolute after:inset-x-0 after:-inset-y-1"
                       >
                         M{place.slot} · PP{place.pp}
                       </button>
@@ -103,7 +103,7 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
                         onClick={() => writeCart(toggle(cart, preset.id))}
                         aria-label={colorBank.cart.addButton(preset.name, cart.target)}
                         disabled={isFull}
-                        className="relative flex-shrink-0 px-3 h-9 rounded-full bg-accent/10 text-accent-text text-footnote font-semibold whitespace-nowrap transition hover:bg-accent/15 disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1 after:absolute after:inset-x-0 after:-inset-y-1"
+                        className="relative flex-shrink-0 px-3 h-9 rounded-full bg-accent/10 text-accent-text text-footnote font-semibold whitespace-nowrap transition duration-micro ease-ios hover:bg-accent/15 disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-1 after:absolute after:inset-x-0 after:-inset-y-1"
                       >
                         <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                           <path d="M12 5v14M5 12h14" />

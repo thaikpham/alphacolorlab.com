@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-const row = "flex items-center gap-3 min-h-11 px-4 py-3 transition-colors hover:bg-fill active:bg-fill-strong";
+const row = "flex items-center gap-3 min-h-11 px-4 py-3 transition-colors duration-micro ease-ios hover:bg-fill active:bg-fill-strong";
 
 /** Hàng điều hướng kiểu Cài đặt iOS, đặt trong thẻ `rounded-card bg-card shadow-card divide-y divide-separator`. external: mở trang ngoài ở tab mới, icon mũi tên chéo thay cho chevron. isActive: hiển thị dạng được chọn (trong split view). */
 export function LinkRow({ href, title, detail, trailing, external, isActive }: { href: string; title: React.ReactNode; detail?: React.ReactNode; trailing?: React.ReactNode; external?: boolean; isActive?: boolean }) {

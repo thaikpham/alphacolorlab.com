@@ -129,7 +129,7 @@ function GearCard({ item, cat, onRemove }: { item: Item; cat: keyof GearBag; onR
   return (
     <li className="relative overflow-hidden rounded-card bg-card shadow-card">
       {item.image ? (
-        <Link href={`/wiki/san-pham/${item.id}`} aria-label={T.view(item.name)} className="block transition-colors hover:bg-fill">
+        <Link href={`/wiki/san-pham/${item.id}`} aria-label={T.view(item.name)} className="block transition-colors duration-micro ease-ios hover:bg-fill">
           {body}
         </Link>
       ) : (
@@ -140,7 +140,7 @@ function GearCard({ item, cat, onRemove }: { item: Item; cat: keyof GearBag; onR
           type="button"
           onClick={() => onRemove(cat, item.id)}
           aria-label={T.remove(item.name)}
-          className="absolute top-2 right-2 grid size-11 place-items-center rounded-full bg-card text-label shadow-thumb transition-colors hover:bg-fill"
+          className="absolute top-2 right-2 grid size-11 place-items-center rounded-full bg-card text-label shadow-thumb transition-colors duration-micro ease-ios hover:bg-fill"
         >
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
             <path d="M3.5 3.5l7 7M10.5 3.5l-7 7" />

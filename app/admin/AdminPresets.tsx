@@ -25,7 +25,7 @@ const card = "rounded-card bg-card p-6 shadow-card sm:p-8";
 const bar = "rounded-card bg-card p-4 shadow-card sm:p-6";
 const secondary = buttonClass("secondary", "shrink-0");
 const primary = "press inline-flex h-11 shrink-0 items-center rounded-full bg-accent px-6 text-subhead font-semibold text-on-accent hover:bg-accent/90 disabled:opacity-40";
-const chip = (on: boolean) => `inline-flex min-h-11 items-center gap-2 rounded-badge px-4 py-2 text-subhead transition ${on ? "bg-card shadow-thumb font-semibold text-label" : "font-medium text-label hover:bg-fill-strong"}`;
+const chip = (on: boolean) => `inline-flex min-h-11 items-center gap-2 rounded-badge px-4 py-2 text-subhead transition duration-micro ease-ios ${on ? "bg-card shadow-thumb font-semibold text-label" : "font-medium text-label hover:bg-fill-strong"}`;
 const badge = "shrink-0 rounded-badge bg-fill px-2 py-0.5 text-footnote font-medium text-label";
 
 /**
@@ -224,7 +224,7 @@ export function AdminPresets({ initialSets }: { initialSets: PresetSet[] }) {
               type="button"
               onClick={deleteSet}
               disabled={currentSets.length <= 1}
-              className="inline-flex h-11 shrink-0 items-center rounded-full px-5 text-subhead font-semibold text-danger transition-colors hover:bg-danger-fill disabled:opacity-40"
+              className="inline-flex h-11 shrink-0 items-center rounded-full px-5 text-subhead font-semibold text-danger transition-colors duration-micro ease-ios hover:bg-danger-fill disabled:opacity-40"
             >
               {adminCopy.deleteSet}
             </button>

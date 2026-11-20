@@ -66,13 +66,13 @@ export function PpForm({
         <div className="flex gap-2 mt-4">
           <button
             onClick={() => onApply(pp)}
-            className="flex-1 h-11 bg-accent text-on-accent font-semibold rounded-full text-subhead hover:bg-accent/90 transition"
+            className="flex-1 h-11 bg-accent text-on-accent font-semibold rounded-full text-subhead hover:bg-accent/90 transition duration-micro ease-ios"
           >
             {colorBank.ppForm.save}
           </button>
           <button
             onClick={onClose}
-            className="flex-1 h-11 bg-fill text-label font-semibold rounded-full text-subhead hover:bg-fill-strong transition"
+            className="flex-1 h-11 bg-fill text-label font-semibold rounded-full text-subhead hover:bg-fill-strong transition duration-micro ease-ios"
           >
             {colorBank.ppForm.cancel}
           </button>

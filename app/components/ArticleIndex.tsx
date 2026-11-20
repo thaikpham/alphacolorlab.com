@@ -79,7 +79,7 @@ function ArticleCard({ item, active, eager, large }: { item: IndexItem; active: 
           />
         </div>
       )}
-      <div className={`px-4 py-3 transition-colors ${img ? "border-t border-separator" : ""} ${active ? "bg-fill" : "group-hover:bg-fill"}`}>
+      <div className={`px-4 py-3 transition-colors duration-micro ease-ios ${img ? "border-t border-separator" : ""} ${active ? "bg-fill" : "group-hover:bg-fill"}`}>
         <p className={`line-clamp-2 font-semibold text-label ${large ? "text-title3" : "text-subhead"}`}>{item.title}</p>
         {item.read && <p className="mt-1 text-footnote text-secondary">{item.read}</p>}
       </div>

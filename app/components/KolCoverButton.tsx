@@ -47,7 +47,7 @@ export function KolCoverButton() {
         type="button"
         disabled={writing}
         onClick={() => input.current?.click()}
-        className="inline-flex h-11 items-center rounded-full bg-card px-5 text-subhead font-semibold text-label shadow-thumb transition-colors hover:bg-fill disabled:opacity-40"
+        className="inline-flex h-11 items-center rounded-full bg-card px-5 text-subhead font-semibold text-label shadow-thumb transition-colors duration-micro ease-ios hover:bg-fill disabled:opacity-40"
       >
         {kolStudio.coverChange}
       </button>

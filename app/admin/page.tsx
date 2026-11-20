@@ -31,7 +31,7 @@ export default function AdminPage() {
         </div>
         <Link
           href="/admin/decode"
-          className="inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong"
+          className="inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong"
         >
           {decodeConsole.admin.toDecode}
         </Link>

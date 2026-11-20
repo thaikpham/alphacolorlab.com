@@ -117,7 +117,7 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
 
   const actions = (
     <>
-      <button type="button" onClick={share} className="inline-flex h-11 items-center gap-2 rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition-colors hover:bg-accent/90">
+      <button type="button" onClick={share} className="inline-flex h-11 items-center gap-2 rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition-colors duration-micro ease-ios hover:bg-accent/90">
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M8 10V2.5M5 5.5l3-3 3 3M3.5 8.5v4.5h9V8.5" />
         </svg>
@@ -192,7 +192,7 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
                 onChange={(e) => setDraft({ ...draft, linkError: false, links: draft.links.map((x, j) => (j === i ? e.target.value : x)) })}
                 className={field}
               />
-              <button type="button" aria-label={T.removeLink} onClick={() => setDraft({ ...draft, links: draft.links.filter((_, j) => j !== i) })} className="grid size-11 shrink-0 place-items-center rounded-full text-label transition-colors hover:bg-fill">
+              <button type="button" aria-label={T.removeLink} onClick={() => setDraft({ ...draft, links: draft.links.filter((_, j) => j !== i) })} className="grid size-11 shrink-0 place-items-center rounded-full text-label transition-colors duration-micro ease-ios hover:bg-fill">
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
                   <path d="M3.5 3.5l7 7M10.5 3.5l-7 7" />
                 </svg>
@@ -211,7 +211,7 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
         <button type="submit" className={secondary}>
           {T.save}
         </button>
-        <button type="button" onClick={() => setDraft(null)} className="inline-flex h-11 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill">
+        <button type="button" onClick={() => setDraft(null)} className="inline-flex h-11 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill">
           {T.cancel}
         </button>
       </div>
@@ -227,7 +227,7 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
         <div className="mt-4 space-y-5">
           <KolLoadState />
           <div className="border-t border-separator pt-5">
-            <button type="button" onClick={() => setKolEdit(false)} className="inline-flex h-11 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill">
+            <button type="button" onClick={() => setKolEdit(false)} className="inline-flex h-11 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill">
               {T.cancel}
             </button>
           </div>
@@ -310,7 +310,7 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
               <button
                 type="button"
                 onClick={restoreGear}
-                className="inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong"
+                className="inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong"
               >
                 {T.undo}
               </button>

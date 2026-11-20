@@ -82,7 +82,7 @@ export default async function LearningPathPage({ params }: { params: Promise<{ s
               <Link
                 key={idx}
                 href={href}
-                className="block rounded-card bg-card shadow-card p-4 hover:bg-separator transition-colors"
+                className="block rounded-card bg-card shadow-card p-4 hover:bg-separator transition-colors duration-micro ease-ios"
               >
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1">

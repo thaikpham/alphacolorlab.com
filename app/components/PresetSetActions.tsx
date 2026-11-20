@@ -37,7 +37,7 @@ export function PresetSetActions({ set }: { set: PresetSet }) {
               type="button"
               onClick={() => setSystem(v)}
               aria-pressed={system === v}
-              className={`flex-1 h-11 rounded-badge text-subhead font-medium transition ${
+              className={`flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${
                 system === v ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"
               }`}
             >
@@ -51,11 +51,11 @@ export function PresetSetActions({ set }: { set: PresetSet }) {
         <button
           type="button"
           onClick={download}
-          className="inline-flex h-12 items-center rounded-full bg-accent px-7 text-callout font-semibold text-on-accent transition-colors hover:bg-accent/90"
+          className="inline-flex h-12 items-center rounded-full bg-accent px-7 text-callout font-semibold text-on-accent transition-colors duration-micro ease-ios hover:bg-accent/90"
         >
           {kolSets.download}
         </button>
-        <Link href="/console" className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
+        <Link href="/console" className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong">
           {kolSets.use}
         </Link>
       </div>

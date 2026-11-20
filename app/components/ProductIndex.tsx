@@ -17,7 +17,7 @@ export type IndexItem = { slug: string; href: string; kind: Kind; group: string;
 type Group = { key: string; title: string; items: IndexItem[] };
 
 const CAMERA_TITLE = { "full-frame": "fullframe", "aps-c": "apsc", compact: "compact", cinema: "cinema" } as const;
-const row = "flex items-center gap-3 min-h-11 px-4 py-2 transition-colors hover:bg-fill active:bg-fill-strong";
+const row = "flex items-center gap-3 min-h-11 px-4 py-2 transition-colors duration-micro ease-ios hover:bg-fill active:bg-fill-strong";
 
 type Browse = {
   items: IndexItem[];
@@ -88,7 +88,7 @@ function ProductCard({ item, active, eager }: { item: IndexItem; active: boolean
       <div className="relative aspect-[4/3] bg-card">
         <Image src={item.image} alt="" fill sizes="(min-width: 1536px) 14vw, (min-width: 1280px) 18vw, (min-width: 1024px) 23vw, (min-width: 768px) 31vw, 46vw" preload={eager} className="object-contain p-4" />
       </div>
-      <div className={`border-t border-separator px-4 py-3 transition-colors ${active ? "bg-fill" : "group-hover:bg-fill"}`}>
+      <div className={`border-t border-separator px-4 py-3 transition-colors duration-micro ease-ios ${active ? "bg-fill" : "group-hover:bg-fill"}`}>
         <p className="truncate text-subhead font-semibold text-label">{item.name}</p>
         <p className="truncate text-footnote text-secondary">{item.code}</p>
       </div>
@@ -127,7 +127,7 @@ export function ProductIndex() {
           <summary className="flex min-h-11 cursor-pointer items-center gap-3 px-4 py-2">
             <span className="flex-1 text-subhead font-semibold">{F.label}</span>
             {on.size > 0 && <span className="rounded-full bg-accent px-2 py-0.5 text-footnote font-semibold text-on-accent tabular-nums">{on.size}</span>}
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="text-tertiary transition group-open:rotate-90">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="text-tertiary transition duration-short ease-ios group-open:rotate-90">
               <path d="M6 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </summary>
@@ -150,7 +150,7 @@ export function ProductIndex() {
                         aria-pressed={pressed}
                         disabled={!pressed && n === 0}
                         onClick={() => toggle(id)}
-                        className={`relative h-9 rounded-full px-3 text-footnote transition after:absolute after:inset-x-0 after:-inset-y-1 disabled:cursor-not-allowed disabled:opacity-40 ${
+                        className={`relative h-9 rounded-full px-3 text-footnote transition duration-micro ease-ios after:absolute after:inset-x-0 after:-inset-y-1 disabled:cursor-not-allowed disabled:opacity-40 ${
                           pressed ? "bg-accent font-semibold text-on-accent" : "bg-fill font-medium text-label hover:bg-fill-strong"
                         }`}
                       >
@@ -177,7 +177,7 @@ export function ProductIndex() {
               key={g.key}
               type="button"
               onClick={() => document.getElementById(`acc-${g.key}`)?.scrollIntoView({ block: "start" })}
-              className="relative h-9 rounded-full bg-fill px-3 text-footnote font-medium text-label transition hover:bg-fill-strong after:absolute after:inset-x-0 after:-inset-y-1"
+              className="relative h-9 rounded-full bg-fill px-3 text-footnote font-medium text-label transition duration-micro ease-ios hover:bg-fill-strong after:absolute after:inset-x-0 after:-inset-y-1"
             >
               {g.title}
             </button>

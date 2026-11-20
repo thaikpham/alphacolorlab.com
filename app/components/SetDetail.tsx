@@ -29,7 +29,7 @@ export function SetDetail({ set }: { set: PresetSet }) {
                 {set.author.name.slice(0, 1).toUpperCase()}
               </span>
             )}
-            <Link href={`/kol/${set.author.handle}`} className="inline-flex min-h-11 min-w-0 flex-1 flex-wrap items-center gap-x-2 text-body font-semibold text-label transition-colors hover:text-accent-text">
+            <Link href={`/kol/${set.author.handle}`} className="inline-flex min-h-11 min-w-0 flex-1 flex-wrap items-center gap-x-2 text-body font-semibold text-label transition-colors duration-micro ease-ios hover:text-accent-text">
               {set.author.name} <span className="text-footnote font-normal text-secondary">@{set.author.handle}</span>
             </Link>
             {set.author.link && (
@@ -61,7 +61,7 @@ export function SetSlots({ set }: { set: PresetSet }) {
           <summary className="flex min-h-11 cursor-pointer items-center gap-3">
             <span className="shrink-0 text-footnote font-medium text-secondary">{kolSets.slotName(i + 1)}</span>
             <span className="min-w-0 flex-1 text-body font-semibold text-label">{slot.label}</span>
-            <svg className="size-4 shrink-0 text-tertiary transition-transform group-open:rotate-90" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <svg className="size-4 shrink-0 text-tertiary transition-transform duration-short ease-ios group-open:rotate-90" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M6 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </summary>

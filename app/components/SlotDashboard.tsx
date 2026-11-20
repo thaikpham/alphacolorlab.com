@@ -10,7 +10,7 @@ import { InfoTip } from "./InfoTip";
 import { SlotCard } from "./SlotCard";
 
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
-const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
+const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
 
 /** Bốn ô M1–M4 của một bộ: chọn ô, tên và ghi chú, chép từ ô khác, nạp từ file máy, chỉnh toàn bộ thông số, tải ZIP. Dùng chung cho /admin và editor bộ KOL. Một lần chỉ mở một ô. */
 export function SlotDashboard({ setName, slots, onChange }: { setName: string; slots: PresetSlot[]; onChange: (next: PresetSlot[]) => void }) {
@@ -42,7 +42,7 @@ export function SlotDashboard({ setName, slots, onChange }: { setName: string; s
               type="button"
               onClick={() => setSelected(i)}
               aria-pressed={selected === i}
-              className={`min-w-0 rounded-control border-2 p-3 text-left transition ${selected === i ? "border-accent bg-card shadow-card" : "border-transparent bg-fill hover:bg-fill-strong"}`}
+              className={`min-w-0 rounded-control border-2 p-3 text-left transition duration-micro ease-ios ${selected === i ? "border-accent bg-card shadow-card" : "border-transparent bg-fill hover:bg-fill-strong"}`}
             >
               <span className="block truncate text-subhead font-semibold text-label">{`${presetConsole.copyFrom(i + 1)} · ${slot.label}`}</span>
               <span className="mt-1 block truncate text-footnote text-label">
@@ -76,7 +76,7 @@ export function SlotDashboard({ setName, slots, onChange }: { setName: string; s
               key={k}
               type="button"
               onClick={() => patch(selected, { settings: structuredClone(slots[k].settings) })}
-              className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong"
+              className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong"
             >
               {presetConsole.copyFrom(k + 1)}
             </button>
@@ -102,7 +102,7 @@ export function SlotDashboard({ setName, slots, onChange }: { setName: string; s
             ))}
           </div>
         </div>
-        <button type="button" onClick={download} className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
+        <button type="button" onClick={download} className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong">
           {kolSets.download}
         </button>
         {failed && <p role="alert" className="text-footnote font-medium text-danger">{kolSets.downloadError}</p>}

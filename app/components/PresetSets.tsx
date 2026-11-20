@@ -28,7 +28,7 @@ export function SaveSetButton({ id }: { id: string }) {
 export function SetRow({ id, name, byline, action }: { id: string; name: string; byline?: string; action?: React.ReactNode }) {
   return (
     <li className="flex items-center gap-2 pr-3">
-      <Link href={`/bo-m1-m4/${id}`} className="press press-card flex min-h-11 flex-1 items-center justify-between gap-3 px-4 py-2.5 transition-colors hover:bg-fill">
+      <Link href={`/bo-m1-m4/${id}`} className="press press-card flex min-h-11 flex-1 items-center justify-between gap-3 px-4 py-2.5 transition-colors duration-micro ease-ios hover:bg-fill">
         <span className="min-w-0 text-body text-label">{name}</span>
         {byline && <span className="shrink-0 text-footnote text-secondary">{byline}</span>}
       </Link>
@@ -42,10 +42,10 @@ function KolSetRow({ set }: { set: RemoteSet }) {
   return (
     <li className="flex items-center gap-3 pr-3">
       <Avatar name={set.author.name} src={set.author.avatar ?? null} className="ml-4 size-11 shrink-0" />
-      <Link href={`/bo-m1-m4/${set.id}`} className="press press-card flex min-h-11 min-w-0 flex-1 items-center py-2.5 transition-colors hover:text-accent-text">
+      <Link href={`/bo-m1-m4/${set.id}`} className="press press-card flex min-h-11 min-w-0 flex-1 items-center py-2.5 transition-colors duration-micro ease-ios hover:text-accent-text">
         <span className="truncate text-callout font-semibold text-label">{set.name}</span>
       </Link>
-      <Link href={`/kol/${set.author.handle}`} className="hidden min-h-11 shrink-0 items-center text-subhead text-secondary transition-colors hover:text-label sm:flex">
+      <Link href={`/kol/${set.author.handle}`} className="hidden min-h-11 shrink-0 items-center text-subhead text-secondary transition-colors duration-micro ease-ios hover:text-label sm:flex">
         {set.author.name}
       </Link>
       <SaveSetButton id={set.id} />

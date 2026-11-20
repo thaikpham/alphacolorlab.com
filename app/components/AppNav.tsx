@@ -43,7 +43,7 @@ function Logo({ className }: { className?: string }) {
         type="button"
         popoverTarget={id}
         aria-label={`${nav.tabBarLabel}: ${current?.label ?? nav.siteName}`}
-        className={`flex min-h-11 min-w-11 shrink-0 items-center gap-2 rounded-control px-1 transition-colors hover:bg-fill active:bg-fill-strong ${className ?? ""}`}
+        className={`flex min-h-11 min-w-11 shrink-0 items-center gap-2 rounded-control px-1 transition-colors duration-micro ease-ios hover:bg-fill active:bg-fill-strong ${className ?? ""}`}
       >
         <div className="grid grid-cols-3 gap-0.5">
           {[...Array(9)].map((_, i) => (
@@ -59,7 +59,7 @@ function Logo({ className }: { className?: string }) {
             href={app.href}
             aria-current={app === current ? "page" : undefined}
             onClick={(e) => e.currentTarget.closest<HTMLElement>("[popover]")?.hidePopover()}
-            className={`flex min-h-11 items-center gap-3 rounded-control px-3 text-subhead font-semibold transition-colors hover:bg-fill ${app === current ? "bg-fill" : ""}`}
+            className={`flex min-h-11 items-center gap-3 rounded-control px-3 text-subhead font-semibold transition-colors duration-micro ease-ios hover:bg-fill ${app === current ? "bg-fill" : ""}`}
           >
             <span aria-hidden="true" className={`size-2 shrink-0 rounded-full ${appColors[app.href as keyof typeof appColors]}`} />
             {app.label}

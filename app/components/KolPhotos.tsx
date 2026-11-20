@@ -12,7 +12,7 @@ const card = "rounded-card bg-card p-5 shadow-card sm:p-6";
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
 const secondary = buttonClass("secondary", "shrink-0");
 // Nút dưới mỗi ảnh mẫu: ô hẹp (3 cột trên điện thoại) nên đệm ngang nhỏ hơn secondary.
-const tile = "inline-flex h-11 w-full min-w-0 items-center justify-center rounded-full bg-fill px-2 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
+const tile = "inline-flex h-11 w-full min-w-0 items-center justify-center rounded-full bg-fill px-2 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong disabled:opacity-40";
 
 /** Link có mở được như ảnh không: tải thử bằng Image, không gửi Referer. Quá 10 giây hoặc lỗi thì false. */
 function loadsAsImage(url: string): Promise<boolean> {

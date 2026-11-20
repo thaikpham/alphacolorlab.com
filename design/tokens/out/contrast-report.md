@@ -40,8 +40,8 @@ Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Sáng | Không phải chữ | app-wiki | card-elevated | 3.85:1 | ≥ 3:1 | Đạt |
 | Sáng | Không phải chữ | app-blog | card-elevated | 5.67:1 | ≥ 3:1 | Đạt |
 | Sáng | Chữ | on-accent | accent | 5.18:1 | ≥ 4.5:1 | Đạt |
-| Sáng | Chữ trên kính | label | glass-regular | 13.74:1 | ≥ 4.5:1 | Đạt |
-| Sáng | Chữ trên kính | secondary | glass-regular | 5.56:1 | ≥ 4.5:1 | Đạt |
+| Sáng | Chữ trên kính | label | glass-regular | 12.10:1 | ≥ 4.5:1 | Đạt |
+| Sáng | Chữ trên kính | secondary | glass-regular | 4.90:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ trên kính | label | glass-clear | 11.48:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ trên kính | secondary | glass-clear | 4.65:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ trên kính | on-accent | glass-prominent | 4.57:1 | ≥ 4.5:1 | Đạt |

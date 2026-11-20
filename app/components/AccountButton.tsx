@@ -43,7 +43,7 @@ export function AccountButton({ previewPersonal = false }: { previewPersonal?: b
   const name = session?.user.name ?? account.guest;
   const target = graphTarget(pathname);
   const appLabel = target ? nav.apps.find((a) => a.href === HOME[target.app])!.label : "";
-  const item = "flex min-h-11 w-full items-center gap-3 rounded-control px-3 text-subhead font-semibold text-label transition-colors hover:bg-fill";
+  const item = "flex min-h-11 w-full items-center gap-3 rounded-control px-3 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill";
 
   return (
     <>
@@ -51,7 +51,7 @@ export function AccountButton({ previewPersonal = false }: { previewPersonal?: b
         type="button"
         popoverTarget={menuId}
         aria-label={`${account.menu}: ${name}`}
-        className="grid size-11 shrink-0 place-items-center rounded-full text-label transition-colors hover:bg-fill active:bg-fill-strong"
+        className="grid size-11 shrink-0 place-items-center rounded-full text-label transition-colors duration-micro ease-ios hover:bg-fill active:bg-fill-strong"
       >
         {session?.user.avatar ? (
           // Google profile photo; 28px does not need the image optimizer.

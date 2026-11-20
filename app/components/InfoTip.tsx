@@ -68,7 +68,7 @@ export function InfoTip({ entry }: { entry: GlossaryEntry }) {
         onPointerEnter={(e) => e.pointerType === "mouse" && !isOpen() && show(false)}
         onPointerLeave={(e) => e.pointerType === "mouse" && !pinned.current && hide()}
         onClick={() => (isOpen() && pinned.current ? hide() : show(true))}
-        className="relative inline-grid size-5 shrink-0 place-items-center rounded-full text-secondary transition-colors hover:text-accent-text after:absolute after:-inset-3"
+        className="relative inline-grid size-5 shrink-0 place-items-center rounded-full text-secondary transition-colors duration-micro ease-ios hover:text-accent-text after:absolute after:-inset-3"
       >
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
           <circle cx="8" cy="8" r="6.25" stroke="currentColor" strokeWidth="1.5" />

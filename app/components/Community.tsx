@@ -8,8 +8,8 @@ import { addComment, buildThreads, deleteComment, listComments, MAX_BODY, setLik
 
 const t = community.comments;
 const s = community.share;
-const tinted = "inline-flex h-11 items-center rounded-full bg-accent/10 px-4 text-subhead font-semibold text-accent-text transition hover:bg-accent/15";
-const plain = "inline-flex min-h-11 items-center text-footnote font-semibold transition hover:text-accent-text";
+const tinted = "inline-flex h-11 items-center rounded-full bg-accent/10 px-4 text-subhead font-semibold text-accent-text transition duration-micro ease-ios hover:bg-accent/15";
+const plain = "inline-flex min-h-11 items-center text-footnote font-semibold transition duration-micro ease-ios hover:text-accent-text";
 
 /** Share bar + Google-signed comments under a product, recipe, blog post, learning path or knowledge note. `page` = '<kind>/<slug>'. */
 export function Community({ page, title }: { page: string; title: string }) {
@@ -137,7 +137,7 @@ function Comments({ page }: { page: string }) {
             </div>
           ) : (
             <div className="mb-4">
-              <button type="button" onClick={signIn} className="inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition hover:bg-accent/90">
+              <button type="button" onClick={signIn} className="inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition duration-micro ease-ios hover:bg-accent/90">
                 {t.signIn}
               </button>
               {authFailed && <p className="mt-2 text-footnote text-danger">{t.signInFailed}</p>}
@@ -282,7 +282,7 @@ function Composer({ placeholder, onSend, onCancel, autoFocus }: { placeholder: s
       />
       {(tooLong || failed) && <p className="text-footnote text-danger">{tooLong ? t.tooLong(MAX_BODY) : t.sendFailed}</p>}
       <div className="mt-2 flex gap-2">
-        <button type="submit" disabled={!body.trim() || tooLong || busy} className="inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition hover:bg-accent/90 disabled:opacity-50">
+        <button type="submit" disabled={!body.trim() || tooLong || busy} className="inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition duration-micro ease-ios hover:bg-accent/90 disabled:opacity-50">
           {t.send}
         </button>
         {onCancel && (

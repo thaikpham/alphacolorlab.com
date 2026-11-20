@@ -65,7 +65,7 @@ export function PhotoGrid({ photos, name, set }: { photos: KolPhoto[]; name: str
     go(pos + (dx < 0 ? 1 : -1));
   };
 
-  const navButton = "inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-40";
+  const navButton = "inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong disabled:opacity-40";
 
   return (
     <>

@@ -26,7 +26,7 @@ export function CartTray() {
                     key={slot}
                     onClick={() => writeCart({ ...cart, target: slot })}
                     aria-pressed={cart.target === slot}
-                    className={`flex-1 h-10 rounded-badge text-subhead font-medium transition ${
+                    className={`flex-1 h-10 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${
                       cart.target === slot
                         ? "bg-card shadow-thumb font-semibold text-label"
                         : "text-label hover:bg-fill-strong"
@@ -43,13 +43,13 @@ export function CartTray() {
             <div className="flex gap-2">
               <Link
                 href="/console"
-                className="flex-1 flex items-center justify-center h-11 px-4 rounded-full bg-accent text-on-accent text-subhead font-semibold transition hover:bg-accent/90 active:scale-98"
+                className="flex-1 flex items-center justify-center h-11 px-4 rounded-full bg-accent text-on-accent text-subhead font-semibold transition duration-micro ease-ios hover:bg-accent/90 active:scale-98"
               >
                 {colorBank.cart.createFile}
               </Link>
               <button
                 onClick={() => writeCart({ target: 1, slots: { 1: [], 2: [], 3: [], 4: [] } })}
-                className="flex-1 h-11 rounded-full text-accent-text text-subhead font-semibold hover:bg-accent/10 transition"
+                className="flex-1 h-11 rounded-full text-accent-text text-subhead font-semibold hover:bg-accent/10 transition duration-micro ease-ios"
               >
                 {colorBank.cart.clearCart}
               </button>

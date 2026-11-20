@@ -165,7 +165,7 @@ export function RoundRunner({
     <>
       <button
         onClick={() => setOpen(true)}
-        className="h-12 px-6 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors inline-flex items-center justify-center"
+        className="h-12 px-6 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios inline-flex items-center justify-center"
       >
         {c.start}
       </button>
@@ -185,7 +185,7 @@ export function RoundRunner({
           <button
             onClick={() => setOpen(false)}
             aria-label="Đóng"
-            className="relative flex-shrink-0 w-8 h-8 flex items-center justify-center text-secondary hover:text-label transition-colors rounded-full hover:bg-fill after:absolute after:inset-x-0 after:-inset-y-1.5"
+            className="relative flex-shrink-0 w-8 h-8 flex items-center justify-center text-secondary hover:text-label transition-colors duration-micro ease-ios rounded-full hover:bg-fill after:absolute after:inset-x-0 after:-inset-y-1.5"
           >
             <CloseIcon />
           </button>
@@ -216,7 +216,7 @@ export function RoundRunner({
               <button
                 onClick={pickCard}
                 disabled={cardLoading || !supported}
-                className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors disabled:opacity-50"
+                className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios disabled:opacity-50"
               >
                 {cardLoading ? c.selecting : c.selectCard}
               </button>
@@ -226,7 +226,7 @@ export function RoundRunner({
                 <a
                   href={backupZipUrl}
                   download="backup.zip"
-                  className="block w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors text-center leading-11"
+                  className="block w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios text-center leading-11"
                 >
                   {c.downloadBackup}
                 </a>
@@ -236,14 +236,14 @@ export function RoundRunner({
             <div className="flex gap-3">
               <button
                 onClick={() => setOpen(false)}
-                className="flex-1 h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors"
+                className="flex-1 h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors duration-micro ease-ios"
               >
                 {c.close}
               </button>
               <button
                 onClick={startMission}
                 disabled={planning || !beforeFiles}
-                className="flex-1 h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 transition disabled:opacity-50"
+                className="flex-1 h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 transition duration-micro ease-ios disabled:opacity-50"
               >
                 {planning ? decodeConsole.next.loading : c.next}
               </button>
@@ -275,7 +275,7 @@ export function RoundRunner({
                       );
                     })}
                   </div>
-                  <label className="flex gap-2 items-center px-4 py-3 hover:bg-fill transition-colors cursor-pointer">
+                  <label className="flex gap-2 items-center px-4 py-3 hover:bg-fill transition-colors duration-micro ease-ios cursor-pointer">
                     <input
                       type="checkbox"
                       checked={savedSlots.includes(slot.slot)}
@@ -293,14 +293,14 @@ export function RoundRunner({
             <div className="flex gap-3">
               <button
                 onClick={() => setScreen("backup")}
-                className="flex-1 h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors"
+                className="flex-1 h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors duration-micro ease-ios"
               >
                 {c.back}
               </button>
               <button
                 onClick={readCard}
                 disabled={savedSlots.length < 4}
-                className="flex-1 h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 disabled:opacity-40 disabled:cursor-not-allowed transition"
+                className="flex-1 h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 disabled:opacity-40 disabled:cursor-not-allowed transition duration-micro ease-ios"
               >
                 {c.readCard}
               </button>
@@ -352,7 +352,7 @@ export function RoundRunner({
             {!verifying && (verifyError || (verification && !verification.ok)) && (
               <button
                 onClick={readCard}
-                className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors"
+                className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios"
               >
                 {c.readAgain}
               </button>
@@ -361,7 +361,7 @@ export function RoundRunner({
             {!verifying && beforeFiles && cardHandle && !showRestore && (
               <button
                 onClick={() => setShowRestore(true)}
-                className="h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors"
+                className="h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors duration-micro ease-ios"
               >
                 {c.restore}
               </button>
@@ -542,7 +542,7 @@ function DevSaveRound({ mission, files }: { mission: Mission; files: CardFile[] 
             setBusy(false);
           }
         }}
-        className="h-11 px-4 rounded-full bg-fill text-subhead font-semibold text-label hover:bg-fill-strong transition-colors disabled:opacity-40"
+        className="h-11 px-4 rounded-full bg-fill text-subhead font-semibold text-label hover:bg-fill-strong transition-colors duration-micro ease-ios disabled:opacity-40"
       >
         {c.devSave}
       </button>
@@ -599,7 +599,7 @@ function RestoreConfirm({
           setRestoring(false);
         }}
         disabled={restoring}
-        className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors disabled:opacity-50"
+        className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios disabled:opacity-50"
       >
         {restoring ? c.restoring : c.restore}
       </button>

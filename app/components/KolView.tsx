@@ -80,7 +80,7 @@ function SetPost({ set, profile }: { set: PresetSet; profile: KolLike }) {
       </div>
       <footer className="flex items-center justify-between gap-3 border-t border-separator px-5 py-3 sm:px-6">
         <SaveSetButton id={set.id} />
-        <Link href={`/bo-m1-m4/${set.id}`} className="inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
+        <Link href={`/bo-m1-m4/${set.id}`} className="inline-flex h-11 shrink-0 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong">
           {kolSets.viewSet}
         </Link>
       </footer>

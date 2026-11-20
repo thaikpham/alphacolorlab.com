@@ -20,7 +20,7 @@ export function CompareToggle({ item }: { item: CompareItem }) {
       onClick={() => writeCompare(toggle(readCompare(), item))}
       disabled={reason !== null}
       aria-pressed={picked}
-      className={`h-11 px-4 rounded-control text-subhead font-medium transition disabled:text-tertiary ${
+      className={`h-11 px-4 rounded-control text-subhead font-medium transition duration-micro ease-ios disabled:text-tertiary ${
         picked ? "bg-accent text-on-accent font-semibold" : "bg-fill text-label hover:bg-fill-strong disabled:hover:bg-fill"
       }`}
     >
@@ -44,14 +44,14 @@ export function CompareDock() {
           <div className="flex gap-2">
             <Link
               href={compareHref(compare)}
-              className="flex-1 flex items-center justify-center h-11 px-4 rounded-full bg-accent text-on-accent text-subhead font-semibold transition hover:bg-accent/90 active:scale-98"
+              className="flex-1 flex items-center justify-center h-11 px-4 rounded-full bg-accent text-on-accent text-subhead font-semibold transition duration-micro ease-ios hover:bg-accent/90 active:scale-98"
             >
               {t.open}
             </Link>
             <button
               type="button"
               onClick={() => writeCompare({ items: [] })}
-              className="flex-1 h-11 rounded-full text-accent-text text-subhead font-semibold hover:bg-accent/10 transition"
+              className="flex-1 h-11 rounded-full text-accent-text text-subhead font-semibold hover:bg-accent/10 transition duration-micro ease-ios"
             >
               {t.clear}
             </button>

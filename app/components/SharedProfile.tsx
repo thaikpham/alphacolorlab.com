@@ -33,7 +33,7 @@ export function SharedProfile() {
       <ProfileShell>
         {/* Mở /ho-so không kèm phần # (người vào từ tìm kiếm): giới thiệu trang, không báo link hỏng */}
         <p className="text-body text-label">{location.hash.length > 1 ? T.badShare : T.noShare}</p>
-        <Link href="/tai-khoan" className="mt-6 inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition-colors hover:bg-accent/90">
+        <Link href="/tai-khoan" className="mt-6 inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition-colors duration-micro ease-ios hover:bg-accent/90">
           {T.makeYours}
         </Link>
       </ProfileShell>
@@ -42,7 +42,7 @@ export function SharedProfile() {
     <ProfileView
       data={data}
       actions={
-        <Link href="/tai-khoan" className="inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition-colors hover:bg-accent/90">
+        <Link href="/tai-khoan" className="inline-flex h-11 items-center rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent transition-colors duration-micro ease-ios hover:bg-accent/90">
           {T.makeYours}
         </Link>
       }

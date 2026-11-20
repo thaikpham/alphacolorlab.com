@@ -136,7 +136,7 @@ export function SlotCard({
                   type="button"
                   onClick={() => onChange({ ...settings, mode: val })}
                   aria-pressed={isSelected}
-                  className={`flex-1 h-11 rounded-badge text-subhead font-medium transition ${
+                  className={`flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${
                     isSelected ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"
                   }`}
                 >
@@ -376,7 +376,7 @@ export function SlotCard({
                   <button
                     type="button"
                     onClick={() => onChange(removeBank(settings, k))}
-                    className="h-11 rounded-full bg-card px-5 text-subhead font-semibold text-danger transition hover:bg-fill-strong"
+                    className="h-11 rounded-full bg-card px-5 text-subhead font-semibold text-danger transition duration-micro ease-ios hover:bg-fill-strong"
                   >
                     {ppBanksUI.removeBank(k)}
                   </button>
@@ -416,7 +416,7 @@ export function SlotCard({
                     setAddK(null);
                   }}
                   disabled={!bankRecipe || bankNumber === undefined}
-                  className="h-11 justify-self-start rounded-full bg-fill px-5 text-subhead font-semibold text-label transition hover:bg-fill-strong disabled:opacity-40"
+                  className="h-11 justify-self-start rounded-full bg-fill px-5 text-subhead font-semibold text-label transition duration-micro ease-ios hover:bg-fill-strong disabled:opacity-40"
                 >
                   {ppBanksUI.add}
                 </button>
@@ -447,7 +447,7 @@ export function SlotCard({
                       })
                     }
                     aria-label={ppBanksUI.removeBank(k)}
-                    className="relative h-9 px-2.5 rounded-full bg-danger-fill/10 text-danger text-footnote font-semibold transition hover:bg-danger-fill/15 after:absolute after:inset-x-0 after:-inset-y-1"
+                    className="relative h-9 px-2.5 rounded-full bg-danger-fill/10 text-danger text-footnote font-semibold transition duration-micro ease-ios hover:bg-danger-fill/15 after:absolute after:inset-x-0 after:-inset-y-1"
                   >
                     {ppBanksUI.removeBank(k)}
                   </button>
@@ -693,7 +693,7 @@ export function SlotCard({
                 type="button"
                 onClick={() => setGroup(g.id)}
                 aria-pressed={group === g.id}
-                className={`flex-1 h-11 rounded-badge text-subhead font-medium transition ${
+                className={`flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${
                   group === g.id ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"
                 }`}
               >

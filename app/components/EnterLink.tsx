@@ -33,7 +33,7 @@ export function EnterLink({ app = null }: { app?: AppId | null }) {
     <Link
       href={app && app !== "console" ? `/${app}` : entry?.fromBag ? `/console?model=${entry.model}` : "/console"}
       onClick={() => hasGear && setPersonal(true)}
-      className="inline-flex h-12 items-center gap-2 rounded-full bg-accent px-7 text-callout font-semibold text-on-accent transition-colors hover:bg-accent/90"
+      className="inline-flex h-12 items-center gap-2 rounded-full bg-accent px-7 text-callout font-semibold text-on-accent transition-colors duration-micro ease-ios hover:bg-accent/90"
     >
       {hasGear ? access.optimize : app ? access.open(nav.apps.find((a) => a.href === `/${app}`)!.label) : entry ? access.resume(name!) : access.enter}
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

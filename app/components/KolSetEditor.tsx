@@ -21,7 +21,7 @@ const field = `${fieldBase} bg-card`;
 const fieldLocked = `${fieldBase} bg-fill`;
 const primary = buttonClass("primary");
 const secondary = buttonClass("secondary", "shrink-0");
-const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
+const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
 const card = "rounded-card bg-card p-6 shadow-card sm:p-8";
 
 const BASE = defaultSet(validatePresetSets(presetSetsJson));

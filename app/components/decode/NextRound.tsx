@@ -106,7 +106,7 @@ export function NextRound({
                 type="button"
                 onClick={nextSeed}
                 disabled={loading}
-                className="h-11 px-4 rounded-full bg-fill text-subhead font-semibold text-label transition-colors hover:bg-fill-strong disabled:opacity-50"
+                className="h-11 px-4 rounded-full bg-fill text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong disabled:opacity-50"
               >
                 {n.another}
               </button>

@@ -11,7 +11,7 @@ import { InfoTip } from "./InfoTip";
 const field ="h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
 const area = "mt-2 block w-full rounded-control border border-separator bg-card px-3 py-2.5 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
 const secondary = buttonClass("secondary", "shrink-0");
-const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
+const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
 const labelText = "text-subhead font-semibold text-label";
 
 // Công thức chọn được: bỏ công thức bị codec chặn, nhóm theo Preset.group như ô Color Bank.
