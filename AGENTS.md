@@ -113,4 +113,4 @@ npm run build
 - Lõi dùng chung là các file liệt kê trong `lib/app-core/sync-files.json`. Sửa ở đây, rồi đồng bộ bằng `npm run sync` ở App.
 - `test/console-app-sync.test.ts` tính lại `coreHash` từ các file đó và so với `public/console-app/VERSION.json`. Lỗi "Console web lỗi thời" nghĩa là chưa chạy `npm run sync`.
 - Hai service worker tách nhau: `public/sw.js` (scope `/`) và `public/console-app/sw.js` (scope `/console-app/`). Không gộp, không sửa cái này để phục vụ cái kia.
-- `public/downloads/alpha-console-<version>.apk` và khối `android` của `data/app-release.json` do `npm run release:android` (App) cập nhật.
+- APK Android nằm ở GitHub Release `app-v<version>` (repo này); `npm run release:android` (App) tải APK lên release đó và ghi link vào khối `android` của `data/app-release.json` (`file`). Nút tải và mã QR Android (`/tai-app/android.apk`, chuyển hướng trong `next.config.ts`) dùng link đó. `public/downloads/` chỉ là bản sao trên máy, không deploy.
