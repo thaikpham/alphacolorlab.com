@@ -1,7 +1,7 @@
 "use client";
 
 // Bảng tham số giải mã. Chỉ dùng trong AdminDecode (sau cổng /admin/decode).
-// Nhận rows và summaries qua props (dữ liệu từ /admin/decode/data), không đọc lib/decode lúc chạy.
+// Nhận rows và summaries qua props (dữ liệu do trang /admin/decode tính trên server), không đọc lib/decode lúc chạy.
 import { Fragment, useState } from "react";
 import { cameraModels, codecSettingLabels, decodeConsole } from "@/app/content";
 import type { TableCell, TableRow } from "@/lib/decode/table";

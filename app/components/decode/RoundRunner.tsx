@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { decodeConsole } from "@/app/content";
-import { getSession } from "@/lib/auth";
 import type { CardFile, DecodeModel, Finding, Mission, RoundFile, Verification } from "@/lib/decode/types";
 import { isSupported, writeAndVerify } from "@/lib/cardWriter";
 import { readSettingFiles, settingDir } from "@/lib/decode/card";
@@ -507,7 +506,6 @@ function FindingsBlock({ model, findings }: { model: DecodeModel; findings: Find
 }
 
 // Chỉ khi npm run dev: lưu lượt (đề bài + 4 file) vào test/fixtures/rounds, xem app/admin/decode/api/route.ts.
-// Gửi Bearer của phiên Google (getSession làm mới token); máy chủ kiểm tài khoản quản trị.
 function DevSaveRound({ mission, files }: { mission: Mission; files: CardFile[] }) {
   const [msg, setMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -524,16 +522,11 @@ function DevSaveRound({ mission, files }: { mission: Mission; files: CardFile[] 
             const list = files.flatMap((f) =>
               /^CAMPR0[1-4][NP]\.DAT$/i.test(f.name) ? [{ name: f.name.toUpperCase(), base64: toBase64(f.bytes) }] : []
             );
-            const token = (await getSession()).session?.accessToken;
             const res = await fetch("/admin/decode/api", {
               method: "POST",
-              headers: { "Content-Type": "application/json", ...(token ? { Authorization: `Bearer ${token}` } : {}) },
+              headers: { "Content-Type": "application/json" },
               body: JSON.stringify({ mission, files: list }),
             });
-            if (res.status === 401 || res.status === 403) {
-              setMsg(c.devNotAdmin);
-              return;
-            }
             const data = await res.json().catch(() => null);
             setMsg(data?.ok ? c.devSaved(String(data.dir)) : c.devFailed(String(data?.error ?? res.status)));
           } catch {

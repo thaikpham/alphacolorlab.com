@@ -1,6 +1,6 @@
 "use client";
 
-// Mã và vị trí ứng viên mà bộ phân tích rút ra từ các lượt đã lưu (qua /admin/decode/data). Chỉ dùng ở /admin/decode.
+// Mã và vị trí ứng viên mà bộ phân tích rút ra từ các lượt đã lưu (trang tính trên server). Chỉ dùng ở /admin/decode.
 // Ứng viên chưa phải kết luận: đưa vào codec (lib/zve10, lib/a6400, lib/a7c2) rồi mới tính là đã giải mã.
 import { cameraModels, codecSettingLabels, decodeConsole } from "@/app/content";
 import { labelOf, settingOf } from "@/lib/decode/catalog";

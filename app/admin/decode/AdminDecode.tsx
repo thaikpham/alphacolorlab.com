@@ -1,7 +1,7 @@
 "use client";
 
-// Nội dung /admin/decode sau cổng AdminGate: chọn máy, bảng tham số, ứng viên, rồi lượt tiếp theo có nút lưu lượt vào dự án.
-// rows, summaries và candidates do AdminGate nhận từ /admin/decode/data; trang công khai không có dữ liệu này.
+// Nội dung /admin/decode: chọn máy, bảng tham số, ứng viên, rồi lượt tiếp theo có nút lưu lượt vào dự án.
+// rows, summaries và candidates do page.tsx tính trên server (chỉ npm run dev); trang công khai không có dữ liệu này.
 import { useState } from "react";
 import { cameraModels, decodeConsole } from "@/app/content";
 import { DecodeTable, segment } from "@/app/components/decode/DecodeTable";
