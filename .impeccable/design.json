@@ -1,400 +1,490 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-07T07:53:50+00:00",
-  "title": "Design System: Tối ưu cài đặt ZV-E10 & Legacy Menu",
+  "generatedAt": "2026-11-20T00:00:00+00:00",
+  "title": "Design System: Alpha Console",
   "extensions": {
     "colorMeta": {
+      "bg": {
+        "role": "surface",
+        "displayName": "Nền sáng",
+        "value": "#f2f2f7",
+        "usage": "Nền trang, nền bàn studio."
+      },
+      "card": {
+        "role": "surface",
+        "displayName": "Thẻ trắng",
+        "value": "#ffffff",
+        "usage": "Thẻ, ô nhập, núm segmented."
+      },
+      "card-elevated": {
+        "role": "surface",
+        "displayName": "Thẻ nổi",
+        "value": "#ffffff",
+        "usage": "Sheet, popover."
+      },
+      "label": {
+        "role": "text",
+        "displayName": "Chữ chính",
+        "value": "#0b0d12",
+        "usage": "Chữ chính, nhãn."
+      },
+      "secondary": {
+        "role": "text",
+        "displayName": "Chữ phụ",
+        "value": "#4a5260",
+        "usage": "Chữ phụ. Chữ đọc được tối thiểu là secondary."
+      },
+      "tertiary": {
+        "role": "decor",
+        "displayName": "Chữ mờ trang trí",
+        "value": "#7c8594",
+        "usage": "Chỉ trang trí, không dùng cho chữ."
+      },
+      "separator": {
+        "role": "line",
+        "displayName": "Đường kẻ",
+        "value": "#e3e6eb",
+        "usage": "Viền, đường chia, viền dưới thanh trên khi cuộn."
+      },
+      "fill": {
+        "role": "surface",
+        "displayName": "Nền mờ",
+        "value": "rgb(11 13 18 / 0.05)",
+        "usage": "Chip, rãnh segmented, nút phụ. Bán trong suốt."
+      },
+      "fill-strong": {
+        "role": "surface",
+        "displayName": "Nền mờ đậm",
+        "value": "rgb(11 13 18 / 0.09)",
+        "usage": "Hover trên fill. Bán trong suốt."
+      },
       "accent": {
         "role": "primary",
-        "displayName": "Xanh hệ thống",
-        "canonical": "oklch(56.3% 0.193 256.2)",
-        "tonalRamp": [
-          "#010b1f",
-          "#03244d",
-          "#084081",
-          "#115fb9",
-          "#1f7ff1",
-          "#60a6ff",
-          "#96ccff",
-          "#ccf2ff"
-        ]
+        "displayName": "Cam Alpha",
+        "value": "#c2410c",
+        "usage": "Nền nút chính, trạng thái chọn, focus (light).",
+        "canonical": "oklch(55.3% 0.174 38.4)"
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "Chữ trên cam",
+        "value": "#ffffff",
+        "usage": "Chữ và icon trên nền accent. 5.2:1 trên accent (DESIGN.md Overview)."
       },
       "accent-text": {
         "role": "primary",
-        "displayName": "Xanh chữ",
-        "canonical": "oklch(52.2% 0.177 255.8)",
-        "tonalRamp": [
-          "#010b1d",
-          "#06244a",
-          "#10417c",
-          "#1c60b1",
-          "#2d81e8",
-          "#66a7fc",
-          "#9accff",
-          "#cef1ff"
-        ]
+        "displayName": "Chữ cam",
+        "value": "#c2410c",
+        "usage": "Chữ và link màu nhấn."
+      },
+      "app-console": {
+        "role": "app",
+        "displayName": "Alpha Console",
+        "value": "#c2410c",
+        "usage": "Bằng accent."
+      },
+      "app-colors": {
+        "role": "app",
+        "displayName": "Color Bank",
+        "value": "#0789b0",
+        "usage": "Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền."
+      },
+      "app-wiki": {
+        "role": "app",
+        "displayName": "Product Wiki",
+        "value": "#0b9468",
+        "usage": "Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền."
+      },
+      "app-blog": {
+        "role": "app",
+        "displayName": "Blog",
+        "value": "#5a55d6",
+        "usage": "Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền."
       },
       "warning": {
         "role": "semantic",
-        "displayName": "Cam cảnh báo",
-        "canonical": "oklch(55.2% 0.192 35.3)",
-        "tonalRamp": [
-          "#1b0301",
-          "#451003",
-          "#75210a",
-          "#a83313",
-          "#dc4922",
-          "#f57e5f",
-          "#ffad95",
-          "#ffdcca"
-        ]
-      },
-      "success": {
-        "role": "semantic",
-        "displayName": "Xanh lá trạng thái",
-        "canonical": "oklch(55.8% 0.146 147.5)",
-        "tonalRamp": [
-          "#020f03",
-          "#0a2d11",
-          "#174f23",
-          "#267336",
-          "#38994c",
-          "#70b97a",
-          "#a2d9a8",
-          "#d4fad8"
-        ]
-      },
-      "danger": {
-        "role": "semantic",
-        "displayName": "Đỏ lỗi",
-        "canonical": "oklch(55.3% 0.225 27.3)",
-        "tonalRamp": [
-          "#1e0101",
-          "#4a0606",
-          "#7d1010",
-          "#b31b1c",
-          "#ea2d2c",
-          "#ff7064",
-          "#ffa598",
-          "#ffd7cc"
-        ]
-      },
-      "bg": {
-        "role": "neutral",
-        "displayName": "Nền nhóm iOS",
-        "canonical": "oklch(96.3% 0.007 286.3)",
-        "tonalRamp": [
-          "#0b0b0c",
-          "#252526",
-          "#424244",
-          "#616164",
-          "#828286",
-          "#a4a4a8",
-          "#c9c9cc",
-          "#eeeef0"
-        ]
-      },
-      "card": {
-        "role": "neutral",
-        "displayName": "Thẻ trắng",
-        "canonical": "oklch(100.0% 0.000 89.9)",
-        "tonalRamp": [
-          "#0b0b0b",
-          "#252525",
-          "#424242",
-          "#616161",
-          "#828282",
-          "#a5a5a5",
-          "#c9c9c9",
-          "#eeeeee"
-        ]
-      },
-      "label": {
-        "role": "neutral",
-        "displayName": "Chữ chính",
-        "canonical": "oklch(0.0% 0.000 0.0)",
-        "tonalRamp": [
-          "#0b0b0b",
-          "#252525",
-          "#424242",
-          "#616161",
-          "#828282",
-          "#a5a5a5",
-          "#c9c9c9",
-          "#eeeeee"
-        ]
-      },
-      "secondary": {
-        "role": "neutral",
-        "displayName": "Chữ phụ",
-        "canonical": "oklch(48.7% 0.008 286.1)",
-        "tonalRamp": [
-          "#0b0b0c",
-          "#252527",
-          "#424245",
-          "#616165",
-          "#828287",
-          "#a4a4a9",
-          "#c9c9cc",
-          "#eeeef1"
-        ]
-      },
-      "tertiary": {
-        "role": "neutral",
-        "displayName": "Trang trí",
-        "canonical": "oklch(75.2% 0.006 286.3)",
-        "tonalRamp": [
-          "#0b0b0c",
-          "#252526",
-          "#424244",
-          "#616164",
-          "#828286",
-          "#a5a5a8",
-          "#c9c9cb",
-          "#eeeef0"
-        ]
-      },
-      "separator": {
-        "role": "neutral",
-        "displayName": "Đường kẻ",
-        "canonical": "oklch(92.3% 0.007 286.3)",
-        "tonalRamp": [
-          "#0b0b0c",
-          "#252526",
-          "#424244",
-          "#616164",
-          "#828286",
-          "#a4a4a8",
-          "#c9c9cc",
-          "#eeeef0"
-        ]
-      },
-      "fill": {
-        "role": "neutral",
-        "displayName": "Fill xám 12%"
-      },
-      "fill-strong": {
-        "role": "neutral",
-        "displayName": "Fill xám 20%"
+        "displayName": "Cảnh báo",
+        "value": "#a84e00",
+        "usage": "Trạng thái cảnh báo."
       },
       "warning-fill": {
         "role": "semantic",
-        "displayName": "Nền cảnh báo"
+        "displayName": "Nền cảnh báo",
+        "value": "rgb(240 140 20 / 0.12)",
+        "usage": "Nền badge. Bán trong suốt."
+      },
+      "success": {
+        "role": "semantic",
+        "displayName": "Thành công",
+        "value": "#127a3a",
+        "usage": "Trạng thái thành công."
       },
       "success-fill": {
         "role": "semantic",
-        "displayName": "Nền thành công"
+        "displayName": "Nền thành công",
+        "value": "rgb(18 160 70 / 0.1)",
+        "usage": "Nền badge. Bán trong suốt."
+      },
+      "danger": {
+        "role": "semantic",
+        "displayName": "Lỗi",
+        "value": "#c8261b",
+        "usage": "Trạng thái lỗi."
       },
       "danger-fill": {
         "role": "semantic",
-        "displayName": "Nền lỗi"
+        "displayName": "Nền lỗi",
+        "value": "rgb(220 40 30 / 0.08)",
+        "usage": "Nền badge. Bán trong suốt."
+      },
+      "google-blue": {
+        "role": "brand",
+        "displayName": "Google xanh",
+        "value": "#4285f4",
+        "usage": "Thương hiệu Google, chỉ web, chỉ sáng. Chỉ logo G trong menu avatar."
+      },
+      "google-red": {
+        "role": "brand",
+        "displayName": "Google đỏ",
+        "value": "#ea4335",
+        "usage": "Thương hiệu Google, chỉ web, chỉ sáng. Chỉ logo G trong menu avatar."
+      },
+      "google-yellow": {
+        "role": "brand",
+        "displayName": "Google vàng",
+        "value": "#fbbc05",
+        "usage": "Thương hiệu Google, chỉ web, chỉ sáng. Chỉ logo G trong menu avatar."
+      },
+      "google-green": {
+        "role": "brand",
+        "displayName": "Google lục",
+        "value": "#34a853",
+        "usage": "Thương hiệu Google, chỉ web, chỉ sáng. Chỉ logo G trong menu avatar."
       }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display",
-        "purpose": "Chỉ tiêu đề hero."
+      "family": "Noto Sans (tự host, public/fonts), biến thiên 100–900",
+      "scale": {
+        "display": {
+          "size": "clamp(40px, 7vw, 76px)",
+          "lineHeight": "1.02",
+          "letterSpacing": "-0.045em",
+          "utility": "text-display",
+          "weight": "font-light (300)"
+        },
+        "title": {
+          "size": "clamp(28px, 4vw, 40px)",
+          "lineHeight": "1.12",
+          "letterSpacing": "-0.03em",
+          "utility": "text-title",
+          "weight": "font-normal (400)"
+        },
+        "title3": {
+          "size": "20px",
+          "lineHeight": "28px",
+          "utility": "text-title3",
+          "weight": "font-medium (500)"
+        },
+        "title2": {
+          "size": "24px",
+          "lineHeight": "32px",
+          "letterSpacing": "-0.01em",
+          "utility": "text-title2",
+          "weight": "font-semibold (600)"
+        },
+        "body": {
+          "size": "17px",
+          "lineHeight": "27px",
+          "utility": "text-body",
+          "weight": "font-normal (400)"
+        },
+        "callout": {
+          "size": "16px",
+          "lineHeight": "24px",
+          "utility": "text-callout",
+          "weight": "font-semibold (600)"
+        },
+        "subhead": {
+          "size": "15px",
+          "lineHeight": "22px",
+          "utility": "text-subhead",
+          "weight": "font-semibold (600)"
+        },
+        "footnote": {
+          "size": "13px",
+          "lineHeight": "19px",
+          "utility": "text-footnote",
+          "weight": "font-medium (500)"
+        }
       },
-      "title": {
-        "displayName": "Title",
-        "purpose": "Tiêu đề chương (h2)."
-      },
-      "title3": {
-        "displayName": "Title 3",
-        "purpose": "Tiêu đề khối công cụ preset, tên ô M1–M4."
-      },
-      "body": {
-        "displayName": "Body",
-        "purpose": "Thân bài, lead, tên bước."
-      },
-      "callout": {
-        "displayName": "Callout",
-        "purpose": "Chữ trong input/select, tối thiểu 16px."
-      },
-      "subhead": {
-        "displayName": "Subhead",
-        "purpose": "Nút, segmented, hàng phụ."
-      },
-      "footnote": {
-        "displayName": "Footnote",
-        "purpose": "Nhãn, dòng phụ, đường dẫn menu, chip, ghi chú."
-      }
+      "notes": [
+        "Input không nhỏ hơn 16px chữ (iOS tự zoom).",
+        "Số đếm dùng tabular-nums."
+      ]
     },
-    "shadows": [
-      {
-        "name": "shadow-card",
-        "value": "0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px rgb(0 0 0 / 0.06)",
-        "purpose": "Mọi thẻ nhóm trắng."
+    "shadows": {
+      "card": "0 0 0 1px rgb(11 13 18 / 0.06), 0 1px 2px rgb(11 13 18 / 0.04)",
+      "thumb": "0 0 0 1px rgb(11 13 18 / 0.08), 0 2px 6px rgb(11 13 18 / 0.12)",
+      "floating": "0 12px 32px rgb(11 13 18 / 0.14), 0 2px 6px rgb(11 13 18 / 0.08)",
+      "floatingNote": "Lớp nổi: menu, popover, dialog, nút nổi trên đồ thị. Chỉ đi cùng kính."
+    },
+    "glass": {
+      "regular": {
+        "blur": "24px",
+        "saturate": "180%",
+        "tint": "rgb(255 255 255 / 0.8)",
+        "rim": "rgb(255 255 255 / 0.9)",
+        "hairline": "rgb(11 13 18 / 0.08)",
+        "scrim": "rgb(0 0 0 / 0)",
+        "utility": "glass",
+        "use": "Thanh, menu, popover, dialog."
       },
-      {
-        "name": "shadow-thumb",
-        "value": "0 1px 3px rgb(0 0 0 / 0.12), 0 1px 1px rgb(0 0 0 / 0.04)",
-        "purpose": "Segment đang chọn."
-      }
-    ],
-    "motion": [
-      {
-        "name": "ease-ios",
-        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Mọi chuyển động."
+      "clear": {
+        "blur": "16px",
+        "saturate": "150%",
+        "tint": "rgb(255 255 255 / 0.78)",
+        "rim": "rgb(255 255 255 / 0.9)",
+        "hairline": "rgb(11 13 18 / 0.08)",
+        "scrim": "rgb(0 0 0 / 0)",
+        "utility": "glass-clear",
+        "use": "Nút nổi trên đồ thị, ảnh."
       },
-      {
-        "name": "reveal",
-        "value": "opacity .35→1, translateY(12px)→0, 700ms, stagger 60ms × tối đa 6",
-        "purpose": "Hiện dần khi cuộn tới; tắt khi prefers-reduced-motion."
+      "prominent": {
+        "blur": "24px",
+        "saturate": "180%",
+        "tint": "rgb(194 65 12 / 0.92)",
+        "rim": "rgb(255 255 255 / 0.35)",
+        "hairline": "rgb(255 255 255 / 0.12)",
+        "scrim": "rgb(0 0 0 / 0)",
+        "utility": null,
+        "use": "Nút chính trên kính, chữ on-accent. Chỉ App (glassProminent). Token không có utility trên Web."
       },
-      {
-        "name": "nav-hide",
-        "value": "transform 350ms ease-ios",
-        "purpose": "Thanh điều hướng ẩn khi cuộn xuống."
-      }
-    ],
-    "breakpoints": [
-      {
-        "name": "sm",
-        "value": "640px"
+      "note": "Giá trị dark (tint, rim, hairline, scrim) có trong tokens.json nhưng không được phát ra CSS. Web không có chế độ tối."
+    },
+    "radius": {
+      "card": "24px",
+      "control": "14px",
+      "badge": "8px",
+      "sheet": "32px",
+      "full": "9999px"
+    },
+    "motion": {
+      "ease-ios": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "spring": {
+        "snappy": {
+          "response": 0.3,
+          "dampingFraction": 0.86,
+          "use": "Nhấn, toggle, núm segmented."
+        },
+        "smooth": {
+          "response": 0.45,
+          "dampingFraction": 1.0,
+          "use": "Bố cục, đổi trạng thái."
+        },
+        "bouncy": {
+          "response": 0.5,
+          "dampingFraction": 0.72,
+          "use": "Chỉ khi thả thứ người dùng vừa cầm."
+        },
+        "sheet": {
+          "response": 0.42,
+          "dampingFraction": 0.9,
+          "use": "Menu, popover, dialog."
+        },
+        "morph": {
+          "response": 0.38,
+          "dampingFraction": 0.82,
+          "use": "Nút → menu, nút → sheet, nhóm toolbar đổi nút."
+        }
       },
-      {
-        "name": "md",
-        "value": "768px"
+      "cssTokens": {
+        "ease": [
+          "--ease-ios",
+          "--ease-spring-{snappy,smooth,bouncy,sheet,morph}"
+        ],
+        "duration": [
+          "--motion-spring-<name>-duration",
+          "--motion-duration-{micro,short,medium,long,glass-tint,ambient}"
+        ],
+        "press": [
+          "--motion-press-button",
+          "--motion-press-card"
+        ],
+        "stagger": [
+          "--motion-stagger-step",
+          "--motion-stagger-max-total"
+        ]
       },
-      {
-        "name": "lg",
-        "value": "1024px"
+      "duration": {
+        "micro": "120ms",
+        "short": "200ms",
+        "medium": "320ms",
+        "long": "480ms",
+        "glassTint": "180ms",
+        "ambient": "6000ms"
       },
-      {
-        "name": "page",
-        "value": "1080px (max-w-page)"
-      }
-    ]
+      "press": {
+        "button": 0.96,
+        "card": 0.98
+      },
+      "stagger": {
+        "step": "30ms",
+        "maxItems": 8,
+        "maxTotal": "240ms"
+      },
+      "reducedMotion": "Bỏ dịch chuyển và co giãn, giữ đổi màu và độ mờ ngắn (≤ 200ms)."
+    },
+    "breakpoints": {
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "dialog": "40rem: dưới là sheet từ đáy (góc trên bo sheet, max-height 90dvh), từ đó là khung giữa fade/scale. Reduce Motion chỉ fade."
+    }
   },
   "components": [
     {
-      "name": "Nút chính",
+      "name": "Button primary",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Hành động chính duy nhất của màn hình: Bắt đầu cài đặt, Tải ZIP.",
-      "html": "<button class=\"ds-btn-primary\">Bắt đầu cài đặt</button>",
-      "css": ".ds-btn-primary { font-family: var(--font-sans); height: 48px; padding: 0 24px; border: 0; border-radius: 9999px; background: var(--color-accent); color: #fff; font-size: 15px; line-height: 22px; font-weight: 600; cursor: pointer; transition: background .2s, transform .2s cubic-bezier(.16,1,.3,1); } .ds-btn-primary:hover { background: color-mix(in oklab, var(--color-accent) 90%, transparent); } .ds-btn-primary:active { transform: scale(.98); } .ds-btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent); }"
+      "refersTo": "Buttons (DESIGN.md)",
+      "description": "Một nút cam mỗi màn. h-11 (44px), bo đầy, px-5, subhead đậm.",
+      "html": "<button class=\"ds-button-primary\">Lưu</button>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;height:var(--spacing-control);padding:0 20px;border:0;border-radius:9999px;background:var(--color-accent);color:var(--color-on-accent);font-size:var(--text-subhead);line-height:var(--text-subhead--line-height);font-weight:600;transition:transform var(--motion-spring-snappy-duration) var(--ease-spring-snappy);}\n.ds-button-primary:active{transform:scale(var(--motion-press-button));}\n.ds-button-primary:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px;}"
     },
     {
-      "name": "Nút tinted",
+      "name": "Button secondary",
       "kind": "button",
-      "refersTo": "button-tinted",
-      "description": "Hành động phụ: Áp dụng theo 11 bước, Tải M1.",
-      "html": "<button class=\"ds-btn-tinted\">Áp dụng theo 11 bước</button>",
-      "css": ".ds-btn-tinted { font-family: var(--font-sans); height: 44px; padding: 0 16px; border: 0; border-radius: 9999px; background: color-mix(in oklab, var(--color-accent) 10%, transparent); color: var(--color-accent-text); font-size: 15px; line-height: 22px; font-weight: 600; cursor: pointer; transition: background .2s; } .ds-btn-tinted:hover { background: color-mix(in oklab, var(--color-accent) 15%, transparent); } .ds-btn-tinted:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent); }"
+      "refersTo": "Buttons (DESIGN.md)",
+      "description": "Nút phụ: nền fill, chữ label, hover fill-strong.",
+      "html": "<button class=\"ds-button-secondary\">Hủy</button>",
+      "css": ".ds-button-secondary{display:inline-flex;align-items:center;height:var(--spacing-control);padding:0 20px;border:0;border-radius:9999px;background:var(--color-fill);color:var(--color-label);font-size:var(--text-subhead);line-height:var(--text-subhead--line-height);font-weight:600;transition:transform var(--motion-spring-snappy-duration) var(--ease-spring-snappy);}\n.ds-button-secondary:hover{background:var(--color-fill-strong);}\n.ds-button-secondary:active{transform:scale(var(--motion-press-button));}\n.ds-button-secondary:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px;}"
     },
     {
-      "name": "Segmented control",
-      "kind": "custom",
-      "refersTo": "segmented-track",
-      "description": "Lựa chọn loại trừ 2–5 mục: nguồn file, PAL/NTSC, chế độ chụp.",
-      "html": "<div class=\"ds-seg\"><button class=\"ds-seg-item\" aria-pressed=\"true\">PAL · file …P</button><button class=\"ds-seg-item\" aria-pressed=\"false\">NTSC · file …N</button></div>",
-      "css": ".ds-seg { font-family: var(--font-sans); display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: var(--color-fill); max-width: 360px; } .ds-seg-item { flex: 1; height: 36px; border: 0; border-radius: 9px; background: transparent; color: var(--color-label); font-size: 15px; font-weight: 500; cursor: pointer; transition: background .2s; } .ds-seg-item:hover { background: var(--color-fill-strong); } .ds-seg-item[aria-pressed=true] { background: var(--color-card); font-weight: 600; box-shadow: var(--shadow-thumb); }"
+      "name": "Button glass",
+      "kind": "button",
+      "refersTo": "Elevation & Depth (glass-clear)",
+      "description": "Nút nổi trên đồ thị hoặc ảnh, dùng glass-clear. Chỉ ở lớp nổi (L1). Reduce Transparency: nền đặc card (L6).",
+      "html": "<button class=\"ds-button-glass\">Mở</button>",
+      "css": ".ds-button-glass{display:inline-flex;align-items:center;height:var(--spacing-control);padding:0 20px;border:0;border-radius:9999px;color:var(--color-label);font-size:var(--text-subhead);line-height:var(--text-subhead--line-height);font-weight:600;background-color:var(--glass-clear-tint);-webkit-backdrop-filter:blur(var(--glass-clear-blur)) saturate(var(--glass-clear-saturate));backdrop-filter:blur(var(--glass-clear-blur)) saturate(var(--glass-clear-saturate));box-shadow:inset 0 1px 0 var(--glass-clear-rim),inset 0 0 0 1px var(--glass-clear-hairline),var(--shadow-floating);}\n.ds-button-glass:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px;}\n@media (prefers-reduced-transparency: reduce){.ds-button-glass{background-color:var(--color-card);-webkit-backdrop-filter:none;backdrop-filter:none;}}"
     },
     {
-      "name": "Ô chọn",
+      "name": "Segmented",
+      "kind": "control",
+      "refersTo": "Segmented control (DESIGN.md), Segmented.tsx",
+      "description": "Rãnh fill bo đầy p-1, núm card có shadow-thumb. Núm kéo được: theo ngón khi kéo, nhảy về nấc gần nhất bằng bouncy khi thả. Bấm hoặc phím dùng snappy. Reduce Motion tắt kéo.",
+      "html": "<div class=\"ds-segmented\" role=\"group\"><span class=\"ds-segmented-knob\"></span><button class=\"ds-segmented-item\">Của tôi</button><button class=\"ds-segmented-item\">Tất cả</button></div>",
+      "css": ".ds-segmented{position:relative;display:inline-flex;padding:4px;border-radius:9999px;background:var(--color-fill);}\n.ds-segmented-item{position:relative;z-index:1;min-height:var(--spacing-control);padding:0 14px;border:0;background:none;border-radius:9999px;font-size:var(--text-subhead);line-height:var(--text-subhead--line-height);font-weight:600;color:var(--color-label);cursor:pointer;}\n.ds-segmented-knob{position:absolute;top:4px;bottom:4px;border-radius:9999px;background:var(--color-card);box-shadow:var(--shadow-thumb);transition:transform var(--motion-spring-snappy-duration) var(--ease-spring-snappy);}\n.ds-segmented-item:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px;}"
+    },
+    {
+      "name": "Input",
       "kind": "input",
-      "refersTo": "input-field",
-      "description": "Select và input số; chữ 16px để iOS Safari không tự phóng to.",
-      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Cân bằng trắng</span><select class=\"ds-input\"><option>Giữ gốc</option><option>AWB</option></select></label>",
-      "css": ".ds-field { font-family: var(--font-sans); display: block; max-width: 320px; } .ds-field-label { display: block; margin-bottom: 6px; font-size: 13px; line-height: 19px; font-weight: 500; color: var(--color-secondary); } .ds-input { width: 100%; height: 44px; padding: 0 12px; border: 1px solid var(--color-separator); border-radius: 12px; background: var(--color-card); color: var(--color-label); font: inherit; font-size: 16px; } .ds-input:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--color-bg), 0 0 0 4px var(--color-accent); }"
+      "refersTo": "Inputs (DESIGN.md)",
+      "description": "Ô nhập h-11, bo control, viền separator, chữ callout (16px tối thiểu), focus vòng accent.",
+      "html": "<input class=\"ds-input\" type=\"text\" placeholder=\"Tên máy\" />",
+      "css": ".ds-input{height:var(--spacing-control);width:100%;padding:0 14px;border-radius:var(--radius-control);border:1px solid var(--color-separator);background:var(--color-card);color:var(--color-label);font-size:var(--text-callout);line-height:var(--text-callout--line-height);}\n.ds-input:focus-visible{outline:2px solid var(--color-accent);outline-offset:1px;}"
     },
     {
-      "name": "Hàng bước",
-      "kind": "card",
-      "refersTo": "card-grouped",
-      "description": "Signature: một bước cài đặt trong thẻ nhóm, số bước, chip giá trị, đường dẫn menu, ghi chú.",
-      "html": "<ul class=\"ds-card\"><li class=\"ds-step\"><span class=\"ds-badge\">3</span><div class=\"ds-step-body\"><div class=\"ds-step-head\"><span class=\"ds-step-title\">Tốc độ tối thiểu cho ISO AUTO <span class=\"ds-opt\">(tùy chọn)</span></span><span class=\"ds-chip-value\">1/125</span></div><div class=\"ds-meta\">ISO AUTO Min. SS</div><div class=\"ds-path\">MENU <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\"><path d=\"M6 4l4 4-4 4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> Cài đặt máy ảnh1</div><div class=\"ds-note ds-note-warn\">Chỉ có trên A6400. ZV-E10 không có mục này.</div></div></li></ul>",
-      "css": ".ds-card { font-family: var(--font-sans); list-style: none; margin: 0; padding: 0; max-width: 560px; background: var(--color-card); border-radius: 22px; box-shadow: var(--shadow-card); } .ds-step { display: flex; gap: 12px; padding: 16px; } .ds-badge { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 9px; background: var(--color-accent); color: #fff; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-step-body { flex: 1; min-width: 0; } .ds-step-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; } .ds-step-title { font-size: 17px; line-height: 26px; font-weight: 600; color: var(--color-label); } .ds-opt { font-weight: 400; color: var(--color-secondary); } .ds-chip-value { flex: none; padding: 4px 10px; border-radius: 9999px; background: color-mix(in oklab, var(--color-accent) 10%, transparent); color: var(--color-accent-text); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-meta { margin-top: 4px; font-size: 13px; color: var(--color-secondary); } .ds-path { margin-top: 8px; display: flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 500; color: var(--color-secondary); } .ds-path svg { color: var(--color-tertiary); } .ds-note { margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: var(--color-fill); font-size: 13px; line-height: 19px; color: var(--color-label); } .ds-note-warn { background: var(--color-warning-fill); }"
+      "name": "Card grouped",
+      "kind": "container",
+      "refersTo": "Cards / grouped lists (DESIGN.md)",
+      "description": "Một thẻ rounded-card bg-card shadow-card, các hàng ngăn bằng divide separator. Không thẻ trong thẻ.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-row\">Hàng một</div><div class=\"ds-card-row\">Hàng hai</div></div>",
+      "css": ".ds-card{border-radius:var(--radius-card);background:var(--color-card);box-shadow:var(--shadow-card);overflow:hidden;}\n.ds-card-row{padding:14px 16px;color:var(--color-label);font-size:var(--text-body);line-height:var(--text-body--line-height);}\n.ds-card-row+.ds-card-row{border-top:1px solid var(--color-separator);}"
     },
     {
-      "name": "Ghi chú thông tin",
-      "kind": "custom",
-      "refersTo": "note-info",
-      "description": "Ghi chú mặc định, xám. Cam chỉ khi là cảnh báo thật.",
-      "html": "<div class=\"ds-callout\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\"><circle cx=\"8\" cy=\"8\" r=\"6.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 7.25v3.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"8\" cy=\"5.1\" r=\"0.9\" fill=\"currentColor\"/></svg><p>Màn hình không dừng lại để hiện ảnh vừa chụp.</p></div>",
-      "css": ".ds-callout { font-family: var(--font-sans); display: flex; gap: 8px; max-width: 420px; padding: 10px 12px; border-radius: 12px; background: var(--color-fill); color: var(--color-label); font-size: 13px; line-height: 19px; } .ds-callout svg { flex: none; margin-top: 2px; color: var(--color-secondary); } .ds-callout p { margin: 0; }"
+      "name": "Menu",
+      "kind": "menu",
+      "refersTo": "AccountButton.tsx (nav popover, class account-menu glass rounded-card p-2 shadow-floating)",
+      "description": "Menu avatar: popover kính, bo card, đệm p-2, lớp nổi shadow-floating.",
+      "html": "<nav class=\"ds-menu\" popover=\"auto\"><button class=\"ds-button-secondary\">Hồ sơ</button></nav>",
+      "css": ".ds-menu{padding:8px;border-radius:var(--radius-card);color:var(--color-label);background-color:var(--glass-regular-tint);-webkit-backdrop-filter:blur(var(--glass-regular-blur)) saturate(var(--glass-regular-saturate));backdrop-filter:blur(var(--glass-regular-blur)) saturate(var(--glass-regular-saturate));box-shadow:inset 0 1px 0 var(--glass-regular-rim),inset 0 0 0 1px var(--glass-regular-hairline),var(--shadow-floating);}\n@media (prefers-reduced-transparency: reduce){.ds-menu{background-color:var(--color-card);-webkit-backdrop-filter:none;backdrop-filter:none;}}"
     },
     {
-      "name": "Pill điều hướng",
-      "kind": "nav",
-      "refersTo": "nav-pill",
-      "description": "Mục trong thanh kính mờ; pill của chương đang xem chuyển xanh.",
-      "html": "<nav class=\"ds-nav\"><a class=\"ds-pill\" href=\"#\">Phơi sáng</a><a class=\"ds-pill\" href=\"#\">Lấy nét</a><a class=\"ds-pill ds-pill-active\" href=\"#\">Tạo preset</a></nav>",
-      "css": ".ds-nav { font-family: var(--font-sans); display: flex; gap: 8px; padding: 10px 16px; background: color-mix(in oklab, var(--color-card) 70%, transparent); backdrop-filter: blur(40px) saturate(1.5); border-bottom: 1px solid var(--color-separator); } .ds-pill { display: inline-flex; align-items: center; height: 36px; padding: 0 14px; border-radius: 9999px; background: var(--color-fill); color: var(--color-label); font-size: 13px; font-weight: 500; text-decoration: none; transition: background .2s; } .ds-pill:hover { background: var(--color-fill-strong); } .ds-pill-active { background: color-mix(in srgb, var(--color-accent) 12%, transparent); color: var(--color-accent-text); }"
+      "name": "Glass header",
+      "kind": "navigation",
+      "refersTo": "SiteHeader.tsx",
+      "description": "Thanh trên cùng kính. Hairline dưới là border-separator khi đã cuộn, border-transparent ở đầu trang. Chiều cao không đổi.",
+      "html": "<header class=\"ds-glass-header\" data-scrolled=\"true\"><span>Logo</span></header>",
+      "css": ".ds-glass-header{position:sticky;top:0;z-index:50;display:flex;align-items:center;height:3.5rem;padding:0 16px;border-bottom:1px solid transparent;background-color:var(--glass-regular-tint);-webkit-backdrop-filter:blur(var(--glass-regular-blur)) saturate(var(--glass-regular-saturate));backdrop-filter:blur(var(--glass-regular-blur)) saturate(var(--glass-regular-saturate));box-shadow:inset 0 1px 0 var(--glass-regular-rim);}\n.ds-glass-header[data-scrolled=true]{border-bottom-color:var(--color-separator);}\n@media (prefers-reduced-transparency: reduce){.ds-glass-header{background-color:var(--color-card);-webkit-backdrop-filter:none;backdrop-filter:none;}}"
     },
     {
-      "name": "Chip trạng thái",
-      "kind": "chip",
-      "refersTo": "chip-tag",
-      "description": "Trạng thái hỗ trợ trong Memory Recall, đặt bên phải hàng.",
-      "html": "<div class=\"ds-chips\"><span class=\"ds-chip ds-chip-ok\">Có trong file</span><span class=\"ds-chip ds-chip-warn\">Chưa giải mã</span><span class=\"ds-chip\">Ngoài Memory Recall</span></div>",
-      "css": ".ds-chips { font-family: var(--font-sans); display: flex; gap: 8px; flex-wrap: wrap; } .ds-chip { padding: 2px 10px; border-radius: 9999px; background: var(--color-fill); color: var(--color-secondary); font-size: 13px; line-height: 19px; font-weight: 600; } .ds-chip-ok { background: var(--color-success-fill); color: var(--color-success); } .ds-chip-warn { background: var(--color-warning-fill); color: var(--color-warning); }"
+      "name": "AF bracket",
+      "kind": "decoration",
+      "refersTo": "AF bracket (DESIGN.md)",
+      "description": "Bốn góc vuông mảnh như khung lấy nét, chỉ bọc nút đang chọn trên đồ thị. Không bao quanh cả đồ thị.",
+      "html": "<div class=\"ds-af-bracket\"></div>",
+      "css": ".ds-af-bracket{position:absolute;inset:-8px;pointer-events:none;background:linear-gradient(var(--color-accent),var(--color-accent)) top left/12px 1px no-repeat,linear-gradient(var(--color-accent),var(--color-accent)) top left/1px 12px no-repeat,linear-gradient(var(--color-accent),var(--color-accent)) top right/12px 1px no-repeat,linear-gradient(var(--color-accent),var(--color-accent)) top right/1px 12px no-repeat,linear-gradient(var(--color-accent),var(--color-accent)) bottom left/12px 1px no-repeat,linear-gradient(var(--color-accent),var(--color-accent)) bottom left/1px 12px no-repeat,linear-gradient(var(--color-accent),var(--color-accent)) bottom right/12px 1px no-repeat,linear-gradient(var(--color-accent),var(--color-accent)) bottom right/1px 12px no-repeat;}"
     }
   ],
   "narrative": {
-    "northStar": "Ứng dụng Cài đặt iOS",
-    "overview": "Người đọc cầm máy ảnh và dò từng mục menu. Trang đọc nhanh như Cài đặt trên iPhone: nền xám nhạt, nhóm thẻ trắng bo góc, mỗi hàng một việc, giá trị cần đặt ở bên phải. Thẩm mỹ đến từ độ chính xác: thang chữ iOS, khoảng cách đều, một màu nhấn.\n\nThanh điều hướng là lớp kính mờ duy nhất. Mọi bề mặt khác đặc, phẳng, bóng rất nhẹ. Giao diện tiếng Việt, tên menu đúng chữ trên máy.",
+    "northStar": "Kính ngắm trong studio",
+    "overview": "Người dùng mang máy ảnh của họ tới, và trang dựng quanh chính bộ máy đó. Mọi nội dung (bước cài, công thức màu, sản phẩm, bài viết) là một nút trong đồ thị; người dùng đi bằng cách chọn nút, không phải đọc danh sách dài. Hình ảnh mượn từ kính ngắm máy Sony: chấm, khung lấy nét bốn góc, bộ đếm số khung. Nền sáng như bàn studio, chữ gần đen, một màu cam Alpha làm tín hiệu.\n\nChỉ có giao diện sáng. Không có chế độ tối.",
     "keyCharacteristics": [
-      "Nền xám iOS, thẻ trắng, bóng rất nhẹ",
-      "Một màu nhấn xanh cho hành động và giá trị",
-      "Xám cho thông tin, cam cho cảnh báo",
-      "Thang chữ iOS 13–56px, Inter có dấu tiếng Việt",
-      "Chuyển động ngắn ease-out, tôn trọng reduced-motion"
+      "Landing \"/\": không có thanh điều hướng, không tiêu đề trang hiển thị (chỉ `h1` cho trình đọc màn hình). Avatar luôn ở góc trên phải mọi màn, kể cả landing (một nút cố định, đặt một lần trong `Landing.tsx`). Một trang cuộn gồm hai màn `h-dvh` (quyết định của chủ dự án 2026-11-19: bỏ \"không cuộn trang\" và bỏ flow 3 bước): màn 1 giới thiệu, màn 2 đồ thị tổng hợp (`LandingGraph`, `allGraph()`, `controls={false}`) toàn màn hình. Đồ thị là lớp cố định dưới cả trang: chưa tới màn 2 thì zoom gần làm nền (`1.3 ** 3`), tới màn 2 (`data-graph=\"on\"` trên `.landing-page`) thì lùi về vừa khung.",
+      "Màn 1, giới thiệu: lớp `.intro-overlay` (trắng 85%, 30% cuối trong dần) phủ trên đồ thị, nội dung nằm giữa màn: tiêu đề \"alphacolorlab.com\" với chữ \"color\" tô dải màu Alpha + 4 app chạy và đổi sắc (`.hue-text`), 2 câu giới thiệu chung cho mọi máy Sony Alpha (`landing.intro.lines`, xuống hàng cố định từ md, không nêu tên mẫu máy), quầng trắng `.intro-glow` và viền chữ `.over-graph`; dưới nội dung là nút cam \"Bắt đầu\" (`landing.start`) cuộn mượt xuống màn 2. Glow, gradient chữ và lớp phủ trong suốt ở đây là ngoại lệ người dùng yêu cầu (2026-11-10), chỉ ở landing; mọi chuyển động tắt khi `prefers-reduced-motion`.",
+      "Màn 2, đồ thị: vừa khung, đã lọc theo túi đồ. Chú giải 4 app ở trên trái; nút avatar (viên tròn `bg-card shadow-thumb`, cùng menu như ở các app, cố định ở `Landing.tsx` cho cả trang) sát góc trên phải, bên trái nó là kính lúp và nút chế độ xem (dưới sm hai nút này xuống hàng thứ hai vì chú giải 2×2 chiếm bề ngang, avatar vẫn ở hàng đầu); ô tìm (`SearchField`, ô tìm duy nhất của landing; mở là con trỏ vào luôn, Esc để đóng) mở ra ngay dưới hai nút đó. Nút chế độ xem (icon khung bốn góc + dot meter 3 chấm) xoay vòng 3 chế độ: (1) toàn bộ đồ thị vừa khung, (2) phóng to 1.6 lần, (3) chỉ một app vừa khung (app xem gần nhất, chưa xem app nào thì Alpha Console). Chế độ 3 chính là lọc theo app của chú giải: bấm một app ở chú giải cũng vào chế độ 3, bấm lại app đó thì về chế độ 1. Đang chọn nút hoặc đã zoom tay thì lần bấm đầu chỉ đưa về chế độ xem hiện tại. Mặt nút cao 32px `bg-card shadow-thumb`, vùng chạm 44px. Khi chờ, mỗi app chỉ hiện nhãn 4 nút chính nhiều liên kết nhất (2 ở màn hẹp hơn 640px; `quietLabels`). Các nút của đồ thị ẩn khi chưa tới màn 2 (`.landing-page:not([data-graph=\"on\"]) .graph-legend`).",
+      "Cá nhân hóa theo túi đồ: nút cam của landing khi túi đã lưu có món là \"Tối ưu nội dung và Truy cập\". Segmented \"Của tôi / Tất cả\" (`PersonalToggle`): ở đầu danh sách Blog và Color Bank (Product Wiki không lọc, luôn hiện đủ sản phẩm) là rãnh `bg-fill` núm `bg-card shadow-thumb` kèm nút \"i\". Trên đồ thị không có nút riêng: bật tắt bằng hàng \"Nội dung\" trong menu avatar. Đồ thị ở màn 2 của landing mở ở \"Của tôi\" (lần đầu tới màn 2 mỗi lần tải trang thì bỏ lựa chọn \"Tất cả\" đã lưu, `resetPersonalOff`). Menu avatar có thêm một hàng \"Nội dung hiển thị\" cùng kiểu hàng Danh sách/Lưới (nhãn trái, hai núm chữ `rounded-badge` trong rãnh `bg-fill rounded-control`), hiện khi túi có món kể cả khi chưa từng bật.",
+      "Nút cam của landing (`EnterLink`, nút cam duy nhất của màn 2, góc dưới phải): đích là app đang chọn ở chú giải, chưa chọn thì Alpha Console (túi có máy được hướng dẫn thì vào thẳng máy đó, `/console?model=<id>`; `entryModel` trong `lib/gear.ts`). Chữ đổi theo người dùng: túi đã lưu có món thì \"Tối ưu nội dung và Truy cập\" (bấm thì bật cá nhân hóa); túi trống thì \"Mở <app>\" khi đang chọn app ở chú giải, \"Tiếp tục với <máy>\" cho người đã chọn máy từ lần trước, \"Mở Alpha Console\" cho người mới.",
+      "Không có cổng đăng nhập: mọi trang, kể cả landing, mở tự do bằng đường dẫn trực tiếp. Đăng nhập Google nằm trong menu avatar (mục \"Đăng nhập bằng Google\", có logo G). Đăng nhập Google đồng bộ dữ liệu theo tài khoản (`lib/userState.ts`). Ngoại lệ: `/admin/decode` chỉ hiện bảng khi phiên Google có email trong `ADMIN_EMAILS` (kiểm trên máy chủ, `/admin/decode/data`).",
+      "Mỗi app là danh sách 2 cột: index bên trái, nội dung chi tiết bên phải (`SplitLayout`), trừ `/wiki` và `/blog` khi ở Lưới (mặc định, xem \"Lưới index\"). Alpha Console ở `/console`.",
+      "Cột trái Alpha Console (`ConsoleIndex`): `ModelPicker` không có nhãn trạng thái, chỉ có chữ. Tên máy và dòng phụ mỗi thứ một dòng, cắt bằng `truncate`. Máy đã giải mã có nút phụ \"Tạo bộ M1–M4\" (`h-11 rounded-full bg-fill text-accent-text`) cạnh `details`, là anh em chứ không lồng trong `summary`; hàng hẹp thì nút xuống dòng riêng dưới hàng (`flex-wrap`, `details` `min-w-48`). Mục Công cụ chỉ hiện cho máy đã giải mã (`data-model-only`); máy khác không thấy mục này.",
+      "Đồ thị của từng app còn là trang riêng `/do-thi/[app]`, mở từ menu avatar (\"Xem đồ thị\"). Mọi đồ thị cùng kiểu, cùng chức năng (một component `Constellation`).",
+      "Nền `bg` trắng lạnh, thẻ `card` trắng có viền tóc. Không gradient, không phát sáng. Ngoại lệ: glow và gradient chữ của màn 1 landing (xem trên).",
+      "Một màu nhấn `accent` (cam Alpha) cho hành động chính, trạng thái chọn và focus. Chữ trên nền cam là `on-accent` (trắng, 5.2:1 trên `accent`).",
+      "Mỗi app một màu nhận diện (`app-*`), chỉ dùng cho nút đồ thị và chấm nhận diện. Không làm nền nút.",
+      "Noto Sans là font duy nhất, tự host, chạy offline.",
+      "Chuyển động mềm, dùng spring từ token (`design/living-glass.md`, mục M). Khi `prefers-reduced-motion`: bỏ dịch chuyển và co giãn, giữ đổi màu và độ mờ ngắn (≤ 200ms) để vẫn thấy trạng thái đổi."
     ],
     "rules": [
       {
-        "name": "The One Accent Rule",
-        "body": "Chỉ một màu nhấn. Xanh nghĩa là bấm được hoặc giá trị cần đặt.",
-        "section": "colors"
+        "name": "Một nút cam mỗi màn",
+        "body": "Hành động chính duy nhất dùng `bg-accent text-on-accent`. Nút phụ dùng `bg-fill text-label`.",
+        "section": "Colors"
       },
       {
-        "name": "The Gray-Info Orange-Warning Rule",
-        "body": "Ghi chú mặc định xám; cam chỉ khi noteTone là warning.",
-        "section": "colors"
+        "name": "Màu app không phải màu nút",
+        "body": "`app-*` chỉ vẽ chấm và nút đồ thị.",
+        "section": "Colors"
       },
       {
-        "name": "The Token-Only Rule",
-        "body": "Không hex, rgb() hay palette Tailwind ngoài app/globals.css. Palette mặc định đã bị xóa khỏi theme.",
-        "section": "colors"
+        "name": "Không chữ xám nhạt",
+        "body": "Chữ đọc được tối thiểu là `secondary`. Người dùng đã phản ánh chữ xám nhạt khó đọc.",
+        "section": "Colors"
       },
       {
-        "name": "The Sentence-Case Rule",
-        "body": "Không viết hoa toàn bộ nhãn; nhãn là footnote medium secondary.",
-        "section": "typography"
+        "name": "Màu Google chỉ cho thương hiệu Google",
+        "body": "`google-*` chỉ vẽ logo G (`GoogleG`) ở mục đăng nhập trong menu avatar.",
+        "section": "Colors"
       },
       {
-        "name": "The No-Eyebrow Rule",
-        "body": "Không nhãn nhỏ phía trên tiêu đề.",
-        "section": "typography"
+        "name": "Tiêu đề lớn nét mảnh, nội dung nét thường",
+        "body": "Không dùng nét 200 trở xuống cho chữ đọc.",
+        "section": "Typography"
       },
       {
-        "name": "The Two-Shadow Rule",
-        "body": "Chỉ shadow-card và shadow-thumb; kính mờ chỉ ở thanh điều hướng.",
-        "section": "elevation"
+        "name": "Số đếm dùng tabular-nums",
+        "body": "Số đếm (3/6, bước 04) dùng `tabular-nums`.",
+        "section": "Typography"
       },
       {
-        "name": "The No-Nested-Card Rule",
-        "body": "Tiêu đề trên nền xám, một thẻ trắng, hàng chia bằng divide-separator.",
-        "section": "elevation"
+        "name": "Không viết hoa toàn bộ",
+        "body": "Không viết hoa toàn bộ, không eyebrow trên tiêu đề.",
+        "section": "Typography"
       }
     ],
     "dos": [
-      "Do lấy mọi giá trị từ token (bg-accent, text-footnote, rounded-card, shadow-card, max-w-page).",
-      "Do thêm token mới vào @theme và DESIGN.md cùng lúc.",
-      "Do dùng text-callout cho input/select.",
-      "Do giữ vùng chạm tối thiểu 44px.",
-      "Do chạy npm run check:design và xem trang ở 390, 840, 1440px."
+      "Túi đồ của người dùng hiện rõ trên đồ thị (vòng chấm), đồ thị console/wiki mở ở máy của họ.",
+      "Đường đi liền mạch: trang → menu avatar → đồ thị ở đúng nút của trang (`?n=`) → nút khác → trang.",
+      "Dùng token cho mọi màu, cỡ chữ, bo góc, bóng.",
+      "Viết tiếng Việt ngắn, đúng tên menu trên máy."
     ],
     "donts": [
-      "Don't viết giá trị tùy ý trong className, trừ grid-cols-[…], grid-rows-[…], aspect-[…].",
-      "Don't dùng màu palette Tailwind, bg-white, text-black.",
-      "Don't dùng text-sm, rounded-lg, shadow-md.",
-      "Don't đặt thẻ trong thẻ, eyebrow, hay nhãn viết hoa.",
-      "Don't dùng ký tự làm icon.",
-      "Don't thêm gradient, bóng màu, kính mờ ngoài nav, file CSS mới hay style màu inline."
+      "Không gradient, không glow trang trí, không kính trên nội dung hay ngoài lớp điều hướng/lớp nổi, không blob trang trí. (Viền sáng chức năng của kính là ngoại lệ có luật, L4–L5.)",
+      "Không hero căn giữa với badge, không lưới 3 thẻ tính năng có icon trong vòng tròn, không số liệu khoe.",
+      "Không emoji, không ký tự làm icon (›, ✓, →, •). Icon là SVG nét 1.5px.",
+      "Không chữ kiểu \"Khám phá ngay\", \"Mở khóa\", \"Trải nghiệm vượt trội\".",
+      "Không dòng chữ phụ màu xám dưới tiêu đề, nút hay ô chọn (dùng InfoTip).",
+      "Không thẻ trong thẻ, không viết hoa toàn bộ, không file CSS mới, không `style={{ color }}`.",
+      "Không màu palette Tailwind, không giá trị tùy ý trong className (ngoại lệ: `grid-cols-[…]`, `grid-rows-[…]`, `aspect-[…]`)."
     ]
   }
 }

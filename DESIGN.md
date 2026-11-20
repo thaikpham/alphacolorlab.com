@@ -21,6 +21,13 @@ colors:
   warning: "#a84e00"
   success: "#127a3a"
   danger: "#c8261b"
+  success-fill: "rgb(18 160 70 / 0.1)"
+  warning-fill: "rgb(240 140 20 / 0.12)"
+  danger-fill: "rgb(220 40 30 / 0.08)"
+  google-blue: "#4285f4"
+  google-red: "#ea4335"
+  google-yellow: "#fbbc05"
+  google-green: "#34a853"
 typography:
   family: "Noto Sans (tự host, public/fonts)"
   footnote: "13px / 19px"
@@ -28,12 +35,14 @@ typography:
   callout: "16px / 24px"
   body: "17px / 27px"
   title3: "20px / 28px"
+  title2: "24px / 32px, -0.01em"
   title: "clamp(28px, 4vw, 40px) / 1.12, -0.03em"
   display: "clamp(40px, 7vw, 76px) / 1.02, -0.045em"
 rounded:
   card: "24px"
   control: "14px"
   badge: "8px"
+  sheet: "32px"
 shadow:
   card: "0 0 0 1px rgb(11 13 18 / 0.06), 0 1px 2px rgb(11 13 18 / 0.04)"
   thumb: "0 0 0 1px rgb(11 13 18 / 0.08), 0 2px 6px rgb(11 13 18 / 0.12)"
@@ -108,7 +117,7 @@ Chỉ có giao diện sáng. Không có chế độ tối.
 - Một màu nhấn `accent` (cam Alpha) cho hành động chính, trạng thái chọn và focus. Chữ trên nền cam là `on-accent` (trắng, 5.2:1 trên `accent`).
 - Mỗi app một màu nhận diện (`app-*`), chỉ dùng cho nút đồ thị và chấm nhận diện. Không làm nền nút.
 - Noto Sans là font duy nhất, tự host, chạy offline.
-- Chuyển động mềm, chậm, tắt hết khi `prefers-reduced-motion`.
+- Chuyển động mềm, dùng spring từ token (`design/living-glass.md`, mục M). Khi `prefers-reduced-motion`: bỏ dịch chuyển và co giãn, giữ đổi màu và độ mờ ngắn (≤ 200ms) để vẫn thấy trạng thái đổi.
 
 ## Colors
 
@@ -127,6 +136,8 @@ Chỉ có giao diện sáng. Không có chế độ tối.
 | `app-console` / `app-colors` / `app-wiki` / `app-blog` | cam / xanh lục lam / xanh lá / chàm | Nút chính trên đồ thị của app, chấm cạnh tên app. ≥3:1 trên bg |
 | `warning`, `success`, `danger` (+ `-fill`) | | Ghi chú cảnh báo, trạng thái, lỗi |
 | `google-blue` / `google-red` / `google-yellow` / `google-green` | #4285f4 / #ea4335 / #fbbc05 / #34a853 | Chỉ logo G của Google (`GoogleG`) ở mục đăng nhập trong menu avatar. Thương hiệu Google, không dùng cho nút, chữ hay trạng thái |
+
+Tokens có giá trị `dark` trong `design/tokens/tokens.json` (mọi màu và `material.glass.*.dark` trong frontmatter) không được ghi ra CSS: khối `@theme` chỉ có giá trị sáng, và Web không có chế độ tối. Đây là drift chưa giải quyết, không phải luật cho Web; bảng trên là giá trị sáng đang chạy.
 
 ### Named Rules
 - **Một nút cam mỗi màn.** Hành động chính duy nhất dùng `bg-accent text-on-accent`. Nút phụ dùng `bg-fill text-label`.
@@ -161,17 +172,18 @@ Noto Sans biến thiên 100–900 (SIL OFL), file ở `public/fonts`, `@font-fac
 - Trang danh sách của app khi chưa chọn mục nào: cột phải để trống (chỉ có `h1` cho trình đọc màn hình), không lời nhắc "Chọn một…". Khi Lưới ở `/wiki` và `/blog` (xem "Lưới index") không có cột phải: header và lưới thẻ nằm trong luồng trang. Riêng Alpha Console (`/console`) cột phải là danh sách Bộ M1–M4 chia sẻ (md+).
 - Ghi chú kiến thức trải hết cột phải, lề trong `px-4 sm:px-6 md:px-8 xl:px-12`; không giới hạn `max-w-2xl`. Bài viết (`/blog/[id]`, cùng lề trong) có biên an toàn bên phải (chủ trang, 2026-11-16): cột đọc gồm thân bài, liên kết liên quan, nguồn và bình luận rộng tối đa `max-w-article` (52rem, token `--container-article`), căn trái sát mục lục; phần còn lại bên phải để trống, không đặt gì vào đó. Trang bài viết rộng tối đa `max-w-article-page` (90rem, token `--container-article-page`) và căn giữa khi màn rộng hơn: ở 1440px (Lưới) biên phải bằng đúng cột mục lục cộng khoảng cách (16rem), bài nằm cân giữa hai bên; hẹp hơn thì biên phải thu dần về 0, cột đọc không hẹp lại trước khi biên hết. Tiêu đề, mô tả và nhãn đầu trang không bị giới hạn bởi cột đọc. Bài blog có mục lục: khung `@container` đủ `@3xl` (48rem) thì mục lục là cột trái `14rem`, dính (`@3xl:sticky`, `top-navbar` từ token `--spacing-navbar`: 3.5rem dưới thanh h-14, 0 ở lg+ khi không có thanh; cao `max-h-split`, tự cuộn). Dưới `@3xl` mục lục ẩn; liên kết liên quan đặt sau bài, trước nguồn. Mục lục là danh sách liên kết thuần: không nền, không viền, không bóng. Nhãn `Trong bài` là `text-footnote font-medium text-label`; mỗi dòng là `text-subhead` thu về cỡ footnote bằng `.toc-row` (`app/globals.css`, scale 13/15) màu `secondary`. Mục lục theo vị trí đọc như bánh xe chọn của iPhone: dòng đang đọc (`ArticleToc`; chỉ số từ `activeIndex` trong `lib/tocSpy.ts`, tức đề mục cuối cùng đã qua vạch 30% chiều cao khung nhìn, tối thiểu 120px) hiện `text-subhead` màu `label`, đậm 500, có `aria-current="location"`; hai dòng cạnh (`data-near` 1 và 2) co nhẹ và nhạt dần về `secondary`; các dòng xa là `data-near="3"`; trước đề mục đầu không dòng nào sáng. Khung mục lục cuộn để giữ dòng đang đọc ở giữa; cỡ, màu và độ đậm chuyển trong 0.35s `ease-ios`, tắt khi `prefers-reduced-motion`. Dòng xa nhất dừng ở `secondary`, không nhạt hơn (chữ đọc được). Hover và focus bàn phím chuyển `text-label`, `min-h-9` (36px), chạm `pointer-coarse:min-h-11` (44px), thẳng hàng với nhãn. Nhãn dòng lấy từ `toc` của khối `h` (tối đa `tocMax` ký tự, không kết thúc bằng dấu câu); không có `toc` thì dùng tiêu đề đầy đủ, dài tối đa hai dòng. Cột trái hiện từ khoảng 832px viewport ở Lưới (có thanh trên cùng), khoảng 1200px ở Danh sách (có thanh dọc, lg; `main` còn `md:px-6`). Đề mục `scroll-mt-20`; `prefers-reduced-motion` tắt cuộn mượt. Đề mục bài viết là `text-title2 font-semibold`, cách trên `pt-10`; khối `h` có thể kèm `icon` (tên trong `headingIcons`), vẽ bởi `ArticleIcon` (SVG 24px nét 1.5px, `text-accent-text`, đặt trước chữ, không nền, không khung). Nhãn câu hỏi thường gặp dùng cùng kiểu, với icon `question`. Khối `steps` là một thẻ `rounded-card bg-card shadow-card divide-y divide-separator` gồm `ol`: cột số `w-6` `text-footnote font-semibold text-secondary`, nội dung `text-body text-label`, dòng «Kiểm:» `text-footnote` (nhãn `font-medium text-label`, nội dung `text-secondary`); chú thích dưới thẻ như bảng, không cuộn ngang.
 - Trang sản phẩm (Product Wiki): một cột duy nhất trải hết cột phải: tên, tóm tắt, ảnh (khung `aspect-[21/9]` từ sm), thông số, bài nhắc đến, bình luận.
+- Hộp thoại (`.dialog-sheet`, `app/globals.css`): dưới `40rem` (640px) là sheet trượt từ đáy, góc trên `rounded-sheet`, cao tối đa `90dvh`, mở bằng spring `sheet`; từ `40rem` là khung giữa, phóng nhẹ và mờ dần. Reduce Motion chỉ còn mờ.
 - Xem ở 390px, 840px, 1440px.
 
 ## Elevation & Depth
 
 Ba mức: `shadow-card` (viền tóc + bóng 1–2px) cho thẻ; `shadow-thumb` cho núm segmented; `shadow-floating` cho lớp nổi (chỉ đi cùng kính). Không bóng màu, không glow tỏa ra ngoài.
 
-**Kính (Living Glass, 2026-11-20, `design/living-glass.md`):** chỉ ở lớp điều hướng và lớp nổi (thanh trên, thanh dọc, menu avatar, popover, gợi ý tìm kiếm, dialog, nút nổi trên đồ thị). Nội dung luôn đặc. Kính có viền sáng chức năng 1px ở mép trên (Contour rim), không glow, không gradient trang trí. Ba biến thể: `glass` (regular: thanh, menu), `glass-clear` (nút nổi trên đồ thị và ảnh), `glassProminent` (chỉ App, nút chính trên kính). Scrim tối nằm dưới tint chỉ ở dark; light không có scrim. `prefers-reduced-transparency` và trình duyệt không có `backdrop-filter` → nền đặc `card`. Chữ trên kính đạt 4.5:1 ở trường hợp xấu nhất (kiểm trong `build.mjs`).
+**Kính (Living Glass, 2026-11-20, `design/living-glass.md`):** chỉ ở lớp điều hướng và lớp nổi (thanh trên, thanh dọc, menu avatar, popover, gợi ý tìm kiếm, dialog, nút nổi trên đồ thị). Nội dung luôn đặc. Kính có viền sáng chức năng 1px ở mép trên (Contour rim), không glow, không gradient trang trí. Ba biến thể: `glass` (regular: thanh, menu, popover, dialog), `glass-clear` (nút nổi trên đồ thị và ảnh), và `--glass-prominent-*` (nút chính trên kính, chữ `on-accent`). Web chỉ có hai utility `glass` và `glass-clear`; prominent là token không có utility và không có chỗ dùng trên Web. `glassProminent` là API của App. Scrim tối nằm dưới tint chỉ ở dark; light không có scrim. `prefers-reduced-transparency` và trình duyệt không có `backdrop-filter` → nền đặc `card`. Chữ trên kính đạt 4.5:1 ở trường hợp xấu nhất (kiểm trong `build.mjs`).
 
 ## Shapes
 
-`rounded-card` 24px cho thẻ và sân khấu; `rounded-control` 14px cho ô nhập; `rounded-full` cho nút, chip, segmented; `rounded-badge` 8px cho nhãn nhỏ.
+`rounded-card` 24px cho thẻ và sân khấu; `rounded-control` 14px cho ô nhập; `rounded-full` cho nút, chip, segmented; `rounded-badge` 8px cho nhãn nhỏ; `rounded-sheet` 32px cho góc ngoài của sheet và dialog kính (chỉ góc trên của sheet dưới 640px).
 
 ## Components
 
@@ -238,7 +250,7 @@ Bản mod là bản chỉnh PP riêng của người dùng, lưu trên máy (kh�
 Nút chính: `h-11 rounded-full bg-accent px-5 text-subhead font-semibold text-on-accent`. Nút phụ: `bg-fill text-label`, hover `bg-fill-strong`. Vùng chạm tối thiểu 44px.
 
 ### Segmented control
-Rãnh `bg-fill rounded-full p-1`, núm `bg-card shadow-thumb`. Dùng cho lựa chọn loại trừ.
+Rãnh `bg-fill rounded-full p-1`, núm `bg-card shadow-thumb`. Dùng cho lựa chọn loại trừ. Núm kéo được: núm đi theo ngón tay khi kéo (không có chuyển động trong lúc kéo); khi thả nhảy về nấc gần nhất bằng `bouncy`, bấm hoặc phím dùng `snappy`. Reduce Motion tắt kéo. Nút gốc vẫn giữ Tab, Enter và Space.
 Công tắc bản của bài (`ArticleVariants.tsx`, `role="group"`, nhãn đọc màn hình là `blog.detail.variants`): đặt dưới tiêu đề và mô tả, trên thân bài, trong cột đọc `max-w-article`. Rãnh `mb-6 flex gap-1 rounded-full bg-fill p-1`; mỗi nút `flex-1 min-h-11 rounded-full px-3 py-2 text-subhead text-label`; nút đang chọn `bg-card shadow-thumb font-semibold` với `aria-pressed="true"`, nút còn lại `font-medium`, hover `bg-fill-strong`. Nhãn là `label` của bản. Không nhãn phía trên, không màu cam (công tắc không phải nút chính).
 
 ### Inputs
@@ -252,6 +264,8 @@ Mặc định là lưới. Hai núm "Danh sách / Lưới" (`IndexViewSwitch`, m
 
 ### Navigation
 Từ lg (mọi trang trừ landing): thanh dọc `AppSidebar` cố định bên trái, rộng `w-sidebar` (20rem), nền `bg`, viền phải `separator`, không có thanh trên cùng (trừ `/wiki` và `/blog` ở Lưới, xem dưới). Phần đầu cao đúng `h-sidebar-head` (7rem): nút launcher bên trái (logo chấm 3×3, chấm giữa cam, + tên app đang dùng, chưa ở app nào thì "alphacolorlab.com"; bấm bung popover `.app-launcher` gồm 4 app, chấm màu + tên, mục đang mở `bg-fill`); ô tìm kiếm. Avatar luôn ở góc trên phải mọi màn, không nằm trong thanh (nút cố định, xem Layout). Ngay dưới là index của app đang mở: cột index của `SplitLayout` rời lưới, cố định `top-sidebar-head` tới đáy, cuộn riêng; trang split chỉ còn cột chi tiết; `/wiki` và `/blog` ở Lưới không có thanh dọc, thay bằng thanh trên cùng `site-nav-wide` (xem "Lưới index"). `/admin` và `/admin/decode` luôn như vậy (`wideBrowseOf` trong `lib/indexView.ts`), không có cột index. Nội dung lùi trái đúng `--spacing-sidebar` và lùi phải đúng `--spacing-avatar-gutter` (globals.css, `body:has(> .app-sidebar)`); `h-split`, `h-stage` thành 100dvh (`:root:has(.site-nav-wide)` trừ thêm 3.5rem); thanh cố định ở đáy (giỏ màu, so sánh) dùng `lg:left-sidebar`, trừ khay so sánh ở Blog và Wiki Lưới. Tìm kiếm và avatar chỉ mount ở một nơi (`useLg` trong `AppNav.tsx`: thanh trên cùng dưới lg hoặc khi wide, avatar cố định của `AppSidebar` từ lg). Dưới lg: thanh trên cùng gồm launcher trái (logo chấm + tên app đang mở, cắt gọn ở `max-w-28` dưới sm; chưa ở app nào thì dưới sm chỉ có logo chấm), tìm kiếm + avatar phải. Nút avatar mở menu: Túi đồ (`/tai-khoan`), Xem đồ thị (của app đang mở, chọn sẵn nút của trang đang xem), Danh sách/Lưới của Blog và Product Wiki (`IndexViewSwitch`), Đăng nhập/Đăng xuất. Dưới lg không có thanh tab ở đáy: launcher là lối đổi app duy nhất; các thanh cố định ở đáy (giỏ màu, so sánh, thanh lưu của `/admin`) dính `bottom-0` kèm `pb-safe`.
+
+Viền dưới thanh trên cùng (`SiteHeader`) là hairline kính: `border-separator` khi đã cuộn, `border-transparent` ở đầu trang. Chiều cao không đổi giữa hai trạng thái.
 
 ### Search
 Cả trang chỉ có **một** ô tìm kiếm: `SearchField` trên thanh điều hướng; landing không có thanh điều hướng nên ô đó nằm trên đồ thị tổng hợp, mở bằng nút kính lúp cạnh avatar ở góc trên phải, chỉ có ở màn 2. Không đặt ô tìm thứ hai trong trang hay trên đồ thị. Trang cần tìm riêng thì đăng ký nguồn qua `lib/pageSearch.ts`: đồ thị thêm nút của nó lên đầu gợi ý (chọn thì bay tới nút), Ngoại lệ: ô nhập thêm đồ của `GearManager` (nhập để thêm, không phải tìm trang) và hộp thoại modal (thanh điều hướng bị che).
@@ -268,7 +282,7 @@ Sơ đồ SVG trong bài (`figure` với `src` là `/blog/<id>-dN.svg`), đặt 
 - Tối đa khoảng 8 nhãn mỗi sơ đồ.
 
 ### Motion
-Spring từ token (`design/living-glass.md` mục M): `snappy` cho nhấn, toggle, núm segmented; `smooth` cho bố cục và đổi trạng thái; `bouncy` chỉ khi thả thứ người dùng vừa cầm; `sheet` cho menu, popover, dialog; `morph` cho nút → menu. CSS dùng `ease-spring-*` (`linear()` sinh từ token) đi cùng `--motion-spring-<tên>-duration`. Thời lượng là utility `duration-micro` (120ms), `duration-short` (200ms, trần khi Reduce Motion), `duration-medium` (320ms), `duration-long` (480ms), `duration-glass-tint` (180ms, đổi màu kính), `duration-ambient` (6000ms, chữ đổi sắc landing, lặp). Tailwind 4 không có namespace duration nên các utility này viết tay trong `app/globals.css`. Nhấn: nút co 0.96, thẻ 0.98. Stagger: bước 30ms, tối đa 8 mục và 240ms ở lần hiện đầu. `ease-ios` giữ cho chuyển màu/độ mờ. Không viết cứng thời lượng hay easing trong `.tsx` hay CSS (`npm run check:design`). Thoát nhanh hơn vào. Ngắt được giữa chừng. Đồ thị dùng nội suy riêng theo khung hình. `prefers-reduced-motion`: bỏ dịch chuyển và co giãn, giữ đổi độ mờ/màu ngắn.
+Spring từ token (`design/living-glass.md` mục M): `snappy` cho nhấn, toggle, núm segmented; `smooth` cho bố cục và đổi trạng thái; `bouncy` chỉ khi thả thứ người dùng vừa cầm; `sheet` cho menu, popover, dialog; `morph` cho nút → menu. CSS dùng `ease-spring-*` (`linear()` sinh từ token) đi cùng `--motion-spring-<tên>-duration`. Token CSS: `--ease-ios`, `--ease-spring-{snappy,smooth,bouncy,sheet,morph}`, `--motion-spring-<tên>-duration`, `--motion-duration-{micro,short,medium,long,glass-tint,ambient}`, `--motion-press-{button,card}`, `--motion-stagger-step`, `--motion-stagger-max-total`. Thời lượng là utility `duration-micro` (120ms), `duration-short` (200ms, trần khi Reduce Motion), `duration-medium` (320ms), `duration-long` (480ms), `duration-glass-tint` (180ms, đổi màu kính), `duration-ambient` (6000ms, chữ đổi sắc landing, lặp). Tailwind 4 không có namespace duration nên các utility này viết tay trong `app/globals.css`. Nhấn: nút co 0.96, thẻ 0.98. Stagger: bước 30ms, tối đa 8 mục và 240ms ở lần hiện đầu. `ease-ios` giữ cho chuyển màu/độ mờ. Không viết cứng thời lượng hay easing trong `.tsx` hay CSS (`npm run check:design`). Thoát nhanh hơn vào. Ngắt được giữa chừng. Đồ thị dùng nội suy riêng theo khung hình. `prefers-reduced-motion`: bỏ dịch chuyển và co giãn, giữ đổi độ mờ/màu ngắn.
 
 ## Do's and Don'ts
 
