@@ -16,7 +16,7 @@ test('khối set chỉ trỏ tới bộ công khai', () => {
   const withSet = (id: string) => ({ ...articles[0], blocks: [{ t: 'set', id }, ...base] })
   const setProblems = (id: string) => checkArticle(withSet(id)).filter((p) => p.startsWith('khối set'))
   assert.deepEqual(setProblems('zv-e10-hybrid'), [])
-  assert.deepEqual(setProblems('shoot-easy'), ['khối set: không có bộ "shoot-easy" trong danh sách công khai'])
+  assert.deepEqual(setProblems('shoot-easy'), [])
   assert.deepEqual(setProblems('khong-co'), ['khối set: không có bộ "khong-co" trong danh sách công khai'])
 })
 

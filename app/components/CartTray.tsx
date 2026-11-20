@@ -42,7 +42,7 @@ export function CartTray() {
             {/* Action buttons */}
             <div className="flex gap-2">
               <Link
-                href="/tao-m1-m4?cart"
+                href="/console"
                 className="flex-1 flex items-center justify-center h-11 px-4 rounded-full bg-accent text-on-accent text-subhead font-semibold transition hover:bg-accent/90 active:scale-98"
               >
                 {colorBank.cart.createFile}

@@ -16,7 +16,7 @@ test('browseAppOf: /blog, /wiki và trang con là app tương ứng, các đư�
   assert.equal(browseAppOf(''), null)
 })
 
-test('wideBrowseOf: /admin và trang con luôn rộng; Blog và Wiki rộng khi ở Lưới, không rộng khi ở Danh sách', () => {
+test('wideBrowseOf: /admin, /console và trang con luôn rộng; Blog và Wiki rộng khi ở Lưới, không rộng khi ở Danh sách', () => {
   assert.equal(wideBrowseOf('/admin', 'list', 'list'), true)
   assert.equal(wideBrowseOf('/admin', 'grid', 'grid'), true)
   assert.equal(wideBrowseOf('/admin/decode', 'list', 'list'), true)
@@ -26,7 +26,8 @@ test('wideBrowseOf: /admin và trang con luôn rộng; Blog và Wiki rộng khi 
   assert.equal(wideBrowseOf('/blog', 'list', 'grid'), false)
   assert.equal(wideBrowseOf('/wiki/a7c-ii', 'list', 'grid'), true)
   assert.equal(wideBrowseOf('/wiki', 'grid', 'list'), false)
-  assert.equal(wideBrowseOf('/console', 'grid', 'grid'), false)
+  assert.equal(wideBrowseOf('/console', 'grid', 'grid'), true)
+  assert.equal(wideBrowseOf('/console', 'list', 'list'), true)
   assert.equal(wideBrowseOf('/', 'grid', 'grid'), false)
 })
 

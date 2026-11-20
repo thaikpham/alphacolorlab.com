@@ -106,7 +106,7 @@ function checkBlocks(blocks: any[], head: string[]): string[] {
 
   // Khối set phải trỏ tới bộ công khai trong data/preset-sets.json (bộ unlisted không hiện trong bài)
   for (const b of blocks) {
-    if (b.t === 'set' && !presetSets.some((s) => s.id === b.id && !s.unlisted)) out.push(`khối set: không có bộ "${b.id}" trong danh sách công khai`)
+    if (b.t === 'set' && !(presetSets as { id: string; unlisted?: boolean }[]).some((s) => s.id === b.id && !s.unlisted)) out.push(`khối set: không có bộ "${b.id}" trong danh sách công khai`)
   }
 
   // Khối steps: số bước trong stepsItems; mỗi bước có text (việc làm) và check tùy chọn (dấu hiệu bước đã xong)

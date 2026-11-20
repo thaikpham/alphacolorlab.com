@@ -55,7 +55,7 @@ export function PresetSetActions({ set }: { set: PresetSet }) {
         >
           {kolSets.download}
         </button>
-        <Link href={`/tao-m1-m4?set=${set.id}`} className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
+        <Link href="/console" className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors hover:bg-fill-strong">
           {kolSets.use}
         </Link>
       </div>

@@ -77,12 +77,11 @@ export const hero = {
   title: "Tối ưu cài đặt và màu sắc trên menu máy ảnh",
 };
 
-// Alpha Console dạng split view: cột trái (ConsoleIndex) là máy + danh sách việc, cột phải là một việc, mỗi việc một URL
+// Chữ của Alpha Console (/console) dùng ngoài trang đó: máy chưa giải mã, nút tạo bộ, nút trên Product Wiki
 export const alphaConsole = {
   makeSet: "Tạo bộ M1–M4",
   tools: "Công cụ",
   cartCount: (k: number) => `${k} công thức`,
-  back: "Alpha Console",
   sources: "Nguồn",
   sourcesTail: "tên menu theo bộ nhớ dịch ILDC · bộ slide \"10 bước\"",
   preset: {
@@ -96,6 +95,25 @@ export const alphaConsole = {
   },
   // Nút trên trang sản phẩm Product Wiki (máy có hướng dẫn) → /?model=<id>
   productCta: "Cài máy này trong Alpha Console",
+};
+
+// Trang /console: ứng dụng (bản web, public/console-app/) chạy trong khung điện thoại; cột bên phải tải app (AppDownloadCompact)
+export const consoleApp = {
+  title: "Alpha Console",
+  frameTitle: "Ứng dụng Alpha Console",
+  openFull: "Mở toàn màn hình",
+  download: {
+    title: "Tải Alpha Console",
+    version: "Phiên bản",
+    androidName: "Android",
+    iosName: "iOS",
+    androidCta: "Tải APK",
+    androidQrAlt: "Mã QR tải APK Alpha Console",
+    iosLabel: "Beta trên web",
+    iosCta: "Mở bản beta",
+    iosPending: "Đang chuẩn bị",
+    iosQrAlt: "Mã QR mở bản beta Alpha Console",
+  },
 };
 
 // Bộ M1–M4 chia sẻ (/bo-m1-m4, /bo-m1-m4/[id]): bộ lấy từ data/preset-sets.json. Chỉ hiện tên tác giả khi bộ có ghi tên.
@@ -237,7 +255,7 @@ export const consoleHashRoutes: Record<string, string> = {
   "man-hinh": LEGACY_MENU_ARTICLE,
   "tom-tat": LEGACY_MENU_ARTICLE,
   "huong-dan": LEGACY_MENU_ARTICLE,
-  "tao-preset": "/tao-m1-m4",
+  "tao-preset": "/console",
 };
 
 export const guide = {
@@ -805,7 +823,7 @@ export const nav = {
   tabBarLabel: "Ứng dụng",
   skipLink: "Bỏ qua đến nội dung",
   apps: [
-    { href: "/console", label: "Alpha Console", match: ["/console", "/tao-m1-m4", "/bo-m1-m4", "/kol", "/do-thi/console"] },
+    { href: "/console", label: "Alpha Console", match: ["/console", "/bo-m1-m4", "/kol", "/do-thi/console"] },
     { href: "/colors", label: "Color Bank", match: ["/colors", "/do-thi/colors"] },
     { href: "/wiki", label: "Product Wiki", match: ["/wiki", "/do-thi/wiki"] },
     { href: "/blog", label: "Blog", match: ["/blog", "/do-thi/blog"] },
@@ -873,18 +891,18 @@ export const help = {
         },
         {
           q: "Cách chép file vào thẻ?",
-          link: { href: "/tao-m1-m4", label: "Tạo bộ M1–M4" },
+          link: { href: "/console", label: "Mở Alpha Console" },
           a: "Trên Chrome hoặc Edge máy tính, bấm Ghi vào thẻ rồi chọn thư mục gốc của thẻ hoặc thư mục PRIVATE; trang tự sao lưu bộ cũ và đọc lại so từng byte. Trình duyệt khác thì tải ZIP, chép thư mục PRIVATE vào gốc thẻ và chọn gộp khi máy tính hỏi.",
         },
         {
           q: "Nạp file máy đã lưu vào công cụ thế nào?",
-          link: { href: "/tao-m1-m4", label: "Tạo bộ M1–M4" },
+          link: { href: "/console", label: "Mở Alpha Console" },
           a: "Mục Đọc file đã lưu trên máy (ở Tạo bộ M1–M4) đọc file CAMPR0xP.DAT mà máy đã lưu. File ZV-E10 ảnh nạp được vào ô M1–M4 đang sửa; mục không nạp được hiện ở dòng Không nạp được. File phim (CAMPR05–08) chỉ đọc để xem.",
         },
         {
           q: "Bộ M1–M4 chia sẻ là gì và lấy ở đâu?",
-          link: { href: "/bo-m1-m4", label: "Mở Bộ M1–M4 chia sẻ" },
-          a: "Các bộ cài sẵn do người khác chia sẻ và đang hiện, mở ở Alpha Console hoặc đường dẫn /bo-m1-m4. Bộ bị ẩn khỏi danh sách thì không hiện ở đó. Mỗi bộ ghi tên người tạo. Bấm Tải ZIP 4 file để lấy bộ đó, hoặc Dùng bộ này để chỉnh từng ô trong Tạo bộ M1–M4 trước khi tải.",
+          link: { href: "/console", label: "Mở Alpha Console" },
+          a: "Các bộ cài sẵn do người khác chia sẻ và đang hiện, mở ở Alpha Console. Bộ bị ẩn khỏi danh sách thì không hiện ở đó. Mỗi bộ ghi tên người tạo. Bấm Tải ZIP 4 file để lấy bộ đó, hoặc Dùng bộ này để chỉnh từng ô trong Tạo bộ M1–M4 trước khi tải.",
         },
         {
           q: "Sưu tầm bộ để làm gì?",
@@ -1884,6 +1902,42 @@ export const seo = {
   wikiSuffix: " · Product Wiki",
   ogImageSubtitle: "Tối ưu cài đặt máy ảnh Sony · Thư viện công thức màu",
   faqLabel: "Câu hỏi thường gặp",
+};
+
+// Trang tải app (/tai-app) và AppDownload. Phiên bản, dung lượng, SHA-256 lấy từ data/app-release.json lúc build.
+export const appDownload = {
+  title: "Tải Alpha Console",
+  description: "Tải Alpha Console cho Android bằng file APK. iPhone và iPad mở bản beta trên web.",
+  lead: "Cài Alpha Console lên điện thoại. Android tải file APK trực tiếp; iPhone và iPad mở bản beta trên web.",
+  android: {
+    name: "Android",
+    version: "Phiên bản",
+    size: "Dung lượng",
+    requires: "Yêu cầu",
+    minSdk: "Android 7.0+",
+    cta: "Tải APK",
+    sideload: "Lần đầu, Android sẽ hỏi. Chọn cho phép cài từ nguồn không xác định, rồi mở file APK vừa tải.",
+    sha256: "SHA-256",
+    qrHint: "Quét bằng camera điện thoại để mở trang này.",
+    qrAlt: "Mã QR mở trang tải Alpha Console",
+  },
+  ios: {
+    name: "iOS",
+    label: "Bản beta trên web",
+    qrAlt: "Mã QR mở bản beta Alpha Console",
+    steps: [
+      "Mở bằng Safari",
+      "Chạm Chia sẻ",
+      "Chọn Thêm vào Màn hình chính",
+    ],
+    cta: "Mở bản beta",
+    appStoreNote: "App Store và TestFlight đang được chuẩn bị.",
+    limits: [
+      "Đọc thẻ: chọn file DAT trong app Tệp.",
+      "Ghi: bấm Lưu vào Tệp, không ghi thẳng vào thẻ nhớ.",
+      "Chưa có xem trước trực tiếp.",
+    ],
+  },
 };
 
 // Alphaskill: Dịch menu + viết blog Sony

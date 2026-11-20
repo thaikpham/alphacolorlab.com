@@ -31,6 +31,17 @@ const nextConfig: NextConfig = {
   async redirects() {
     return legacyRedirects();
   },
+  // Alpha Console (bản web của app, public/console-app/) là SPA: mọi đường dẫn con không phải file tĩnh trả về index.html
+  async rewrites() {
+    return {
+      beforeFiles: [],
+      afterFiles: [
+        { source: "/console-app", destination: "/console-app/index.html" },
+        { source: "/console-app/:path*", destination: "/console-app/index.html" },
+      ],
+      fallback: [],
+    };
+  },
   async headers() {
     return [
       {
@@ -40,6 +51,10 @@ const nextConfig: NextConfig = {
           { key: "Cache-Control", value: "no-cache, no-store, must-revalidate" },
           { key: "Content-Security-Policy", value: "default-src 'self'; script-src 'self'" },
         ],
+      },
+      {
+        source: "/downloads/:file*",
+        headers: [{ key: "Content-Type", value: "application/vnd.android.package-archive" }],
       },
     ];
   },

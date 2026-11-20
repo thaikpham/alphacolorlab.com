@@ -185,7 +185,7 @@ export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] })
           {/* Một nút cam mỗi màn: khi đang sửa mod, nút cam là Lưu trong form */}
           {isZVE10 && !isBlocked && !editor && (
             <Link
-              href={`/tao-m1-m4?recipe=${preset.id}`}
+              href="/console"
               className="h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 transition inline-flex w-full items-center justify-center"
             >
               {colorBank.recipe.useForSlots}
@@ -275,7 +275,7 @@ export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] })
                 ) : (
                   <div className="mt-3 flex flex-wrap gap-2">
                     {isZVE10 && !isBlocked && (
-                      <Link href={`/tao-m1-m4?mod=${mod.id}`} className={grey}>
+                      <Link href="/console" className={grey}>
                         {colorBank.mod.useForSlots}
                       </Link>
                     )}

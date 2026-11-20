@@ -154,9 +154,9 @@ describe("appGraphs", () => {
 
     it("tool hrefs are correct", () => {
       const m1m4 = graph.nodes.find((n) => n.id === "tao-m1-m4");
-      assert.strictEqual(m1m4?.href, "/tao-m1-m4");
+      assert.strictEqual(m1m4?.href, "/console");
       const shared = graph.nodes.find((n) => n.id === "bo-m1-m4");
-      assert.strictEqual(shared?.href, "/bo-m1-m4");
+      assert.strictEqual(shared?.href, "/console");
       assert(graph.edges.some((e) => (e[0] === "zv-e10" && e[1] === "bo-m1-m4") || (e[1] === "zv-e10" && e[0] === "bo-m1-m4")), "Bộ M1–M4 chia sẻ không nối với ZV-E10");
     });
 

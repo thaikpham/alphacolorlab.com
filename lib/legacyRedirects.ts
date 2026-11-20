@@ -178,6 +178,9 @@ export function legacyRedirects(): Redirect[] {
     ...anyLocale("/blog/menu-may-anh-toi-uu-nguoi-moi-new-gen-menu", "/blog/menu-may-anh-toi-uu-nguoi-moi?menu=new-gen"),
     // Alpha Console "Cài tay" chapters moved into the Legacy Menu variant (no anchors: headings have no stable ids)
     { source: "/cai-tay/:chuong", destination: "/blog/menu-may-anh-toi-uu-nguoi-moi?menu=legacy", permanent: true },
+    // Alpha Console tools now run in /console (the app); /bo-m1-m4/[id] keeps opening shared sets
+    { source: "/tao-m1-m4", destination: "/console", permanent: true },
+    { source: "/bo-m1-m4", destination: "/console", permanent: true },
     // Locale prefix dropped where the path still exists here
     { source: "/:locale(vi|en)/blog/:id", destination: "/blog/:id", permanent: true },
     { source: "/:locale(vi|en)/:section(blog|search)", destination: "/:section", permanent: true },

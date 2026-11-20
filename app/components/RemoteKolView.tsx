@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo } from "react";
-import { kol, kolSets } from "@/app/content";
+import { kol, consoleApp } from "@/app/content";
 import type { PresetAuthor, PresetSet } from "@/lib/presetSets";
 import { useKolProfile, useRemoteSets } from "@/lib/kol";
 import { BackLink } from "./BackLink";
@@ -18,7 +18,7 @@ export function RemoteKolView({ handle, author, repoSets, repoIds }: { handle: s
   useEffect(() => {
     if (name) document.title = kol.title(name);
   }, [name]);
-  const back = <BackLink href="/bo-m1-m4">{kolSets.title}</BackLink>;
+  const back = <BackLink href="/console">{consoleApp.title}</BackLink>;
   if (!profile)
     return (
       <ProfileShell lead={back}>

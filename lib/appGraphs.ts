@@ -65,8 +65,8 @@ function buildConsoleGraph(): CGraph {
   addNode("tom-tat", "Tóm tắt", "chapter", true, LEGACY_MENU_ARTICLE);
 
   // Add tool hubs
-  addNode("tao-m1-m4", "Tạo bộ M1–M4", "tool", true, "/tao-m1-m4");
-  addNode("bo-m1-m4", "Bộ M1–M4 chia sẻ", "tool", true, "/bo-m1-m4");
+  addNode("tao-m1-m4", "Tạo bộ M1–M4", "tool", true, "/console");
+  addNode("bo-m1-m4", "Bộ M1–M4 chia sẻ", "tool", true, "/console");
 
   // Add steps
   for (const section of sections) {
@@ -116,7 +116,7 @@ function buildConsoleGraph(): CGraph {
 
   // Link M1–M4 tool to PP1 step (step n=14 in mau-da section)
   addEdge("tao-m1-m4", "step-mau-da-14");
-  // Bộ chia sẻ nạp vào trang tạo bộ (/tao-m1-m4?set=<id>)
+  // Bộ chia sẻ và tạo bộ đều mở ở /console
   addEdge("bo-m1-m4", "tao-m1-m4");
 
   // Collect nodes in order

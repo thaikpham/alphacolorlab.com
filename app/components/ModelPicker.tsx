@@ -120,7 +120,7 @@ export function ModelPicker() {
         </div>
       </details>
       {current.decoded && (
-        <Link href="/tao-m1-m4" className="inline-flex h-11 shrink-0 items-center whitespace-nowrap rounded-full bg-fill px-4 text-subhead font-semibold text-accent-text transition-colors hover:bg-fill-strong">
+        <Link href="/console" className="inline-flex h-11 shrink-0 items-center whitespace-nowrap rounded-full bg-fill px-4 text-subhead font-semibold text-accent-text transition-colors hover:bg-fill-strong">
           {C.makeSet}
         </Link>
       )}

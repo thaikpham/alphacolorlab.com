@@ -42,3 +42,6 @@ next-env.d.ts
 
 # cache tải trang sony.jp của scripts/product-specs.ts
 /.cache/
+
+# ảnh chụp kiểm tra giao diện (puppeteer)
+/.screenshots/

@@ -11,7 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: Entry[] = [
     ["/", 1],
     ["/huong-dan", 0.8],
-    ["/tao-m1-m4", 0.7],
+    ["/tai-app", 0.7],
+    ["/console", 0.7],
     ["/colors", 0.8],
     ...presets.map((p): Entry => [`/colors/${p.id}`, 0.6]),
     ["/wiki", 0.8],
