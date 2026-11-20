@@ -120,3 +120,17 @@ export function AppSidebar() {
     </>
   );
 }
+
+/** /console không có thanh trên: launcher và avatar nổi ở hai góc trên, nằm trên lớp nền (z-0) dưới khung điện thoại, để điện thoại cao hết màn hình. */
+export function ConsoleCorners() {
+  return (
+    <>
+      <div className="fixed top-3 left-3 z-0 rounded-full glass-clear shadow-thumb">
+        <Logo />
+      </div>
+      <div className="fixed top-3 right-3 z-0 rounded-full glass-clear shadow-thumb">
+        <AccountButton />
+      </div>
+    </>
+  );
+}

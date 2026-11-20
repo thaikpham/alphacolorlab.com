@@ -21,7 +21,7 @@ const SHADOW_PAD = 12; // chừa chỗ cho bóng đổ để không bị cắt n
 const NO_SCROLLBAR_ID = "phone-frame-noscroll";
 const NO_SCROLLBAR_CSS = "*{scrollbar-width:none!important}*::-webkit-scrollbar{display:none!important}";
 
-/** Khung điện thoại của /console. children (iframe app) nằm trong màn 440×894 dưới thanh trạng thái. Thu nhỏ bằng transform theo bề ngang, và theo chiều cao từ md (vừa phần màn hình còn lại). */
+/** Khung điện thoại của /console. children (iframe app) nằm trong màn 440×894 dưới thanh trạng thái. Thu nhỏ bằng transform cho vừa cả bề ngang lẫn phần chiều cao còn lại của cửa sổ. */
 export default function PhoneFrame({ children }: { children: React.ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(1);
@@ -31,9 +31,8 @@ export default function PhoneFrame({ children }: { children: React.ReactNode }) 
     if (!el) return;
     const fit = () => {
       const byWidth = el.clientWidth / (OUTER_W + 2 * (BUTTON + SHADOW_PAD));
-      const byHeight = matchMedia("(min-width: 48rem)").matches
-        ? Math.max(320, innerHeight - el.getBoundingClientRect().top - 16) / OUTER_H
-        : Infinity;
+      // Cao hết phần còn lại của cửa sổ ở mọi bề ngang (/console không có thanh trên)
+      const byHeight = Math.max(320, innerHeight - el.getBoundingClientRect().top - 12) / OUTER_H;
       setScale(Math.min(1, byWidth, byHeight));
     };
     fit();
