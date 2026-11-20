@@ -119,7 +119,9 @@ Noto Sans biến thiên 100–900 (SIL OFL), file ở `public/fonts`, `@font-fac
 
 ## Elevation & Depth
 
-Hai mức: `shadow-card` (viền tóc + bóng 1–2px) cho thẻ; `shadow-thumb` cho núm segmented và lớp nổi (popover, gợi ý tìm kiếm). Không bóng màu, không glow. Thanh điều hướng là lớp kính mờ duy nhất.
+Ba mức: `shadow-card` (viền tóc + bóng 1–2px) cho thẻ; `shadow-thumb` cho núm segmented; `shadow-floating` cho lớp nổi. Không bóng màu, không glow tỏa ra ngoài.
+
+**Kính (Living Glass, 2026-11-20, `design/living-glass.md`):** chỉ ở lớp điều hướng và lớp nổi (thanh trên, thanh dọc, menu avatar, popover, gợi ý tìm kiếm, dialog, nút nổi trên đồ thị). Nội dung luôn đặc. Kính có viền sáng chức năng 1px ở mép trên (Contour rim), không glow, không gradient trang trí. `prefers-reduced-transparency` → nền đặc `card`. Chữ trên kính đạt 4.5:1 ở trường hợp xấu nhất (kiểm trong `build.mjs`).
 
 ## Shapes
 
@@ -220,7 +222,7 @@ Sơ đồ SVG trong bài (`figure` với `src` là `/blog/<id>-dN.svg`), đặt 
 - Tối đa khoảng 8 nhãn mỗi sơ đồ.
 
 ### Motion
-`ease-ios` cho chuyển trạng thái giao diện (0.2–0.4s). Đồ thị dùng nội suy riêng theo khung hình. Mọi chuyển động tắt khi `prefers-reduced-motion`.
+Spring từ token (`design/living-glass.md` mục M): `snappy` cho nhấn, toggle, núm segmented; `smooth` cho bố cục và đổi trạng thái; `bouncy` chỉ khi thả thứ người dùng vừa cầm; `sheet` cho menu, popover, dialog; `morph` cho nút → menu. CSS dùng `ease-spring-*` (`linear()` sinh từ token) đi cùng thời lượng của nó; `ease-ios` giữ cho chuyển màu/độ mờ. Không viết cứng thời lượng. Thoát nhanh hơn vào. Ngắt được giữa chừng. Đồ thị dùng nội suy riêng theo khung hình. `prefers-reduced-motion`: bỏ dịch chuyển và co giãn, giữ đổi độ mờ/màu ngắn.
 
 ## Do's and Don'ts
 
@@ -231,7 +233,7 @@ Sơ đồ SVG trong bài (`figure` với `src` là `/blog/<id>-dN.svg`), đặt 
 - Viết tiếng Việt ngắn, đúng tên menu trên máy.
 
 ### Don't (dấu vết "AI làm"):
-- Không gradient, không glow, không kính mờ ngoài thanh điều hướng, không blob trang trí.
+- Không gradient, không glow trang trí, không kính trên nội dung hay ngoài lớp điều hướng/lớp nổi, không blob trang trí. (Viền sáng chức năng của kính là ngoại lệ có luật, L4–L5.)
 - Không hero căn giữa với badge, không lưới 3 thẻ tính năng có icon trong vòng tròn, không số liệu khoe.
 - Không emoji, không ký tự làm icon (›, ✓, →, •). Icon là SVG nét 1.5px.
 - Không chữ kiểu "Khám phá ngay", "Mở khóa", "Trải nghiệm vượt trội".
