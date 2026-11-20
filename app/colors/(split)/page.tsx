@@ -1,6 +1,10 @@
 import { colorBank } from "@/app/content";
 import presets from "@/lib/zve10/presets";
 import { SITE_URL } from "@/lib/site";
+import RecipeDetailPage from "./[slug]/page";
+
+/** Công thức mở sẵn ở cột phải khi chưa chọn gì (chủ dự án 2026-11-20). */
+const DEFAULT_SLUG = "pp-001";
 
 export const metadata = {
   title: "Color Bank · Thư viện công thức",
@@ -10,7 +14,7 @@ export const metadata = {
   },
 };
 
-// Chưa chọn gì: cột phải để trống (h1 chỉ cho trình đọc màn hình). Điện thoại thấy header + index của layout.
+// Chưa chọn gì: từ md cột phải hiện sẵn PP-001 (h1 là tên công thức). Dưới md cột phải ẩn (SplitLayout), điện thoại thấy header + index của layout.
 export default function ColorsPage() {
-  return <h1 className="sr-only">{colorBank.list.title}</h1>;
+  return <RecipeDetailPage params={Promise.resolve({ slug: DEFAULT_SLUG })} />;
 }

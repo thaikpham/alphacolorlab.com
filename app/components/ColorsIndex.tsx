@@ -23,7 +23,8 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
   const cart = useCart();
   const mods = useMods();
   const segments = useSelectedLayoutSegments();
-  const activeId = segments?.[segments.length - 1];
+  // /colors chưa chọn gì thì cột phải mở sẵn PP-001 (app/colors/(split)/page.tsx), nên đánh dấu nó
+  const activeId = segments?.[segments.length - 1] ?? "pp-001";
 
   const groups = useMemo(() => {
     // Tìm công thức dùng thanh tìm kiếm chung trên thanh điều hướng
