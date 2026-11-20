@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { landing } from "@/app/content";
 import type { CGraph } from "@/lib/constellation";
 import { resetPersonalOff } from "@/lib/usePersonal";
-import { AccountButton } from "./AccountButton";
+import { SettingsButton } from "./SettingsButton";
 import { LandingGraph } from "./LandingGraph";
 
 /** Trang chủ "/" (không có thanh điều hướng) là một trang cuộn gồm hai màn hình:
@@ -45,9 +45,9 @@ export function Landing({ graph }: { graph: CGraph }) {
       <div className="fixed inset-x-0 top-0 z-0 h-dvh">
         <LandingGraph graph={graph} on={onGraph} />
       </div>
-      {/* Avatar và menu người dùng: đúng một nút ở mọi vị trí cuộn (đồng bộ tài khoản chạy một lần) */}
+      {/* Nút cài đặt và menu: đúng một nút ở mọi vị trí cuộn */}
       <div className="fixed top-2 right-2 z-20 rounded-full glass-clear shadow-thumb md:top-4 md:right-4">
-        <AccountButton previewPersonal />
+        <SettingsButton previewPersonal />
       </div>
 
       <section aria-labelledby="gioi-thieu-title" className="intro-overlay relative z-10 flex h-dvh flex-col items-center justify-center overflow-x-clip px-4 py-24 text-center sm:px-6">

@@ -6,7 +6,7 @@ const host = (url: string) => {
   return (u.hostname.replace(/^www\./, "") + u.pathname).replace(/\/$/, "");
 };
 
-/** Khung chung của ba trang hồ sơ (/tai-khoan, /ho-so, /kol/[handle]), kiểu trang mạng xã hội: thẻ tiêu đề (ảnh bìa, avatar đè lên bìa, tên, dòng đếm, nút, thanh tab ở đáy),
+/** Khung chung của hai trang hồ sơ (/tai-khoan, /ho-so), kiểu trang mạng xã hội: thẻ tiêu đề (ảnh bìa, avatar đè lên bìa, tên, dòng đếm, nút, thanh tab ở đáy),
  * rồi thân trang: cột trái (aside: thẻ giới thiệu, tài khoản) và cột phải (children: nội dung tab đang mở). Dưới lg một cột, cột trái đứng trước.
  * lead: dòng đầu trang (nút quay lại). name chưa có (đang tải, không tìm thấy, link hỏng): chỉ hiện khung tiêu đề xám giữ đúng chiều cao.
  * Không có ảnh bìa thì khung xám hiện kit (tối đa 4 ảnh máy/món, md trở lên, chỉ trang trí). coverAction (nút đổi ảnh bìa) đè ở góc dưới phải bìa, có ảnh hay không.

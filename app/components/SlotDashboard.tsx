@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
-import { glossary, kolSets, kolStudio, presetConsole, recallGuideText } from "@/app/content";
+import { glossary, kolSets, presetConsole, recallGuideText } from "@/app/content";
 import { PRESET_LIMITS, type PresetSlot } from "@/lib/presetSets";
 import { downloadSetZip, type PresetSystem } from "@/lib/presetDownload";
 import { summaryRows } from "@/lib/presetSummary";
@@ -12,7 +12,7 @@ import { SlotCard } from "./SlotCard";
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
 const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
 
-/** Bốn ô M1–M4 của một bộ: chọn ô, tên và ghi chú, chép từ ô khác, nạp từ file máy, chỉnh toàn bộ thông số, tải ZIP. Dùng chung cho /admin và editor bộ KOL. Một lần chỉ mở một ô. */
+/** Bốn ô M1–M4 của một bộ: chọn ô, tên và ghi chú, chép từ ô khác, nạp từ file máy, chỉnh toàn bộ thông số, tải ZIP. Dùng ở /admin. Một lần chỉ mở một ô. */
 export function SlotDashboard({ setName, slots, onChange }: { setName: string; slots: PresetSlot[]; onChange: (next: PresetSlot[]) => void }) {
   const uid = useId();
   const [selected, setSelected] = useState(0);
@@ -56,13 +56,13 @@ export function SlotDashboard({ setName, slots, onChange }: { setName: string; s
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor={`${uid}-l`} className="mb-1.5 block text-footnote font-medium text-secondary">
-            {kolStudio.slotLabel}
+            {kolSets.slotLabel}
           </label>
           <input id={`${uid}-l`} value={current.label} maxLength={PRESET_LIMITS.slotLabel} onChange={(e) => patch(selected, { label: e.target.value })} className={field} />
         </div>
         <div>
           <label htmlFor={`${uid}-o`} className="mb-1.5 block text-footnote font-medium text-secondary">
-            {kolStudio.slotNote}
+            {kolSets.slotNote}
           </label>
           <input id={`${uid}-o`} value={current.note ?? ""} maxLength={PRESET_LIMITS.slotNote} onChange={(e) => patch(selected, { note: e.target.value || undefined })} className={field} />
         </div>

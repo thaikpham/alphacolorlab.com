@@ -4,7 +4,7 @@ import { knowledgeBySlug } from "@/lib/wiki";
 import { entryHref } from "@/lib/wikilinks";
 import Link from "next/link";
 import { BackLink } from "@/app/components/BackLink";
-import { Community } from "@/app/components/Community";
+import { ShareSection } from "@/app/components/ShareBar";
 import { blog, seo } from "@/app/content";
 import { JsonLdScript } from "@/app/components/JsonLdScript";
 import { breadcrumbLd } from "@/lib/jsonld";
@@ -99,7 +99,7 @@ export default async function LearningPathPage({ params }: { params: Promise<{ s
           })}
         </div>
         <JsonLdScript schema={breadcrumbLd([blog.list.title, "/blog"], [path.title, `/blog/lo-trinh/${path.slug}`])} />
-        <Community page={`path/${path.slug}`} title={path.title} />
+        <ShareSection title={path.title} />
       </div>
     </div>
   );

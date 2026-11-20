@@ -35,7 +35,7 @@ function subscribe(callback: () => void) {
   };
 }
 
-/** Lưu trên máy này, không đồng bộ theo tài khoản. Chỉ ghi khóa riêng của app đó. */
+/** Lưu trên máy này. Chỉ ghi khóa riêng của app đó. */
 export function setIndexView(app: IndexApp, view: IndexView) {
   if (typeof window === "undefined") return;
   localStorage.setItem(keyOf(app), view);

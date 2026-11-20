@@ -11,7 +11,7 @@ import { LinkRow } from "@/app/components/LinkRow";
 import { Markdown } from "@/app/components/Markdown";
 import { NotePage } from "@/app/components/NotePage";
 import { CompareToggle } from "@/app/components/Compare";
-import { Community } from "@/app/components/Community";
+import { ShareSection } from "@/app/components/ShareBar";
 import Image from "next/image";
 import { SITE_URL } from "@/lib/site";
 import { JsonLdScript } from "@/app/components/JsonLdScript";
@@ -124,7 +124,7 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
             </div>
           </section>
         )}
-        <Community page={`product/${product.slug}`} title={product.name} />
+        <ShareSection title={product.name} />
         <JsonLdScript schema={breadcrumbLd([wiki.list.title, "/wiki"], [product.name, `/wiki/san-pham/${product.slug}`])} />
       </div>
 

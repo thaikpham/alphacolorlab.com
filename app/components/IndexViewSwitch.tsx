@@ -25,7 +25,7 @@ function ViewIcon({ view }: { view: IndexView }) {
   );
 }
 
-/** Danh sách / Lưới của một app (Blog hoặc Product Wiki), một hàng gọn trong menu avatar (AccountButton): tên app bên trái, hai nút icon bên phải. Lưu trên máy này (lib/indexView). */
+/** Danh sách / Lưới của một app (Blog hoặc Product Wiki), một hàng gọn trong menu cài đặt (SettingsButton): tên app bên trái, hai nút icon bên phải. Lưu trên máy này (lib/indexView). */
 export function IndexViewSwitch({ app, label }: { app: IndexApp; label: string }) {
   const view = useIndexView(app);
   // Đổi Danh sách/Lưới cross-fade qua View Transition; Reduce Motion hoặc trình duyệt chưa có thì đổi ngay.

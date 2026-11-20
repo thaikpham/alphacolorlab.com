@@ -16,10 +16,9 @@ const PALETTE =
 const GLASS_FILES = new Set([
   "app/components/SiteHeader.tsx",
   "app/components/AppNav.tsx",
-  "app/components/AccountButton.tsx",
+  "app/components/SettingsButton.tsx",
   "app/components/SearchField.tsx",
   "app/components/InfoTip.tsx",
-  "app/components/KolSetEditor.tsx",
   "app/components/LandingGraph.tsx",
   "app/components/Landing.tsx",
   "app/components/Constellation.tsx",

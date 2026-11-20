@@ -34,7 +34,7 @@ export function PersonalBar({ state }: { state: Personal }) {
   );
 }
 
-/** Hàng "Nội dung hiển thị" trong menu avatar (AccountButton), cùng kiểu hàng Danh sách/Lưới: nhãn bên trái, hai núm chữ bên phải.
+/** Hàng "Nội dung hiển thị" trong menu cài đặt (SettingsButton), cùng kiểu hàng Danh sách/Lưới: nhãn bên trái, hai núm chữ bên phải.
  * Hiện khi túi đồ có món, kể cả khi chưa từng bật: đây là nơi bật cá nhân hóa mà không cần quay lại landing. Bấm núm không đóng menu. */
 export function PersonalMenuRow({ preview = false }: { preview?: boolean }) {
   const state = usePersonal(preview);

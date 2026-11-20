@@ -124,7 +124,7 @@
   --spacing-control: 44px; /* Chiều cao nút và ô chạm. Web: --spacing-control. App: TS và Swift. */
   /* tokens:end */
 
-  /* Màu thương hiệu Google: chỉ logo G (GoogleG) trong menu avatar. */
+  /* Màu thương hiệu Google (tokens.json). Hiện không còn chỗ dùng: menu cài đặt không có mục đăng nhập Google. */
   --color-google-blue: #4285f4;
   --color-google-red: #ea4335;
   --color-google-yellow: #fbbc05;
@@ -462,7 +462,7 @@ details.disclosure > summary::-webkit-details-marker {
     left: 0.75rem;
   }
 }
-/* Menu người dùng (AccountButton): morph ra từ nút avatar theo morph (M7), đóng nhanh hơn (M8). Reduce Motion: chỉ mờ ngắn (M9). */
+/* Menu cài đặt (SettingsButton): morph ra từ nút bánh răng theo morph (M7), đóng nhanh hơn (M8). Reduce Motion: chỉ mờ ngắn (M9). */
 .account-menu {
   transform-origin: top right;
   transition: opacity var(--motion-duration-micro) var(--ease-ios), transform var(--motion-duration-micro) var(--ease-ios), overlay var(--motion-duration-micro) allow-discrete, display var(--motion-duration-micro) allow-discrete;
@@ -781,7 +781,7 @@ dialog[open][data-closing]::backdrop {
     --spacing-stage: calc(100dvh - 3.5rem);
     --spacing-navbar: 3.5rem;
   }
-  /* Nút avatar góc trên phải (AppSidebar, chỉ khi có thanh dọc): menu thẳng theo mép phải của nút, top 4rem từ .account-menu */
+  /* Nút cài đặt góc trên phải (AppSidebar, chỉ khi có thanh dọc): menu thẳng theo mép phải của nút, top 4rem từ .account-menu */
   body:has(> .app-sidebar) .account-menu {
     right: 1rem;
     transform-origin: top right;

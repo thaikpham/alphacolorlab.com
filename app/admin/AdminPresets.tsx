@@ -31,7 +31,7 @@ const badge = "shrink-0 rounded-badge bg-fill px-2 py-0.5 text-footnote font-med
 /**
  * Quản lý bộ M1–M4 của data/preset-sets.json (chỉ chạy khi npm run dev). Chọn bộ theo vị trí trong danh sách, không theo tên hay id.
  * Id tự lấy từ tên chỉ cho bộ thêm hoặc nhân bản trong phiên này, đến khi sửa id bằng tay hoặc lưu xong.
- * Bốn ô M1–M4 soạn bằng SlotDashboard (dùng chung với editor bộ KOL).
+ * Bốn ô M1–M4 soạn bằng SlotDashboard.
  */
 export function AdminPresets({ initialSets }: { initialSets: PresetSet[] }) {
   const uid = useId();

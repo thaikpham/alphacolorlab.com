@@ -3,7 +3,7 @@ import { SITE_URL } from "@/lib/site";
 import { skillFileSize, skillFiles } from "@/lib/skill";
 import { skill } from "@/app/content";
 import { LinkRow } from "@/app/components/LinkRow";
-import { ShareBar } from "@/app/components/Community";
+import { ShareBar } from "@/app/components/ShareBar";
 
 export const metadata: Metadata = {
   title: skill.title,

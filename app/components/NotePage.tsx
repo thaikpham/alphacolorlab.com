@@ -4,7 +4,7 @@ import { BackLink } from "@/app/components/BackLink";
 import { LinkRow } from "@/app/components/LinkRow";
 import { Markdown } from "@/app/components/Markdown";
 import { list as listArticles } from "@/lib/blog";
-import { Community } from "@/app/components/Community";
+import { ShareSection } from "@/app/components/ShareBar";
 import { JsonLdScript } from "@/app/components/JsonLdScript";
 import { breadcrumbLd } from "@/lib/jsonld";
 
@@ -61,7 +61,7 @@ export function NotePage({ note, back }: { note: Knowledge; back: { href: string
           </section>
         )}
         <JsonLdScript schema={breadcrumbLd([wiki.list.title, "/wiki"], [back.label, back.href], [note.title, entryHref(note.slug)])} />
-        <Community page={`note/${note.slug}`} title={note.title} />
+        <ShareSection title={note.title} />
       </div>
     </div>
   );

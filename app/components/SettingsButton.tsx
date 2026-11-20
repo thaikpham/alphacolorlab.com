@@ -3,16 +3,13 @@
 import { useEffect, useId } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { account, community, nav } from "@/app/content";
-import { authReady, getSession, signIn, signOut, useSession } from "@/lib/auth";
+import { account, nav } from "@/app/content";
 import { useGear } from "@/lib/gear";
-import { useAccountSync } from "@/lib/useAccountSync";
 import type { AppId } from "@/lib/constellation";
-import { GoogleG } from "./GoogleG";
 import { IndexViewSwitch } from "./IndexViewSwitch";
 import { PersonalMenuRow } from "./PersonalToggle";
 
-const APP_OF: [string, AppId][] = [["/colors", "colors"], ["/wiki", "wiki"], ["/blog", "blog"], ["/console", "console"], ["/cai-tay", "console"], ["/tao-m1-m4", "console"], ["/bo-m1-m4", "console"], ["/kol", "console"]];
+const APP_OF: [string, AppId][] = [["/colors", "colors"], ["/wiki", "wiki"], ["/blog", "blog"], ["/console", "console"], ["/cai-tay", "console"], ["/tao-m1-m4", "console"], ["/bo-m1-m4", "console"]];
 const HOME: Record<AppId, string> = { console: "/console", colors: "/colors", wiki: "/wiki", blog: "/blog" };
 const appName = (href: string) => nav.apps.find((a) => a.href === href)!.label;
 
@@ -24,23 +21,17 @@ function graphTarget(pathname: string): { app: AppId; href: string } | null {
   return { app, href: `/do-thi/${app}${last ? `?n=${encodeURIComponent(last)}` : ""}` };
 }
 
-/** Nút avatar trên thanh điều hướng (ảnh Google, hoặc icon người khi chưa đăng nhập), mở menu: túi đồ, xem đồ thị, Danh sách/Lưới của Blog và Product Wiki (IndexViewSwitch, lưu trên máy), "Của tôi / Tất cả" khi túi đồ có món (PersonalMenuRow), đăng nhập/đăng xuất.
- * Khi đăng nhập, túi đồ, giỏ, danh sách so sánh và máy đang chọn đồng bộ theo tài khoản. Bấm núm Danh sách/Lưới không đóng menu. */
+/** Nút cài đặt (bánh răng) trên thanh điều hướng, mở menu: hướng dẫn, hồ sơ và túi đồ, xem đồ thị, Danh sách/Lưới của Blog và Product Wiki (IndexViewSwitch, lưu trên máy), "Của tôi / Tất cả" khi túi đồ có món (PersonalMenuRow).
+ * Không có tài khoản: mọi thứ lưu trên máy này. Bấm núm Danh sách/Lưới không đóng menu. */
 /** previewPersonal (trang chủ): hàng "Nội dung" đọc trạng thái xem trước như đồ thị ở trang chủ (mặc định "Của tôi" khi túi có món). */
-export function AccountButton({ previewPersonal = false }: { previewPersonal?: boolean } = {}) {
-  const session = useSession();
+export function SettingsButton({ previewPersonal = false }: { previewPersonal?: boolean } = {}) {
   const pathname = usePathname();
   const bag = useGear();
-  // Finishes a Google round trip on whatever page it lands on, and refreshes an expiring token.
-  useEffect(() => void getSession(), []);
-  const userId = session?.user.id;
-  useAccountSync(userId);
-  // id riêng cho mỗi lần mount: hai nút avatar cùng trang (nếu có) không trùng id menu
+  // id riêng cho mỗi lần mount: hai nút cài đặt cùng trang (nếu có) không trùng id menu
   const menuId = useId();
   // Đổi trang thì đóng menu
   useEffect(() => document.getElementById(menuId)?.hidePopover(), [pathname, menuId]);
 
-  const name = session?.user.name ?? account.guest;
   const target = graphTarget(pathname);
   const appLabel = target ? nav.apps.find((a) => a.href === HOME[target.app])!.label : "";
   const item = "flex min-h-11 w-full items-center gap-3 rounded-control px-3 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill";
@@ -50,25 +41,16 @@ export function AccountButton({ previewPersonal = false }: { previewPersonal?: b
       <button
         type="button"
         popoverTarget={menuId}
-        aria-label={`${account.menu}: ${name}`}
+        aria-label={account.menu}
         className="grid size-11 shrink-0 place-items-center rounded-full text-label transition-colors duration-micro ease-ios hover:bg-fill active:bg-fill-strong"
       >
-        {session?.user.avatar ? (
-          // Google profile photo; 28px does not need the image optimizer.
-          <img src={session.user.avatar} alt="" width={28} height={28} referrerPolicy="no-referrer" className="size-7 rounded-full bg-fill" />
-        ) : session ? (
-          <span aria-hidden="true" className="grid size-7 place-items-center rounded-full bg-accent text-footnote font-semibold text-on-accent">
-            {name.slice(0, 1).toUpperCase()}
-          </span>
-        ) : (
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-            <circle cx="12" cy="8.5" r="3.5" />
-            <path d="M5 19.5c1.2-3.3 3.9-5 7-5s5.8 1.7 7 5" strokeLinecap="round" />
-          </svg>
-        )}
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M10.3 3.3c.4-1.7 2.9-1.7 3.4 0a1.7 1.7 0 0 0 2.6 1.1c1.5-.9 3.3.8 2.4 2.4a1.7 1.7 0 0 0 1.1 2.6c1.7.4 1.7 2.9 0 3.4a1.7 1.7 0 0 0-1.1 2.6c.9 1.5-.8 3.3-2.4 2.4a1.7 1.7 0 0 0-2.6 1.1c-.4 1.7-2.9 1.7-3.4 0a1.7 1.7 0 0 0-2.6-1.1c-1.5.9-3.3-.8-2.4-2.4a1.7 1.7 0 0 0-1.1-2.6c-1.7-.4-1.7-2.9 0-3.4a1.7 1.7 0 0 0 1.1-2.6c-.9-1.5.8-3.3 2.4-2.4a1.7 1.7 0 0 0 2.6-1.1z" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
       </button>
       <nav id={menuId} popover="auto" aria-label={account.menu} className="account-menu glass rounded-card p-2 text-label shadow-floating">
-        <p className="truncate px-3 pt-2 pb-3 text-subhead font-semibold">{name}</p>
+        <p className="px-3 pt-2 pb-3 text-subhead font-semibold">{account.menu}</p>
         <ul className="space-y-0.5 border-t border-separator pt-2">
           <li>
             <Link href="/huong-dan" className={item}>
@@ -109,28 +91,6 @@ export function AccountButton({ previewPersonal = false }: { previewPersonal?: b
               <PersonalMenuRow preview={previewPersonal} />
             </div>
           </li>
-          {authReady && (
-            <li>
-              <button
-                type="button"
-                onClick={() => {
-                  document.getElementById(menuId)?.hidePopover();
-                  if (session) signOut();
-                  else signIn();
-                }}
-                className={item}
-              >
-                {session ? (
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d="M8 4H4.5v12H8M12 6.5l3.5 3.5-3.5 3.5M15.5 10H8" />
-                  </svg>
-                ) : (
-                  <GoogleG className="size-5 shrink-0" />
-                )}
-                <span className="flex-1 text-left">{session ? community.account.signOut : community.account.signIn}</span>
-              </button>
-            </li>
-          )}
         </ul>
       </nav>
     </>

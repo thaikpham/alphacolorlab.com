@@ -1,12 +1,7 @@
-import { existsSync } from "node:fs";
-import { join } from "node:path";
 import release from "@/data/app-release.json" with { type: "json" };
 import { consoleApp as t } from "@/app/content";
 
-// Server component: số liệu đọc lúc build. iOS chỉ có bản beta khi status là web-beta; pending thì chỉ hiện trạng thái.
-const ios = release.ios as { status: string; url?: string };
-const iosUrl = ios.status === "web-beta" ? ios.url : undefined;
-const hasIosQr = iosUrl !== undefined && existsSync(join(process.cwd(), "public/qr/ios.svg"));
+// Server component: số liệu Android đọc lúc build. iOS chỉ hiện tên và "Coming soon", không nút, không QR, không phiên bản.
 const sizeMb = new Intl.NumberFormat("vi-VN", { maximumFractionDigits: 1 }).format(release.android.size / 1048576);
 
 // Glyph một màu, theo currentColor; không dùng icon library.
@@ -32,7 +27,7 @@ function AppleGlyph() {
 const ROW = "flex items-center gap-4 rounded-card bg-card p-4 shadow-card";
 const LOGO = "flex size-12 shrink-0 items-center justify-center rounded-control bg-fill text-label";
 
-/** Tải app gọn cho /console: hai hàng (Android, iOS), mỗi hàng logo, tên, một nút chính và QR nhỏ. Android là nút cam; iOS là nút xám vì mỗi màn chỉ một nút cam. */
+/** Tải app gọn cho /console: hai hàng (Android, iOS), Android có logo, tên, phiên bản, nút tải (cam) và QR nhỏ; iOS chỉ có logo, tên và dòng Coming soon. */
 export default function AppDownloadCompact() {
   return (
     <section aria-labelledby="console-download" className="flex flex-col gap-3">
@@ -52,20 +47,10 @@ export default function AppDownloadCompact() {
       </div>
       <div className={ROW}>
         <span className={LOGO}><AppleGlyph /></span>
-        <div className="flex min-w-0 flex-1 flex-col items-start gap-2">
-          <div className="flex flex-wrap items-center gap-2">
-            <h3 className="text-callout font-semibold">{t.download.iosName}</h3>
-            {iosUrl && <span className="rounded-badge bg-fill px-2 py-1 text-footnote font-medium text-label">{t.download.iosLabel}</span>}
-          </div>
-          {iosUrl ? (
-            <a href={iosUrl} className="inline-flex min-h-11 items-center rounded-control bg-fill px-4 text-subhead font-semibold text-label hover:bg-fill-strong">
-              {t.download.iosCta}
-            </a>
-          ) : (
-            <p className="text-footnote text-secondary">{t.download.iosPending}</p>
-          )}
+        <div className="flex min-w-0 flex-1 flex-col items-start gap-1">
+          <h3 className="text-callout font-semibold">{t.download.iosName}</h3>
+          <p className="text-footnote text-secondary">{t.download.iosSoon}</p>
         </div>
-        {hasIosQr && <img src="/qr/ios.svg" alt={t.download.iosQrAlt} width={96} height={96} className="size-24 shrink-0" />}
       </div>
     </section>
   );

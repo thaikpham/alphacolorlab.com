@@ -18,7 +18,7 @@ export function SiteHeader() {
   const pathname = usePathname();
   const wide = useWideBrowse(pathname);
   const scrolled = useScrolled();
-  if (pathname === "/" || pathname === "/console") return null; // /console: launcher và avatar nổi trên nền (ConsoleCorners)
+  if (pathname === "/" || pathname === "/console") return null; // /console: chỉ launcher nổi trên nền (ConsoleLauncher), cài đặt nằm trong app
   return (
     <header className={`site-nav sticky top-0 z-50 ${wide ? "site-nav-wide" : "lg:hidden"} glass border-b ${scrolled ? "border-separator" : "border-transparent"}`}>
       <AppNav />

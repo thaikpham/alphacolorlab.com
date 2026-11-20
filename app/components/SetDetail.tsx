@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { cameraModels, sonyBodies, alphaConsole as C, kolSets, presetConsole } from "@/app/content";
 import { UseModelButton } from "./ModelPicker";
 import { SaveSetButton } from "./PresetSets";
@@ -6,13 +5,13 @@ import { PresetSetActions } from "./PresetSetActions";
 import { summaryRows } from "@/lib/presetSummary";
 import type { PresetSet } from "@/lib/presetSets";
 
-// Không có hook: dùng được cả trên server (/bo-m1-m4/[id] của repo) lẫn client (bộ KOL, xem RemoteSetView).
+// Không có hook: render trên server (/bo-m1-m4/[id]).
 const decoded = new Set(sonyBodies.filter((b) => b.decoded).map((b) => b.id));
 const notDecoded = cameraModels.filter((m) => !decoded.has(m.id));
 const heading = "mb-1.5 px-4 text-footnote font-medium text-secondary";
 const card = "overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator";
 
-/** Nội dung một bộ: mô tả, tác giả (mở /kol/<handle>), sưu tầm, cài đặt từng ô, tải và dùng (chỉ ZV-E10). */
+/** Nội dung một bộ: mô tả, tác giả, sưu tầm, cài đặt từng ô, tải và dùng (chỉ ZV-E10). */
 export function SetDetail({ set }: { set: PresetSet }) {
   return (
     <section aria-labelledby="set-heading" className="mt-4 max-w-xl">
@@ -29,9 +28,9 @@ export function SetDetail({ set }: { set: PresetSet }) {
                 {set.author.name.slice(0, 1).toUpperCase()}
               </span>
             )}
-            <Link href={`/kol/${set.author.handle}`} className="inline-flex min-h-11 min-w-0 flex-1 flex-wrap items-center gap-x-2 text-body font-semibold text-label transition-colors duration-micro ease-ios hover:text-accent-text">
+            <p className="inline-flex min-h-11 min-w-0 flex-1 flex-wrap items-center gap-x-2 text-body font-semibold text-label">
               {set.author.name} <span className="text-footnote font-normal text-secondary">@{set.author.handle}</span>
-            </Link>
+            </p>
             {set.author.link && (
               <a href={set.author.link} target="_blank" rel="noopener noreferrer nofollow" className="inline-flex h-11 items-center text-subhead font-semibold text-accent-text underline underline-offset-2 hover:opacity-75">
                 {kolSets.authorLink}

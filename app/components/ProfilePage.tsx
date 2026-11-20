@@ -1,66 +1,37 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
-import { account, community, kolSets, kolStudio, profile as T } from "@/app/content";
-import { authReady, signIn, signOut, useSession } from "@/lib/auth";
+import { account, kolSets, profile as T } from "@/app/content";
 import { toggleGear, useGear, writeGear, type GearBag } from "@/lib/gear";
 import { cleanLink, cleanUsername, encodeShare, LIMITS, useProfile, writeProfile, type Profile } from "@/lib/profile";
 import { gearCatalog } from "@/lib/gearCatalog";
-import { displayIdentity, KOL_LIMITS, useIsKol, useRemoteSets } from "@/lib/kol";
 import { listedSets, validatePresetSets } from "@/lib/presetSets";
 import { readSaved, toggleSaved, useSavedSets, writeSaved } from "@/lib/savedSets";
 import presetSetsJson from "@/data/preset-sets.json";
 import { GearManager } from "./GearManager";
 import { InfoTip } from "./InfoTip";
-import { KolCoverButton } from "./KolCoverButton";
-import { KolLoadState, KolProvider, useKol } from "./KolContext";
-import { KolPhotos } from "./KolPhotos";
-import { KolIdentityForm } from "./KolIdentityForm";
 import { buttonClass } from "./Button";
-import { KolWall } from "./KolSetModule";
 import { SetRow } from "./PresetSets";
-import { ProfileView, type ProfileExtraTab } from "./ProfileView";
+import { ProfileView } from "./ProfileView";
 
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
 const secondary = buttonClass("secondary");
 
-const SETS = validatePresetSets(presetSetsJson);
-const REPO_IDS: ReadonlySet<string> = new Set(SETS.map((s) => s.id));
+const SETS = listedSets(validatePresetSets(presetSetsJson));
 
-/** /tai-khoan: hồ sơ của chính người dùng để khoe túi đồ. Sửa username, giới thiệu, liên kết; chia sẻ bằng link /ho-so#…
- * Khung ProfileView (kiểu trang mạng xã hội): thẻ tiêu đề có Chia sẻ, Sửa và, với KOL có hồ sơ, Xem trang công khai; KOL thêm nút Đổi ảnh bìa ở góc bìa. Cột trái là thẻ Giới thiệu (form sửa thay phần đọc) và tài khoản;
- * cột phải có tường bộ M1–M4 (KOL, ngoài tab) rồi các tab: Túi đồ, Bộ đã sưu tầm (khi có bộ), và với KOL thêm Ảnh mẫu. KOL sửa cả hồ sơ trong một form ở thẻ Giới thiệu (KolIdentityForm), lưu vào hồ sơ KOL rồi mới ghi máy.
- * KolProvider tải hồ sơ KOL một lần, chỉ khi is_kol đúng; người không phải KOL hoặc chưa đăng nhập không gọi hồ sơ hay bộ KOL. */
+/** /tai-khoan: hồ sơ trên máy này (localStorage, không tài khoản) để khoe túi đồ. Sửa username, giới thiệu, liên kết; chia sẻ bằng link /ho-so#…
+ * Khung ProfileView (kiểu trang mạng xã hội): thẻ tiêu đề có Chia sẻ và Sửa; cột trái là thẻ Giới thiệu (form sửa thay phần đọc);
+ * cột phải là các tab Túi đồ và Bộ đã sưu tầm (khi có bộ). */
 export function ProfilePage() {
-  const session = useSession();
-  const isKol = useIsKol(session?.user.id);
-  return (
-    <KolProvider userId={isKol && session ? session.user.id : undefined}>
-      <ProfileBody isKol={isKol === true} />
-    </KolProvider>
-  );
-}
-
-function ProfileBody({ isKol }: { isKol: boolean }) {
-  const session = useSession();
   const saved = useProfile();
   const bag = useGear();
   const savedIds = useSavedSets();
-  const remoteSets = useRemoteSets(REPO_IDS);
-  const savedSets = [...listedSets(SETS), ...remoteSets].filter((s) => savedIds.includes(s.id));
-  const { status, profile: kolProfile } = useKol();
-  const kolId = isKol ? session?.user.id : undefined;
-  const kolTabs: ProfileExtraTab[] = kolId
-    ? [{ id: "photos", label: kolStudio.photoList, count: kolProfile ? `${kolProfile.photos.length}/${KOL_LIMITS.photos}` : undefined, body: <KolPhotos /> }]
-    : [];
+  const savedSets = SETS.filter((s) => savedIds.includes(s.id));
   const [draft, setDraft] = useState<(Profile & { linkError: boolean }) | null>(null);
-  // KOL sửa cả hồ sơ trong một form (KolIdentityForm ở thẻ Giới thiệu); draft chỉ dùng cho người không phải KOL.
-  const [kolEdit, setKolEdit] = useState(false);
   const [copied, setCopied] = useState(false);
   const [undo, setUndo] = useState<{ cat: keyof GearBag; id: string; name: string } | null>(null);
-  const [wallEditing, setWallEditing] = useState(false);
   const uid = useId();
-  const editing = draft !== null || kolEdit;
+  const editing = draft !== null;
   const editRef = useRef<HTMLButtonElement>(null);
   const firstRef = useRef<HTMLInputElement>(null);
   const wasEditing = useRef(false);
@@ -72,17 +43,7 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
     wasEditing.current = editing;
   }, [editing]);
 
-  // Tường KOL (KolWall) bị gỡ khi hết là KOL hoặc đăng xuất: không để trạng thái soạn bộ còn sót lại
-  useEffect(() => {
-    if (!(isKol && session)) {
-      setWallEditing(false);
-      setKolEdit(false);
-    }
-  }, [isKol, session]);
-
-  // Hồ sơ hiển thị: KOL có hồ sơ KOL thì lấy từ đó (displayIdentity); chưa có thì như hồ sơ trên máy.
-  const shown = displayIdentity(saved, kolId ? kolProfile : null, { name: session?.user.name ?? (saved.username || account.guest), avatar: session?.user.avatar ?? null });
-  const data = { ...shown, gear: bag };
+  const data = { name: saved.username || account.guest, avatar: null, ...saved, gear: bag };
 
   const share = async () => {
     const url = `${location.origin}/ho-so#${encodeShare(data)}`;
@@ -124,7 +85,7 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
         {T.share}
       </button>
       {!editing && (
-        <button ref={editRef} type="button" onClick={() => (kolId ? setKolEdit(true) : setDraft({ ...saved, links: saved.links.length ? saved.links : [""], linkError: false }))} className={secondary}>
+        <button ref={editRef} type="button" onClick={() => setDraft({ ...saved, links: saved.links.length ? saved.links : [""], linkError: false })} className={secondary}>
           {T.edit}
         </button>
       )}
@@ -218,33 +179,13 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
     </form>
   );
 
-  // Form Giới thiệu của KOL. Chưa tải xong hồ sơ thì chỉ hiện khung chờ hoặc Thử lại, không mở form rỗng.
-  const kolForm =
-    kolId && kolEdit ? (
-      status === "ready" ? (
-        <KolIdentityForm userId={kolId} onDone={() => setKolEdit(false)} onCancel={() => setKolEdit(false)} />
-      ) : (
-        <div className="mt-4 space-y-5">
-          <KolLoadState />
-          <div className="border-t border-separator pt-5">
-            <button type="button" onClick={() => setKolEdit(false)} className="inline-flex h-11 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill">
-              {T.cancel}
-            </button>
-          </div>
-        </div>
-      )
-    ) : undefined;
-
-  // Tab Bộ đã sưu tầm: KOL luôn có (kể cả khi trống), người khác chỉ thấy khi có bộ.
+  // Tab Bộ đã sưu tầm: chỉ hiện khi có bộ.
   const savedTab =
-    savedSets.length > 0 || kolId
+    savedSets.length > 0
       ? {
           count: savedSets.length,
           list:
-            savedSets.length === 0 ? (
-              <p className="text-body text-secondary">{kolSets.savedEmpty}</p>
-            ) : (
-              <ul className="overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator">
+            <ul className="overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator">
                 {savedSets.map((set) => (
                   <SetRow
                     key={set.id}
@@ -258,49 +199,18 @@ function ProfileBody({ isKol }: { isKol: boolean }) {
                     }
                   />
                 ))}
-              </ul>
-            ),
+            </ul>,
         }
       : undefined;
-
-  const accountCard = authReady ? (
-    <section aria-labelledby={`${uid}-account`} className="rounded-card bg-card p-5 shadow-card sm:p-6">
-      <div className="flex items-center gap-2">
-        <h2 id={`${uid}-account`} className="text-title3 font-medium">
-          {community.account.menu}
-        </h2>
-        <InfoTip entry={{ term: T.syncTerm, lines: [{ t: community.account.synced }] }} />
-      </div>
-      <div className="mt-3 flex flex-wrap items-center gap-3">
-        {session && <p className="min-w-0 truncate text-callout text-label">{session.user.name}</p>}
-        <button type="button" onClick={session ? signOut : signIn} className={secondary}>
-          {session ? community.account.signOut : community.account.signIn}
-        </button>
-      </div>
-    </section>
-  ) : undefined;
 
   return (
     <ProfileView
       data={data}
       owner
-      actions={wallEditing ? undefined : actions}
-      cover={kolProfile?.cover}
-      coverAction={kolProfile ? <KolCoverButton /> : undefined}
-      wall={kolId ? <KolWall userId={kolId} onEditingChange={setWallEditing} /> : undefined}
-      wallEditing={wallEditing}
-      intro={kolId ? kolForm : editForm}
-      introFooter={
-        kolId && kolProfile ? (
-          <a href={`/kol/${kolProfile.handle}`} target="_blank" rel="noopener noreferrer" className={secondary}>
-            {kolStudio.viewPublic}
-          </a>
-        ) : undefined
-      }
-      account={accountCard}
+      actions={actions}
+      intro={editForm}
       onRemove={editing ? removeGear : undefined}
       saved={savedTab}
-      extra={kolTabs}
       gearTop={
         <>
           <GearManager title={T.addTitle} />
