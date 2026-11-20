@@ -16,6 +16,7 @@ const APP_H = SCREEN_H - STATUS_H;
 const EAR_W = (SCREEN_W - 83) / 2;
 const BUTTON = 3; // phím cạnh nhô ra ngoài khung
 const SHADOW_PAD = 12; // chừa chỗ cho bóng đổ để không bị cắt ngang
+const FULL_W = OUTER_W + 2 * (BUTTON + SHADOW_PAD);
 
 // Ẩn thanh cuộn trong iframe cùng origin: app /console-app không đổi, chỉ thêm style khi tải xong.
 const NO_SCROLLBAR_ID = "phone-frame-noscroll";
@@ -30,9 +31,10 @@ export default function PhoneFrame({ children }: { children: React.ReactNode }) 
     const el = ref.current;
     if (!el) return;
     const fit = () => {
-      const byWidth = el.clientWidth / (OUTER_W + 2 * (BUTTON + SHADOW_PAD));
-      // Cao hết phần còn lại của cửa sổ ở mọi bề ngang (/console không có thanh trên)
-      const byHeight = Math.max(320, innerHeight - el.getBoundingClientRect().top - 12) / OUTER_H;
+      // Theo cửa sổ, không theo ô chứa: ô giữa lưới /console co theo chính khung (auto), đo ô sẽ thành vòng lặp.
+      const byWidth = (document.documentElement.clientWidth - 32) / FULL_W;
+      // Cao hết cửa sổ, chừa 12px trên dưới (/console không có thanh trên, khung căn giữa dọc)
+      const byHeight = Math.max(320, innerHeight - 24) / OUTER_H;
       setScale(Math.min(1, byWidth, byHeight));
     };
     fit();
@@ -62,7 +64,7 @@ export default function PhoneFrame({ children }: { children: React.ReactNode }) 
   }, []);
 
   return (
-    <div ref={ref} className="flex w-full justify-center overflow-x-clip" style={{ height: OUTER_H * scale }}>
+    <div ref={ref} className="flex justify-center overflow-x-clip" style={{ width: FULL_W * scale, height: OUTER_H * scale }}>
       <div className="relative shrink-0 origin-top" style={{ width: OUTER_W, height: OUTER_H, transform: `scale(${scale})` }}>
         {/* Phím cạnh: action, âm lượng bên trái; nguồn bên phải */}
         <span aria-hidden="true" className="absolute" style={{ left: -BUTTON, top: 150, width: BUTTON, height: 32, borderRadius: 2, background: "var(--device-metal)" }} />
