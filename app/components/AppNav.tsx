@@ -103,8 +103,9 @@ export function AppSidebar() {
   if (pathname === "/" || wide) return null;
   return (
     <>
-      <aside className="app-sidebar glass pointer-events-none fixed inset-y-0 left-0 z-50 hidden w-sidebar border-r border-separator lg:block">
-        <div className="pointer-events-auto flex h-sidebar-head flex-col border-b border-separator px-3">
+      <aside className="app-sidebar pointer-events-none fixed inset-y-0 left-0 z-50 hidden w-sidebar border-r border-separator lg:block">
+        {/* Kính chỉ ở phần đầu (L1): phần dưới trong suốt để cột index của SplitLayout nằm dưới vẫn đọc được */}
+        <div className="glass pointer-events-auto flex h-sidebar-head flex-col border-b border-separator px-3">
           <div className="flex h-14 shrink-0 items-center">
             <Logo />
           </div>
