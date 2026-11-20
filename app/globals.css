@@ -132,9 +132,9 @@
 
   /* Khung iPhone (PhoneFrame): màu phần cứng, không thuộc token giao diện. Đổi finish ở --device-metal. */
   --device-black: #0a0a0b; /* viền màn hình và Dynamic Island */
-  --device-metal: linear-gradient(145deg, #f2f2f4 0%, #c9cace 45%, #9da0a6 100%); /* khung thép (Silver) */
-  --device-rim: rgb(255 255 255 / 0.45); /* đường viền sáng 1px quanh khung kim loại */
-  --device-shadow: 0 24px 40px -22px rgb(0 0 0 / 0.3);
+  --device-metal: var(--color-bg); /* khung cùng màu nền trang để điện thoại liền với web (seamless) */
+  --device-rim: rgb(0 0 0 / 0.06); /* viền tóc rất nhạt, chỉ đủ thấy mép khung trên nền cùng màu */
+  --device-shadow: 0 0 #0000; /* không bóng (giữ dạng shadow vì ghép chung với inset trong PhoneFrame): khung chìm vào nền */
 
   /* Bố cục */
   --container-page: 100%; /* full width (chủ trang, 2026-11-09); đoạn văn dài tự giới hạn bằng max-w-2xl */
