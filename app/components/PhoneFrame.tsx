@@ -119,7 +119,6 @@ export default function PhoneFrame({ children }: { children: React.ReactNode }) 
 
           {/* Dynamic Island */}
           <div aria-hidden="true" className="absolute z-20" style={{ left: EAR_W, top: 11, width: 83, height: 37, borderRadius: 19, background: "var(--device-black)" }} />
-          <div aria-hidden="true" className="pointer-events-none absolute z-20 bg-label" style={{ left: (SCREEN_W - 134) / 2, bottom: 8, width: 134, height: 5, borderRadius: 3 }} />
         </div>
       </div>
     </div>
