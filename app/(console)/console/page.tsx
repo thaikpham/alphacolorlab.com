@@ -20,9 +20,7 @@ export default function ConsolePage() {
       <div className="mx-auto flex w-full max-w-article flex-col gap-8 md:grid md:grid-cols-2 md:items-start">
         <h1 className="sr-only">{t.title}</h1>
         <PhoneFrame>
-          <div className="relative min-h-0 flex-1 overflow-hidden rounded-badge bg-card max-sm:rounded-none">
-            <iframe src={APP} title={t.frameTitle} allow="clipboard-write" className="absolute inset-0 size-full border-0" />
-          </div>
+          <iframe src={APP} title={t.frameTitle} allow="clipboard-write" className="absolute inset-0 size-full border-0" />
         </PhoneFrame>
         <div className="mx-auto flex w-full max-w-sm flex-col gap-5">
           <AppDownloadCompact />
