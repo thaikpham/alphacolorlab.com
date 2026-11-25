@@ -14,7 +14,13 @@
     "sync:skill": "node --experimental-strip-types scripts/sync-alphaskill.ts",
     "check:sources": "node --experimental-strip-types scripts/check-sources.ts",
     "decode:scan": "node --experimental-strip-types scripts/decode-scan.ts",
-    "lighthouse": "node scripts/lighthouse.mjs"
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "cf:build": "opennextjs-cloudflare build",
+    "cf:deploy": "opennextjs-cloudflare deploy",
+    "cf:upload": "opennextjs-cloudflare upload",
+    "cf:preview": "opennextjs-cloudflare preview",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "dependencies": {
     "next": "16.4.5",
@@ -22,6 +28,7 @@
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@opennextjs/cloudflare": "1.20.18",
     "@tailwindcss/turbopack": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -29,6 +36,7 @@
     "chrome-launcher": "^1.2.3",
     "lighthouse": "^13.6.0",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "4.168.0"
   }
 }

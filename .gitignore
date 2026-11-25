@@ -42,3 +42,8 @@ next-env.d.ts
 
 # cache tải trang sony.jp của scripts/product-specs.ts
 /.cache/
+
+# cloudflare (OpenNext, wrangler)
+/.open-next/
+/.wrangler/
+.dev.vars*

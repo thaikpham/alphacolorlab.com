@@ -1,0 +1,3 @@
+# public/downloads/ chỉ là bản sao APK trên máy (>25 MiB), không đưa lên Cloudflare
+downloads/
+_worker.js
