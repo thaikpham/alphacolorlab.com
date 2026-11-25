@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react";
 import { glossary, kolSets, presetConsole, recallGuideText } from "@/app/content";
-import { PRESET_LIMITS, type PresetSlot } from "@/lib/presetSets";
+import { PRESET_LIMITS, type PresetSlot, type SlotDraft } from "@/lib/presetSets";
 import { downloadSetZip, type PresetSystem } from "@/lib/presetDownload";
 import { summaryRows } from "@/lib/presetSummary";
 import { DatImport } from "./DatImport";
@@ -12,8 +12,17 @@ import { SlotCard } from "./SlotCard";
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
 const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
 
-/** Bốn ô M1–M4 của một bộ: chọn ô, tên và ghi chú, chép từ ô khác, nạp từ file máy, chỉnh toàn bộ thông số, tải ZIP. Dùng ở /admin. Một lần chỉ mở một ô. */
-export function SlotDashboard({ setName, slots, onChange }: { setName: string; slots: PresetSlot[]; onChange: (next: PresetSlot[]) => void }) {
+/**
+ * Bốn ô M1–M4 của một bộ: chọn ô, tên và ghi chú, chép từ ô khác, nạp từ file máy, chỉnh toàn bộ thông số, tải ZIP. Dùng ở /admin. Một lần chỉ mở một ô.
+ * reset (tùy chọn): nút đặt lại cài đặt ô đang mở về reset.settings. labelErrors (tùy chọn): lỗi nhãn từng ô, hiện dưới ô tên và đánh dấu ô.
+ */
+export function SlotDashboard({ setName, slots, onChange, reset, labelErrors }: {
+  setName: string;
+  slots: PresetSlot[];
+  onChange: (next: PresetSlot[]) => void;
+  reset?: { label: string; settings: SlotDraft };
+  labelErrors?: (string | undefined)[];
+}) {
   const uid = useId();
   const [selected, setSelected] = useState(0);
   const [system, setSystem] = useState<PresetSystem>("pal");
@@ -42,7 +51,7 @@ export function SlotDashboard({ setName, slots, onChange }: { setName: string; s
               type="button"
               onClick={() => setSelected(i)}
               aria-pressed={selected === i}
-              className={`min-w-0 rounded-control border-2 p-3 text-left transition duration-micro ease-ios ${selected === i ? "border-accent bg-card shadow-card" : "border-transparent bg-fill hover:bg-fill-strong"}`}
+              className={`min-w-0 rounded-control border-2 p-3 text-left transition duration-micro ease-ios ${selected === i ? "border-accent bg-card shadow-card" : labelErrors?.[i] ? "border-danger bg-fill hover:bg-fill-strong" : "border-transparent bg-fill hover:bg-fill-strong"}`}
             >
               <span className="block truncate text-subhead font-semibold text-label">{`${presetConsole.copyFrom(i + 1)} · ${slot.label}`}</span>
               <span className="mt-1 block truncate text-footnote text-label">
@@ -58,7 +67,20 @@ export function SlotDashboard({ setName, slots, onChange }: { setName: string; s
           <label htmlFor={`${uid}-l`} className="mb-1.5 block text-footnote font-medium text-secondary">
             {kolSets.slotLabel}
           </label>
-          <input id={`${uid}-l`} value={current.label} maxLength={PRESET_LIMITS.slotLabel} onChange={(e) => patch(selected, { label: e.target.value })} className={field} />
+          <input
+            id={`${uid}-l`}
+            value={current.label}
+            maxLength={PRESET_LIMITS.slotLabel}
+            onChange={(e) => patch(selected, { label: e.target.value })}
+            aria-invalid={!!labelErrors?.[selected]}
+            aria-describedby={labelErrors?.[selected] ? `${uid}-le` : undefined}
+            className={`${field} ${labelErrors?.[selected] ? "border-danger" : ""}`}
+          />
+          {labelErrors?.[selected] && (
+            <p id={`${uid}-le`} className="mt-1.5 text-footnote font-medium text-danger">
+              {labelErrors[selected]}
+            </p>
+          )}
         </div>
         <div>
           <label htmlFor={`${uid}-o`} className="mb-1.5 block text-footnote font-medium text-secondary">
@@ -81,6 +103,15 @@ export function SlotDashboard({ setName, slots, onChange }: { setName: string; s
               {presetConsole.copyFrom(k + 1)}
             </button>
           ))}
+          {reset && (
+            <button
+              type="button"
+              onClick={() => patch(selected, { settings: structuredClone(reset.settings) })}
+              className="inline-flex h-11 items-center rounded-full px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill"
+            >
+              {reset.label}
+            </button>
+          )}
         </div>
       </div>
 
