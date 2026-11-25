@@ -45,3 +45,8 @@ next-env.d.ts
 
 # ảnh chụp kiểm tra giao diện (puppeteer)
 /.screenshots/
+
+# cloudflare (OpenNext, wrangler)
+/.open-next/
+/.wrangler/
+.dev.vars*
