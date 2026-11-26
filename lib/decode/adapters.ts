@@ -168,6 +168,20 @@ export const ZVE_WB_CODES: Record<string, number> = {
   shade: 4, // plan_zve10_1 M1
   "fluorescent-2": 5, // plan_zve10_1 M2
   flash: 10, // plan_zve10_1 M3
+  "fluorescent-1": 8, // plan_zve10_2 M1
+  incandescent: 9, // plan_zve10_2 M2
+  "fluorescent-4": 7, // plan_zve10_2 M3
+  underwater: 18, // plan_zve10_2 M4
+};
+
+// Mã DRO/Auto HDR của ZV-E10: bộ bốn byte 0x203 · 0x205 · 0x209 · 0x20B ghép thành "a/b/c/d".
+// off = plan_zve10_2 M1–M2; dro-auto = plan_zve10_2 M3–M4 (0x209 đổi 0 → 1; chủ dự án xem lại trên máy sau khi lưu M4: D-Range Opt. Auto); hdrauto = plan_zve10_1 M4.
+// plan_zve10_1 M1–M3 đọc "2/0/1/0", khác DRO Auto, nên ô M3 của lượt đó gán nhãn sai (máy đang ở một mức DRO khác, không đổi byte so với M2).
+// Chưa gắn nhãn (không có trong bảng, valueId null): giả thuyết 0x203 là mức DRO (Lv2), chưa xác minh.
+export const ZVE_DRO_CODES: Record<string, string> = {
+  off: "0/0/0/0", // plan_zve10_2 M1–M2
+  "dro-auto": "0/0/1/0", // plan_zve10_2 M3–M4
+  hdrauto: "0/1/1/1", // plan_zve10_1 M4
 };
 
 // Bù phơi sáng ZV-E10 tại 0x1DA: byte có dấu, bước 1/3 EV (plan_zve10_1: M1 +1.0 = 3, M2 −1.0 = 253; file máy lưu ở 0.0 = 0)
@@ -186,6 +200,48 @@ function wbMode(model: "zve10" | "a6400"): Codec {
     codecValues: [],
     read(bytes) {
       if (off === null || !valid(bytes)) return null;
+      const raw = readRule(bytes, off, 1);
+      return { valueId: raw === null ? null : nameFromCode(table, raw), raw };
+    },
+    codeOf: tableCode(table),
+    staticConfirmed: [],
+  };
+}
+
+// DRO/Auto HDR ZV-E10: raw là "a/b/c/d" từ 0x203 · 0x205 · 0x209 · 0x20B; valueId theo ZVE_DRO_CODES (không có mã thì null: raw vẫn đọc được)
+function zveDro(): Codec {
+  const offs = [0x203, 0x205, 0x209, 0x20b];
+  return {
+    settingId: "dro",
+    located: true,
+    where: offs.map((o) => hex(o)).join(" · "),
+    owns: offs,
+    codecValues: [],
+    read(bytes) {
+      if (!decodeZve(bytes)) return null;
+      const raw = offs.map((o) => bytes[o]).join("/");
+      return { valueId: Object.keys(ZVE_DRO_CODES).find((k) => ZVE_DRO_CODES[k] === raw) ?? null, raw };
+    },
+    codeOf: (valueId) => ZVE_DRO_CODES[valueId] ?? null,
+    staticConfirmed: [],
+  };
+}
+
+// ISO tối đa (0x27C) và ISO tối thiểu (0x27E) của ZV-E10, enum một byte (plan_zve10_2). Chỉ có mã đã quan sát trong bảng;
+// isoMin 100 = 11 và 400 = 17 là ngoại suy, chưa quan sát nên không đưa vào bảng.
+export const ZVE_ISO_MAX_CODES: Record<string, number> = { "1600": 23, "3200": 26, "6400": 29 };
+export const ZVE_ISO_MIN_CODES: Record<string, number> = { "200": 14 };
+
+// Codec enum một byte cho ISO ZV-E10: valueId theo bảng (mã chưa có thì null), raw là byte tại off
+function zveIso(settingId: string, off: number, table: Record<string, number>): Codec {
+  return {
+    settingId,
+    located: true,
+    where: hex(off),
+    owns: [off],
+    codecValues: [],
+    read(bytes) {
+      if (!decodeZve(bytes)) return null;
       const raw = readRule(bytes, off, 1);
       return { valueId: raw === null ? null : nameFromCode(table, raw), raw };
     },
@@ -603,7 +659,9 @@ function a7c2Core(): Codec[] {
 
 function builtFor(model: DecodeModel): Codec[] {
   if (model === "a7c2") return [...a7c2Adapters(), ...a7c2Core()];
-  return model === "zve10" ? [...zveAndA6400("zve10"), ...zveCore()] : [...zveAndA6400("a6400"), ...a6400Core()];
+  return model === "zve10"
+    ? [...zveAndA6400("zve10"), zveDro(), zveIso("isoMax", 0x27c, ZVE_ISO_MAX_CODES), zveIso("isoMin", 0x27e, ZVE_ISO_MIN_CODES), ...zveCore()]
+    : [...zveAndA6400("a6400"), ...a6400Core()];
 }
 
 /**

@@ -1,3 +1,6 @@
+-- REMOVED 2026-11-20: Google sign-in, comments, account sync and KOL features were removed from the site.
+-- All user data in the AUTH project was deleted (backup in schema backup_20261120). Kept for history only; do not re-run.
+
 -- Comments, replies and hearts on every product, recipe, blog post, learning path and knowledge note.
 -- AUTH project (nqeedlgzaewccqztqvik, "web system"), where Google sign-in lives. Applied 2026-11-09 as migrations
 -- community_comments_likes_user_state + community_harden_functions.

@@ -3,8 +3,9 @@
 <!-- Tạo bởi design/tokens/build.mjs. Không sửa tay. -->
 
 Chuẩn: WCAG 2.x AA. Chữ ≥ 4.5:1, không phải chữ ≥ 3:1.
+Chữ trên kính: tint (sau scrim) trộn lên #000 và #fff thuần, lấy trường hợp xấu nhất.
 
-Tổng: 59 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên bg).
+Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên bg).
 
 | Chế độ | Loại | Màu | Nền | Tỉ lệ | Yêu cầu | Kết quả |
 |---|---|---|---|---|---|---|
@@ -39,6 +40,11 @@ Tổng: 59 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Sáng | Không phải chữ | app-wiki | card-elevated | 3.85:1 | ≥ 3:1 | Đạt |
 | Sáng | Không phải chữ | app-blog | card-elevated | 5.67:1 | ≥ 3:1 | Đạt |
 | Sáng | Chữ | on-accent | accent | 5.18:1 | ≥ 4.5:1 | Đạt |
+| Sáng | Chữ trên kính | label | glass-regular | 12.10:1 | ≥ 4.5:1 | Đạt |
+| Sáng | Chữ trên kính | secondary | glass-regular | 4.90:1 | ≥ 4.5:1 | Đạt |
+| Sáng | Chữ trên kính | label | glass-clear | 11.48:1 | ≥ 4.5:1 | Đạt |
+| Sáng | Chữ trên kính | secondary | glass-clear | 4.65:1 | ≥ 4.5:1 | Đạt |
+| Sáng | Chữ trên kính | on-accent | glass-prominent | 4.57:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ | label | bg | 19.29:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ | secondary | bg | 8.16:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ | accent-text | bg | 8.95:1 | ≥ 4.5:1 | Đạt |
@@ -67,6 +73,11 @@ Tổng: 59 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Tối | Không phải chữ | app-wiki | card-elevated | 6.01:1 | ≥ 3:1 | Đạt |
 | Tối | Không phải chữ | app-blog | card-elevated | 4.80:1 | ≥ 3:1 | Đạt |
 | Tối | Chữ | on-accent | accent | 5.18:1 | ≥ 4.5:1 | Đạt |
+| Tối | Chữ trên kính | label | glass-regular | 12.12:1 | ≥ 4.5:1 | Đạt |
+| Tối | Chữ trên kính | secondary | glass-regular | 5.13:1 | ≥ 4.5:1 | Đạt |
+| Tối | Chữ trên kính | label | glass-clear | 11.77:1 | ≥ 4.5:1 | Đạt |
+| Tối | Chữ trên kính | secondary | glass-clear | 4.98:1 | ≥ 4.5:1 | Đạt |
+| Tối | Chữ trên kính | on-accent | glass-prominent | 5.19:1 | ≥ 4.5:1 | Đạt |
 
 ## Không kiểm tra
 

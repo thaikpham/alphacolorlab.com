@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 import { loadGearIds, parseGear, type GearBag } from "./gear.ts";
 
-// Hồ sơ người dùng ở /tai-khoan: username, bio, link. Lưu trong localStorage ("user-profile"), đồng bộ theo tài khoản (lib/userState).
+// Hồ sơ người dùng ở /tai-khoan: username, bio, link. Lưu trong localStorage ("user-profile"), chỉ trên máy này.
 // Chia sẻ hồ sơ không cần server: cả hồ sơ + túi đồ nén vào phần # của link /ho-so (không gửi lên máy chủ khi mở).
 
 export interface Profile {

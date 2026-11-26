@@ -48,7 +48,7 @@ export function ProfileTabs({ base, label, tabs, active, onSelect }: { base: str
             tabIndex={on ? 0 : -1}
             onClick={() => onSelect(t.id)}
             onKeyDown={(e) => onKey(e, i)}
-            className={`inline-flex h-12 shrink-0 items-center gap-1.5 border-b-2 px-4 text-subhead font-semibold transition-colors ${on ? "border-accent text-label" : "border-transparent text-secondary hover:bg-fill"}`}
+            className={`inline-flex h-12 shrink-0 items-center gap-1.5 border-b-2 px-4 text-subhead font-semibold transition-colors duration-micro ease-ios ${on ? "border-accent text-label" : "border-transparent text-secondary hover:bg-fill"}`}
           >
             {t.label}
             {t.count !== undefined && <span className="tabular-nums text-secondary">{t.count}</span>}

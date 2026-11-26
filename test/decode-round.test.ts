@@ -1,10 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { generateMission } from "../lib/decode/mission.ts";
 import { verify } from "../lib/decode/verify.ts";
 import { getCatalog, labelOf, settingOf } from "../lib/decode/catalog.ts";
 import { settingDir, readSettingFiles } from "../lib/decode/card.ts";
-import type { CardFile, Verification } from "../lib/decode/types.ts";
+import type { CardFile, Mission, Verification } from "../lib/decode/types.ts";
 import type { FileSystemDirectoryHandle, FileSystemFileHandle, File } from "../lib/cardWriter.ts";
 
 /**
@@ -181,6 +182,19 @@ test("verify: requires exactly 4 files", () => {
   const v = verify(mission, files, "en");
   assert.equal(v.ok, false);
   assert.ok(v.retrySlots.length > 0);
+});
+
+test("verify: lượt ZV-E10 plan_zve10_2 đạt ok, không có ô cần chụp lại (ô 4 focusArea đọc raw đúng mã)", () => {
+  const dir = "test/fixtures/rounds/zve10/plan_zve10_2";
+  const mission = JSON.parse(readFileSync(`${dir}/mission.json`, "utf8")) as Mission;
+  const files: CardFile[] = [1, 2, 3, 4].map((slot) => ({
+    folder: `M${slot}`,
+    name: `CAMPR0${slot}P.DAT`,
+    bytes: new Uint8Array(readFileSync(`${dir}/CAMPR0${slot}P.DAT`)),
+  }));
+  const v = verify(mission, files, "en");
+  assert.equal(v.ok, true);
+  assert.deepEqual(v.retrySlots, []);
 });
 
 test("verify: checks file sizes", () => {

@@ -1,7 +1,7 @@
 "use client";
 
 // Bảng tham số giải mã. Chỉ dùng trong AdminDecode (sau cổng /admin/decode).
-// Nhận rows và summaries qua props (dữ liệu từ /admin/decode/data), không đọc lib/decode lúc chạy.
+// Nhận rows và summaries qua props (dữ liệu do trang /admin/decode tính trên server), không đọc lib/decode lúc chạy.
 import { Fragment, useState } from "react";
 import { cameraModels, codecSettingLabels, decodeConsole } from "@/app/content";
 import type { TableCell, TableRow } from "@/lib/decode/table";
@@ -19,7 +19,7 @@ const VALUE_TONE: Record<ValueStatus, string> = {
 };
 const STATUSES: ValueStatus[] = ["confirmed", "predicted", "pending", "unknown"];
 export const segment = (on: boolean) =>
-  `h-11 px-4 rounded-badge text-subhead transition ${on ? "bg-card shadow-thumb font-semibold text-label" : "font-medium text-label hover:bg-fill-strong"}`;
+  `h-11 px-4 rounded-badge text-subhead transition duration-micro ease-ios ${on ? "bg-card shadow-thumb font-semibold text-label" : "font-medium text-label hover:bg-fill-strong"}`;
 
 // Cài đặt chỉ có trong codec: nhãn tiếng Việt từ codecSettingLabels; id lạ thì dùng nhãn gốc của hàng
 const rowLabel = (row: TableRow) => (!row.inCatalog && codecSettingLabels[row.settingId]) || row.label.vi;
@@ -128,7 +128,7 @@ function RowDetail({
           type="button"
           aria-pressed={focused}
           onClick={() => onToggle(row.settingId)}
-          className={`h-11 px-4 rounded-full text-subhead font-semibold transition-colors ${focused ? "bg-accent/10 text-accent-text" : "bg-fill text-label hover:bg-fill-strong"}`}
+          className={`h-11 px-4 rounded-full text-subhead font-semibold transition-colors duration-micro ease-ios ${focused ? "bg-accent/10 text-accent-text" : "bg-fill text-label hover:bg-fill-strong"}`}
         >
           {focused ? t.priorityOn : t.priority}
         </button>

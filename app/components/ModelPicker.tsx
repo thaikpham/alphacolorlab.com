@@ -24,7 +24,7 @@ export function Status({ id }: { id?: string }) {
 /** Nút chuyển sang một máy, ví dụ "Tôi dùng ZV-E10" trên /tao-m1-m4 khi máy đang chọn chưa giải mã. */
 export function UseModelButton({ id, children }: { id: ModelId; children: React.ReactNode }) {
   return (
-    <button type="button" onClick={() => setModel(id)} className="h-11 rounded-full bg-accent/10 px-5 text-subhead font-semibold text-accent-text transition-colors hover:bg-accent/15">
+    <button type="button" onClick={() => setModel(id)} className="h-11 rounded-full bg-accent/10 px-5 text-subhead font-semibold text-accent-text transition-colors duration-micro ease-ios hover:bg-accent/15">
       {children}
     </button>
   );
@@ -51,7 +51,7 @@ export function ModelPicker() {
               <span className="shrink-0 whitespace-nowrap">· {current.code}</span>
             </span>
           </span>
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="shrink-0 text-tertiary transition-transform duration-300 ease-ios group-open:rotate-180">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="shrink-0 text-tertiary transition-transform duration-medium ease-ios group-open:rotate-180">
             <path d="M4 6l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </summary>
@@ -65,7 +65,7 @@ export function ModelPicker() {
                   type="button"
                   onClick={() => setMenu(g.menu)}
                   aria-pressed={menu === g.menu}
-                  className={`flex-1 h-11 rounded-badge text-subhead font-medium transition ${
+                  className={`flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${
                     menu === g.menu ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"
                   }`}
                 >
@@ -83,7 +83,7 @@ export function ModelPicker() {
                   <li key={b.code}>
                     <label
                       className={`flex min-h-11 items-center gap-3 px-4 py-2.5 has-focus-visible:ring-2 has-focus-visible:ring-inset has-focus-visible:ring-accent ${
-                        b.id ? "cursor-pointer transition-colors hover:bg-fill" : ""
+                        b.id ? "cursor-pointer transition-colors duration-micro ease-ios hover:bg-fill" : ""
                       }`}
                     >
                       <input
@@ -120,7 +120,7 @@ export function ModelPicker() {
         </div>
       </details>
       {current.decoded && (
-        <Link href="/console" className="inline-flex h-11 shrink-0 items-center whitespace-nowrap rounded-full bg-fill px-4 text-subhead font-semibold text-accent-text transition-colors hover:bg-fill-strong">
+        <Link href="/console" className="inline-flex h-11 shrink-0 items-center whitespace-nowrap rounded-full bg-fill px-4 text-subhead font-semibold text-accent-text transition-colors duration-micro ease-ios hover:bg-fill-strong">
           {C.makeSet}
         </Link>
       )}

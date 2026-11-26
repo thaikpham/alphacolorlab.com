@@ -6,7 +6,7 @@ import Link from "next/link";
 import { nav } from "@/app/content";
 import { useWideBrowse } from "@/lib/indexView";
 import { SearchField } from "./SearchField";
-import { AccountButton } from "./AccountButton";
+import { SettingsButton } from "./SettingsButton";
 
 const isActive = (pathname: string, match: string[]) =>
   match.some((m) => pathname === m || pathname.startsWith(`${m}/`));
@@ -19,7 +19,7 @@ const appColors = {
 };
 
 const LG = "(width >= 64rem)";
-/** Từ lg chưa. Tìm kiếm và avatar chỉ mount ở một nơi (thanh trên hoặc thanh dọc): menu avatar có id cố định, đồng bộ tài khoản chạy một lần. */
+/** Từ lg chưa. Tìm kiếm và nút cài đặt chỉ mount ở một nơi (thanh trên hoặc thanh dọc): menu cài đặt có id cố định, đồng bộ tài khoản chạy một lần. */
 const useLg = () =>
   useSyncExternalStore(
     (cb) => {
@@ -43,7 +43,7 @@ function Logo({ className }: { className?: string }) {
         type="button"
         popoverTarget={id}
         aria-label={`${nav.tabBarLabel}: ${current?.label ?? nav.siteName}`}
-        className={`flex min-h-11 min-w-11 shrink-0 items-center gap-2 rounded-control px-1 transition-colors hover:bg-fill active:bg-fill-strong ${className ?? ""}`}
+        className={`flex min-h-11 min-w-11 shrink-0 items-center gap-2 rounded-control px-1 transition-colors duration-micro ease-ios hover:bg-fill active:bg-fill-strong ${className ?? ""}`}
       >
         <div className="grid grid-cols-3 gap-0.5">
           {[...Array(9)].map((_, i) => (
@@ -59,7 +59,7 @@ function Logo({ className }: { className?: string }) {
             href={app.href}
             aria-current={app === current ? "page" : undefined}
             onClick={(e) => e.currentTarget.closest<HTMLElement>("[popover]")?.hidePopover()}
-            className={`flex min-h-11 items-center gap-3 rounded-control px-3 text-subhead font-semibold transition-colors hover:bg-fill ${app === current ? "bg-fill" : ""}`}
+            className={`flex min-h-11 items-center gap-3 rounded-control px-3 text-subhead font-semibold transition-colors duration-micro ease-ios hover:bg-fill ${app === current ? "bg-fill" : ""}`}
           >
             <span aria-hidden="true" className={`size-2 shrink-0 rounded-full ${appColors[app.href as keyof typeof appColors]}`} />
             {app.label}
@@ -70,10 +70,10 @@ function Logo({ className }: { className?: string }) {
   );
 }
 
-/** Thanh trên cùng: dưới lg, và từ lg chỉ khi `wide` (Blog/Wiki ở Lưới và /admin, không có thanh dọc). Dưới lg: launcher trái, tìm kiếm + avatar phải;
+/** Thanh trên cùng: dưới lg, và từ lg chỉ khi `wide` (Blog/Wiki ở Lưới và /admin, không có thanh dọc). Dưới lg: launcher trái, tìm kiếm + nút cài đặt phải;
  * đổi app bằng launcher, không có thanh tab ở đáy.
- * Từ lg khi wide: ba vùng cùng hàng h-14, logo trái đúng chỗ như thanh dọc, tìm kiếm giữa (cột 28rem), avatar phải.
- * Avatar luôn bọc một div (không đổi cây DOM khi bấm núm Danh sách/Lưới, menu không đóng); `lg:contents` để tìm kiếm và avatar thành ô của lưới. */
+ * Từ lg khi wide: ba vùng cùng hàng h-14, logo trái đúng chỗ như thanh dọc, tìm kiếm giữa (cột 28rem), nút cài đặt phải.
+ * Nút cài đặt luôn bọc một div (không đổi cây DOM khi bấm núm Danh sách/Lưới, menu không đóng); `lg:contents` để tìm kiếm và nút cài đặt thành ô của lưới. */
 export function AppNav() {
   const pathname = usePathname();
   const lg = useLg();
@@ -85,14 +85,14 @@ export function AppNav() {
       <div className={`ml-auto flex min-w-0 items-center gap-1 ${wide ? "lg:contents" : ""}`}>
         {pathname !== "/search" && <SearchField />}
         <div className={wide ? "lg:justify-self-end" : undefined}>
-          <AccountButton />
+          <SettingsButton />
         </div>
       </div>
     </div>
   );
 }
 
-/** Thanh điều hướng dọc (từ lg): launcher, tìm kiếm, cao đúng `h-sidebar-head`. Avatar không nằm trong thanh: nút cố định góc trên phải (xem return).
+/** Thanh điều hướng dọc (từ lg): launcher, tìm kiếm, cao đúng `h-sidebar-head`. Nút cài đặt không nằm trong thanh: nút cố định góc trên phải (xem return).
  * Thanh trong suốt, không nhận chuột (chỉ phần đầu có nền) và nằm trên index (z-50) để gợi ý tìm kiếm không bị che.
  * Phần dưới là index của app đang mở: cột index của SplitLayout cố định ngay dưới (`top-sidebar-head`). Landing không có.
  * Blog và Wiki ở Lưới và /admin cũng không có (`wide`): thanh trên cùng của AppNav thay chỗ từ lg. */
@@ -104,19 +104,29 @@ export function AppSidebar() {
   return (
     <>
       <aside className="app-sidebar pointer-events-none fixed inset-y-0 left-0 z-50 hidden w-sidebar border-r border-separator lg:block">
-        <div className="pointer-events-auto flex h-sidebar-head flex-col border-b border-separator bg-bg px-3">
+        {/* Kính chỉ ở phần đầu (L1): phần dưới trong suốt để cột index của SplitLayout nằm dưới vẫn đọc được */}
+        <div className="glass pointer-events-auto flex h-sidebar-head flex-col border-b border-separator px-3">
           <div className="flex h-14 shrink-0 items-center">
             <Logo />
           </div>
           {lg && pathname !== "/search" && <div className="flex"><SearchField /></div>}
         </div>
       </aside>
-      {/* Avatar luôn ở góc trên phải mọi màn có thanh dọc; lề phải của #main-content (--spacing-avatar-gutter) giữ chỗ cho nó */}
+      {/* Nút cài đặt luôn ở góc trên phải mọi màn có thanh dọc; lề phải của #main-content (--spacing-avatar-gutter) giữ chỗ cho nó */}
       {lg && (
-        <div className="fixed top-4 right-4 z-50 rounded-full bg-card shadow-thumb">
-          <AccountButton />
+        <div className="fixed top-4 right-4 z-50 rounded-full glass-clear shadow-thumb">
+          <SettingsButton />
         </div>
       )}
     </>
+  );
+}
+
+/** /console không có thanh trên và không có nút cài đặt của web (cài đặt nằm trong app, bánh răng ở header): chỉ launcher (không nền) nổi ở góc trên trái, nằm trên lớp nền (z-0) dưới khung điện thoại, để điện thoại cao hết màn hình. */
+export function ConsoleLauncher() {
+  return (
+    <div className="fixed top-3 left-3 z-0">
+      <Logo />
+    </div>
   );
 }

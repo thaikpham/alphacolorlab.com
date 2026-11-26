@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { decodeConsole } from "@/app/content";
-import { getSession } from "@/lib/auth";
 import type { CardFile, DecodeModel, Finding, Mission, RoundFile, Verification } from "@/lib/decode/types";
 import { isSupported, writeAndVerify } from "@/lib/cardWriter";
 import { readSettingFiles, settingDir } from "@/lib/decode/card";
@@ -12,6 +11,7 @@ import { labelOf, settingOf } from "@/lib/decode/catalog";
 import { addLocal, readLocal } from "@/app/components/decode/localStore";
 import { fetchPlan } from "@/app/components/decode/planClient";
 import { makeZip } from "@/lib/zve10/zip";
+import { animatedClose, openDialog } from "@/lib/dialogClose";
 
 type Screen = "backup" | "mission" | "verify";
 
@@ -54,8 +54,8 @@ export function RoundRunner({
   const supported = useSyncExternalStore(noop, isSupported, () => false);
 
   useEffect(() => {
-    if (open) dialogRef.current?.showModal();
-    else dialogRef.current?.close();
+    if (open) openDialog(dialogRef.current);
+    else animatedClose(dialogRef.current);
   }, [open]);
 
   // Đóng khi đang lập lượt: hủy yêu cầu để không cập nhật state sau khi unmount
@@ -164,14 +164,14 @@ export function RoundRunner({
     <>
       <button
         onClick={() => setOpen(true)}
-        className="h-12 px-6 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors inline-flex items-center justify-center"
+        className="h-12 px-6 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios inline-flex items-center justify-center"
       >
         {c.start}
       </button>
 
       <dialog
         ref={dialogRef}
-        className="m-auto fixed inset-0 z-50 p-4 sm:p-6 rounded-card bg-card shadow-card w-full max-w-dialog h-fit max-h-dvh overflow-y-auto"
+        className="dialog-sheet m-auto fixed inset-0 z-50 p-4 sm:p-6 rounded-card bg-card shadow-card w-full max-w-dialog h-fit max-h-dvh overflow-y-auto"
         onClose={onDialogClose}
         onCancel={(e) => e.preventDefault()}
       >
@@ -184,7 +184,7 @@ export function RoundRunner({
           <button
             onClick={() => setOpen(false)}
             aria-label="Đóng"
-            className="relative flex-shrink-0 w-8 h-8 flex items-center justify-center text-secondary hover:text-label transition-colors rounded-full hover:bg-fill after:absolute after:inset-x-0 after:-inset-y-1.5"
+            className="relative flex-shrink-0 w-8 h-8 flex items-center justify-center text-secondary hover:text-label transition-colors duration-micro ease-ios rounded-full hover:bg-fill after:absolute after:inset-x-0 after:-inset-y-1.5"
           >
             <CloseIcon />
           </button>
@@ -215,7 +215,7 @@ export function RoundRunner({
               <button
                 onClick={pickCard}
                 disabled={cardLoading || !supported}
-                className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors disabled:opacity-50"
+                className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios disabled:opacity-50"
               >
                 {cardLoading ? c.selecting : c.selectCard}
               </button>
@@ -225,7 +225,7 @@ export function RoundRunner({
                 <a
                   href={backupZipUrl}
                   download="backup.zip"
-                  className="block w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors text-center leading-11"
+                  className="block w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios text-center leading-11"
                 >
                   {c.downloadBackup}
                 </a>
@@ -235,14 +235,14 @@ export function RoundRunner({
             <div className="flex gap-3">
               <button
                 onClick={() => setOpen(false)}
-                className="flex-1 h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors"
+                className="flex-1 h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors duration-micro ease-ios"
               >
                 {c.close}
               </button>
               <button
                 onClick={startMission}
                 disabled={planning || !beforeFiles}
-                className="flex-1 h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 transition disabled:opacity-50"
+                className="flex-1 h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 transition duration-micro ease-ios disabled:opacity-50"
               >
                 {planning ? decodeConsole.next.loading : c.next}
               </button>
@@ -274,7 +274,7 @@ export function RoundRunner({
                       );
                     })}
                   </div>
-                  <label className="flex gap-2 items-center px-4 py-3 hover:bg-fill transition-colors cursor-pointer">
+                  <label className="flex gap-2 items-center px-4 py-3 hover:bg-fill transition-colors duration-micro ease-ios cursor-pointer">
                     <input
                       type="checkbox"
                       checked={savedSlots.includes(slot.slot)}
@@ -292,14 +292,14 @@ export function RoundRunner({
             <div className="flex gap-3">
               <button
                 onClick={() => setScreen("backup")}
-                className="flex-1 h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors"
+                className="flex-1 h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors duration-micro ease-ios"
               >
                 {c.back}
               </button>
               <button
                 onClick={readCard}
                 disabled={savedSlots.length < 4}
-                className="flex-1 h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 disabled:opacity-40 disabled:cursor-not-allowed transition"
+                className="flex-1 h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 disabled:opacity-40 disabled:cursor-not-allowed transition duration-micro ease-ios"
               >
                 {c.readCard}
               </button>
@@ -351,7 +351,7 @@ export function RoundRunner({
             {!verifying && (verifyError || (verification && !verification.ok)) && (
               <button
                 onClick={readCard}
-                className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors"
+                className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios"
               >
                 {c.readAgain}
               </button>
@@ -360,7 +360,7 @@ export function RoundRunner({
             {!verifying && beforeFiles && cardHandle && !showRestore && (
               <button
                 onClick={() => setShowRestore(true)}
-                className="h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors"
+                className="h-11 px-4 rounded-full text-subhead font-semibold text-accent-text hover:bg-accent/10 transition-colors duration-micro ease-ios"
               >
                 {c.restore}
               </button>
@@ -506,7 +506,6 @@ function FindingsBlock({ model, findings }: { model: DecodeModel; findings: Find
 }
 
 // Chỉ khi npm run dev: lưu lượt (đề bài + 4 file) vào test/fixtures/rounds, xem app/admin/decode/api/route.ts.
-// Gửi Bearer của phiên Google (getSession làm mới token); máy chủ kiểm tài khoản quản trị.
 function DevSaveRound({ mission, files }: { mission: Mission; files: CardFile[] }) {
   const [msg, setMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -523,16 +522,11 @@ function DevSaveRound({ mission, files }: { mission: Mission; files: CardFile[] 
             const list = files.flatMap((f) =>
               /^CAMPR0[1-4][NP]\.DAT$/i.test(f.name) ? [{ name: f.name.toUpperCase(), base64: toBase64(f.bytes) }] : []
             );
-            const token = (await getSession()).session?.accessToken;
             const res = await fetch("/admin/decode/api", {
               method: "POST",
-              headers: { "Content-Type": "application/json", ...(token ? { Authorization: `Bearer ${token}` } : {}) },
+              headers: { "Content-Type": "application/json" },
               body: JSON.stringify({ mission, files: list }),
             });
-            if (res.status === 401 || res.status === 403) {
-              setMsg(c.devNotAdmin);
-              return;
-            }
             const data = await res.json().catch(() => null);
             setMsg(data?.ok ? c.devSaved(String(data.dir)) : c.devFailed(String(data?.error ?? res.status)));
           } catch {
@@ -541,7 +535,7 @@ function DevSaveRound({ mission, files }: { mission: Mission; files: CardFile[] 
             setBusy(false);
           }
         }}
-        className="h-11 px-4 rounded-full bg-fill text-subhead font-semibold text-label hover:bg-fill-strong transition-colors disabled:opacity-40"
+        className="h-11 px-4 rounded-full bg-fill text-subhead font-semibold text-label hover:bg-fill-strong transition-colors duration-micro ease-ios disabled:opacity-40"
       >
         {c.devSave}
       </button>
@@ -598,7 +592,7 @@ function RestoreConfirm({
           setRestoring(false);
         }}
         disabled={restoring}
-        className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors disabled:opacity-50"
+        className="w-full h-11 rounded-full bg-accent/10 text-accent-text text-subhead font-semibold hover:bg-accent/15 transition-colors duration-micro ease-ios disabled:opacity-50"
       >
         {restoring ? c.restoring : c.restore}
       </button>

@@ -6,7 +6,7 @@ import { PP_FIELDS } from "./zve10/dat.ts";
 import { ppValue } from "./presetSets.ts";
 
 // Mod PP: bản chỉnh Picture Profile của một công thức Color Bank. Chỉ lưu các giá trị khác công thức gốc.
-// localStorage giữ ở key "pp-mods" (cũng là tên sự kiện), đồng bộ tài khoản qua lib/userState.ts.
+// localStorage giữ ở key "pp-mods" (cũng là tên sự kiện).
 // Ranh giới tin cậy: dữ liệu đọc từ localStorage hay từ máy khác đều qua parseMods, và giá trị qua cleanPatch.
 
 export type PpValues = Record<string, string | number>;

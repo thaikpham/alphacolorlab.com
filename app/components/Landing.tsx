@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { landing } from "@/app/content";
 import type { CGraph } from "@/lib/constellation";
 import { resetPersonalOff } from "@/lib/usePersonal";
-import { AccountButton } from "./AccountButton";
+import { SettingsButton } from "./SettingsButton";
 import { LandingGraph } from "./LandingGraph";
 
 /** Trang chủ "/" (không có thanh điều hướng) là một trang cuộn gồm hai màn hình:
@@ -45,9 +45,9 @@ export function Landing({ graph }: { graph: CGraph }) {
       <div className="fixed inset-x-0 top-0 z-0 h-dvh">
         <LandingGraph graph={graph} on={onGraph} />
       </div>
-      {/* Avatar và menu người dùng: đúng một nút ở mọi vị trí cuộn (đồng bộ tài khoản chạy một lần) */}
-      <div className="fixed top-2 right-2 z-20 rounded-full bg-card shadow-thumb md:top-4 md:right-4">
-        <AccountButton previewPersonal />
+      {/* Nút cài đặt và menu: đúng một nút ở mọi vị trí cuộn */}
+      <div className="fixed top-2 right-2 z-20 rounded-full glass-clear shadow-thumb md:top-4 md:right-4">
+        <SettingsButton previewPersonal />
       </div>
 
       <section aria-labelledby="gioi-thieu-title" className="intro-overlay relative z-10 flex h-dvh flex-col items-center justify-center overflow-x-clip px-4 py-24 text-center sm:px-6">
@@ -65,7 +65,7 @@ export function Landing({ graph }: { graph: CGraph }) {
             ))}
           </div>
         </div>
-        <button type="button" onClick={start} className="mt-10 inline-flex h-12 items-center gap-2 rounded-full bg-accent px-7 text-callout font-semibold text-on-accent transition-colors hover:bg-accent/90">
+        <button type="button" onClick={start} className="mt-10 press inline-flex h-12 items-center gap-2 rounded-full bg-accent px-7 text-callout font-semibold text-on-accent transition-colors duration-micro ease-ios hover:bg-accent/90">
           {landing.start}
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M8 3v10M4.5 9.5L8 13l3.5-3.5" />

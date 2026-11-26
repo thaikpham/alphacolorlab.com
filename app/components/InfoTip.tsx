@@ -68,7 +68,7 @@ export function InfoTip({ entry }: { entry: GlossaryEntry }) {
         onPointerEnter={(e) => e.pointerType === "mouse" && !isOpen() && show(false)}
         onPointerLeave={(e) => e.pointerType === "mouse" && !pinned.current && hide()}
         onClick={() => (isOpen() && pinned.current ? hide() : show(true))}
-        className="relative inline-grid size-5 shrink-0 place-items-center rounded-full text-secondary transition-colors hover:text-accent-text after:absolute after:-inset-3"
+        className="relative inline-grid size-5 shrink-0 place-items-center rounded-full text-secondary transition-colors duration-micro ease-ios hover:text-accent-text after:absolute after:-inset-3"
       >
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
           <circle cx="8" cy="8" r="6.25" stroke="currentColor" strokeWidth="1.5" />
@@ -81,7 +81,7 @@ export function InfoTip({ entry }: { entry: GlossaryEntry }) {
         id={id}
         popover="auto"
         role="tooltip"
-        className="infotip fixed inset-auto m-0 w-72 space-y-1.5 rounded-control border border-separator bg-card p-3 text-left text-footnote font-normal text-label shadow-card"
+        className="infotip glass fixed inset-auto m-0 w-72 space-y-1.5 rounded-control p-3 text-left text-footnote font-normal text-label shadow-floating"
       >
         <p className="text-subhead font-semibold">{entry.term}</p>
         {entry.lines.map((l, i) => (

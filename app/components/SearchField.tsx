@@ -134,7 +134,7 @@ export function SearchField() {
         role="listbox"
         aria-label={search.title}
         hidden={!shown}
-        className="absolute top-full left-0 right-0 z-50 mt-2 rounded-card bg-card border border-separator shadow-card divide-y divide-separator overflow-hidden"
+        className="absolute top-full left-0 right-0 z-50 mt-2 rounded-card suggest glass shadow-floating divide-y divide-separator overflow-hidden"
       >
         {options.map((o, i) => (
           <div

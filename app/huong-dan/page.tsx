@@ -35,7 +35,7 @@ export default function HelpPage() {
                 <details key={item.q} className="disclosure group">
                   <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-3 px-5 py-3 text-callout font-semibold">
                     {item.q}
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-secondary transition-transform duration-200 ease-ios group-open:rotate-180" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-secondary transition-transform duration-short ease-ios group-open:rotate-180" aria-hidden="true">
                       <path d="M6 8l4 4 4-4" />
                     </svg>
                   </summary>

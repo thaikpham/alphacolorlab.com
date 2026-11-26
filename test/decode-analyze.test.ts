@@ -199,6 +199,33 @@ test("localFindings: confirm và code thành values; locate thành located và v
   });
 });
 
+test("plan_zve10_1: dro ô 3 là mismatch (raw 2/0/1/0 chưa có nhãn), ô 4 là confirm hdrauto, không có locate cho dro", () => {
+  const dir = "test/fixtures/rounds/zve10/plan_zve10_1";
+  const m = JSON.parse(readFileSync(`${dir}/mission.json`, "utf8")) as Mission;
+  const files = [1, 2, 3, 4].map((slot) => ({ slot, bytes: load(`${dir}/CAMPR0${slot}P.DAT`) }));
+  const findings = analyzeRound(m, files);
+  const dro = findings.flatMap((f) =>
+    "settingId" in f && f.settingId === "dro" ? [{ kind: f.kind, slot: f.slot, valueId: f.valueId }] : []);
+  assert.deepStrictEqual(dro, [
+    { kind: "mismatch", slot: 3, valueId: "dro-auto" },
+    { kind: "confirm", slot: 4, valueId: "hdrauto" },
+  ]);
+  const mismatch = findings.find((f) => f.kind === "mismatch" && "settingId" in f && f.settingId === "dro");
+  assert.ok(mismatch && "raw" in mismatch && mismatch.raw === "2/0/1/0");
+});
+
+test("plan_zve10_2: không còn locate hoặc code; wb ×4, dro off (ô 1) và dro-auto (ô 3), isoMax ×3, isoMin 200 đều là confirm", () => {
+  const dir = "test/fixtures/rounds/zve10/plan_zve10_2";
+  const m = JSON.parse(readFileSync(`${dir}/mission.json`, "utf8")) as Mission;
+  const files = [1, 2, 3, 4].map((slot) => ({ slot, bytes: load(`${dir}/CAMPR0${slot}P.DAT`) }));
+  const findings = analyzeRound(m, files);
+  assert.ok(findings.every((f) => f.kind === "confirm"), JSON.stringify(findings.filter((f) => f.kind !== "confirm")));
+  const got = findings.map((f) => `${f.slot}:${"settingId" in f ? f.settingId : ""}=${f.valueId}`).sort();
+  for (const want of ["1:dro=off", "3:dro=dro-auto", "1:isoMax=1600", "2:isoMax=6400", "3:isoMax=3200", "4:isoMin=200", "1:wb=fluorescent-1", "2:wb=incandescent", "3:wb=fluorescent-4", "4:wb=underwater"]) {
+    assert.ok(got.includes(want), `thiếu ${want}`);
+  }
+});
+
 test("mergeLocal: hợp hai LocalFindings, bỏ trùng theo model + cài đặt + giá trị (hoặc model + cài đặt)", () => {
   const a: LocalFindings = {
     values: [{ model: "zve10", settingId: "seen", valueId: "on" }],

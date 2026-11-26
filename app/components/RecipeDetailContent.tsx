@@ -20,8 +20,8 @@ const InfoIcon = () => (
   </svg>
 );
 
-const grey = "inline-flex h-11 items-center justify-center rounded-full bg-fill px-4 text-subhead font-semibold text-label transition hover:bg-fill-strong";
-const danger = "inline-flex h-11 items-center justify-center rounded-full bg-danger-fill px-4 text-subhead font-semibold text-danger transition hover:opacity-80";
+const grey = "inline-flex h-11 items-center justify-center rounded-full bg-fill px-4 text-subhead font-semibold text-label transition duration-micro ease-ios hover:bg-fill-strong";
+const danger = "inline-flex h-11 items-center justify-center rounded-full bg-danger-fill px-4 text-subhead font-semibold text-danger transition duration-micro ease-ios hover:opacity-80";
 
 export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] }) {
   const model = useModel() || "zve10";
@@ -115,7 +115,7 @@ export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] })
       {/* White Balance */}
       <section className="mb-8 xl:col-start-1">
         <h2 className="text-title3 font-medium mb-3">
-          <Link href="/do-thi/colors?n=can-bang-trang-va-nhiet-do-mau" className="text-label hover:text-accent-text transition">
+          <Link href="/do-thi/colors?n=can-bang-trang-va-nhiet-do-mau" className="text-label hover:text-accent-text transition duration-micro ease-ios">
             {colorBank.recipe.whiteBalance}
           </Link>
         </h2>
@@ -186,7 +186,7 @@ export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] })
           {isZVE10 && !isBlocked && !editor && (
             <Link
               href="/console"
-              className="h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 transition inline-flex w-full items-center justify-center"
+              className="h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 transition duration-micro ease-ios inline-flex w-full items-center justify-center"
             >
               {colorBank.recipe.useForSlots}
             </Link>

@@ -5,7 +5,7 @@ import { useGear } from "./gear";
 import { relatedIds } from "./personal";
 
 // Cá nhân hóa theo túi đồ ở trình duyệt. Cờ "personalized" trong localStorage: "1" = đang lọc theo túi đồ,
-// "0" = người dùng tạm xem tất cả, chưa có = chưa từng bấm "Tối ưu nội dung và Truy cập". Đồng bộ theo tài khoản (lib/userState).
+// "0" = người dùng tạm xem tất cả, chưa có = chưa từng bấm "Tối ưu nội dung và Truy cập". Chỉ lưu trên máy này.
 
 const KEY = "personalized";
 const EVENT = "personalized";

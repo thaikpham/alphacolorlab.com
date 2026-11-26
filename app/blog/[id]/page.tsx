@@ -9,7 +9,7 @@ import { Markdown } from "@/app/components/Markdown";
 import { LinkRow } from "@/app/components/LinkRow";
 import { resolve } from "@/lib/wikilinks";
 import knowledgeData from "@/data/knowledge.json" with { type: "json" };
-import { Community } from "@/app/components/Community";
+import { ShareSection } from "@/app/components/ShareBar";
 import { SITE_URL } from "@/lib/site";
 import { articleLd, breadcrumbLd, faqLd, leadImage } from "@/lib/jsonld";
 import { JsonLdScript } from "@/app/components/JsonLdScript";
@@ -154,7 +154,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
       <JsonLdScript schema={articleLd({ title: article.title, description: article.dek, path: `/blog/${article.id}`, blocks: blocksOf(article), updatedAt: article.updatedAt, reviewedAt: article.meta.reviewedAt, authorName: article.meta.authorName })} />
       <JsonLdScript schema={faqLd(blocksOf(article))} />
       <JsonLdScript schema={breadcrumbLd([blog.list.title, "/blog"], [article.title, `/blog/${article.id}`])} />
-      <Community page={`post/${article.id}`} title={article.title} />
+      <ShareSection title={article.title} />
     </>
   );
 
@@ -238,7 +238,7 @@ function PostPage({ post }: { post: ReturnType<typeof posts>[number] }) {
 
         <JsonLdScript schema={articleLd({ title: post.title, description: post.summary, path: `/blog/${post.slug}` })} />
         <JsonLdScript schema={breadcrumbLd([blog.list.title, "/blog"], [post.title, `/blog/${post.slug}`])} />
-        <Community page={`post/${post.slug}`} title={post.title} />
+        <ShareSection title={post.title} />
         </div>
       </div>
     </div>

@@ -113,6 +113,10 @@ export function planMission(model: DecodeModel, opts: PlanOptions = {}): Mission
     located.sort(better);
     unlocated.sort(better);
 
+    // Còn ít giá trị chưa xác nhận thì chia đều cho các ô còn lại (mỗi ô ít nhất một mục tiêu), không dồn vào ô đầu
+    const openLeft = [...located, ...unlocated].filter((c) => !usedValues.has(key(c))).length;
+    const cap = Math.min(maxTargets, Math.max(1, Math.ceil(openLeft / (5 - slot))));
+
     const targets: Target[] = [];
     const controls: Target[] = [];
     const free = (c: Target) =>
@@ -143,11 +147,11 @@ export function planMission(model: DecodeModel, opts: PlanOptions = {}): Mission
     // (ưu tiên đã định vị: cài đặt cần nhiều lần thử không bị chiếm chỗ bởi mục chưa định vị).
     // Lặp đến khi không đặt thêm được, vì mục tiêu có điều kiện cần có thể chỉ đặt được sau mục tiêu khác trong ô
     for (const c of located) if (c.focus) place(c);
-    for (let changed = true; changed && targets.length < maxTargets; ) {
+    for (let changed = true; changed && targets.length < cap; ) {
       changed = false;
-      for (const c of located) if (targets.length < maxTargets && place(c)) changed = true;
+      for (const c of located) if (targets.length < cap && place(c)) changed = true;
     }
-    for (const c of unlocated) if (targets.length < maxTargets && place(c)) break;
+    for (const c of unlocated) if (targets.length < cap && place(c)) break;
 
     // Điều khiển: tối đa hai giá trị đã xác nhận và đã định vị, cài đặt chưa dùng trong ô, mọi bước hợp lệ
     for (let tries = 0; tries < 60 && controls.length < 2 && controlPool.length > 0; tries++) {
@@ -171,7 +175,8 @@ export function planMission(model: DecodeModel, opts: PlanOptions = {}): Mission
     // Ô không lập được mục tiêu nào: ô tương ứng của generateMission (ô dự phòng)
     if (targets.length === 0) {
       fallback ??= generateMission(model, seed, undefined, opts.createdAt ?? 0).slots;
-      const steps = fallback.find((s) => s.slot === slot)?.steps ?? [];
+      // Bỏ mục tiêu dự phòng đã đặt ở ô trước: mỗi cặp (cài đặt, giá trị) làm mục tiêu nhiều nhất một lần trong lượt
+      const steps = (fallback.find((s) => s.slot === slot)?.steps ?? []).filter((s) => s.role !== "target" || !usedValues.has(key(s)));
       for (const s of steps) if (s.role === "target") markUsed(s);
       slots.push({ slot: slot as 1 | 2 | 3 | 4, steps: steps.map((s) => ({ ...s })) });
       continue;

@@ -12,8 +12,10 @@ const base = SITE_URL.replace(/\/+$/, "");
 const OUT_DIR = new URL("../public/qr/", import.meta.url);
 
 const targets = [
-  { file: "android.svg", url: `${base}/tai-app` },
-  { file: "ios.svg", url: `${base}/tai-app?os=ios` },
+  // Android: tải thẳng APK (chuyển hướng tới bản mới nhất trong next.config.ts), không qua trang web.
+  { file: "android.svg", url: `${base}/tai-app/android.apk` },
+  // iOS chưa có App Store: mở thẳng app web (Alpha Console), không qua trang tải.
+  { file: "ios.svg", url: `${base}/console-app` },
 ];
 
 mkdirSync(OUT_DIR, { recursive: true });

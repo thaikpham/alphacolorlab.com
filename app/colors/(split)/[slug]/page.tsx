@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import presets from "@/lib/zve10/presets";
 import { colorBank, nav } from "@/app/content";
 import { RecipeDetailContent } from "@/app/components/RecipeDetailContent";
-import { Community } from "@/app/components/Community";
+import { ShareSection } from "@/app/components/ShareBar";
 import { BackLink } from "@/app/components/BackLink";
 import { SITE_URL } from "@/lib/site";
 import { JsonLdScript } from "@/app/components/JsonLdScript";
@@ -44,7 +44,7 @@ export default async function RecipeDetailPage({ params }: { params: Promise<{ s
 
         <RecipeDetailContent preset={preset} />
         <JsonLdScript schema={breadcrumbLd([nav.apps[1].label, "/colors"], [preset.name, `/colors/${preset.id}`])} />
-        <Community page={`recipe/${preset.id}`} title={preset.name} />
+        <ShareSection title={preset.name} />
       </div>
     </div>
   );

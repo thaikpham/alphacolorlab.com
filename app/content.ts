@@ -101,7 +101,6 @@ export const alphaConsole = {
 export const consoleApp = {
   title: "Alpha Console",
   frameTitle: "Ứng dụng Alpha Console",
-  openFull: "Mở toàn màn hình",
   download: {
     title: "Tải Alpha Console",
     version: "Phiên bản",
@@ -109,10 +108,7 @@ export const consoleApp = {
     iosName: "iOS",
     androidCta: "Tải APK",
     androidQrAlt: "Mã QR tải APK Alpha Console",
-    iosLabel: "Beta trên web",
-    iosCta: "Mở bản beta",
-    iosPending: "Đang chuẩn bị",
-    iosQrAlt: "Mã QR mở bản beta Alpha Console",
+    iosSoon: "Coming soon",
   },
 };
 
@@ -130,120 +126,12 @@ export const kolSets = {
   viewSet: "Xem bộ",
   slots: "Cài đặt từng ô",
   slotName: (n: number) => `M${n}`,
-  savedTitle: "Bộ đã sưu tầm",
-  savedEmpty: "Chưa có bộ nào được sưu tầm. Bấm Sưu tầm ở một bộ chia sẻ.",
-  onlyZve10: "Bộ này gồm file cho ZV-E10. Máy khác chưa có file để tải.",
-  description: (name: string) => `${name}: bộ Memory Recall M1–M4 cho ZV-E10, tải về rồi chép vào thẻ nhớ.`,
-  loading: "Đang tải bộ…",
-  notFound: "Không tìm thấy bộ này. Bộ có thể đã được gỡ hoặc chưa công khai.",
-  empty: "Chưa có bộ nào được chia sẻ.",
-  fromKol: "Bộ từ KOL",
-  fromSite: "Bộ có sẵn",
-};
-
-// Trang KOL công khai /kol/[handle]: KOL có trong repo lấy từ bộ preset; KOL khác lấy từ AUTH Supabase
-export const kol = {
-  loading: "Đang tải trang…",
-  notFound: "Không tìm thấy trang KOL này. Trang có thể đã bị gỡ hoặc chưa công khai.",
-  sets: "Bộ M1–M4",
-  noSets: "Chưa có bộ nào công khai.",
-  photos: "Ảnh mẫu",
-  photoAlt: (n: number, name: string) => `Ảnh mẫu ${n} của ${name}`,
-  prev: "Trước",
-  next: "Sau",
-  close: "Đóng",
-  description: (name: string) => `Trang KOL của ${name}: bộ Memory Recall M1–M4 và ảnh mẫu.`,
-  title: (name: string) => `${name} · ${seo.siteName}`,
-  stats: (sets: number, photos: number) => [`${sets} bộ`, `${photos} ảnh mẫu`],
-  info: "Thông tin ảnh",
-  noteEmpty: "Ảnh này chưa có ghi chú.",
-  noteBadge: "Có ghi chú",
-  aperture: "Khẩu độ",
-  shutter: "Tốc độ màn trập",
-  iso: "ISO",
-  lens: "Ống kính",
-  slot: "Ô M1–M4",
-  recipe: "Công thức Color Bank",
-  mod: "Mod PP",
-  modFrom: (v: string) => `gốc ${v}`,
-  text: "Lời ghi",
-};
-
-// Khối KOL trong /tai-khoan: hồ sơ (mục Giới thiệu), ảnh mẫu, bộ M1–M4. Tài khoản chưa được duyệt không thấy các mục này.
-export const kolStudio = {
-  loadFailed: "Chưa tải được dữ liệu.",
-  retry: "Thử lại",
-  handle: "Tên đường dẫn",
-  handleTaken: "Tên đường dẫn này đã có người dùng.",
-  handleReserved: "Tên đường dẫn này đã được dành riêng.",
-  name: "Tên hiển thị",
-  avatar: "Ảnh đại diện",
-  coverChange: "Đổi ảnh bìa",
-  photoList: "Ảnh mẫu",
-  photosNoProfile: "Tạo hồ sơ KOL ở mục Giới thiệu trước khi thêm ảnh mẫu.",
-  photoLimit: "Tối đa 12 ảnh mẫu.",
-  photoCount: (n: number, max: number) => `${n}/${max}`,
-  imageType: "Chỉ nhận ảnh JPEG, PNG hoặc WebP.",
-  imageSize: "Ảnh tối đa 5 MB.",
-  uploadFailed: "Không tải ảnh lên được. Thử lại.",
-  saved: "Đã lưu hồ sơ",
-  saving: "Đang lưu…",
-  saveFailed: "Chưa lưu được. Kiểm tra mạng rồi thử lại.",
-  mySets: "Bộ M1–M4 của tôi",
-  newSet: "Tạo bộ M1–M4",
-  emptySets: "Mỗi tài khoản KOL có một bộ M1–M4. Bộ của bạn chưa được tạo.",
-  wallNoProfile: "Tạo hồ sơ KOL ở mục Giới thiệu trước khi đăng bộ M1–M4.",
-  viewSet: "Xem bộ",
-  viewPublic: "Xem trang công khai",
-  draft: "Nháp",
-  public: "Công khai",
-  edit: "Sửa",
-  remove: "Xóa",
-  removeTitle: (name: string) => `Xóa bộ "${name}"?`,
-  removeBody: "Bộ sẽ biến mất khỏi trang của bạn và khỏi danh sách bộ chia sẻ.",
-  removeConfirm: "Xóa bộ",
-  keep: "Giữ lại",
-  removeFailed: "Chưa xóa được bộ. Thử lại.",
-  cancel: "Hủy",
-  pickImage: "Chọn ảnh",
-  removeImage: "Bỏ ảnh",
-  uploading: "Đang tải ảnh…",
-  removePhoto: (n: number) => `Xóa ảnh ${n}`,
-  photoLink: "Link ảnh",
-  addPhoto: "Thêm ảnh",
-  photoNeedsHttps: "Link phải bắt đầu bằng https:// và trỏ thẳng tới file ảnh.",
-  photoDuplicate: "Ảnh này đã có trong danh sách.",
-  photoNotImage: "Không mở được link này như ảnh. Kiểm tra lại link.",
-  photoChecking: "Đang kiểm tra ảnh…",
-  photosSaved: "Đã lưu",
-  note: "Ghi chú",
-  noteOf: (n: number) => `Ghi chú ảnh ${n}`,
-  noteClear: "Xóa ghi chú",
-  noteSave: "Lưu ghi chú",
-  noteNone: "Không",
-  noteNoRecipe: "Không chọn",
-  noteNoMod: "Không dùng",
-  noteSavedMod: (name: string) => `${name} (đã lưu)`,
-  noteCount: (n: number, max: number) => `${n}/${max}`,
-  noteTooLong: "Ghi chú làm danh sách ảnh quá dài. Rút ngắn lời ghi rồi thử lại.",
-  noteModTip: { term: "Mod PP", lines: [{ t: "Mod được chụp lại lúc bấm Lưu ghi chú. Sửa mod trong máy sau đó không đổi ghi chú của ảnh này." }] },
-  editorNew: "Bộ mới",
-  editorEdit: "Sửa bộ",
-  setName: "Tên bộ",
-  setDescription: "Mô tả",
-  setId: "Đường dẫn bộ",
-  setIdTaken: "Đường dẫn này trùng bộ có sẵn trong repo. Chọn đường dẫn khác.",
-  setPublish: "Trạng thái",
-  slotsTitle: "Cài đặt 4 ô",
   slotLabel: "Tên ô",
   slotNote: "Ghi chú",
-  setSave: "Lưu bộ",
-  setSaveFailed: "Chưa lưu được bộ. Kiểm tra mạng rồi thử lại.",
-  setLimit: "Mỗi tài khoản chỉ có một bộ. Hãy sửa bộ hiện có.",
-  handleTip: { term: "Tên đường dẫn", lines: [{ t: "Dùng trong địa chỉ trang KOL của bạn. Chỉ chữ thường không dấu, số và dấu gạch ngang, tối đa 30 ký tự." }] },
-  photoTip: { term: "Ảnh mẫu", lines: [{ t: "Tối đa 12 ảnh, JPEG, PNG hoặc WebP, mỗi ảnh tối đa 5 MB." }, { t: "Link phải là https và trỏ thẳng tới file ảnh. Ảnh vẫn nằm trên máy chủ của link đó." }] },
-  setIdTip: { term: "Đường dẫn bộ", lines: [{ t: "Dùng trong địa chỉ /bo-m1-m4/<đường dẫn>. Không trùng bộ có sẵn trong repo. Sau khi tạo thì không đổi được." }] },
-  setPublishTip: { term: "Nháp và công khai", lines: [{ t: "Nháp chỉ bạn thấy. Công khai thì bộ hiện ở /bo-m1-m4 và trên trang KOL của bạn." }] },
+  savedTitle: "Bộ đã sưu tầm",
+  onlyZve10: "Bộ này gồm file cho ZV-E10. Máy khác chưa có file để tải.",
+  description: (name: string) => `${name}: bộ Memory Recall M1–M4 cho ZV-E10, tải về rồi chép vào thẻ nhớ.`,
+  notFound: "Không tìm thấy bộ này. Bộ có thể đã được gỡ hoặc chưa công khai.",
 };
 
 // Đường dẫn cũ của trang chủ một trang (/#…) → route mới; may-cua-ban ở lại "/"
@@ -817,24 +705,24 @@ export const ppBanksUI = {
 };
 
 // Thanh tab trên cùng. match: các đường dẫn làm tab sáng lên ("/" chỉ khớp đúng trang chủ)
-// Thanh điều hướng: launcher 4 app, tìm kiếm, túi đồ, tài khoản.
+// Thanh điều hướng: launcher 4 app, tìm kiếm, túi đồ, cài đặt.
 export const nav = {
   siteName: "alphacolorlab.com",
   tabBarLabel: "Ứng dụng",
   skipLink: "Bỏ qua đến nội dung",
   apps: [
-    { href: "/console", label: "Alpha Console", match: ["/console", "/bo-m1-m4", "/kol", "/do-thi/console"] },
+    { href: "/console", label: "Alpha Console", match: ["/console", "/bo-m1-m4", "/do-thi/console"] },
     { href: "/colors", label: "Color Bank", match: ["/colors", "/do-thi/colors"] },
     { href: "/wiki", label: "Product Wiki", match: ["/wiki", "/do-thi/wiki"] },
     { href: "/blog", label: "Blog", match: ["/blog", "/do-thi/blog"] },
   ] as { href: string; label: string; match: string[] }[],
 };
 
-// Trang tài khoản /tai-khoan: mở từ avatar trên thanh điều hướng, chứa túi đồ
+// Trang tài khoản /tai-khoan: mở từ menu cài đặt (bánh răng) trên thanh điều hướng, chứa túi đồ
 export const account = {
   guest: "Khách",
-  // Menu thả xuống của nút avatar trên thanh điều hướng
-  menu: "Menu người dùng",
+  // Nút bánh răng trên thanh điều hướng và tiêu đề menu thả xuống của nó
+  menu: "Cài đặt",
   bag: "Hồ sơ và túi đồ",
   graph: (app: string) => `Xem đồ thị ${app}`,
   graphHere: "Xem trang này trên đồ thị",
@@ -844,7 +732,7 @@ export const account = {
 // Trang hướng dẫn /huong-dan: câu hỏi thường gặp dạng disclosure list
 export const help = {
   title: "Hướng dẫn",
-  description: "Câu hỏi thường gặp: máy được hỗ trợ, đăng nhập Google, cách dùng đồ thị, Memory Recall M1–M4, túi đồ và hồ sơ.",
+  description: "Câu hỏi thường gặp: máy được hỗ trợ, có cần tài khoản không, cách dùng đồ thị, Memory Recall M1–M4, túi đồ và hồ sơ.",
   sections: [
     {
       title: "Bắt đầu",
@@ -856,11 +744,11 @@ export const help = {
         },
         {
           q: "\"Của tôi\" và \"Tất cả\" khác nhau thế nào?",
-          a: "Thêm máy và ống kính vào túi đồ ở menu avatar › Hồ sơ và túi đồ, rồi cuộn xuống đồ thị ở trang chủ và bấm Tối ưu nội dung và Truy cập. Từ đó Blog, Color Bank và các đồ thị chỉ hiện nội dung nối với sản phẩm của bạn: bài viết, bước cài, công thức màu. Product Wiki luôn hiện đủ sản phẩm. Chọn Tất cả ở đầu danh sách hoặc trong menu avatar để xem toàn bộ. Mục nào không có nội dung nối với túi đồ thì vẫn hiện đủ.",
+          a: "Thêm máy và ống kính vào túi đồ ở menu cài đặt (bánh răng) › Hồ sơ và túi đồ, rồi cuộn xuống đồ thị ở trang chủ và bấm Tối ưu nội dung và Truy cập. Từ đó Blog, Color Bank và các đồ thị chỉ hiện nội dung nối với sản phẩm của bạn: bài viết, bước cài, công thức màu. Product Wiki luôn hiện đủ sản phẩm. Chọn Tất cả ở đầu danh sách hoặc trong menu cài đặt để xem toàn bộ. Mục nào không có nội dung nối với túi đồ thì vẫn hiện đủ.",
         },
         {
           q: "Có cần đăng nhập Google không?",
-          a: "Đăng nhập Google từ menu avatar ở góc trên phải, mục Đăng nhập bằng Google. Các trang Color Bank, Product Wiki, Blog, đồ thị và Tạo bộ M1–M4 vẫn mở được bằng đường dẫn trực tiếp khi chưa đăng nhập. Đăng nhập còn để đồng bộ túi đồ, giỏ M1–M4, danh sách so sánh, hồ sơ và máy đang chọn sang máy khác.",
+          a: "Không. Mọi trang, kể cả Color Bank, Product Wiki, Blog, đồ thị và Alpha Console, mở tự do, không cần tài khoản. Túi đồ, giỏ M1–M4, danh sách so sánh, hồ sơ và máy đang chọn lưu trên trình duyệt của máy này. Cài đặt nằm ở nút bánh răng góc trên phải.",
         },
       ],
     },
@@ -907,11 +795,7 @@ export const help = {
         {
           q: "Sưu tầm bộ để làm gì?",
           link: { href: "/tai-khoan", label: "Mở hồ sơ" },
-          a: "Bấm Sưu tầm ở trang một bộ để bộ đó hiện trong mục Bộ đã sưu tầm của hồ sơ. Đăng nhập Google thì danh sách này đồng bộ sang máy khác, như túi đồ.",
-        },
-        {
-          q: "Ai được đăng bộ M1–M4 và trang KOL?",
-          a: "Chỉ người được duyệt mới đăng được trang KOL và bộ M1–M4 của riêng mình. Ai cũng tải và sưu tầm được các bộ đã công khai ở Bộ M1–M4 chia sẻ.",
+          a: "Bấm Sưu tầm ở trang một bộ để bộ đó hiện trong mục Bộ đã sưu tầm của hồ sơ. Danh sách này lưu trên máy này, như túi đồ.",
         },
       ],
     },
@@ -925,7 +809,7 @@ export const help = {
         {
           q: "Cách chia sẻ hồ sơ và túi đồ?",
           link: { href: "/tai-khoan", label: "Mở hồ sơ" },
-          a: "Mở menu avatar › Hồ sơ và túi đồ, bấm Chia sẻ hồ sơ. Link chứa tên, ảnh đại diện, giới thiệu, liên kết và túi đồ của bạn tại lúc bấm; người nhận chỉ xem được.",
+          a: "Mở menu cài đặt (bánh răng) › Hồ sơ và túi đồ, bấm Chia sẻ hồ sơ. Link chứa tên, ảnh đại diện, giới thiệu, liên kết và túi đồ của bạn tại lúc bấm; người nhận chỉ xem được.",
         },
       ],
     },
@@ -951,7 +835,7 @@ export const landing = {
 // Cá nhân hóa theo túi đồ: nút bật/tắt trên đồ thị và đầu các danh sách
 export const personal = {
   label: "Nội dung hiển thị",
-  // Nhãn ngắn cho hàng trong menu avatar (menu hẹp)
+  // Nhãn ngắn cho hàng trong menu cài đặt (menu hẹp)
   short: "Nội dung",
   mine: "Của tôi",
   all: "Tất cả",
@@ -1025,7 +909,6 @@ export const profile = {
   makeYours: "Tạo túi đồ của bạn",
   shareInfo: "Liên kết chia sẻ chứa sẵn tên, ảnh đại diện, giới thiệu, liên kết và túi đồ của bạn lúc bấm chia sẻ. Sửa hồ sơ sau đó thì chia sẻ lại để có liên kết mới.",
   shared: "Đã chép hồ sơ",
-  syncTerm: "Đồng bộ tài khoản",
 };
 
 // PWA: tên và mô tả khi cài trang thành ứng dụng
@@ -1038,7 +921,7 @@ export const appInfo = {
 // Giải thích thuật ngữ cho người mới, hiện trong nút "i" (InfoTip). Tên chế độ theo bộ nhớ dịch ILDC; tốc độ khung hình theo Help Guide ZV-E10.
 export type GlossaryEntry = { term: string; lines: { k?: string; t: string }[] };
 
-// Lượt giải mã trên /admin/decode (chỉ tài khoản trong ADMIN_EMAILS): lượt tiếp theo, kết quả sau mỗi lượt, bảng tham số. Tiến độ chỉ khi showDecodeStatus. (app/components/decode/*, app/admin/decode/*, app/components/decode/RoundRunner.tsx)
+// Lượt giải mã trên /admin/decode (chỉ khi npm run dev): lượt tiếp theo, kết quả sau mỗi lượt, bảng tham số. Tiến độ chỉ khi showDecodeStatus. (app/components/decode/*, app/admin/decode/*, app/components/decode/RoundRunner.tsx)
 export const decodeConsole = {
   round: {
     title: "Kết quả giải mã",
@@ -1059,7 +942,6 @@ export const decodeConsole = {
     devSaved: (dir: string) => `Đã lưu vào ${dir}`,
     devFailed: (err: string) => `Chưa lưu được: ${err}`,
     devNetwork: "không kết nối được máy chủ dev",
-    devNotAdmin: "Cần đăng nhập đúng tài khoản quản trị để lưu lượt này.",
   },
   table: {
     title: "Bảng tham số",
@@ -1158,17 +1040,6 @@ export const decodeConsole = {
     camera: "Máy",
     toPresets: "Quản lý bộ preset",
     toDecode: "Bảng tham số giải mã",
-    gate: {
-      noBuild: "Trang này chưa được cấu hình đăng nhập nên chưa mở được.",
-      loading: "Đang kiểm tra quyền truy cập…",
-      signedOut: "Chỉ tài khoản quản trị mới xem được trang này.",
-      signIn: "Đăng nhập bằng Google",
-      forbidden: "Tài khoản này không có quyền xem trang này.",
-      missing: "Không tìm thấy trang này.",
-      error: "Chưa tải được dữ liệu.",
-      retry: "Thử lại",
-      signOut: "Đăng xuất",
-    },
   },
 };
 
@@ -1518,7 +1389,7 @@ export const colorBank = {
     noteTerm: "Giỏ M1–M4",
     note: "Mỗi ô M1–M4 nhận tối đa 10 công thức, xếp lần lượt vào PP1–PP10. Máy chỉ lưu một cân bằng trắng cho mỗi ô: của công thức PP1.",
   },
-  // Bản mod PP: chỉnh một công thức, lưu riêng trên máy và đồng bộ tài khoản
+  // Bản mod PP: chỉnh một công thức, lưu riêng trên máy
   mod: {
     create: "Tạo bản mod",
     editNew: "Bản mod mới",
@@ -1543,7 +1414,7 @@ export const colorBank = {
   ppForm: { save: "Lưu", cancel: "Hủy" },
 };
 
-// Danh sách / Lưới: kiểu hiển thị của Blog và Product Wiki. Mỗi app một núm trong menu avatar; mặc định là lưới.
+// Danh sách / Lưới: kiểu hiển thị của Blog và Product Wiki. Mỗi app một núm trong menu cài đặt; mặc định là lưới.
 export const indexView = {
   label: "Kiểu hiển thị",
   list: "Danh sách",
@@ -1849,14 +1720,8 @@ export const search = {
   },
 };
 
-// Chia sẻ + bình luận dưới mỗi sản phẩm, công thức, bài blog, lộ trình và ghi chú kiến thức
+// Thanh chia sẻ dưới mỗi sản phẩm, công thức, bài blog, lộ trình và ghi chú kiến thức
 export const community = {
-  account: {
-    signIn: "Đăng nhập bằng Google",
-    menu: "Tài khoản",
-    synced: "Túi đồ, giỏ M1–M4, danh sách so sánh và máy đang chọn được lưu theo tài khoản này, mở trên máy khác vẫn còn.",
-    signOut: "Đăng xuất",
-  },
   share: {
     title: "Chia sẻ",
     facebook: "Facebook",
@@ -1865,31 +1730,6 @@ export const community = {
     copy: "Chép liên kết",
     copied: "Đã chép",
     hint: "Gửi qua Zalo, Messenger, Instagram hay TikTok: bấm Chia sẻ… trên điện thoại, hoặc chép liên kết rồi dán vào tin nhắn.",
-  },
-  comments: {
-    title: "Bình luận",
-    count: (n: number) => (n ? `Bình luận (${n})` : "Bình luận"),
-    signIn: "Đăng nhập bằng Google để bình luận",
-    signInFailed: "Chưa đăng nhập được. Thử lại.",
-    signedInAs: (name: string) => `Đang bình luận với tên ${name}`,
-    signOut: "Đăng xuất",
-    placeholder: "Viết bình luận…",
-    replyPlaceholder: (name: string) => `Trả lời ${name}…`,
-    send: "Gửi",
-    cancel: "Hủy",
-    reply: "Trả lời",
-    delete: "Xóa",
-    confirmDelete: "Xóa bình luận này? Các trả lời bên dưới cũng bị xóa.",
-    like: (n: number) => (n ? `Thích, ${n}` : "Thích"),
-    unlike: (n: number) => `Bỏ thích, ${n}`,
-    empty: "Chưa có bình luận. Hãy là người đầu tiên.",
-    loading: "Đang tải bình luận…",
-    loadFailed: "Không tải được bình luận.",
-    retry: "Thử lại",
-    sendFailed: "Chưa gửi được. Thử lại.",
-    deleteFailed: "Chưa xóa được. Thử lại.",
-    anonymous: "Người dùng Google",
-    tooLong: (max: number) => `Tối đa ${max} ký tự.`,
   },
 };
 
@@ -1918,8 +1758,8 @@ export const appDownload = {
     cta: "Tải APK",
     sideload: "Lần đầu, Android sẽ hỏi. Chọn cho phép cài từ nguồn không xác định, rồi mở file APK vừa tải.",
     sha256: "SHA-256",
-    qrHint: "Quét bằng camera điện thoại để mở trang này.",
-    qrAlt: "Mã QR mở trang tải Alpha Console",
+    qrHint: "Quét bằng camera điện thoại Android để tải APK ngay.",
+    qrAlt: "Mã QR tải APK Alpha Console",
   },
   ios: {
     name: "iOS",

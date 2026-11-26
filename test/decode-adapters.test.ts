@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
-import { adaptersFor } from "../lib/decode/adapters.ts";
+import { adaptersFor, ZVE_DRO_CODES } from "../lib/decode/adapters.ts";
 import { getCatalog } from "../lib/decode/catalog.ts";
 import { buildSet, decodeDat } from "../lib/zve10/dat.ts";
 import type { DecodeModel } from "../lib/decode/types.ts";
@@ -145,4 +145,50 @@ test("ZV-E10: buildSet rồi đọc lại bằng adapter ra đúng giá trị đ
     const [id, value] = want[i];
     assert.strictEqual(adapters.get(id)!.read(f.data)?.valueId, value, `ô ${i + 1} ${id}`);
   });
+});
+
+const PLAN1 = "test/fixtures/rounds/zve10/plan_zve10_1";
+
+const PLAN2 = "test/fixtures/rounds/zve10/plan_zve10_2";
+
+test("ZV-E10 dro: owns 4 byte 0x203/0x205/0x209/0x20B; plan_zve10_1 M3 đọc 2/0/1/0 chưa có nhãn (valueId null), M4 đọc hdrauto", () => {
+  const dro = adaptersFor("zve10").find((a) => a.settingId === "dro")!;
+  assert.ok(dro.located);
+  assert.deepStrictEqual(dro.owns, [0x203, 0x205, 0x209, 0x20b]);
+  assert.deepStrictEqual(dro.read(load(`${PLAN1}/CAMPR03P.DAT`)), { valueId: null, raw: "2/0/1/0" });
+  assert.deepStrictEqual(dro.read(load(`${PLAN1}/CAMPR04P.DAT`)), { valueId: "hdrauto", raw: "0/1/1/1" });
+});
+
+test("ZV-E10 dro: ZVE_DRO_CODES và codeOf; off = 0/0/0/0; file NTSC dot6 đọc 0/0/1/0 (dro-auto)", () => {
+  assert.deepStrictEqual(ZVE_DRO_CODES, { off: "0/0/0/0", "dro-auto": "0/0/1/0", hdrauto: "0/1/1/1" });
+  const dro = adaptersFor("zve10").find((a) => a.settingId === "dro")!;
+  assert.strictEqual(dro.codeOf("off"), "0/0/0/0");
+  assert.strictEqual(dro.codeOf("dro-auto"), "0/0/1/0");
+  assert.strictEqual(dro.codeOf("hdrauto"), "0/1/1/1");
+  assert.deepStrictEqual(dro.read(load("test/fixtures/dot6/CAMPR01N.DAT")), { valueId: "dro-auto", raw: "0/0/1/0" });
+});
+
+test("ZV-E10 plan_zve10_2: dro, isoMax, isoMin và wb đọc đúng giá trị từng ô (M1–M4)", () => {
+  const adapters = adaptersFor("zve10");
+  const expected: [string, string, string | null][] = [
+    ["CAMPR01P.DAT", "dro", "off"],
+    ["CAMPR01P.DAT", "isoMax", "1600"],
+    ["CAMPR01P.DAT", "wb", "fluorescent-1"],
+    ["CAMPR02P.DAT", "dro", "off"],
+    ["CAMPR02P.DAT", "isoMax", "6400"],
+    ["CAMPR02P.DAT", "wb", "incandescent"],
+    ["CAMPR03P.DAT", "dro", "dro-auto"],
+    ["CAMPR03P.DAT", "isoMax", "3200"],
+    ["CAMPR03P.DAT", "wb", "fluorescent-4"],
+    ["CAMPR04P.DAT", "dro", "dro-auto"],
+    ["CAMPR04P.DAT", "isoMin", "200"],
+    ["CAMPR04P.DAT", "wb", "underwater"],
+  ];
+  for (const [file, id, value] of expected) {
+    assert.strictEqual(adapters.find((a) => a.settingId === id)!.read(load(`${PLAN2}/${file}`))?.valueId, value, `${file} ${id}`);
+  }
+});
+
+test("dro chỉ định vị ở ZV-E10: α6400 vẫn chưa định vị", () => {
+  assert.ok(!adaptersFor("a6400").find((a) => a.settingId === "dro")?.located);
 });

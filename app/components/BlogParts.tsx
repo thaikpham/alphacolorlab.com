@@ -23,7 +23,7 @@ export function BlogParts({ lists }: { lists: Record<Part, ReactNode> }) {
             key={p}
             href={HREF[p]}
             aria-current={active === p ? "page" : undefined}
-            className={`flex-1 inline-flex h-11 items-center justify-center rounded-badge text-subhead transition ${
+            className={`flex-1 inline-flex h-11 items-center justify-center rounded-badge text-subhead transition duration-micro ease-ios ${
               active === p ? "bg-card shadow-thumb font-semibold text-label" : "font-medium text-label hover:bg-fill-strong"
             }`}
           >

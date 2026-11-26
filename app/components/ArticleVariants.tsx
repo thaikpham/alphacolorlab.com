@@ -3,6 +3,7 @@
 import { useLayoutEffect, useState, type ReactNode } from "react";
 import { useModel } from "@/lib/model";
 import { ArticleToc } from "@/app/components/ArticleToc";
+import { Segmented } from "@/app/components/Segmented";
 
 export type VariantTab = {
   id: string;
@@ -47,21 +48,14 @@ export function ArticleVariants({ tocLabel, switchLabel, variants, children }: {
     <>
       <ArticleToc label={tocLabel} items={current.toc} />
       <div className="min-w-0 max-w-article">
-        <div role="group" aria-label={switchLabel} className="mb-6 flex gap-1 rounded-full bg-fill p-1">
-          {variants.map((v) => (
-            <button
-              key={v.id}
-              type="button"
-              aria-pressed={v.id === current.id}
-              onClick={() => choose(v.id)}
-              className={`flex-1 min-h-11 rounded-full px-3 py-2 text-subhead transition ${
-                v.id === current.id ? "bg-card shadow-thumb font-semibold text-label" : "font-medium text-label hover:bg-fill-strong"
-              }`}
-            >
-              {v.label}
-            </button>
-          ))}
-        </div>
+        <Segmented
+          label={switchLabel}
+          className="mb-6"
+          options={variants.map((v) => ({ value: v.id, label: v.label }))}
+          value={current.id}
+          onChange={choose}
+          optionClass="min-h-11 px-3 py-2 text-subhead"
+        />
         <div className="mb-16">
           {variants.map((v) => (
             <div key={v.id} hidden={v.id !== current.id}>

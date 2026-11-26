@@ -34,24 +34,25 @@ test("scanObserved là hàm thuần: cùng đầu vào cho cùng kết quả và
   files.forEach((f, i) => assert.deepStrictEqual(f.bytes, before[i], f.file));
 });
 
-// Lượt giải mã tổng hợp: ô 2 đổi một cài đặt chưa định vị (isoMin) bằng đúng một byte
+// Lượt giải mã tổng hợp: ô 2 đổi một cài đặt chưa định vị bằng đúng một byte.
+// ZV-E10 đã định vị đủ cài đặt trong danh mục (plan_zve10_2), nên dùng α6400 với dro (chưa định vị)
 test("lượt giải mã: cài đặt chưa định vị đổi đúng một byte cho ứng viên locate với candidates là byte đó", () => {
-  const a = load("public/dat/zve10-base-pal.dat");
+  const a = load("test/fixtures/a6400/sample/CAMPR01P.DAT");
   const b = Uint8Array.from(a);
   b[0x100] = a[0x100] ^ 1;
-  const isoMin = getCatalog().zve10.settings.find((s) => s.id === "isoMin")!.values[0].id;
+  const dro = getCatalog().a6400.settings.find((s) => s.id === "dro")!.values[0].id;
   const mission: Mission = {
     id: "learn-1",
-    model: "zve10",
+    model: "a6400",
     seed: 1,
     createdAt: 0,
     slots: [
       { slot: 1, steps: [] },
-      { slot: 2, steps: [{ settingId: "isoMin", valueId: isoMin, role: "target" }] },
+      { slot: 2, steps: [{ settingId: "dro", valueId: dro, role: "target" }] },
     ],
   };
   const round: RoundInput = {
-    model: "zve10",
+    model: "a6400",
     missionId: "learn-1",
     mission,
     files: [
@@ -63,7 +64,7 @@ test("lượt giải mã: cài đặt chưa định vị đổi đúng một byt
   assert.strictEqual(c.length, 1);
   const first = c[0];
   if (first.kind !== "locate") throw new Error(`cần locate, được ${first.kind}`);
-  assert.strictEqual(first.settingId, "isoMin");
+  assert.strictEqual(first.settingId, "dro");
   assert.deepStrictEqual(first.candidates, [{ where: "0x0100", from: a[0x100], to: a[0x100] ^ 1 }]);
   assert.strictEqual(first.missionId, "learn-1");
 });

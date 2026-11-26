@@ -23,7 +23,7 @@ export function LandingGraph({ graph, on }: { graph: CGraph; on: boolean }) {
 
   const searchButton = (
     <button type="button" aria-label={constellation.openSearch} aria-expanded={searching} onClick={() => setSearching(!searching)} className="group grid size-11 place-items-center rounded-full text-label">
-      <span className={`grid size-8 place-items-center rounded-full shadow-thumb transition-colors group-hover:bg-fill group-active:bg-fill-strong ${searching ? "bg-fill-strong" : "bg-card"}`}>
+      <span className={`grid size-8 place-items-center rounded-full shadow-thumb transition-colors duration-micro ease-ios group-hover:bg-fill group-active:bg-fill-strong ${searching ? "bg-fill-strong" : "glass-clear"}`}>
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
           <circle cx="7" cy="7" r="4.75" />
           <path d="M10.5 10.5l3 3" />
@@ -39,7 +39,7 @@ export function LandingGraph({ graph, on }: { graph: CGraph; on: boolean }) {
         <div
           ref={field}
           onKeyDown={(e) => e.key === "Escape" && setSearching(false)}
-          className="graph-legend absolute inset-x-4 top-44 z-10 flex justify-end transition-opacity duration-300 ease-ios sm:top-20 sm:left-auto sm:w-80"
+          className="graph-legend absolute inset-x-4 top-44 z-10 flex justify-end transition-opacity duration-medium ease-ios sm:top-20 sm:left-auto sm:w-80"
         >
           <SearchField />
         </div>

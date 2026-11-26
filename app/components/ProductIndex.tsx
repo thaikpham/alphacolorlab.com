@@ -8,6 +8,7 @@ import { wiki } from "@/app/content";
 import { useIndexView } from "@/lib/indexView";
 import { matchLenses } from "@/lib/lensTags";
 import { InfoTip } from "./InfoTip";
+import { Segmented } from "./Segmented";
 
 const P = wiki.product;
 const F = P.lensFilter;
@@ -16,7 +17,7 @@ export type IndexItem = { slug: string; href: string; kind: Kind; group: string;
 type Group = { key: string; title: string; items: IndexItem[] };
 
 const CAMERA_TITLE = { "full-frame": "fullframe", "aps-c": "apsc", compact: "compact", cinema: "cinema" } as const;
-const row = "flex items-center gap-3 min-h-11 px-4 py-2 transition-colors hover:bg-fill active:bg-fill-strong";
+const row = "flex items-center gap-3 min-h-11 px-4 py-2 transition-colors duration-micro ease-ios hover:bg-fill active:bg-fill-strong";
 
 type Browse = {
   items: IndexItem[];
@@ -83,11 +84,11 @@ function browse(items: IndexItem[], kind: Kind, on: Set<string>) {
 
 function ProductCard({ item, active, eager }: { item: IndexItem; active: boolean; eager: boolean }) {
   return (
-    <Link href={item.href} aria-current={active ? "page" : undefined} className="group block overflow-hidden rounded-card bg-card shadow-card">
+    <Link href={item.href} aria-current={active ? "page" : undefined} className="group press press-card block overflow-hidden rounded-card bg-card shadow-card">
       <div className="relative aspect-[4/3] bg-card">
         <Image src={item.image} alt="" fill sizes="(min-width: 1536px) 14vw, (min-width: 1280px) 18vw, (min-width: 1024px) 23vw, (min-width: 768px) 31vw, 46vw" preload={eager} className="object-contain p-4" />
       </div>
-      <div className={`border-t border-separator px-4 py-3 transition-colors ${active ? "bg-fill" : "group-hover:bg-fill"}`}>
+      <div className={`border-t border-separator px-4 py-3 transition-colors duration-micro ease-ios ${active ? "bg-fill" : "group-hover:bg-fill"}`}>
         <p className="truncate text-subhead font-semibold text-label">{item.name}</p>
         <p className="truncate text-footnote text-secondary">{item.code}</p>
       </div>
@@ -113,28 +114,20 @@ export function ProductIndex() {
 
   return (
     <div className="space-y-6">
-      <div className={`flex gap-1 rounded-control bg-fill p-1 ${grid ? "md:max-w-md" : ""}`}>
-        {(Object.keys(P.tabs) as Kind[]).map((k) => (
-          <button
-            key={k}
-            type="button"
-            onClick={() => setKind(k)}
-            aria-pressed={kind === k}
-            className={`flex-1 h-11 rounded-badge text-subhead transition ${
-              kind === k ? "bg-card shadow-thumb font-semibold text-label" : "font-medium text-label hover:bg-fill-strong"
-            }`}
-          >
-            {P.tabs[k]}
-          </button>
-        ))}
-      </div>
+      <Segmented
+        className={grid ? "md:max-w-md" : ""}
+        options={(Object.keys(P.tabs) as Kind[]).map((k) => ({ value: k, label: P.tabs[k] }))}
+        value={kind}
+        onChange={setKind}
+        optionClass="h-11 text-subhead"
+      />
 
       {kind === "lens" && (
         <details className={`disclosure group rounded-card bg-card shadow-card ${grid ? "md:max-w-2xl" : ""}`}>
           <summary className="flex min-h-11 cursor-pointer items-center gap-3 px-4 py-2">
             <span className="flex-1 text-subhead font-semibold">{F.label}</span>
             {on.size > 0 && <span className="rounded-full bg-accent px-2 py-0.5 text-footnote font-semibold text-on-accent tabular-nums">{on.size}</span>}
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="text-tertiary transition group-open:rotate-90">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="text-tertiary transition duration-short ease-ios group-open:rotate-90">
               <path d="M6 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </summary>
@@ -157,7 +150,7 @@ export function ProductIndex() {
                         aria-pressed={pressed}
                         disabled={!pressed && n === 0}
                         onClick={() => toggle(id)}
-                        className={`relative h-9 rounded-full px-3 text-footnote transition after:absolute after:inset-x-0 after:-inset-y-1 disabled:cursor-not-allowed disabled:opacity-40 ${
+                        className={`relative h-9 rounded-full px-3 text-footnote transition duration-micro ease-ios after:absolute after:inset-x-0 after:-inset-y-1 disabled:cursor-not-allowed disabled:opacity-40 ${
                           pressed ? "bg-accent font-semibold text-on-accent" : "bg-fill font-medium text-label hover:bg-fill-strong"
                         }`}
                       >
@@ -184,7 +177,7 @@ export function ProductIndex() {
               key={g.key}
               type="button"
               onClick={() => document.getElementById(`acc-${g.key}`)?.scrollIntoView({ block: "start" })}
-              className="relative h-9 rounded-full bg-fill px-3 text-footnote font-medium text-label transition hover:bg-fill-strong after:absolute after:inset-x-0 after:-inset-y-1"
+              className="relative h-9 rounded-full bg-fill px-3 text-footnote font-medium text-label transition duration-micro ease-ios hover:bg-fill-strong after:absolute after:inset-x-0 after:-inset-y-1"
             >
               {g.title}
             </button>
@@ -198,7 +191,7 @@ export function ProductIndex() {
             <section key={g.key} id={kind === "accessory" ? `acc-${g.key}` : undefined}>
               <h2 className={`mb-2 text-footnote text-secondary ${grid ? "" : "px-4"}`}>{g.title}</h2>
               {grid ? (
-                <ul className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
+                <ul className={`grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5${gi === 0 ? " stagger-in" : ""}`}>
                   {g.items.map((i, n) => (
                     <li key={i.slug}>
                       <ProductCard item={i} active={i.href === pathname} eager={gi === 0 && n < 2} />
