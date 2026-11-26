@@ -1,61 +1,14 @@
 {
   "candidates": [
     {
-      "candidates": [
-        {
-          "from": 0,
-          "to": 211,
-          "where": "0x011D"
-        },
-        {
-          "from": 64,
-          "to": 0,
-          "where": "0x011E"
-        },
-        {
-          "from": 80,
-          "to": 30,
-          "where": "0x0151"
-        }
-      ],
-      "fromValueId": null,
-      "kind": "locate",
+      "actual": null,
+      "kind": "mismatch",
       "missionId": "plan_zve10_1",
       "model": "zve10",
+      "raw": "2/0/1/0",
       "settingId": "dro",
       "slot": 3,
       "valueId": "dro-auto"
-    },
-    {
-      "candidates": [
-        {
-          "from": 211,
-          "to": 206,
-          "where": "0x011D"
-        },
-        {
-          "from": 2,
-          "to": 0,
-          "where": "0x0203"
-        },
-        {
-          "from": 0,
-          "to": 1,
-          "where": "0x0205"
-        },
-        {
-          "from": 0,
-          "to": 1,
-          "where": "0x020B"
-        }
-      ],
-      "fromValueId": "dro-auto",
-      "kind": "locate",
-      "missionId": "plan_zve10_1",
-      "model": "zve10",
-      "settingId": "dro",
-      "slot": 4,
-      "valueId": "hdrauto"
     },
     {
       "isNew": false,
@@ -130,6 +83,114 @@
       "valueId": "off"
     },
     {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "e-front-curtain",
+      "slot": 1,
+      "valueId": "off"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "flash-mode",
+      "slot": 1,
+      "valueId": "rear-sync"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "focusArea",
+      "slot": 4,
+      "valueId": "flexible-spot-l"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "focusMode",
+      "slot": 3,
+      "valueId": "AF-S"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "focusMode",
+      "slot": 4,
+      "valueId": "AF-C"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "softSkin",
+      "slot": 2,
+      "valueId": "off"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "settingId": "e-front-curtain",
+      "slot": 2,
+      "valueId": "off"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "settingId": "flash-mode",
+      "slot": 1,
+      "valueId": "rear-sync"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "settingId": "flash-mode",
+      "slot": 3,
+      "valueId": "rear-sync"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "settingId": "metering",
+      "slot": 1,
+      "valueId": "entire"
+    },
+    {
+      "isNew": false,
+      "kind": "confirm",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "settingId": "metering",
+      "slot": 2,
+      "valueId": "spot-standard"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_1",
+      "model": "zve10",
+      "settingId": "dro",
+      "slot": 4,
+      "valueId": "hdrauto"
+    },
+    {
       "isNew": true,
       "kind": "confirm",
       "missionId": "plan_zve10_1",
@@ -182,6 +243,144 @@
       "settingId": "wb",
       "slot": 4,
       "valueId": "cloudy"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "dro",
+      "slot": 1,
+      "valueId": "off"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "dro",
+      "slot": 3,
+      "valueId": "dro-auto"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "expComp",
+      "slot": 2,
+      "valueId": "minus-1.0"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "isoMax",
+      "slot": 1,
+      "valueId": "1600"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "isoMax",
+      "slot": 2,
+      "valueId": "6400"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "isoMax",
+      "slot": 3,
+      "valueId": "3200"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "isoMin",
+      "slot": 4,
+      "valueId": "200"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "wb",
+      "slot": 1,
+      "valueId": "fluorescent-1"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "wb",
+      "slot": 2,
+      "valueId": "incandescent"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "wb",
+      "slot": 3,
+      "valueId": "fluorescent-4"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_2",
+      "model": "zve10",
+      "settingId": "wb",
+      "slot": 4,
+      "valueId": "underwater"
+    },
+    {
+      "isNew": true,
+      "kind": "confirm",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "settingId": "wb",
+      "slot": 3,
+      "valueId": "cloudy"
+    },
+    {
+      "kind": "code",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "raw": 11,
+      "settingId": "isoMin",
+      "slot": 3,
+      "valueId": "100",
+      "where": "0x27E"
+    },
+    {
+      "kind": "code",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "raw": 17,
+      "settingId": "isoMin",
+      "slot": 2,
+      "valueId": "400",
+      "where": "0x27E"
+    },
+    {
+      "kind": "code",
+      "missionId": "plan_zve10_3",
+      "model": "zve10",
+      "raw": 6,
+      "settingId": "wb",
+      "slot": 1,
+      "valueId": "fluorescent-3",
+      "where": "0x19A"
     }
   ],
   "files": [
@@ -537,6 +736,41 @@
     },
     {
       "file": "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+      "model": "zve10",
+      "readable": true
+    },
+    {
+      "file": "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+      "model": "zve10",
+      "readable": true
+    },
+    {
+      "file": "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+      "model": "zve10",
+      "readable": true
+    },
+    {
+      "file": "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+      "model": "zve10",
+      "readable": true
+    },
+    {
+      "file": "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+      "model": "zve10",
+      "readable": true
+    },
+    {
+      "file": "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+      "model": "zve10",
+      "readable": true
+    },
+    {
+      "file": "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+      "model": "zve10",
+      "readable": true
+    },
+    {
+      "file": "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
       "model": "zve10",
       "readable": true
     },
@@ -2334,6 +2568,15 @@
           "test/fixtures/zve10/CAMPR01P.DAT",
           "test/fixtures/zve10/CAMPR04P.DAT"
         ],
+        "5038": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
+        ],
         "5295": [
           "test/fixtures/auto-review/CAMPR01P.DAT",
           "test/fixtures/auto-review/CAMPR02P.DAT",
@@ -2365,6 +2608,33 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
         ]
       },
+      "dro": {
+        "2/0/1/0": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT"
+        ]
+      },
       "expComp": {
         "0": [
           "test/fixtures/auto-review/CAMPR01P.DAT",
@@ -2383,6 +2653,7 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2417,12 +2688,32 @@
           "test/fixtures/zve10/CAMPR04P.DAT"
         ]
       },
+      "focusArea": {
+        "4": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
+        ],
+        "11": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT"
+        ]
+      },
       "iso": {
         "0": [
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/zve10/CAMPR01P.DAT",
           "test/fixtures/zve10/CAMPR04P.DAT"
         ],
@@ -2449,6 +2740,49 @@
           "test/fixtures/values/CAMPR04P.DAT"
         ]
       },
+      "isoMax": {
+        "28": [
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ]
+      },
+      "isoMin": {
+        "11": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "17": [
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT"
+        ]
+      },
       "pictureProfile": {
         "0": [
           "test/fixtures/focus-area/CAMPR01P.DAT",
@@ -2465,6 +2799,13 @@
           "test/fixtures/new8/CAMPR04P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/zve10/CAMPR04P.DAT"
         ],
         "1": [
@@ -2501,6 +2842,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2535,6 +2883,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2573,6 +2928,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2599,6 +2961,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2631,6 +3000,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2663,6 +3039,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2699,6 +3082,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2725,6 +3115,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2757,6 +3154,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2789,6 +3193,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2821,6 +3232,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2857,6 +3275,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2889,6 +3314,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2919,6 +3351,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2949,6 +3388,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -2979,6 +3425,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -3005,6 +3458,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -3037,6 +3497,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -3054,6 +3521,15 @@
         ]
       },
       "shutter": {
+        "0": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
+        ],
         "5546": [
           "test/fixtures/zve10/CAMPR01P.DAT",
           "test/fixtures/zve10/CAMPR04P.DAT"
@@ -3109,6 +3585,10 @@
           "test/fixtures/values/CAMPR04P.DAT",
           "test/fixtures/zve10/CAMPR04P.DAT"
         ],
+        "6": [
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT"
+        ],
         "14": [
           "test/fixtures/zve10/CAMPR01P.DAT"
         ]
@@ -3139,6 +3619,15 @@
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR04P.DAT"
+        ],
+        "55": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
         ],
         "70": [
           "test/fixtures/zve10/CAMPR01P.DAT",
@@ -4639,6 +5128,13 @@
           "test/fixtures/metering/CAMPR02P.DAT",
           "test/fixtures/metering/CAMPR03P.DAT",
           "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/zve10/CAMPR01P.DAT",
           "test/fixtures/zve10/CAMPR04P.DAT"
         ],
@@ -4681,6 +5177,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -4693,13 +5196,38 @@
           "test/fixtures/new8/CAMPR04P.DAT"
         ]
       },
+      "dro": {
+        "dro-auto": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
+          "test/fixtures/zve10/CAMPR01P.DAT",
+          "test/fixtures/zve10/CAMPR04P.DAT"
+        ],
+        "hdrauto": [
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+        ],
+        "off": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT"
+        ]
+      },
       "e-front-curtain": {
         "off": [
           "test/fixtures/new8/CAMPR01P.DAT",
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
-          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
         ],
         "on": [
           "test/fixtures/auto-review/CAMPR01P.DAT",
@@ -4743,6 +5271,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -4761,7 +5296,13 @@
         "minus-1.0": [
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
-          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
         ],
         "plus-1.0": [
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT"
@@ -4791,6 +5332,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -4805,7 +5353,14 @@
         ],
         "rear-sync": [
           "test/fixtures/new8/CAMPR02P.DAT",
-          "test/fixtures/new8/CAMPR04P.DAT"
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
         ],
         "slow-sync": [
           "test/fixtures/new8/CAMPR03P.DAT",
@@ -4869,6 +5424,12 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -4880,7 +5441,53 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
-          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT"
+        ]
+      },
+      "isoMax": {
+        "1600": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT"
+        ],
+        "3200": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
+        ],
+        "6400": [
+          "test/fixtures/auto-review/CAMPR01P.DAT",
+          "test/fixtures/auto-review/CAMPR02P.DAT",
+          "test/fixtures/auto-review/CAMPR03P.DAT",
+          "test/fixtures/auto-review/CAMPR04P.DAT",
+          "test/fixtures/focus-area/CAMPR01P.DAT",
+          "test/fixtures/focus-area/CAMPR02P.DAT",
+          "test/fixtures/focus-area/CAMPR03P.DAT",
+          "test/fixtures/focus-area/CAMPR04P.DAT",
+          "test/fixtures/metering/CAMPR01P.DAT",
+          "test/fixtures/metering/CAMPR02P.DAT",
+          "test/fixtures/metering/CAMPR03P.DAT",
+          "test/fixtures/metering/CAMPR04P.DAT",
+          "test/fixtures/new8/CAMPR01P.DAT",
+          "test/fixtures/new8/CAMPR02P.DAT",
+          "test/fixtures/new8/CAMPR03P.DAT",
+          "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR01P.DAT",
+          "test/fixtures/values/CAMPR02P.DAT",
+          "test/fixtures/values/CAMPR03P.DAT",
+          "test/fixtures/values/CAMPR04P.DAT"
+        ]
+      },
+      "isoMin": {
+        "200": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT"
         ]
       },
       "live-view-display": {
@@ -4907,6 +5514,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -4925,6 +5539,7 @@
           "test/fixtures/metering/CAMPR04P.DAT"
         ],
         "entire": [
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR03P.DAT"
         ],
         "highlight": [
@@ -4943,6 +5558,10 @@
           "test/fixtures/metering/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
           "test/fixtures/zve10/CAMPR01P.DAT",
           "test/fixtures/zve10/CAMPR04P.DAT"
         ],
@@ -4952,6 +5571,8 @@
           "test/fixtures/values/CAMPR02P.DAT"
         ],
         "spot-standard": [
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT"
         ]
       },
@@ -4973,6 +5594,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -4997,6 +5625,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5049,6 +5684,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5073,6 +5715,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5097,6 +5746,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5145,6 +5801,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5171,6 +5834,13 @@
           "test/fixtures/new8/CAMPR02P.DAT",
           "test/fixtures/new8/CAMPR03P.DAT",
           "test/fixtures/new8/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5209,6 +5879,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5234,6 +5911,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5282,7 +5966,14 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
-          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
         ]
       },
       "steady-shot": {
@@ -5309,6 +6000,13 @@
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT",
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR01P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR02P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT",
           "test/fixtures/values/CAMPR01P.DAT",
           "test/fixtures/values/CAMPR02P.DAT",
           "test/fixtures/values/CAMPR03P.DAT",
@@ -5319,16 +6017,29 @@
       },
       "wb": {
         "cloudy": [
-          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT"
+          "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR04P.DAT",
+          "test/fixtures/rounds/zve10/plan_zve10_3/CAMPR03P.DAT"
         ],
         "flash": [
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR03P.DAT"
         ],
+        "fluorescent-1": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR01P.DAT"
+        ],
         "fluorescent-2": [
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR02P.DAT"
         ],
+        "fluorescent-4": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR03P.DAT"
+        ],
+        "incandescent": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR02P.DAT"
+        ],
         "shade": [
           "test/fixtures/rounds/zve10/plan_zve10_1/CAMPR01P.DAT"
+        ],
+        "underwater": [
+          "test/fixtures/rounds/zve10/plan_zve10_2/CAMPR04P.DAT"
         ]
       }
     }

@@ -63,6 +63,12 @@ test("local findings: giá trị phát hiện trên máy người dùng thành c
   assert.strictEqual(cell.status, "confirmed");
 });
 
+test("ZV-E10 dro: off, dro-auto và hdrauto đều đã xác nhận (off và dro-auto có trong lượt plan_zve10_2, hdrauto trong plan_zve10_1)", () => {
+  const row = statusRows("zve10").find((r) => r.settingId === "dro")!;
+  assert.strictEqual(row.located, true);
+  assert.deepStrictEqual(Object.fromEntries(row.cells.map((c) => [c.valueId, c.status])), { off: "confirmed", "dro-auto": "confirmed", hdrauto: "confirmed" });
+});
+
 test("local findings của model khác không ảnh hưởng model này", () => {
   const base = modelSummary("a6400");
   const other = modelSummary("a6400", everything("zve10"));

@@ -101,36 +101,36 @@
           {
             "id": "multi",
             "label": {
-              "vi": "Trung bình toàn khung",
-              "en": "Entire Screen Avg."
+              "vi": "Đa điểm",
+              "en": "Multi"
             }
           },
           {
             "id": "center",
             "label": {
-              "vi": "Trung bình trung tâm",
-              "en": "Center-weighted Avg."
+              "vi": "Trung tâm",
+              "en": "Center"
             }
           },
           {
             "id": "spot-standard",
             "label": {
-              "vi": "Điểm",
+              "vi": "Điểm: tiêu chuẩn",
               "en": "Spot: Standard"
             }
           },
           {
             "id": "spot-large",
             "label": {
-              "vi": "Điểm: Lớn",
+              "vi": "Điểm: lớn",
               "en": "Spot: Large"
             }
           },
           {
             "id": "entire",
             "label": {
-              "vi": "Vùng sáng",
-              "en": "Highlight Weighted"
+              "vi": "TB toàn màn hình",
+              "en": "Entire Screen Avg."
             }
           },
           {
@@ -507,29 +507,29 @@
           {
             "id": "fluorescent-1",
             "label": {
-              "vi": "Huỳnh quang W",
+              "vi": "Huỳnh quang −1 (Warm White)",
               "en": "Fluorescent: Warm White"
             }
           },
           {
             "id": "fluorescent-2",
             "label": {
-              "vi": "Huỳnh quang N",
+              "vi": "Huỳnh quang 0 (Cool White)",
               "en": "Fluorescent: Cool White"
             }
           },
           {
             "id": "fluorescent-3",
             "label": {
-              "vi": "Huỳnh quang D",
-              "en": "Fluorescent: Daylight"
+              "vi": "Huỳnh quang +1 (Day White)",
+              "en": "Fluorescent: Day White"
             }
           },
           {
             "id": "fluorescent-4",
             "label": {
-              "vi": "Huỳnh quang H",
-              "en": "Fluorescent: Daylight (HID)"
+              "vi": "Huỳnh quang +2 (Daylight)",
+              "en": "Fluorescent: Daylight"
             }
           },
           {
@@ -786,36 +786,36 @@
           {
             "id": "multi",
             "label": {
-              "vi": "Trung bình toàn khung",
-              "en": "Entire Screen Avg."
+              "vi": "Đa điểm",
+              "en": "Multi"
             }
           },
           {
             "id": "center",
             "label": {
-              "vi": "Trung bình trung tâm",
-              "en": "Center-weighted Avg."
+              "vi": "Trung tâm",
+              "en": "Center"
             }
           },
           {
             "id": "spot-standard",
             "label": {
-              "vi": "Điểm",
+              "vi": "Điểm: tiêu chuẩn",
               "en": "Spot: Standard"
             }
           },
           {
             "id": "spot-large",
             "label": {
-              "vi": "Điểm: Lớn",
+              "vi": "Điểm: lớn",
               "en": "Spot: Large"
             }
           },
           {
             "id": "entire",
             "label": {
-              "vi": "Vùng sáng",
-              "en": "Highlight Weighted"
+              "vi": "TB toàn màn hình",
+              "en": "Entire Screen Avg."
             }
           },
           {
@@ -1227,29 +1227,29 @@
           {
             "id": "fluorescent-1",
             "label": {
-              "vi": "Huỳnh quang W",
+              "vi": "Huỳnh quang −1 (Warm White)",
               "en": "Fluorescent: Warm White"
             }
           },
           {
             "id": "fluorescent-2",
             "label": {
-              "vi": "Huỳnh quang N",
+              "vi": "Huỳnh quang 0 (Cool White)",
               "en": "Fluorescent: Cool White"
             }
           },
           {
             "id": "fluorescent-3",
             "label": {
-              "vi": "Huỳnh quang D",
-              "en": "Fluorescent: Daylight"
+              "vi": "Huỳnh quang +1 (Day White)",
+              "en": "Fluorescent: Day White"
             }
           },
           {
             "id": "fluorescent-4",
             "label": {
-              "vi": "Huỳnh quang H",
-              "en": "Fluorescent: Daylight (HID)"
+              "vi": "Huỳnh quang +2 (Daylight)",
+              "en": "Fluorescent: Daylight"
             }
           },
           {

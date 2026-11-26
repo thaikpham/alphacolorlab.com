@@ -21,13 +21,13 @@
       "values": 118
     },
     "zve10": {
-      "confirmed": 65,
-      "located": 15,
-      "pending": 8,
+      "confirmed": 76,
+      "located": 18,
+      "pending": 6,
       "predicted": 25,
-      "roundsLeft": 2,
+      "roundsLeft": 1,
       "settings": 18,
-      "unknown": 9,
+      "unknown": 0,
       "values": 107
     }
   },

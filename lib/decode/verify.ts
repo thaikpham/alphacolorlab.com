@@ -290,7 +290,8 @@ export function verify(
       if (!read) continue;
 
       const actual = read.valueId;
-      const ok = actual === step.valueId;
+      // Cùng quy tắc với analyzeRound: valueId null nhưng raw đúng mã của giá trị kỳ vọng thì vẫn tính là đúng
+      const ok = actual === step.valueId || (actual === null && read.raw !== null && read.raw === adapter.codeOf(step.valueId));
       if (!ok) retrySlots.push(slot);
 
       checks.push({
