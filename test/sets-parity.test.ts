@@ -10,7 +10,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildPresetFiles } from "../lib/presetDownload.ts";
 import { cloneSlots as webCloneSlots } from "../lib/presetSets.ts";
-import { planWrite, type Family } from "../lib/app-core/transfer/plan.ts";
+import { explicitPp, planWrite, type Family } from "../lib/app-core/transfer/plan.ts";
 import { createSetStore, type SetsAdapter } from "../lib/app-core/sets/store.ts";
 import { setPp, setSetting, validateEdited } from "../lib/app-core/sets/draft.ts";
 import { defaultSet, validatePresetSets, type PresetSet, type SlotDraft } from "../lib/presetSets.ts";
@@ -26,7 +26,8 @@ const CASES: { system: "pal" | "ntsc"; family: Family }[] = [
 ];
 
 const webBytes = (rel: string) => new Uint8Array(fs.readFileSync(path.join(WEB, rel)));
-const bundled = validatePresetSets(JSON.parse(fs.readFileSync(path.join(ROOT, "data/preset-sets.json"), "utf8")));
+// Same as the app set store: bundled sets go through explicitPp, so PP slots carry ppOn: true.
+const bundled = validatePresetSets(JSON.parse(fs.readFileSync(path.join(ROOT, "data/preset-sets.json"), "utf8"))).map(explicitPp);
 
 function memoryAdapter(): SetsAdapter {
   let text: string | null = null;

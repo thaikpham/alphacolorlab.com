@@ -3,8 +3,13 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { validatePresetSets, type PresetSet } from "../lib/presetSets.ts";
 import { blankSet, copySet, fieldErrors, insertAt, moveItem, removeAt, searchSets, setsWithErrors, slugId, uniqueId } from "../lib/presetSetsEdit.ts";
+import { withoutPp } from "./noPp.ts";
 
-const sets = (): PresetSet[] => validatePresetSets(JSON.parse(fs.readFileSync("data/preset-sets.json", "utf8")));
+// The bundled data holds one set; a second one (ZV-E10 Hybrid without PP, own id and name) covers idTaken and search.
+const sets = (): PresetSet[] => {
+  const bundled = validatePresetSets(JSON.parse(fs.readFileSync("data/preset-sets.json", "utf8")));
+  return [...bundled, { ...withoutPp(bundled[0]), name: "Bộ không PP", recommended: false }];
+};
 const slotName = (n: number) => `Ô ${n}`;
 
 test("slugId và uniqueId", () => {

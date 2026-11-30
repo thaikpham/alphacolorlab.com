@@ -7,11 +7,12 @@ import { fileURLToPath } from "node:url";
 import { explicitPp, planWrite, TransferError, type CardState } from "../lib/app-core/transfer/plan.ts";
 import { decodeDat } from "../lib/zve10/dat.ts";
 import { validatePresetSets, type PresetSet } from "../lib/presetSets.ts";
+import { withoutPp } from "./noPp.ts";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sets = validatePresetSets(JSON.parse(fs.readFileSync(path.join(ROOT, "data/preset-sets.json"), "utf8")));
 const bundledHybrid = sets.find((s) => s.id === "zv-e10-hybrid")!;
-const shoot = sets.find((s) => s.id === "shoot-easy")!;
+const shoot = withoutPp(bundledHybrid);
 const EMPTY: CardState = { sonyMarkers: true, settingFiles: [] };
 const PP1_SELECT = 0x315;
 
