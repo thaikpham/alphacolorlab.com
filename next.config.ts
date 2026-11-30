@@ -58,6 +58,11 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        // App kiểm bản mới qua file này (app/app-release.json/route.ts): không để CDN hay trình duyệt giữ bản cũ.
+        source: "/app-release.json",
+        headers: [{ key: "Cache-Control", value: "no-cache, must-revalidate" }],
+      },
+      {
         source: "/downloads/:file*",
         headers: [{ key: "Content-Type", value: "application/vnd.android.package-archive" }],
       },
