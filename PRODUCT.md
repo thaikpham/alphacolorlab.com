@@ -25,7 +25,7 @@ Một trang tiếng Việt gom bốn app quanh chính bộ máy của người d
 - Next.js 16, React 19, Tailwind CSS v4. Không thêm thư viện UI, icon, đồ thị/3D hay motion.
 - Token một nguồn: `design/tokens/tokens.json` → `npm run tokens`.
 - Codec `.DAT` phải khớp từng byte với bản Python; không đổi khi chưa có file máy thật.
-- Push lên `main` là deploy production (Vercel).
+- Push lên `main` là deploy production (Cloudflare Workers Builds, Worker `alphacolorlab-web`).
 - Không nhắc "giải mã" ở giao diện khách hàng.
 
 ## Brand Commitments

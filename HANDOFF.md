@@ -5,7 +5,7 @@ File này ghi trạng thái và việc còn mở cho AI làm tiếp. Luật dự
 ## 1. Trạng thái
 
 - Repo git, nhánh `main`, remote `origin` = github.com/thaikpham/alphacolorlab.com (public).
-- **Push lên `main` là phát hành production**: Vercel project `sonyalphacolorlab` tự deploy. Tên miền chính `www.alphacolorlab.com`. `sonycolorlab.app` là tên miền cũ của ColorLab 2.0, giữ lại để chuyển hướng người dùng cũ. Không bao giờ viết "alphacolorlab.app".
+- **Push lên `main` là phát hành production**: Cloudflare Workers Builds (Worker `alphacolorlab-web`, `wrangler.jsonc`, OpenNext) tự build và deploy. Vercel đã gỡ (2026-11-30). Tên miền chính `www.alphacolorlab.com`. `sonycolorlab.app` là tên miền cũ của ColorLab 2.0, giữ lại để chuyển hướng người dùng cũ. Không bao giờ viết "alphacolorlab.app".
 - Mỗi lần push cần chủ dự án đồng ý rõ ràng. Việc dọn dẹp trong repo (xóa code chết, đặt tên, commit cục bộ) thì tự quyết rồi báo lại một dòng.
 - Lần chạy cuối (2026-11-16): `npm test` 747/747 pass, `npm run check:design` sạch, `npm run build` thành công.
 - Lighthouse sau khi khôi phục giao diện (mobile, 2026-11-16): Accessibility, Best Practices, SEO 100; Performance `/` 93, `/wiki` 91, trang sản phẩm 95, `/blog` 97, `/ho-so` 96. Chủ dự án chọn giữ giao diện thay vì điểm Performance 100 (mục 3).
