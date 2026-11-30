@@ -18,8 +18,6 @@
     "lib/app-core/models.ts",
     "lib/app-core/card/readOnly.ts",
     "lib/app-core/card/view.ts",
-    "lib/app-core/preview/match.ts",
-    "lib/app-core/preview/props.ts",
     "lib/app-core/sets/draft.ts",
     "lib/app-core/sets/history.ts",
     "lib/app-core/sets/match.ts",
