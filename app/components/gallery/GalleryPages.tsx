@@ -24,8 +24,9 @@ export function GalleryShell({ title, back = true, children }: { title: string; 
 }
 
 export async function AllPhotos() {
-  if (!galleryConfigured()) return <p className="text-body text-secondary">{T.notConfigured}</p>;
+  // Đọc trước rồi mới xét env: listPublicPhotos chờ request (connection), nên env là của Worker chứ không phải của máy build
   const photos = await listPublicPhotos();
+  if (!galleryConfigured()) return <p className="text-body text-secondary">{T.notConfigured}</p>;
   return <PhotoGrid photos={photos.map(publicPhoto)} />;
 }
 
