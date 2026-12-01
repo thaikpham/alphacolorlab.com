@@ -5,7 +5,7 @@
 Chuẩn: WCAG 2.x AA. Chữ ≥ 4.5:1, không phải chữ ≥ 3:1.
 Chữ trên kính: tint (sau scrim) trộn lên #000 và #fff thuần, lấy trường hợp xấu nhất.
 
-Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên bg).
+Tổng: 75 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên bg).
 
 | Chế độ | Loại | Màu | Nền | Tỉ lệ | Yêu cầu | Kết quả |
 |---|---|---|---|---|---|---|
@@ -19,6 +19,7 @@ Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Sáng | Không phải chữ | app-colors | bg | 3.61:1 | ≥ 3:1 | Đạt |
 | Sáng | Không phải chữ | app-wiki | bg | 3.45:1 | ≥ 3:1 | Đạt |
 | Sáng | Không phải chữ | app-blog | bg | 5.08:1 | ≥ 3:1 | Đạt |
+| Sáng | Không phải chữ | app-gallery | bg | 4.83:1 | ≥ 3:1 | Đạt |
 | Sáng | Chữ | label | card | 19.43:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ | secondary | card | 7.87:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ | accent-text | card | 5.18:1 | ≥ 4.5:1 | Đạt |
@@ -29,6 +30,7 @@ Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Sáng | Không phải chữ | app-colors | card | 4.03:1 | ≥ 3:1 | Đạt |
 | Sáng | Không phải chữ | app-wiki | card | 3.85:1 | ≥ 3:1 | Đạt |
 | Sáng | Không phải chữ | app-blog | card | 5.67:1 | ≥ 3:1 | Đạt |
+| Sáng | Không phải chữ | app-gallery | card | 5.39:1 | ≥ 3:1 | Đạt |
 | Sáng | Chữ | label | card-elevated | 19.43:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ | secondary | card-elevated | 7.87:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ | accent-text | card-elevated | 5.18:1 | ≥ 4.5:1 | Đạt |
@@ -39,6 +41,7 @@ Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Sáng | Không phải chữ | app-colors | card-elevated | 4.03:1 | ≥ 3:1 | Đạt |
 | Sáng | Không phải chữ | app-wiki | card-elevated | 3.85:1 | ≥ 3:1 | Đạt |
 | Sáng | Không phải chữ | app-blog | card-elevated | 5.67:1 | ≥ 3:1 | Đạt |
+| Sáng | Không phải chữ | app-gallery | card-elevated | 5.39:1 | ≥ 3:1 | Đạt |
 | Sáng | Chữ | on-accent | accent | 5.18:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ trên kính | label | glass-regular | 12.10:1 | ≥ 4.5:1 | Đạt |
 | Sáng | Chữ trên kính | secondary | glass-regular | 4.90:1 | ≥ 4.5:1 | Đạt |
@@ -54,6 +57,7 @@ Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Tối | Không phải chữ | app-colors | bg | 9.11:1 | ≥ 3:1 | Đạt |
 | Tối | Không phải chữ | app-wiki | bg | 9.05:1 | ≥ 3:1 | Đạt |
 | Tối | Không phải chữ | app-blog | bg | 7.23:1 | ≥ 3:1 | Đạt |
+| Tối | Không phải chữ | app-gallery | bg | 8.09:1 | ≥ 3:1 | Đạt |
 | Tối | Chữ | label | card | 15.63:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ | secondary | card | 6.61:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ | accent-text | card | 7.26:1 | ≥ 4.5:1 | Đạt |
@@ -63,6 +67,7 @@ Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Tối | Không phải chữ | app-colors | card | 7.38:1 | ≥ 3:1 | Đạt |
 | Tối | Không phải chữ | app-wiki | card | 7.33:1 | ≥ 3:1 | Đạt |
 | Tối | Không phải chữ | app-blog | card | 5.86:1 | ≥ 3:1 | Đạt |
+| Tối | Không phải chữ | app-gallery | card | 6.56:1 | ≥ 3:1 | Đạt |
 | Tối | Chữ | label | card-elevated | 12.80:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ | secondary | card-elevated | 5.42:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ | accent-text | card-elevated | 5.94:1 | ≥ 4.5:1 | Đạt |
@@ -72,6 +77,7 @@ Tổng: 69 cặp, không đạt: 0. Thấp nhất: 3.45:1 (Sáng, app-wiki trên
 | Tối | Không phải chữ | app-colors | card-elevated | 6.05:1 | ≥ 3:1 | Đạt |
 | Tối | Không phải chữ | app-wiki | card-elevated | 6.01:1 | ≥ 3:1 | Đạt |
 | Tối | Không phải chữ | app-blog | card-elevated | 4.80:1 | ≥ 3:1 | Đạt |
+| Tối | Không phải chữ | app-gallery | card-elevated | 5.37:1 | ≥ 3:1 | Đạt |
 | Tối | Chữ | on-accent | accent | 5.18:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ trên kính | label | glass-regular | 12.12:1 | ≥ 4.5:1 | Đạt |
 | Tối | Chữ trên kính | secondary | glass-regular | 5.13:1 | ≥ 4.5:1 | Đạt |

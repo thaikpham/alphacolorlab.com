@@ -19,6 +19,11 @@
     {
       "binding": "NEXT_INC_CACHE_R2_BUCKET",
       "bucket_name": "zv-e10-legacy-menu-guide-opennext-cache"
+    },
+    // Ảnh Gallery (lib/gallery/storage.ts). Luật vòng đời "xoa-goc-3-ngay": xóa originals/ sau 3 ngày (xem AGENTS.md, mục Gallery).
+    {
+      "binding": "GALLERY",
+      "bucket_name": "alphacolorlab-gallery"
     }
   ],
   "images": {

@@ -40,6 +40,7 @@ extension Color {
     static let alphaAppColors = Color(light: .hex(0x0789B0), dark: .hex(0x3AB8E0))
     static let alphaAppWiki = Color(light: .hex(0x0B9468), dark: .hex(0x34C08A))
     static let alphaAppBlog = Color(light: .hex(0x5A55D6), dark: .hex(0x8E8AFF))
+    static let alphaAppGallery = Color(light: .hex(0xC0306F), dark: .hex(0xFF6FA8))
     static let alphaSuccess = Color(light: .hex(0x127A3A), dark: .hex(0x30D158))
     static let alphaSuccessFill = Color(light: .hex(0x12A046, alpha: 0.1), dark: .hex(0x30D158, alpha: 0.16))
     static let alphaWarning = Color(light: .hex(0xA84E00), dark: .hex(0xFFB340))

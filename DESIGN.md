@@ -18,6 +18,7 @@ colors:
   app-colors: "#0789b0"
   app-wiki: "#0b9468"
   app-blog: "#5a55d6"
+  app-gallery: "#c0306f"
   warning: "#a84e00"
   success: "#127a3a"
   danger: "#c8261b"
@@ -133,7 +134,7 @@ Chỉ có giao diện sáng. Không có chế độ tối.
 | `accent` | #c2410c | Nền nút chính, chấm tín hiệu, khung chọn, vòng focus |
 | `on-accent` | #ffffff | Chữ và icon trên nền `accent` (5.2:1) |
 | `accent-text` | #c2410c | Chữ và link màu nhấn trên nền sáng (5.2:1 trên card, 4.6:1 trên bg) |
-| `app-console` / `app-colors` / `app-wiki` / `app-blog` | cam / xanh lục lam / xanh lá / chàm | Nút chính trên đồ thị của app, chấm cạnh tên app. ≥3:1 trên bg |
+| `app-console` / `app-colors` / `app-wiki` / `app-blog` / `app-gallery` | cam / xanh lục lam / xanh lá / chàm / hồng sẫm | Nút chính trên đồ thị của app, chấm cạnh tên app. ≥3:1 trên bg. Gallery chưa có trên đồ thị, chỉ chấm ở launcher |
 | `warning`, `success`, `danger` (+ `-fill`) | | Ghi chú cảnh báo, trạng thái, lỗi |
 | `google-blue` / `google-red` / `google-yellow` / `google-green` | #4285f4 / #ea4335 / #fbbc05 / #34a853 | Thương hiệu Google. Hiện không còn chỗ dùng (không còn đăng nhập Google). Không dùng cho nút, chữ hay trạng thái |
 

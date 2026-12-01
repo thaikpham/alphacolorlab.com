@@ -35,6 +35,7 @@
   --color-app-colors: #0789b0; /* Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền. */
   --color-app-wiki: #0b9468; /* Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền. */
   --color-app-blog: #5a55d6; /* Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền. */
+  --color-app-gallery: #c0306f; /* Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền. */
   --color-success: #127a3a;
   --color-success-fill: rgb(18 160 70 / 0.1); /* Nền badge. Bán trong suốt. */
   --color-warning: #a84e00;

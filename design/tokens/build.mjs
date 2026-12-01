@@ -21,7 +21,7 @@ const MODES = ['light', 'dark'];
 const MODE_VI = { light: 'Sáng', dark: 'Tối' };
 const SURFACES = ['bg', 'card', 'card-elevated'];
 const TEXT_ON_SURFACE = ['label', 'secondary', 'accent-text', 'success', 'warning', 'danger'];
-const NON_TEXT_ON_SURFACE = ['accent', 'app-colors', 'app-wiki', 'app-blog'];
+const NON_TEXT_ON_SURFACE = ['accent', 'app-colors', 'app-wiki', 'app-blog', 'app-gallery'];
 // Dark: accent chỉ là nền nút chính (chữ trắng). Viền chọn, focus, icon nhấn trên nền tối dùng accent-text (đã kiểm ≥4.5:1 ở TEXT_ON_SURFACE).
 const NON_TEXT_SKIP = { dark: ['accent'] };
 const IOS_FONT = {
