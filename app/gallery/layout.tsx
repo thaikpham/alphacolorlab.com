@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import { connection } from "next/server";
 import { gallery } from "@/app/content";
 import { SplitLayout } from "@/app/components/SplitLayout";
 import { GalleryIndex, type IndexData } from "@/app/components/gallery/GalleryIndex";
@@ -24,7 +25,12 @@ async function Index() {
   return <GalleryIndex data={await indexData()} />;
 }
 
-export default function GalleryLayout({ children }: { children: React.ReactNode }) {
+// Cả Gallery render lúc có request, không có vỏ dựng sẵn: trên Workers, ghép vỏ tĩnh với phần động (resume) lệch cây
+// ("Expected the resume to render <io>…") nên React rơi về render trên trình duyệt. Trang nộp bài (params động) không bị.
+export const instant = false;
+
+export default async function GalleryLayout({ children }: { children: React.ReactNode }) {
+  await connection();
   return (
     <SplitLayout
       header={<h1 className="text-display font-light">{gallery.title}</h1>}
