@@ -1,11 +1,10 @@
 import { ImageResponse } from "next/og";
-import { readFileSync } from "fs";
-import { join } from "path";
+import { colors } from "@/design/tokens/out/tokens";
 import { seo } from "./content";
 
-// Satori has no CSS variables: read the design tokens straight from globals.css.
-const css = readFileSync(join(process.cwd(), "app/globals.css"), "utf8");
-const token = (name: string) => css.match(new RegExp(`--color-${name}:\\s*(#[0-9a-f]+)`, "i"))![1];
+// Satori has no CSS variables: take the colors from the generated token module (same source as globals.css).
+// Not read from app/globals.css on disk: the Worker bundle has no such file, so routes rendered at request time (Gallery) failed.
+const token = (name: "bg" | "label" | "secondary") => colors.light[name];
 
 export const alt = seo.siteName;
 export const size = { width: 1200, height: 630 };
