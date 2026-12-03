@@ -1,10 +1,12 @@
 import { useId, useState, type ComponentProps, type ReactNode } from "react";
 import { InfoTip } from "./InfoTip";
-import { glossary, sections, getStepCount, ppBanksUI, presetConsole } from "../content";
+import { glossary, sections, getStepCount, ppBanksUI, presetConsole, keepCopy, valueLabels, apertureLabel } from "../content";
 import { PpForm } from "./PpForm";
 import presets from "@/lib/zve10/presets";
 import { APERTURES, SHUTTERS, ISOS, FOCUS_AREAS, METERING_MODES, FACE_PRIORITY, SOFT_SKIN, AUTO_REVIEW, FLASH_MODES, EXP_COMP_SETS, AWB_PRIORITIES, PRE_AF, STEADY_SHOT, E_FRONT_CURTAIN, LIVE_VIEW } from "@/lib/zve10/dat";
 import { type SlotDraft } from "@/lib/presetSets";
+import { keepLabel, mapLabel, type BaseSide, type KeepCopy } from "@/lib/keepLabel";
+import type { BaseDefaults } from "@/lib/zve10/baseDefaults";
 import { addBank, bankEntries, editBank, freeBankNumbers, removeBank } from "@/lib/ppBanks";
 
 type Term = ComponentProps<typeof InfoTip>["entry"];
@@ -36,11 +38,13 @@ export function SlotCard({
   onChange,
   full: fullProp,
   dashboard,
+  baseDefaults,
 }: {
   settings: SlotDraft;
   onChange: (settings: SlotDraft) => void;
   full?: boolean;
   dashboard?: boolean;
+  baseDefaults?: BaseDefaults;
 }) {
   const full = Boolean(fullProp || dashboard);
   const uid = useId();
@@ -50,6 +54,9 @@ export function SlotCard({
   const [addRecipe, setAddRecipe] = useState<string>("");
   const grid = dashboard ? DASH_GRID : GRID;
   const span = dashboard ? "sm:col-span-2 xl:col-span-4" : "sm:col-span-2";
+  // Mọi nhãn Giữ trong ô đi qua đây: nhãn Mặc định lấy từ file nền PAL/NTSC, không phải giá trị đang có trên máy
+  const keepText = (pick: (d: SlotDraft) => BaseSide, label: (value: string) => string, copy: KeepCopy = keepCopy.value) =>
+    keepLabel(baseDefaults && { pal: pick(baseDefaults.pal), ntsc: pick(baseDefaults.ntsc) }, label, copy);
 
   const presetsByGroup = presets.reduce(
     (acc, p) => {
@@ -103,8 +110,8 @@ export function SlotCard({
           onChange={(e) => handlePresetChange(e.target.value)}
           className={SELECT}
         >
-          <option value="keep">Giữ PP gốc</option>
-          <option value="off">Tắt Picture Profile</option>
+          <option value="keep">{keepText((d) => (d.ppOn === undefined ? undefined : d.ppOn ? "on" : "off"), mapLabel(valueLabels.ppOn))}</option>
+          <option value="off">{valueLabels.ppOn.off}</option>
           {Object.entries(presetsByGroup).map(([group, groupPresets]) => (
             <optgroup key={group} label={group}>
               {groupPresets.map((p) => (
@@ -127,20 +134,19 @@ export function SlotCard({
       <div className={grid}>
         <Field label="Chế độ chụp" term={glossary.shootMode}>
           <div className="flex gap-1 rounded-control bg-fill p-1">
-            {["Giữ", "P", "A", "S", "M"].map((m) => {
-              const val = m === "Giữ" ? "keep" : (m as "P" | "A" | "S" | "M");
+            {(["keep", "P", "A", "S", "M"] as const).map((val) => {
               const isSelected = (settings.mode || "keep") === val;
               return (
                 <button
-                  key={m}
+                  key={val}
                   type="button"
                   onClick={() => onChange({ ...settings, mode: val })}
                   aria-pressed={isSelected}
-                  className={`flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${
+                  className={`${val === "keep" ? "flex-none whitespace-nowrap px-3" : "flex-1"} h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${
                     isSelected ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"
                   }`}
                 >
-                  {m}
+                  {val === "keep" ? keepText((d) => d.mode, (v) => v, keepCopy.mode) : val}
                 </button>
               );
             })}
@@ -154,10 +160,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, aperture: e.target.value })}
             className={`${SELECT} tabular-nums`}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.aperture, apertureLabel)}</option>
             {APERTURES.map((a) => (
               <option key={a} value={a}>
-                F{a}
+                {apertureLabel(String(a))}
               </option>
             ))}
           </select>
@@ -170,7 +176,7 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, shutter: e.target.value as any })}
             className={`${SELECT} tabular-nums`}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.shutter, (v) => v)}</option>
             {SHUTTERS.map((s) => (
               <option key={s} value={s}>
                 {s}
@@ -186,8 +192,8 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, iso: e.target.value as any })}
             className={`${SELECT} tabular-nums`}
           >
-            <option value="keep">Giữ gốc</option>
-            <option value="auto">AUTO</option>
+            <option value="keep">{keepText((d) => d.iso, mapLabel(valueLabels.iso))}</option>
+            <option value="auto">{valueLabels.iso.auto}</option>
             {ISOS.slice(1).map((i) => (
               <option key={i} value={i}>
                 {i}
@@ -203,15 +209,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, metering: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.metering, mapLabel(valueLabels.metering))}</option>
             {METERING_MODES.map((m) => (
               <option key={m} value={m}>
-                {m === "multi" && "Đa điểm"}
-                {m === "center" && "Trung tâm"}
-                {m === "spot-standard" && "Điểm: Tiêu chuẩn"}
-                {m === "spot-large" && "Điểm: Lớn"}
-                {m === "entire" && "Trung bình toàn khung"}
-                {m === "highlight" && "Vùng sáng"}
+                {valueLabels.metering[m]}
               </option>
             ))}
           </select>
@@ -224,11 +225,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, expCompSet: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.expCompSet, mapLabel(valueLabels.expCompSet))}</option>
             {EXP_COMP_SETS.map((e) => (
               <option key={e} value={e}>
-                {e === "ambient-only" && "Chỉ môi trường"}
-                {e === "ambient-flash" && "Môi trường & flash"}
+                {valueLabels.expCompSet[e]}
               </option>
             ))}
           </select>
@@ -241,12 +241,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, flashMode: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.flashMode, mapLabel(valueLabels.flashMode))}</option>
             {FLASH_MODES.map((m) => (
               <option key={m} value={m}>
-                {m === "fill-flash" && "Đèn flash cưỡng bức"}
-                {m === "slow-sync" && "Đồng bộ chậm"}
-                {m === "rear-sync" && "Đồng bộ sau"}
+                {valueLabels.flashMode[m]}
               </option>
             ))}
           </select>
@@ -263,7 +261,7 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, focus: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.focus, (v) => v)}</option>
             <option value="AF-C">AF-C</option>
             <option value="AF-S">AF-S</option>
             <option value="MF">MF</option>
@@ -285,14 +283,10 @@ export function SlotCard({
             }}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.focusArea, mapLabel(valueLabels.focusArea))}</option>
             {FOCUS_AREAS.map((a) => (
               <option key={a} value={a}>
-                {a === "wide" && "Rộng"}
-                {a === "zone" && "Vùng"}
-                {a === "flexible-spot-l" && "Điểm linh hoạt: L"}
-                {a === "tracking-zone" && "Theo dõi: Vùng"}
-                {a === "tracking-flexible-spot-l" && "Theo dõi: Điểm linh hoạt L"}
+                {valueLabels.focusArea[a]}
               </option>
             ))}
           </select>
@@ -306,11 +300,10 @@ export function SlotCard({
             disabled={settings.metering === "center"}
             className={`${SELECT} disabled:opacity-50 disabled:cursor-not-allowed`}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.facePriority, mapLabel(valueLabels.facePriority))}</option>
             {FACE_PRIORITY.map((f) => (
               <option key={f} value={f}>
-                {f === "off" && "Tắt"}
-                {f === "on" && "Bật"}
+                {valueLabels.facePriority[f]}
               </option>
             ))}
           </select>
@@ -323,11 +316,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, preAF: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.preAF, mapLabel(valueLabels.preAF))}</option>
             {PRE_AF.map((s) => (
               <option key={s} value={s}>
-                {s === "off" && "Tắt"}
-                {s === "on" && "Bật"}
+                {valueLabels.preAF[s]}
               </option>
             ))}
           </select>
@@ -472,9 +464,14 @@ export function SlotCard({
             }}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
-            <option value="awb">AWB</option>
-            <option value="ctemp">Nhiệt độ màu (K)</option>
+            <option value="keep">
+              {keepText(
+                (d) => (typeof d.wb !== "object" ? undefined : d.wb.mode === "ctemp" && d.wb.kelvin ? `${d.wb.kelvin}K` : d.wb.mode),
+                mapLabel(valueLabels.wbMode),
+              )}
+            </option>
+            <option value="awb">{valueLabels.wbMode.awb}</option>
+            <option value="ctemp">{valueLabels.wbMode.ctemp}</option>
           </select>
 
           {settings.wb && settings.wb !== "keep" && typeof settings.wb === "object" && (
@@ -544,12 +541,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, awbPriority: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.awbPriority, mapLabel(valueLabels.awbPriority))}</option>
             {AWB_PRIORITIES.map((p) => (
               <option key={p} value={p}>
-                {p === "standard" && "Chuẩn"}
-                {p === "ambience" && "Môi trường"}
-                {p === "white" && "Trắng"}
+                {valueLabels.awbPriority[p]}
               </option>
             ))}
           </select>
@@ -562,13 +557,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, softSkin: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.softSkin, mapLabel(valueLabels.softSkin))}</option>
             {SOFT_SKIN.map((s) => (
               <option key={s} value={s}>
-                {s === "off" && "Tắt"}
-                {s === "low" && "Bật: Thấp"}
-                {s === "mid" && "Bật: Trung bình"}
-                {s === "high" && "Bật: Cao"}
+                {valueLabels.softSkin[s]}
               </option>
             ))}
           </select>
@@ -585,13 +577,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, autoReview: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.autoReview, mapLabel(valueLabels.autoReview))}</option>
             {AUTO_REVIEW.map((a) => (
               <option key={a} value={a}>
-                {a === "off" && "Tắt"}
-                {a === "2s" && "2 giây"}
-                {a === "5s" && "5 giây"}
-                {a === "10s" && "10 giây"}
+                {valueLabels.autoReview[a]}
               </option>
             ))}
           </select>
@@ -604,11 +593,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, steadyShot: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.steadyShot, mapLabel(valueLabels.steadyShot))}</option>
             {STEADY_SHOT.map((s) => (
               <option key={s} value={s}>
-                {s === "off" && "Tắt"}
-                {s === "on" && "Bật"}
+                {valueLabels.steadyShot[s]}
               </option>
             ))}
           </select>
@@ -621,11 +609,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, eFrontCurtain: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.eFrontCurtain, mapLabel(valueLabels.eFrontCurtain))}</option>
             {E_FRONT_CURTAIN.map((s) => (
               <option key={s} value={s}>
-                {s === "off" && "Tắt"}
-                {s === "on" && "Bật"}
+                {valueLabels.eFrontCurtain[s]}
               </option>
             ))}
           </select>
@@ -638,11 +625,10 @@ export function SlotCard({
             onChange={(e) => onChange({ ...settings, liveView: e.target.value as any })}
             className={SELECT}
           >
-            <option value="keep">Giữ gốc</option>
+            <option value="keep">{keepText((d) => d.liveView, mapLabel(valueLabels.liveView))}</option>
             {LIVE_VIEW.map((l) => (
               <option key={l} value={l}>
-                {l === "setting-effect-off" && "Tắt hiệu ứng cài đặt"}
-                {l === "setting-effect-on" && "Bật hiệu ứng cài đặt"}
+                {valueLabels.liveView[l]}
               </option>
             ))}
           </select>

@@ -599,6 +599,56 @@ export function recallGuideText(opts?: { setName: string; labels: string[] }): s
 }
 
 // Console tạo preset: 4 bước, chữ hiển thị trên thanh bước và nút điều hướng
+// Chữ hiện của từng giá trị ZV-E10. Dùng chung cho lựa chọn trong ô và nhãn "Mặc định" (SlotCard).
+export const apertureLabel = (value: string) => `F${value}`;
+
+export const valueLabels: Record<string, Record<string, string>> = {
+  iso: { auto: "AUTO" },
+  wbMode: { awb: "AWB", ctemp: "Nhiệt độ màu (K)" },
+  ppOn: { off: "Tắt Picture Profile", on: "PP của file nền" },
+  metering: {
+    multi: "Đa điểm",
+    center: "Trung tâm",
+    "spot-standard": "Điểm: Tiêu chuẩn",
+    "spot-large": "Điểm: Lớn",
+    entire: "Trung bình toàn khung",
+    highlight: "Vùng sáng",
+  },
+  expCompSet: { "ambient-only": "Chỉ môi trường", "ambient-flash": "Môi trường & flash" },
+  flashMode: { "fill-flash": "Đèn flash cưỡng bức", "slow-sync": "Đồng bộ chậm", "rear-sync": "Đồng bộ sau" },
+  focusArea: {
+    wide: "Rộng",
+    zone: "Vùng",
+    "flexible-spot-l": "Điểm linh hoạt: L",
+    "tracking-zone": "Theo dõi: Vùng",
+    "tracking-flexible-spot-l": "Theo dõi: Điểm linh hoạt L",
+  },
+  facePriority: { off: "Tắt", on: "Bật" },
+  preAF: { off: "Tắt", on: "Bật" },
+  awbPriority: { standard: "Chuẩn", ambience: "Môi trường", white: "Trắng" },
+  softSkin: { off: "Tắt", low: "Bật: Thấp", mid: "Bật: Trung bình", high: "Bật: Cao" },
+  autoReview: { off: "Tắt", "2s": "2 giây", "5s": "5 giây", "10s": "10 giây" },
+  steadyShot: { off: "Tắt", on: "Bật" },
+  eFrontCurtain: { off: "Tắt", on: "Bật" },
+  liveView: { "setting-effect-off": "Tắt hiệu ứng cài đặt", "setting-effect-on": "Bật hiệu ứng cài đặt" },
+};
+
+// Chữ nhãn Giữ: plain khi không có file nền; còn lại ghép từ giá trị PAL và NTSC của file nền.
+export const keepCopy = {
+  value: {
+    plain: "Mặc định",
+    unknown: "Mặc định (chưa rõ giá trị)",
+    same: (label: string) => `Mặc định: ${label}`,
+    differ: (pal: string, ntsc: string) => `Mặc định: ${pal} (NTSC: ${ntsc})`,
+  },
+  mode: {
+    plain: "Mặc định",
+    unknown: "Mặc định (chưa rõ giá trị)",
+    same: (label: string) => `Mặc định (${label})`,
+    differ: (pal: string, ntsc: string) => `Mặc định (${pal}/${ntsc})`,
+  },
+};
+
 export const presetConsole = {
   steps: [
     { title: "Máy ảnh", short: "Máy ảnh" },
@@ -1170,7 +1220,7 @@ export const glossary: Record<"system" | "shootMode" | "aperture" | "shutter" | 
       { k: "A · Ưu tiên khẩu độ:", t: "bạn chọn khẩu độ để phông nền mờ nhiều hay ít, máy lo tốc độ." },
       { k: "S · Ưu tiên tốc độ màn trập:", t: "bạn chọn tốc độ để đóng băng hay làm nhòe chuyển động, máy lo khẩu độ." },
       { k: "M · Phơi sáng thủ công:", t: "bạn tự chọn cả khẩu độ và tốc độ." },
-      { k: "Giữ:", t: "không đổi chế độ đang lưu trong ô nhớ." },
+      { k: "Mặc định:", t: "máy nhận giá trị của file nền, không phải giá trị đang có trên máy. PAL và NTSC có thể khác nhau." },
     ],
   },
   aperture: {
@@ -1206,7 +1256,7 @@ export const glossary: Record<"system" | "shootMode" | "aperture" | "shutter" | 
       { k: "AF-C · AF liên tục:", t: "máy bám nét liên tục khi bạn nhấn nửa nút chụp. Hợp chủ thể di chuyển. Chuyên gia Sony khuyên dùng mặc định." },
       { k: "AF-S · AF một lần:", t: "khóa nét một lần khi nhấn nửa nút. Hợp chủ thể đứng yên." },
       { k: "MF · Lấy nét tay:", t: "xoay vòng lấy nét trên ống kính." },
-      { k: "Giữ gốc:", t: "không đổi chế độ đang lưu trong ô nhớ." },
+      { k: "Mặc định:", t: "máy nhận giá trị của file nền, không phải giá trị đang có trên máy. PAL và NTSC có thể khác nhau." },
     ],
   },
   focusArea: {
@@ -1218,7 +1268,7 @@ export const glossary: Record<"system" | "shootMode" | "aperture" | "shutter" | 
       { k: "Theo dõi: Vùng:", t: "bám chủ thể khi nhấn nửa nút chụp, bắt đầu từ vùng đã chọn. Chuyên gia Sony khuyên dùng." },
       { k: "Theo dõi: Điểm linh hoạt L:", t: "bám chủ thể từ một điểm lớn." },
       { t: "ZV-E10 mặc định chỉ hiện 5 kiểu này (Giới hạn vùng lấy nét / Focus Area Limit)." },
-      { k: "Giữ gốc:", t: "không đổi vùng lấy nét đang lưu trong ô nhớ." },
+      { k: "Mặc định:", t: "máy nhận giá trị của file nền, không phải giá trị đang có trên máy. PAL và NTSC có thể khác nhau." },
     ],
   },
   metering: {
@@ -1230,7 +1280,7 @@ export const glossary: Record<"system" | "shootMode" | "aperture" | "shutter" | 
       { k: "Điểm: Lớn:", t: "Đo vùng lớn hơn ở giữa." },
       { k: "Trung bình toàn khung:", t: "Trung bình cộng cả khung." },
       { k: "Vùng sáng:", t: "Ưu tiên vùng sáng nhất để tránh cát cứng." },
-      { k: "Giữ gốc:", t: "Không đổi chế độ đang lưu trong ô nhớ." },
+      { k: "Mặc định:", t: "máy nhận giá trị của file nền, không phải giá trị đang có trên máy. PAL và NTSC có thể khác nhau." },
     ],
   },
   facePriority: {
@@ -1257,7 +1307,7 @@ export const glossary: Record<"system" | "shootMode" | "aperture" | "shutter" | 
       { k: "2 giây:", t: "Hiện ảnh vừa chụp 2 giây rồi quay lại ngóm chụp." },
       { k: "5 giây:", t: "Hiện ảnh vừa chụp 5 giây rồi quay lại ngóm chụp." },
       { k: "10 giây:", t: "Hiện ảnh vừa chụp 10 giây rồi quay lại ngóm chụp." },
-      { k: "Giữ gốc:", t: "Không đổi chế độ đang lưu trong ô nhớ." },
+      { k: "Mặc định:", t: "máy nhận giá trị của file nền, không phải giá trị đang có trên máy. PAL và NTSC có thể khác nhau." },
     ],
   },
   preAF: {

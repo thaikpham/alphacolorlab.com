@@ -6,6 +6,7 @@ import { DEFAULT_SLOT_SETTINGS, blankSet, copySet, fieldErrors, insertAt, moveIt
 import { toSlug } from "@/lib/slug";
 import { animatedClose, openDialog } from "@/lib/dialogClose";
 import { SlotDashboard } from "@/app/components/SlotDashboard";
+import type { BaseDefaults } from "@/lib/zve10/baseDefaults";
 import { InfoTip } from "@/app/components/InfoTip";
 import { Segmented } from "@/app/components/Segmented";
 import { buttonClass } from "@/app/components/Button";
@@ -44,7 +45,7 @@ function Chevron({ up }: { up: boolean }) {
  * Cột trái: tìm, đếm, chọn và đổi thứ tự bộ (thứ tự này là thứ tự hiện ở App và web). Cột phải: thông tin bộ và bốn ô (SlotDashboard).
  * Tạo bộ (trống hoặc từ bộ mẫu), nhân bản, xóa qua hộp thoại, hoàn tác lần xóa gần nhất. Lỗi hiện ngay dưới từng ô; còn lỗi thì không lưu.
  */
-export function AdminPresets({ initialSets }: { initialSets: PresetSet[] }) {
+export function AdminPresets({ initialSets, baseDefaults }: { initialSets: PresetSet[]; baseDefaults?: BaseDefaults }) {
   const uid = useId();
   const [saved, setSaved] = useState<Row[]>(() => toRows(initialSets));
   const [draft, setDraft] = useState<Row[] | null>(null);
@@ -357,6 +358,7 @@ export function AdminPresets({ initialSets }: { initialSets: PresetSet[] }) {
               setName={set.name}
               slots={set.slots}
               onChange={setSlots}
+              baseDefaults={baseDefaults}
               reset={{ label: T.resetSlot, settings: DEFAULT_SLOT_SETTINGS }}
               labelErrors={[0, 1, 2, 3].map((i) => errText(`slot${i as 0 | 1 | 2 | 3}`))}
             />

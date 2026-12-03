@@ -6,6 +6,7 @@ import { validatePresetSets } from "@/lib/presetSets";
 import { decodeConsole } from "@/app/content";
 import { InfoTip } from "@/app/components/InfoTip";
 import { AdminPresets } from "./AdminPresets";
+import { loadBaseDefaults } from "@/lib/zve10/baseDefaults";
 import { adminCopy } from "./copy";
 
 export const metadata = {
@@ -13,7 +14,7 @@ export const metadata = {
   robots: { index: false, follow: false },
 };
 
-export default function AdminPage() {
+export default async function AdminPage() {
   if (process.env.NODE_ENV === "production") {
     notFound();
   }
@@ -21,6 +22,7 @@ export default function AdminPage() {
   const dataPath = path.join(process.cwd(), "data", "preset-sets.json");
   const raw = JSON.parse(fs.readFileSync(dataPath, "utf8"));
   const initialSets = validatePresetSets(raw);
+  const baseDefaults = await loadBaseDefaults();
 
   return (
     <div className="mx-auto max-w-page px-4 py-10 sm:px-6 lg:px-8">
@@ -36,7 +38,7 @@ export default function AdminPage() {
           {decodeConsole.admin.toDecode}
         </Link>
       </div>
-      <AdminPresets initialSets={initialSets} />
+      <AdminPresets initialSets={initialSets} baseDefaults={baseDefaults} />
     </div>
   );
 }

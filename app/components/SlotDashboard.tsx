@@ -8,6 +8,7 @@ import { summaryRows } from "@/lib/presetSummary";
 import { DatImport } from "./DatImport";
 import { InfoTip } from "./InfoTip";
 import { SlotCard } from "./SlotCard";
+import type { BaseDefaults } from "@/lib/zve10/baseDefaults";
 
 const field = "h-11 w-full rounded-control border border-separator bg-card px-3 text-callout text-label placeholder:text-secondary focus-visible:outline-2 focus-visible:outline-accent";
 const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-medium transition duration-micro ease-ios ${on ? "bg-card shadow-thumb font-semibold text-label" : "text-label hover:bg-fill-strong"}`;
@@ -16,12 +17,13 @@ const segment = (on: boolean) => `flex-1 h-11 rounded-badge text-subhead font-me
  * Bốn ô M1–M4 của một bộ: chọn ô, tên và ghi chú, chép từ ô khác, nạp từ file máy, chỉnh toàn bộ thông số, tải ZIP. Dùng ở /admin. Một lần chỉ mở một ô.
  * reset (tùy chọn): nút đặt lại cài đặt ô đang mở về reset.settings. labelErrors (tùy chọn): lỗi nhãn từng ô, hiện dưới ô tên và đánh dấu ô.
  */
-export function SlotDashboard({ setName, slots, onChange, reset, labelErrors }: {
+export function SlotDashboard({ setName, slots, onChange, reset, labelErrors, baseDefaults }: {
   setName: string;
   slots: PresetSlot[];
   onChange: (next: PresetSlot[]) => void;
   reset?: { label: string; settings: SlotDraft };
   labelErrors?: (string | undefined)[];
+  baseDefaults?: BaseDefaults;
 }) {
   const uid = useId();
   const [selected, setSelected] = useState(0);
@@ -117,7 +119,7 @@ export function SlotDashboard({ setName, slots, onChange, reset, labelErrors }: 
 
       <DatImport onUse={(r) => patch(selected, { settings: { ...r.settings } })} />
 
-      <SlotCard key={selected} dashboard settings={current.settings} onChange={(settings) => patch(selected, { settings })} />
+      <SlotCard key={selected} dashboard settings={current.settings} onChange={(settings) => patch(selected, { settings })} baseDefaults={baseDefaults} />
 
       <div className="space-y-4 border-t border-separator pt-5">
         <div>
