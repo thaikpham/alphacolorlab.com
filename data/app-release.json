@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "0.9.7",
-    "versionCode": 15,
-    "file": "https://github.com/thaikpham/alphacolorlab.com/releases/download/app-v0.9.7/alpha-console-0.9.7.apk",
-    "size": 39374298,
-    "sha256": "135fb31b3376d31bb4382159b0eec2e6ee773c0ed53d59d2970901889c8c045f",
+    "version": "0.9.8",
+    "versionCode": 16,
+    "file": "https://github.com/thaikpham/alphacolorlab.com/releases/download/app-v0.9.8/alpha-console-0.9.8.apk",
+    "size": 39373930,
+    "sha256": "399440ae3101de7d81017ae10a0534877920912543426103e1f4d3e23361a8b1",
     "minSdk": 24,
-    "updatedAt": "2026-11-30T08:27:46Z"
+    "updatedAt": "2026-11-30T10:53:38Z"
   },
   "ios": {
     "status": "web-beta",

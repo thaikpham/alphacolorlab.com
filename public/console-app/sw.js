@@ -2,7 +2,7 @@
 // Alpha Console offline cache, served as /console-app/sw.js with scope /console-app/. This file is a template:
 // scripts/publish-web.mts fills in the BUILD_ID and PRECACHE constants of the exported copy. Only caches named
 // alpha-console-* are pruned, so the root /sw.js of the site keeps its own cache.
-const BUILD_ID = "0.9.7-31d46c6-fa67f5a7";
+const BUILD_ID = "0.9.8-e9404bc-fa67f5a7";
 const CACHE_PREFIX = "alpha-console-";
 const CACHE_NAME = CACHE_PREFIX + BUILD_ID;
 const SCOPE_PATH = "/console-app";
