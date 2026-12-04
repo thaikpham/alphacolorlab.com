@@ -5,6 +5,8 @@ import { join } from "node:path";
 import { productBySlug, products, knowledge, knowledgeBySlug, entryHref, productHref } from "@/lib/wiki";
 import { resolve } from "@/lib/wikilinks";
 import { productSummary, specRows } from "@/lib/productSpecs";
+import { productIntro } from "@/lib/productIntros";
+import { ProductIntro } from "@/app/components/ProductIntro";
 import { wiki, seo, sonyBodies, alphaConsole } from "@/app/content";
 import { BackLink } from "@/app/components/BackLink";
 import { LinkRow } from "@/app/components/LinkRow";
@@ -52,6 +54,7 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
 
   const reviewPath = join(process.cwd(), `data/reviews/${slug}.md`);
   const review = existsSync(reviewPath) ? readFileSync(reviewPath, "utf-8") : null;
+  const intro = productIntro(slug);
   const href = productHref(slug);
   // Cameras with a guide in Alpha Console (sonyBodies id): link there with that camera picked
   const guided = sonyBodies.find((b) => b.code === product.code && b.id)?.id;
@@ -62,7 +65,7 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
     <div className="min-h-dvh bg-bg text-label">
       <div className="max-w-page mx-auto px-4 sm:px-6 md:px-8 xl:px-12 pt-6 pb-24 sm:pt-8 md:pt-6">
         <BackLink href="/wiki">{wiki.product.title}</BackLink>
-        {/* One column, full width of the detail pane: title, summary, photo, specs, review, mentions, comments. Text before the photo keeps text the LCP on phones. */}
+        {/* One column, full width of the detail pane: title, summary, photo, intro (cameras and lenses), specs, review, mentions, share. Text before the photo keeps text the LCP on phones. */}
         <div className="flex flex-wrap items-end justify-between gap-4 mt-4 mb-6">
           <div>
             <h1 className="text-display font-light">{product.name}</h1>
@@ -82,6 +85,8 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
         <div className="relative mb-8 mx-auto w-1/2 aspect-[4/3] rounded-card bg-card shadow-card sm:mx-0 sm:w-full sm:aspect-[21/9]">
           <Image src={product.image} alt={wiki.product.photo(product.name, product.code)} fill loading="eager" fetchPriority="high" sizes="(min-width: 768px) 70vw, (min-width: 640px) 100vw, 50vw" className="object-contain p-3 sm:p-6" />
         </div>
+
+        {intro && <ProductIntro intro={intro} />}
 
         <section>
           <h2 className="text-title3 font-medium mb-3">{wiki.product.specs}</h2>

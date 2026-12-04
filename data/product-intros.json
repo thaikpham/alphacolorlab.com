@@ -1,0 +1,1897 @@
+{
+  "$comment": "Bài giới thiệu ngắn ở trang máy ảnh và ống kính (/wiki/san-pham/<slug>), khóa là slug trong data/products.json. Viết tay; luật câu chữ theo data/article-rules.json, kiểm bằng test/productIntros.test.ts. uses: [nhu cầu, cách dùng].",
+  "a6100": {
+    "segment": "A6100 là máy APS-C ống kính rời nhập môn của Sony, ra mắt năm 2019 cùng thế hệ với A6400 và A6600.",
+    "audience": "Người mới chuyển từ điện thoại lên máy ảnh, cần một thân máy gọn để chụp gia đình, du lịch và tập chụp chân dung.",
+    "best": "Lấy nét theo mắt Real-time Eye AF và bám nét Real-time Tracking giống A6400, trong thân máy nhập môn chỉ 396 g kèm pin.",
+    "points": [
+      "Cảm biến 24,2 MP, đủ chi tiết để in ảnh khổ lớn hoặc cắt cúp lại bố cục.",
+      "Màn hình cảm ứng lật lên 180 độ, tự chụp và tự quay được.",
+      "Quay 4K 30p và Full HD 120p để làm cảnh chậm."
+    ],
+    "uses": [
+      ["Gia đình, du lịch", "Dùng ống kit E PZ 16-50mm, để chế độ Auto hoặc A, máy tự tìm và bám mắt người."],
+      ["Chân dung", "Gắn E 50mm F1.8 OSS, mở F1.8, đứng cách người mẫu 2 đến 3 m để hậu cảnh mờ."],
+      ["Video ngắn", "Quay 4K 24p hoặc 30p. Thân máy không có chống rung, nên dùng ống có OSS hoặc gimbal khi vừa đi vừa quay."]
+    ]
+  },
+  "a6400": {
+    "segment": "A6400 là máy APS-C tầm trung ra mắt năm 2019, đứng giữa A6100 và A6600. Máy dùng hệ menu cũ (Legacy Menu) giống ZV-E10.",
+    "audience": "Người chụp ảnh và quay video ngang nhau, muốn có kính ngắm, thân máy bền và màn hình lật để tự quay.",
+    "best": "Hệ lấy nét 425 điểm theo pha với Real-time Tracking và Eye AF, bám chủ thể chắc trong thân máy nhỏ.",
+    "points": [
+      "Quay 4K 24p lấy mẫu từ dữ liệu 6K cho hình nét, có S-Log2, S-Log3 và HLG.",
+      "Thân máy chống bụi và ẩm, có kính ngắm OLED.",
+      "Chụp liên tiếp 11 hình/giây, màn hình cảm ứng lật lên 180 độ."
+    ],
+    "uses": [
+      ["Đường phố, du lịch", "Ghép E 20mm F2.8 hoặc Sonnar T* E 24mm F1.8 ZA cho bộ máy gọn, để vùng lấy nét Tracking và chụp nhanh."],
+      ["Thú cưng, trẻ con", "Bật AF-C, Eye AF cho người hoặc động vật, chụp liên tiếp để bắt khoảnh khắc chạy nhảy."],
+      ["Vlog", "Lật màn hình lên, quay 4K 24p. Thân máy không có chống rung, nên dùng ống OSS hoặc gimbal khi cầm tay đi bộ."]
+    ]
+  },
+  "a6600": {
+    "segment": "A6600 là máy APS-C cao nhất của thế hệ 2019. So với A6400, máy thêm chống rung trong thân và dùng pin lớn NP-FZ100.",
+    "audience": "Người chụp du lịch dài ngày, chụp sự kiện hoặc quay video cầm tay, cần pin bền và chống rung mà vẫn giữ cỡ máy APS-C.",
+    "best": "Pin NP-FZ100 chụp khoảng 810 tấm theo chuẩn CIPA, gần gấp đôi các máy APS-C dùng pin NP-FW50.",
+    "points": [
+      "Chống rung 5 trục trong thân, có tác dụng với mọi ống kính, kể cả ống một tiêu cự không có OSS.",
+      "Có cổng micro và cổng tai nghe để nghe tiếng ngay khi quay.",
+      "Báng cầm sâu hơn A6400, cầm chắc khi gắn ống kính lớn."
+    ],
+    "uses": [
+      ["Du lịch", "Ghép E 18-135mm F3.5-5.6 OSS, một ống dùng cả ngày, ít phải thay pin."],
+      ["Sự kiện trong nhà", "Dùng E 16-55mm F2.8 G, chống rung thân giữ ảnh nét ở tốc độ chậm khi thiếu sáng."],
+      ["Video cầm tay", "Quay 4K 24p với S-Log3 hoặc HLG, đeo tai nghe để kiểm tra tiếng thu."]
+    ]
+  },
+  "a6700": {
+    "segment": "A6700 là máy APS-C cao cấp ra mắt năm 2023, mang chip AI và menu mới của dòng full-frame xuống thân máy APS-C.",
+    "audience": "Người làm nội dung chụp và quay ngang nhau, cần lấy nét thông minh và video 4K 120p nhưng muốn bộ máy nhỏ gọn hơn full-frame.",
+    "best": "Bộ xử lý AI nhận diện người, động vật, chim, côn trùng, xe và máy bay, giữ nét đúng chủ thể cả khi chụp lẫn khi quay.",
+    "points": [
+      "Cảm biến 26 MP chiếu sáng sau, quay 4K 60p lấy mẫu từ 6K và 4K 120p.",
+      "Chống rung 5 trục trong thân, pin NP-FZ100.",
+      "Màn hình xoay lật, có S-Cinetone và nạp LUT để xem màu khi quay Log."
+    ],
+    "uses": [
+      ["Chim, thú cưng", "Gắn E 70-350mm F4.5-6.3 G OSS, chọn nhận diện Động vật hoặc Chim, máy tự tìm mắt."],
+      ["Cảnh chậm", "Quay 4K 120p rồi làm chậm 4 đến 5 lần khi dựng, hợp với thể thao, nước bắn, tóc bay."],
+      ["Phim ngắn", "Quay S-Log3, nạp LUT để xem màu khi quay, rồi chỉnh màu ở hậu kỳ."]
+    ]
+  },
+  "zv-e10": {
+    "segment": "ZV-E10 là máy APS-C ống kính rời đầu tiên của dòng ZV, ra mắt năm 2021, làm riêng cho người quay vlog. Máy không có kính ngắm, thay bằng màn hình xoay lật ra cạnh.",
+    "audience": "Người mới làm vlog, YouTube, TikTok hoặc bán hàng online, muốn hình đẹp hơn điện thoại và đổi được ống kính.",
+    "best": "Các nút làm riêng cho vlog: Product Showcase chuyển nét ngay sang món đồ đưa trước ống kính, Background Defocus xóa phông bằng một nút.",
+    "points": [
+      "Micro 3 viên định hướng kèm mút chống gió, thu rõ giọng người nói trước máy.",
+      "Chỉ 343 g kèm pin, đeo cả ngày không mỏi.",
+      "Quay 4K 30p lấy mẫu từ 6K, Full HD 120p, có chống rung điện tử Active khi quay."
+    ],
+    "uses": [
+      ["Vlog cầm tay", "Dùng E PZ 16-50mm hoặc E 10-18mm F4 OSS để có góc rộng khi tự quay, bật chống rung Active."],
+      ["Review sản phẩm", "Bật Product Showcase, đưa món đồ lại gần ống kính, máy chuyển nét sang món đồ rồi trở lại mặt người."],
+      ["Livestream", "Cắm USB vào máy tính để dùng máy làm webcam. Ống E 35mm F1.8 OSS cho hậu cảnh mờ nhẹ."]
+    ]
+  },
+  "zv-e10-ii": {
+    "segment": "ZV-E10 II là đời thứ hai của ZV-E10, ra mắt năm 2024. Máy lên cảm biến 26 MP, bộ xử lý BIONZ XR, menu mới và pin lớn NP-FZ100.",
+    "audience": "Người quay vlog và video mạng xã hội cần 4K 60p, màu đẹp ngay khi quay và pin dùng lâu, vẫn muốn thân máy nhẹ không kính ngắm.",
+    "best": "Video 4K 60p 10-bit 4:2:2 với S-Cinetone và S-Log3, chất lượng video của máy tầm trên trong thân máy vlog chỉ 377 g kèm pin.",
+    "points": [
+      "Pin NP-FZ100 quay liên tục khoảng 130 phút, lâu hơn ZV-E10 khoảng 50 phút.",
+      "Có chế độ Cinematic Vlog cho khung hình rộng và màu điện ảnh bằng một lần chạm.",
+      "Giữ micro 3 viên định hướng, nút Product Showcase và Background Defocus của ZV-E10."
+    ],
+    "uses": [
+      ["Vlog du lịch", "Ghép E PZ 10-20mm F4 G để tự quay góc rộng, bộ máy nhẹ đeo cả ngày."],
+      ["Video mạng xã hội", "Chọn Cinematic Vlog hoặc S-Cinetone để có màu đẹp ngay, không cần chỉnh màu sau."],
+      ["Cảnh chậm", "Quay Full HD 120p rồi làm chậm 4 đến 5 lần khi dựng."]
+    ]
+  },
+  "fr7": {
+    "segment": "FR7 là máy quay Cinema Line dạng PTZ (xoay, nghiêng, zoom điều khiển từ xa), cảm biến full-frame, thay được ống kính ngàm E.",
+    "audience": "Đội quay sự kiện, livestream, hội nghị, chương trình thực tế cần góc máy điều khiển từ xa với chất hình điện ảnh.",
+    "best": "Chất hình full-frame và hậu cảnh mờ của máy cinema trong một đầu PTZ, đặt được ở chỗ người quay không đứng được.",
+    "points": [
+      "Kính lọc ND điện tử biến thiên trong máy.",
+      "Điều khiển qua mạng, nhiều máy từ một bàn điều khiển.",
+      "Dùng ống ngàm E, kể cả ống zoom điện như FE PZ 28-135mm F4 G OSS."
+    ],
+    "uses": [
+      ["Livestream sự kiện", "Gắn trên trần hoặc chân cao, điều khiển xoay và zoom từ bàn đạo diễn."],
+      ["Hội nghị, nhà hát", "Đặt vài máy quanh sân khấu, lưu sẵn các vị trí khung hình."],
+      ["Chương trình thực tế", "Đặt máy ở góc kín trong phòng, quay suốt mà không cần người đứng máy."]
+    ]
+  },
+  "fx2": {
+    "segment": "FX2 là máy Cinema Line nhỏ gọn ra mắt năm 2025, cảm biến full-frame 33 MP, có quạt tản nhiệt và kính ngắm lật lên được.",
+    "audience": "Người quay một mình, quay gimbal, cần máy cinema vừa chụp ảnh tốt.",
+    "best": "Cảm biến 33 MP chụp ảnh chi tiết hơn FX3 và FX30, vẫn có S-Log3, S-Cinetone và quạt tản nhiệt của dòng Cinema Line.",
+    "points": [
+      "4K toàn khung lấy mẫu từ 7K, 4K 60p ở khung Super 35.",
+      "Chip AI nhận diện tư thế người, động vật, xe, máy bay.",
+      "Ghi XAVC S-I 10-bit 4:2:2 cho dựng phim nhẹ máy."
+    ],
+    "uses": [
+      ["Quay một người", "Nhìn qua kính ngắm khi trời nắng, để máy tự bám nét người."],
+      ["Gimbal", "Thân nhỏ, quạt tản nhiệt giữ máy quay lâu trên gimbal."],
+      ["Chụp kèm quay", "Một máy cho cả ảnh hậu trường 33 MP và video chính."]
+    ]
+  },
+  "fx3": {
+    "segment": "FX3 là máy Cinema Line full-frame nhỏ nhất, cảm biến 12,1 MP như A7S III, có quạt tản nhiệt và tay cầm XLR.",
+    "audience": "Người làm phim độc lập, MV, quảng cáo nhỏ, quay gimbal và drone.",
+    "best": "Quay thiếu sáng 4K 120p 10-bit, quay lâu nhờ quạt, trong thân máy nhỏ đặt vừa gimbal.",
+    "points": [
+      "Tay cầm XLR gắn trên, thu hai kênh micro XLR.",
+      "Thân có lỗ ren 1/4 inch để gắn phụ kiện không cần lồng máy.",
+      "Hai mức ISO gốc 640 và 12800 khi quay S-Log3."
+    ],
+    "uses": [
+      ["Phim ngắn, MV", "Quay S-Log3 ở ISO gốc 640 ban ngày, 12800 khi tối."],
+      ["Gimbal, drone", "Thân nhỏ, không kính ngắm, cân bằng nhanh."],
+      ["Phỏng vấn", "Cắm micro XLR vào tay cầm, thu tiếng tốt ngay trong máy."]
+    ]
+  },
+  "fx30": {
+    "segment": "FX30 là máy Cinema Line APS-C (Super 35), bước vào đầu tiên của dòng Cinema Line, cảm biến 26 MP.",
+    "audience": "Người mới làm phim, quay MV, quảng cáo, YouTube muốn công cụ của máy cinema trong thân máy nhỏ.",
+    "best": "4K lấy mẫu từ 6K, Cine EI và nạp LUT, dùng chung ống APS-C nhỏ gọn.",
+    "points": [
+      "Hai mức ISO gốc 800 và 2500.",
+      "Quạt tản nhiệt, thân giống FX3.",
+      "Quay 4K 120p ở khung cắt."
+    ],
+    "uses": [
+      ["Phim ngắn", "Quay Cine EI với S-Log3, xem màu qua LUT trên màn hình."],
+      ["MV, quảng cáo", "Ghép E PZ 18-105mm F4 G OSS hoặc E 16-55mm F2.8 G."],
+      ["Cảnh chậm", "Quay 4K 120p cho cảnh nhảy, nước, tóc bay."]
+    ]
+  },
+  "fx5": {
+    "segment": "FX5 là máy Cinema Line full-frame mới, cảm biến xếp chồng 5K và bộ xử lý BIONZ XR2, thân nhỏ gần cỡ FX3.",
+    "audience": "Đội quay quảng cáo, phim ngắn, MV cần định dạng X-OCN của máy điện ảnh lớn trong thân máy nhỏ.",
+    "best": "Ghi X-OCN 16-bit ngay trong máy và quay open gate 3:2 dùng hết diện tích cảm biến.",
+    "points": [
+      "Ba mức ISO gốc 800, 4000 và 12800.",
+      "Chống rung 5 trục trong thân.",
+      "Lấy nét nhận diện mắt người, động vật, chim bằng AI."
+    ],
+    "uses": [
+      ["Quảng cáo, MV", "Quay X-OCN để chỉnh màu sâu như máy điện ảnh lớn."],
+      ["Open gate", "Quay khung 3:2 rồi cắt ra cả bản ngang 16:9 và bản dọc 9:16."],
+      ["Ít sáng", "Chọn ISO gốc 4000 hoặc 12800 khi quay đêm."]
+    ]
+  },
+  "fx6": {
+    "segment": "FX6 là máy quay Cinema Line full-frame cầm tay, ra mắt năm 2020, cho đội quay chuyên nghiệp.",
+    "audience": "Người quay phim tài liệu, sự kiện, phỏng vấn, quảng cáo cần máy quay đúng nghĩa với ND trong máy.",
+    "best": "Kính lọc ND điện tử biến thiên trong máy: chỉnh độ sáng mượt khi đi từ trong nhà ra nắng mà không đổi khẩu hay tốc độ.",
+    "points": [
+      "Hai mức ISO gốc 800 và 12800.",
+      "Quay 4K 120p, có cổng SDI và hai ngõ XLR.",
+      "Màn hình rời gắn được nhiều vị trí trên thân và tay cầm."
+    ],
+    "uses": [
+      ["Phim tài liệu", "Để ND tự động, đi theo nhân vật qua nhiều điều kiện sáng."],
+      ["Sự kiện", "Ra hình qua SDI vào bàn trộn, thu tiếng XLR."],
+      ["Phỏng vấn", "Mở khẩu lớn, dùng ND giữ tốc độ chuẩn để hậu cảnh mờ."]
+    ]
+  },
+  "fx9": {
+    "segment": "FX9 là máy quay vác vai Cinema Line, cảm biến full-frame 6K, ngàm E.",
+    "audience": "Đài truyền hình, phim tài liệu, sự kiện lớn cần máy vác vai.",
+    "best": "4K lấy mẫu từ 6K toàn khung, ND điện tử biến thiên và hai mức ISO gốc 800 và 4000 trong thân máy vác vai.",
+    "points": [
+      "Lấy nét theo pha có bám mặt, hiếm có trên máy vác vai.",
+      "Ghi XAVC 10-bit trong máy, xuất RAW qua phụ kiện mở rộng.",
+      "Thân vác vai cân bằng, quay lâu không mỏi tay."
+    ],
+    "uses": [
+      ["Phim tài liệu", "Vác vai đi theo nhân vật cả ngày, để ND tự động."],
+      ["Truyền hình", "Quay phóng sự, chương trình có đạo diễn hình."],
+      ["Sự kiện lớn", "Ghép ống zoom FE PZ 28-135mm F4 G OSS."]
+    ]
+  },
+  "venice-2": {
+    "segment": "VENICE 2 là máy quay điện ảnh cao cấp nhất của Sony, dùng cho phim điện ảnh, phim truyền hình và quảng cáo lớn.",
+    "audience": "Đoàn phim chuyên nghiệp có quay phim, trợ lý lấy nét và người chỉnh màu.",
+    "best": "Chọn cảm biến full-frame 8,6K hoặc 6K, ghi X-OCN và ProRes ngay trong máy, kèm ND quang học 8 nấc.",
+    "points": [
+      "Dải tương phản rộng, màu da tự nhiên.",
+      "Ngàm PL, đổi sang ngàm E được.",
+      "Tách đầu cảm biến khỏi thân bằng hệ mở rộng Rialto 2 để quay chỗ hẹp."
+    ],
+    "uses": [
+      ["Phim điện ảnh", "Quay X-OCN, chỉnh màu toàn bộ ở hậu kỳ."],
+      ["Quảng cáo", "Dùng ND trong máy để đổi độ sáng nhanh giữa các cảnh."],
+      ["Chỗ hẹp, gimbal", "Tách đầu cảm biến, gắn lên gimbal hoặc trong xe."]
+    ]
+  },
+  "hx99": {
+    "segment": "HX99 là máy compact bỏ túi zoom quang 30 lần (24–720 mm), cảm biến 1/2.3 inch, có kính ngắm bật lên.",
+    "audience": "Người đi du lịch muốn chụp xa hơn điện thoại nhiều lần mà không mang ống kính rời.",
+    "best": "Zoom 30 lần tới 720 mm trong thân máy chỉ 242 g kèm pin, bỏ vừa túi áo khoác.",
+    "points": [
+      "Kính ngắm OLED bật lên, vẫn nhìn rõ khung hình khi nắng gắt.",
+      "Chống rung quang học giữ ảnh ổn khi zoom xa.",
+      "Quay 4K 30p, màn hình lật lên 180 độ để tự chụp."
+    ],
+    "uses": [
+      ["Du lịch", "Đứng một chỗ, để 24 mm cho toàn cảnh rồi zoom 720 mm lấy chi tiết kiến trúc, bảng hiệu."],
+      ["Sân khấu, thể thao xa", "Chụp ban ngày hoặc nơi đủ đèn. Cảm biến nhỏ nên thiếu sáng sẽ nhiễu sớm."],
+      ["Ảnh gia đình", "Để chế độ tự động thông minh cho người không quen chỉnh máy."]
+    ]
+  },
+  "rx0-ii": {
+    "segment": "RX0 II là máy siêu nhỏ cảm biến 1 inch, thân chống nước và chống va đập, chỉ 132 g kèm pin.",
+    "audience": "Người quay hành động, góc nhìn thứ nhất, hoặc cần đặt nhiều máy nhỏ quanh một cảnh quay.",
+    "best": "Cảm biến 1 inch trong thân máy cỡ camera hành động, cho hình ít nhiễu hơn camera hành động thường khi thiếu sáng.",
+    "points": [
+      "Chống nước sâu 10 m, chịu rơi từ 2 m, chịu lực đè 200 kg.",
+      "Màn hình lật lên 180 độ để tự quay, ghi 4K 30p ngay trong máy.",
+      "Ống ZEISS Tessar T* 24 mm F4, lấy nét gần tới 20 cm."
+    ],
+    "uses": [
+      ["Hành động", "Gắn lên xe, mũ bảo hiểm hoặc ván lướt, quay 4K hoặc Full HD 120p."],
+      ["Quay nhiều góc", "Đặt vài máy quanh bàn, sân khấu hoặc xe, điều khiển từ xa để có nhiều góc cùng lúc."],
+      ["Vlog gọn", "Lật màn hình, gắn tay cầm nhỏ, quay sát mặt khi đi bộ."]
+    ]
+  },
+  "rx10-iv": {
+    "segment": "RX10 IV là máy cầu nối (bridge) cảm biến 1 inch, ống ZEISS 24–600 mm F2.4–4 gắn liền, ra mắt năm 2017.",
+    "audience": "Người chụp chim, thể thao, du lịch cần tầm zoom siêu xa mà không mua ống kính tele rời.",
+    "best": "Một ống từ 24 mm tới 600 mm, lấy nét theo pha 315 điểm và chụp liên tiếp 24 hình/giây.",
+    "points": [
+      "Chống rung quang học trong ống, giữ khung hình ổn ở 600 mm.",
+      "Thân máy chống bụi và ẩm, báng cầm lớn như máy ảnh ống rời.",
+      "Quay 4K 30p, chế độ HFR quay cảnh siêu chậm."
+    ],
+    "uses": [
+      ["Chim, thú hoang dã", "Zoom 600 mm, bật AF-C với vùng lấy nét Tracking, chụp liên tiếp."],
+      ["Thể thao", "Chụp liên tiếp 24 hình/giây rồi chọn khoảnh khắc đẹp nhất."],
+      ["Du lịch một máy", "Một máy cho cả phong cảnh góc rộng lẫn chi tiết ở xa, không phải thay ống."]
+    ]
+  },
+  "rx10-v": {
+    "segment": "RX10 V là đời mới của dòng RX10: máy cầu nối cảm biến 1 inch xếp chồng, ống zoom gắn liền khẩu F2.4–4, thêm bộ xử lý AI.",
+    "audience": "Người chụp chim, động vật, thể thao, máy bay cần một máy zoom xa lấy nét thông minh mà không mua ống tele rời.",
+    "best": "Lấy nét nhận diện bằng AI cho người, động vật, chim, côn trùng, xe và máy bay, kèm chụp liên tiếp tới khoảng 30 hình/giây không tối màn hình.",
+    "points": [
+      "Quay 4K 120p, có chế độ S&Q làm chậm tới 5 lần.",
+      "Pin NP-FZ100 chụp khoảng 630 tấm theo chuẩn CIPA.",
+      "Chống rung quang học, ống sáng F2.4–4 trên cả dải zoom."
+    ],
+    "uses": [
+      ["Chim, động vật", "Chọn nhận diện Chim hoặc Động vật, zoom xa, chụp liên tiếp bằng màn trập điện tử."],
+      ["Thể thao, máy bay", "Chọn nhận diện Xe hoặc Máy bay, bám nét theo đường chạy của chủ thể."],
+      ["Cảnh chậm", "Quay 4K 120p hoặc S&Q cho cảnh chim cất cánh, nước bắn."]
+    ]
+  },
+  "rx100-va": {
+    "segment": "RX100 VA là máy compact bỏ túi cảm biến 1 inch, ống ZEISS 24–70 mm F1.8–2.8 sáng.",
+    "audience": "Người cần máy bỏ túi chụp đẹp hơn điện thoại, nhất là trong nhà, quán cà phê và buổi tối.",
+    "best": "Ống kính F1.8–2.8 rất sáng so với máy bỏ túi, chụp thiếu sáng tốt và xóa phông nhẹ.",
+    "points": [
+      "Lấy nét theo pha 315 điểm, chụp liên tiếp 24 hình/giây.",
+      "Kính ngắm OLED bật lên, màn hình lật lên 180 độ.",
+      "Quay 4K 30p, chế độ HFR quay cảnh siêu chậm."
+    ],
+    "uses": [
+      ["Đời thường, cà phê", "Để 24 mm, mở F1.8, chụp trong nhà không cần đèn flash."],
+      ["Du lịch", "Bỏ túi quần, chụp phố, đồ ăn, ảnh nhóm."],
+      ["Cảnh chậm", "Dùng HFR cho cảnh nước bắn hoặc pha thể thao ngắn."]
+    ]
+  },
+  "rx100-vi": {
+    "segment": "RX100 VI là máy compact bỏ túi cảm biến 1 inch, ống ZEISS 24–200 mm F2.8–4.5, ra mắt năm 2018.",
+    "audience": "Người du lịch cần zoom xa hơn RX100 VA trong cùng cỡ thân bỏ túi.",
+    "best": "Zoom 8 lần tới 200 mm trong thân máy bỏ túi, vẫn có kính ngắm bật lên.",
+    "points": [
+      "Lấy nét theo pha 315 điểm, chụp liên tiếp 24 hình/giây.",
+      "Màn hình cảm ứng lật lên 180 độ.",
+      "Quay 4K 30p, có S-Log3 và HLG."
+    ],
+    "uses": [
+      ["Du lịch", "Để 24 mm cho phong cảnh, zoom 200 mm cho chi tiết và người ở xa."],
+      ["Chân dung ngoài trời", "Zoom 200 mm, lùi xa người mẫu để hậu cảnh mờ hơn."],
+      ["Sự kiện gia đình", "Ngồi hàng ghế sau vẫn chụp rõ sân khấu, lễ cưới."]
+    ]
+  },
+  "rx100-vii": {
+    "segment": "RX100 VII là máy compact cao nhất dòng RX100: cảm biến 1 inch xếp chồng, ống 24–200 mm.",
+    "audience": "Người chụp trẻ con, thú cưng, thể thao và quay vlog cần máy bỏ túi lấy nét nhanh.",
+    "best": "Real-time Tracking và Eye AF của dòng full-frame, chụp liên tiếp 20 hình/giây không tối màn hình.",
+    "points": [
+      "Có cổng micro, quay vlog thu tiếng tốt hơn các đời RX100 trước.",
+      "Màn hình lật lên 180 độ, Eye AF hoạt động cả khi quay video.",
+      "Kính ngắm OLED bật lên, quay 4K 30p."
+    ],
+    "uses": [
+      ["Trẻ con, thú cưng", "Để vùng lấy nét Tracking, chụp liên tiếp, máy tự bám mắt."],
+      ["Vlog", "Lật màn hình, cắm micro ngoài, quay 4K 30p."],
+      ["Du lịch", "Một máy bỏ túi từ 24 mm tới 200 mm cho cả ngày."]
+    ]
+  },
+  "rx1r-ii": {
+    "segment": "RX1R II là máy compact full-frame 42,4 MP, ống ZEISS Sonnar T* 35 mm F2 gắn liền.",
+    "audience": "Người chụp đường phố, du lịch, chân dung đời thường muốn chất ảnh full-frame trong thân máy nhỏ.",
+    "best": "Cảm biến full-frame 42,4 MP ghép ống 35 mm F2 làm riêng cho nó, ảnh rất nét trong thân máy 507 g kèm pin.",
+    "points": [
+      "Bộ lọc low-pass thay đổi được: tắt để ảnh nét nhất, bật để giảm moiré trên vải và lưới.",
+      "Kính ngắm OLED bật lên.",
+      "Màn trập lá trong ống kính, tiếng chụp nhỏ, đồng bộ flash ở tốc độ cao."
+    ],
+    "uses": [
+      ["Đường phố", "Để 35 mm, đứng gần chủ thể, chụp nhanh và kín đáo."],
+      ["Chân dung đời thường", "Mở F2, chụp nửa người, hậu cảnh mờ vừa phải."],
+      ["Video", "Máy chỉ quay Full HD 60p, nên coi đây là máy chụp ảnh."]
+    ]
+  },
+  "rx1r-iii": {
+    "segment": "RX1R III là đời thứ ba của dòng RX1: compact full-frame 61 MP, ống ZEISS Sonnar T* 35 mm F2 gắn liền, thêm bộ xử lý AI.",
+    "audience": "Người chụp đường phố, du lịch và chân dung muốn ảnh full-frame độ phân giải cao trong một máy bỏ túi.",
+    "best": "61 MP trong thân máy 498 g kèm pin: cắt ảnh 35 mm về khung 50 mm hoặc 70 mm vẫn còn nhiều chi tiết.",
+    "points": [
+      "Lấy nét nhận diện bằng AI cho người, động vật, côn trùng, xe và máy bay.",
+      "Thân hợp kim magie, kính ngắm OLED độ phân giải cao.",
+      "Quay 4K 30p, chống rung điện tử khi quay."
+    ],
+    "uses": [
+      ["Đường phố", "Chụp ở 35 mm, cắt khung lại khi cần góc hẹp hơn."],
+      ["Du lịch", "Một máy nhỏ cho phong cảnh, kiến trúc, đồ ăn."],
+      ["Chân dung", "Mở F2, dùng nhận diện mắt người để nét đúng mắt."]
+    ]
+  },
+  "w830": {
+    "segment": "W830 là máy compact cơ bản: cảm biến CCD 1/2.3 inch, zoom quang 8 lần (25–200 mm), quay video HD 720p.",
+    "audience": "Người lớn tuổi, trẻ em hoặc ai cần một máy chụp đơn giản, bấm là chụp, không muốn học cài đặt.",
+    "best": "Rất nhẹ, chỉ 120 g kèm pin, mỏng vừa túi áo, dùng được chỉ với vài nút.",
+    "points": [
+      "Chống rung quang học giúp ảnh bớt mờ khi zoom.",
+      "Chế độ tự động tự chọn cài đặt theo cảnh.",
+      "Pin NP-BN nhỏ, chụp khoảng 210 tấm, nên mang thêm pin khi đi xa."
+    ],
+    "uses": [
+      ["Ảnh gia đình", "Để chế độ tự động, chụp ban ngày hoặc trong nhà đủ đèn."],
+      ["Ghi lại công việc", "Chụp hiện trường, hàng hóa, giấy tờ khi không muốn dùng điện thoại."],
+      ["Máy đầu tiên cho trẻ", "Thân nhẹ, nút ít, trẻ tập bố cục và ánh sáng trước khi lên máy lớn."]
+    ]
+  },
+  "zv-1-ii": {
+    "segment": "ZV-1 II là máy compact vlog cảm biến 1 inch, ống 18–50 mm F1.8–4 gắn liền, ra mắt năm 2023.",
+    "audience": "Người tự quay vlog cầm tay, cần góc rộng để lấy cả mặt và cảnh phía sau mà không đổi ống.",
+    "best": "Góc 18 mm khi tự quay cầm tay, rộng hơn hẳn 24 mm của ZV-1 đời đầu, lấy được nhiều bối cảnh hơn.",
+    "points": [
+      "Micro 3 viên định hướng kèm mút chống gió.",
+      "Nút Product Showcase và Background Defocus như dòng ZV.",
+      "Chế độ Cinematic Vlog cho khung hình rộng và màu điện ảnh bằng một lần chạm."
+    ],
+    "uses": [
+      ["Vlog đi bộ", "Để 18 mm, bật chống rung Active, cầm máy ngang ngực."],
+      ["Review sản phẩm", "Bật Product Showcase, đưa món đồ lại gần ống kính."],
+      ["Quay nhóm", "Góc 18 mm lấy được 2 đến 3 người trong khung khi cầm tay."]
+    ]
+  },
+  "zv-1f": {
+    "segment": "ZV-1F là máy vlog bỏ túi đơn giản nhất dòng ZV: cảm biến 1 inch, ống 20 mm F2 một tiêu cự.",
+    "audience": "Người chuyển từ điện thoại sang máy vlog đầu tiên, cần máy nhẹ, ít nút, quay mặt người đẹp.",
+    "best": "Ống 20 mm F2 sáng, tự quay cầm tay vừa khung và xóa phông nhẹ, trong thân máy chỉ 256 g kèm pin.",
+    "points": [
+      "Micro 3 viên định hướng kèm mút chống gió.",
+      "Nút Product Showcase và Background Defocus.",
+      "Quay 4K 30p và Full HD 120p."
+    ],
+    "uses": [
+      ["Vlog hằng ngày", "Cầm tay tự quay ở 20 mm, máy tự lấy nét mặt người."],
+      ["Bán hàng online", "Bật Product Showcase, giới thiệu từng món trước ống kính."],
+      ["Chụp đời thường", "Mở F2 khi chụp đồ ăn, góc quán, người thân."]
+    ]
+  },
+  "a1": {
+    "segment": "A1 là máy full-frame cao nhất của Sony từ năm 2021, gộp độ phân giải 50 MP và tốc độ 30 hình/giây trong một thân máy.",
+    "audience": "Nhiếp ảnh gia thể thao, báo chí, động vật hoang dã và quảng cáo cần cả độ chi tiết lẫn tốc độ.",
+    "best": "Cảm biến xếp chồng 50,1 MP chụp liên tiếp 30 hình/giây không tối kính ngắm, không phải chọn giữa máy nhanh và máy nhiều điểm ảnh.",
+    "points": [
+      "Quay 8K 30p và 4K 120p.",
+      "Kính ngắm 9,44 triệu điểm, làm tươi tới 240 Hz.",
+      "Đồng bộ flash cả khi dùng màn trập điện tử."
+    ],
+    "uses": [
+      ["Thể thao", "Ghép FE 70-200mm F2.8 GM OSS II, chụp 30 hình/giây với AF-C."],
+      ["Chim, thú hoang dã", "Ghép FE 600mm F4 GM OSS, cắt cúp mạnh vẫn đủ chi tiết."],
+      ["Quảng cáo, studio", "Chụp 50 MP với đèn flash, in khổ lớn hoặc cắt nhiều khung từ một ảnh."]
+    ]
+  },
+  "a1-ii": {
+    "segment": "A1 II là đời thứ hai của A1, ra mắt cuối năm 2024: giữ cảm biến 50,1 MP và tốc độ 30 hình/giây, thêm bộ xử lý AI.",
+    "audience": "Nhiếp ảnh gia thể thao, động vật hoang dã, báo chí và thương mại cần máy cao nhất, lấy nét chắc hơn A1.",
+    "best": "Chip AI nhận diện tư thế người cùng động vật, chim, côn trùng, xe, máy bay, giữ nét chắc cả khi chủ thể quay lưng hoặc bị che.",
+    "points": [
+      "Chống rung thân tới 8,5 stop ở tâm khung.",
+      "Chụp trước (Pre-Capture) lưu lại khoảnh khắc trước khi bấm hết nút.",
+      "Báng cầm sâu, màn hình lật 4 trục."
+    ],
+    "uses": [
+      ["Thể thao", "Bật Pre-Capture để không trễ pha bóng, ghép FE 400mm F2.8 GM OSS."],
+      ["Chim bay", "Chọn nhận diện Chim, ghép FE 200-600mm F5.6-6.3 G OSS, chụp liên tiếp."],
+      ["Thương mại", "Chụp 50 MP cầm tay, chống rung thân giữ ảnh nét ở tốc độ chậm."]
+    ]
+  },
+  "a7-iii": {
+    "segment": "A7 III là máy full-frame phổ thông ra mắt năm 2018, mẫu máy đưa nhiều người lần đầu lên full-frame.",
+    "audience": "Người chụp cưới, sự kiện, chân dung cần máy bền, pin lâu, và người tìm full-frame đời trước để bắt đầu.",
+    "best": "Pin NP-FZ100 khoảng 710 tấm và hai khe thẻ SD, đủ cho một ngày chụp cưới mà không lo hết pin hay mất ảnh.",
+    "points": [
+      "Cảm biến 24,2 MP chiếu sáng sau, chụp thiếu sáng ít nhiễu.",
+      "Lấy nét 693 điểm theo pha, có Eye AF.",
+      "Chống rung 5 trục trong thân, quay 4K 30p."
+    ],
+    "uses": [
+      ["Cưới, sự kiện", "Ghép ống zoom 24-70mm F2.8, ghi song song hai thẻ để có bản sao lưu."],
+      ["Chân dung", "Ghép FE 85mm F1.8, mở F1.8 và dùng Eye AF."],
+      ["Video", "Quay 4K 24p toàn khung cho hình nét, 4K 30p bị cắt khung nhẹ."]
+    ]
+  },
+  "a7-iv": {
+    "segment": "A7 IV là máy full-frame phổ thông ra mắt cuối năm 2021, lên cảm biến 33 MP, bộ xử lý BIONZ XR và menu mới.",
+    "audience": "Người chụp và quay ngang nhau: cưới, sự kiện, YouTube, nhà sáng tạo nội dung.",
+    "best": "Cân bằng giữa ảnh và video: 33 MP cho ảnh, 4K 10-bit 4:2:2 với S-Cinetone cho video, trong một thân máy.",
+    "points": [
+      "4K 30p lấy mẫu từ 7K toàn khung, 4K 60p ở khung Super 35.",
+      "Màn hình xoay lật, menu mới dễ tìm hơn menu cũ.",
+      "Hai khe thẻ: một khe CFexpress Type A hoặc SD, một khe SD."
+    ],
+    "uses": [
+      ["Cưới", "Chụp ảnh và quay phóng sự bằng cùng một máy, dùng S-Cinetone cho màu da đẹp."],
+      ["YouTube", "Lật màn hình, quay 4K 30p toàn khung với ống góc rộng."],
+      ["Chân dung", "33 MP đủ cắt cúp, Eye AF bám mắt người và động vật."]
+    ]
+  },
+  "a7-v": {
+    "segment": "A7 V là đời thứ năm của dòng A7 phổ thông, ra mắt cuối năm 2025, chuyển sang cảm biến xếp chồng 33 MP và bộ xử lý BIONZ XR2.",
+    "audience": "Người cần một máy full-frame làm được nhiều việc: chân dung, cưới, thể thao nghiệp dư, video.",
+    "best": "Cảm biến xếp chồng cho tốc độ của máy thể thao: chụp liên tiếp tới 30 hình/giây không tối kính ngắm, lấy nét nhận diện bằng AI.",
+    "points": [
+      "4K 60p toàn khung lấy mẫu từ 7K, 4K 120p ở khung APS-C.",
+      "Chống rung thân tới 7,5 stop.",
+      "Pin NP-FZ100 khoảng 750 tấm, sạc qua USB-C."
+    ],
+    "uses": [
+      ["Thể thao, trẻ con", "Bật AF-C với nhận diện người, chụp liên tiếp bằng màn trập điện tử."],
+      ["Cưới, sự kiện", "Một thân máy cho cả ảnh và video phóng sự."],
+      ["Video", "Quay 4K 60p toàn khung với S-Log3 hoặc S-Cinetone."]
+    ]
+  },
+  "a7c": {
+    "segment": "A7C là máy full-frame gọn ra mắt năm 2020, mang cảm biến 24,2 MP và nhiều tính năng của A7 III vào thân máy kiểu rangefinder.",
+    "audience": "Người đi du lịch, chụp đường phố muốn full-frame nhưng mang nhẹ.",
+    "best": "Full-frame có chống rung thân trong máy chỉ 509 g kèm pin.",
+    "points": [
+      "Pin NP-FZ100 khoảng 740 tấm theo chuẩn CIPA.",
+      "Màn hình xoay lật, tự quay được.",
+      "Lấy nét Real-time Tracking và Eye AF."
+    ],
+    "uses": [
+      ["Du lịch", "Ghép FE 28-60mm F4-5.6 thu gọn, cả bộ nhẹ như một máy APS-C."],
+      ["Đường phố", "Ghép FE 40mm F2.5 G hoặc FE 24mm F2.8 G, máy nhỏ ít gây chú ý."],
+      ["Vlog", "Lật màn hình, quay 4K với ống góc rộng nhẹ."]
+    ]
+  },
+  "a7c-ii": {
+    "segment": "A7C II là đời thứ hai của A7C, ra mắt năm 2023: cảm biến 33 MP và chip AI trong thân máy full-frame gọn. Máy dùng menu mới (New-gen Menu).",
+    "audience": "Người chụp du lịch và làm video cá nhân, cần full-frame nhẹ có lấy nét AI.",
+    "best": "Chip AI nhận diện người, động vật, chim, côn trùng, xe và máy bay trong thân máy full-frame chỉ 514 g kèm pin.",
+    "points": [
+      "4K 30p lấy mẫu từ 7K toàn khung, 4K 60p ở khung Super 35.",
+      "S-Cinetone, nạp LUT, chống rung thân tới 7 stop.",
+      "Màn hình xoay lật, pin NP-FZ100."
+    ],
+    "uses": [
+      ["Du lịch", "Ghép FE 20-70mm F4 G hoặc FE 24-50mm F2.8 G cho một ống đi cả ngày."],
+      ["Vlog, YouTube", "Lật màn hình, quay 4K 30p toàn khung, chống rung Active khi đi bộ."],
+      ["Chân dung", "Ghép FE 50mm F1.4 GM hoặc FE 85mm F1.8, để máy tự bám mắt."]
+    ]
+  },
+  "a7cr": {
+    "segment": "A7CR là bản độ phân giải cao của A7C II: cảm biến 61 MP trong cùng thân máy full-frame gọn.",
+    "audience": "Người chụp phong cảnh, kiến trúc, du lịch muốn ảnh in khổ lớn mà không mang thân máy lớn.",
+    "best": "61 MP trong thân máy 515 g kèm pin, cắt cúp mạnh vẫn đủ chi tiết.",
+    "points": [
+      "Chip AI nhận diện người, động vật, chim, côn trùng, xe và máy bay.",
+      "Báng cầm rời đi kèm máy, cầm chắc khi gắn ống lớn.",
+      "Chụp Pixel Shift ghép nhiều ảnh cho chi tiết cao hơn."
+    ],
+    "uses": [
+      ["Phong cảnh", "Ghép FE 16-35mm F4 hoặc FE 20mm F1.8 G, đặt chân máy, ISO thấp nhất."],
+      ["Du lịch", "Chụp ở tiêu cự rộng rồi cắt cúp sau, như có thêm một ống tele."],
+      ["Kiến trúc", "Dùng Pixel Shift khi chủ thể đứng yên để tăng độ chi tiết."]
+    ]
+  },
+  "a7r-iiia": {
+    "segment": "A7R IIIA là bản cập nhật của A7R III với màn hình nét hơn: máy full-frame độ phân giải cao 42,4 MP.",
+    "audience": "Người chụp phong cảnh, chân dung studio, sản phẩm cần độ phân giải cao trong một thân máy đã ổn định.",
+    "best": "42,4 MP mà vẫn chụp liên tiếp 10 hình/giây, nhanh hơn hẳn các máy độ phân giải cao cùng thời.",
+    "points": [
+      "Pixel Shift Multi Shooting ghép 4 ảnh để có màu đầy đủ ở từng điểm ảnh.",
+      "Hai khe thẻ SD, pin NP-FZ100.",
+      "Chống rung 5 trục trong thân."
+    ],
+    "uses": [
+      ["Phong cảnh", "Đặt chân máy, chụp ISO thấp, mở bóng tối và giữ chi tiết vùng sáng khi xử lý RAW."],
+      ["Chân dung studio", "Chụp với đèn flash, cắt khung thoải mái nhờ 42,4 MP."],
+      ["Sản phẩm", "Dùng Pixel Shift khi món đồ đứng yên trên bàn."]
+    ]
+  },
+  "a7r-iva": {
+    "segment": "A7R IVA là bản cập nhật của A7R IV với màn hình nét hơn: máy full-frame 61 MP.",
+    "audience": "Người chụp phong cảnh, kiến trúc, thương mại cần nhiều điểm ảnh, và người chụp động vật muốn cắt cúp sâu.",
+    "best": "Cảm biến 61 MP và Pixel Shift 16 ảnh cho tệp ghép tới 240 MP.",
+    "points": [
+      "Kính ngắm 5,76 triệu điểm.",
+      "Chụp liên tiếp 10 hình/giây ở 61 MP.",
+      "Báng cầm sâu, thân chống bụi ẩm tốt hơn đời trước."
+    ],
+    "uses": [
+      ["Phong cảnh", "Ghép ống góc rộng G Master, chụp chân máy, ISO thấp."],
+      ["Động vật", "Ghép ống tele, cắt khung APS-C vẫn còn khoảng 26 MP."],
+      ["Tái hiện tranh, tài liệu", "Dùng Pixel Shift 16 ảnh cho chi tiết rất cao."]
+    ]
+  },
+  "a7r-v": {
+    "segment": "A7R V là máy full-frame 61 MP ra mắt năm 2022, máy đầu tiên của Sony có chip AI riêng cho lấy nét.",
+    "audience": "Người chụp phong cảnh, thương mại, chân dung và động vật cần độ chi tiết cao cùng lấy nét thông minh.",
+    "best": "Chip AI nhận diện người theo tư thế cùng động vật, chim, côn trùng, xe, máy bay, giúp máy 61 MP lấy nét đúng chủ thể.",
+    "points": [
+      "Màn hình 4 trục: lật kiểu A7R và xoay ra cạnh được.",
+      "Chống rung thân tới 8 stop, quay 8K 24p.",
+      "Chụp chồng nét (Focus Bracketing) cho ảnh macro và sản phẩm."
+    ],
+    "uses": [
+      ["Phong cảnh", "Chụp chân máy ở ISO thấp, dùng Pixel Shift khi cảnh đứng yên."],
+      ["Sản phẩm, macro", "Dùng Focus Bracketing rồi ghép nét trên máy tính."],
+      ["Chân dung", "Ghép FE 85mm F1.4 GM II, máy tự bám mắt kể cả khi người mẫu xoay đầu."]
+    ]
+  },
+  "a7r-vi": {
+    "segment": "A7R VI là đời mới nhất của dòng A7R: cảm biến xếp chồng 66,8 MP, bộ xử lý BIONZ XR2 kèm chip AI, dùng pin mới NP-SA100.",
+    "audience": "Người chụp phong cảnh, thương mại, studio cần độ chi tiết cao nhất, và người chụp động vật muốn cắt cúp nhiều mà vẫn cần tốc độ.",
+    "best": "66,8 MP mà vẫn chụp liên tiếp 30 hình/giây không tối kính ngắm nhờ cảm biến xếp chồng.",
+    "points": [
+      "Quay 8K và 4K 120p.",
+      "Chống rung 5 trục tới 8,5 stop.",
+      "Kính ngắm 9,44 triệu điểm, Pixel Shift 4 hoặc 16 ảnh."
+    ],
+    "uses": [
+      ["Phong cảnh", "Chụp chân máy ở ISO thấp, dùng Pixel Shift khi cảnh đứng yên."],
+      ["Động vật, chim", "Ghép ống tele, chụp liên tiếp, cắt cúp sâu khi chủ thể ở xa."],
+      ["Thương mại", "Chụp sản phẩm, thời trang cần in khổ lớn và sửa ảnh chi tiết."]
+    ]
+  },
+  "a7s": {
+    "segment": "A7S là máy full-frame 12,2 MP đời đầu ra mắt năm 2014, mở đầu dòng S chuyên quay thiếu sáng.",
+    "audience": "Người học quay video tìm thân full-frame đời cũ làm máy phụ hoặc để tập quay thiếu sáng.",
+    "best": "Điểm ảnh lớn trên cảm biến 12 MP cho video Full HD ít nhiễu ở ISO cao.",
+    "points": [
+      "Quay Full HD 60p trong máy, 4K chỉ xuất qua HDMI sang máy ghi ngoài.",
+      "Có S-Log2 để giữ chi tiết vùng sáng và tối.",
+      "Không có chống rung thân, pin NP-FW50 dung lượng nhỏ."
+    ],
+    "uses": [
+      ["Quay đêm", "Quay Full HD ở ISO cao trong phòng tối, sự kiện ít đèn."],
+      ["Máy phụ", "Đặt cố định làm góc máy thứ hai cho phỏng vấn, sự kiện."],
+      ["Tập chỉnh màu", "Quay S-Log2 để tập chỉnh màu ở hậu kỳ."]
+    ]
+  },
+  "a7s-iii": {
+    "segment": "A7S III là máy full-frame 12,1 MP chuyên quay video, ra mắt năm 2020.",
+    "audience": "Người làm phim, quay cưới, sự kiện, phim tài liệu cần quay thiếu sáng và 4K 120p.",
+    "best": "Quay đêm và trong nhà thiếu sáng ít nhiễu nhờ điểm ảnh lớn, kèm 4K 120p toàn khung 10-bit 4:2:2.",
+    "points": [
+      "Hai khe thẻ nhận cả CFexpress Type A và SD.",
+      "Màn hình xoay lật, kính ngắm 9,44 triệu điểm.",
+      "Tản nhiệt tốt, quay 4K lâu không bị ngắt."
+    ],
+    "uses": [
+      ["Cưới, sự kiện", "Quay S-Log3 hoặc S-Cinetone trong nhà thờ, tiệc tối ít đèn."],
+      ["Cảnh chậm", "Quay 4K 120p toàn khung rồi làm chậm 5 lần khi dựng."],
+      ["Phim ngắn, MV", "Quay 10-bit S-Log3 để chỉnh màu sâu ở hậu kỳ."]
+    ]
+  },
+  "a9": {
+    "segment": "A9 là máy full-frame thể thao đầu tiên của Sony, ra mắt năm 2017, cảm biến xếp chồng 24,2 MP.",
+    "audience": "Người chụp thể thao, báo chí, sân khấu cần tốc độ và chụp im lặng.",
+    "best": "Chụp 20 hình/giây không tối kính ngắm, lấy nét và đo sáng tính lại tới 60 lần mỗi giây.",
+    "points": [
+      "Màn trập điện tử im lặng hoàn toàn.",
+      "Hai khe thẻ SD, pin NP-FZ100.",
+      "Có cổng LAN để gửi ảnh qua mạng."
+    ],
+    "uses": [
+      ["Thể thao", "Ghép ống tele 70-200mm hoặc 100-400mm, chụp liên tiếp 20 hình/giây."],
+      ["Sân khấu, hội nghị", "Dùng màn trập điện tử im lặng, không làm phiền khán giả."],
+      ["Báo chí", "Ghi hai thẻ song song, gửi ảnh qua mạng có dây."]
+    ]
+  },
+  "a9-ii": {
+    "segment": "A9 II là bản nâng cấp của A9 cho phóng viên ảnh và thể thao, ra mắt năm 2019.",
+    "audience": "Phóng viên ảnh, nhiếp ảnh thể thao cần gửi ảnh nhanh ngay trong trận.",
+    "best": "Gửi ảnh từ máy qua mạng LAN 1000BASE-T hoặc Wi-Fi, kèm ghi chú giọng nói cho người biên tập.",
+    "points": [
+      "Chụp 20 hình/giây bằng màn trập điện tử, 10 hình/giây bằng màn trập cơ.",
+      "Báng cầm sâu, thân chống bụi ẩm tốt hơn A9.",
+      "Hai khe thẻ SD UHS-II."
+    ],
+    "uses": [
+      ["Thể thao", "Chụp liên tiếp, gửi ảnh chọn lọc về tòa soạn ngay giữa trận."],
+      ["Báo chí", "Ghi chú giọng nói cho từng ảnh để biên tập viên viết chú thích."],
+      ["Sân khấu", "Chụp im lặng bằng màn trập điện tử."]
+    ]
+  },
+  "a9-iii": {
+    "segment": "A9 III là máy full-frame đầu tiên dùng màn trập toàn phần (global shutter), ra mắt cuối năm 2023.",
+    "audience": "Nhiếp ảnh thể thao, báo chí và người chụp chuyển động rất nhanh.",
+    "best": "Cảm biến global shutter đọc mọi điểm ảnh cùng lúc: không méo hình khi lia nhanh, chụp tới 120 hình/giây, đồng bộ flash ở mọi tốc độ.",
+    "points": [
+      "Chip AI nhận diện chủ thể.",
+      "Chụp trước (Pre-Capture) lưu lại khoảnh khắc trước khi bấm hết nút.",
+      "Quay 4K 120p."
+    ],
+    "uses": [
+      ["Thể thao", "Chụp 120 hình/giây cho cú đánh golf, tennis, bóng chày."],
+      ["Flash ban ngày", "Đồng bộ flash ở tốc độ cao để làm tối trời và làm nổi chủ thể."],
+      ["Báo chí", "Bật Pre-Capture để không trễ khoảnh khắc."]
+    ]
+  },
+  "zv-e1": {
+    "segment": "ZV-E1 là máy vlog full-frame của dòng ZV, ra mắt năm 2023, dùng cảm biến 12 MP như A7S III trong thân máy không kính ngắm.",
+    "audience": "Người làm vlog, YouTube muốn chất hình full-frame và quay thiếu sáng, cần máy nhẹ tự động nhiều.",
+    "best": "Quay thiếu sáng như A7S III trong thân máy vlog chỉ 483 g kèm pin.",
+    "points": [
+      "Chip AI nhận diện người, có Auto Framing tự cắt khung theo người đang đứng.",
+      "Chống rung Dynamic Active khi vừa đi vừa nói.",
+      "Micro 3 viên, nút Product Showcase và Background Defocus."
+    ],
+    "uses": [
+      ["Vlog đêm", "Quay phố đêm, quán cà phê ở ISO cao mà ít nhiễu."],
+      ["Một mình quay", "Đặt máy cố định, bật Auto Framing để máy tự bám theo người."],
+      ["Video du lịch", "Ghép FE 20mm F1.8 G hoặc FE PZ 16-35mm F4 G, bật Dynamic Active."]
+    ]
+  },
+  "e-10-18mm-f4-oss": {
+    "segment": "E 10-18mm F4 OSS là ống zoom góc siêu rộng cho máy APS-C, tương đương 15–27 mm trên full-frame, khẩu F4 không đổi.",
+    "audience": "Người dùng ZV-E10, A6400 hay A6100 cần góc rộng để tự quay vlog, chụp phong cảnh và nội thất.",
+    "best": "Góc siêu rộng có chống rung quang học OSS, rất hợp với các thân APS-C không có chống rung trong thân.",
+    "points": [
+      "Nhẹ 225 g, cân bằng tốt trên thân máy nhỏ.",
+      "Khẩu F4 không đổi khi zoom, độ sáng không đổi giữa hai đầu.",
+      "Ren filter 62 mm, gắn được kính lọc ND hoặc CPL."
+    ],
+    "uses": [
+      ["Vlog tự quay", "Để 10 mm, cầm tay ngang ngực, lấy cả mặt và cảnh phía sau."],
+      ["Phong cảnh", "Đặt chân máy, khép F8, dùng kính lọc CPL cho trời xanh hơn."],
+      ["Nội thất, bất động sản", "Để 10–12 mm, giữ máy thẳng để cột và tường không bị nghiêng."]
+    ]
+  },
+  "e-11mm-f1-8": {
+    "segment": "E 11mm F1.8 là ống một tiêu cự góc siêu rộng cho APS-C, tương đương 16,5 mm, khẩu lớn F1.8.",
+    "audience": "Người quay vlog trong nhà, chụp sao, chụp phong cảnh đêm trên máy APS-C.",
+    "best": "Góc siêu rộng mà sáng F1.8: tự quay trong phòng ít đèn và chụp trời sao mà ISO vẫn thấp.",
+    "points": [
+      "Nhẹ 181 g, hợp với ZV-E10 và ZV-E10 II.",
+      "Lấy nét gần 15 cm, quay cận món đồ vẫn có bối cảnh.",
+      "Không có OSS, thân máy không chống rung thì bật chống rung điện tử khi quay."
+    ],
+    "uses": [
+      ["Vlog trong nhà", "Mở F1.8 trong phòng, mặt người rõ và cả căn phòng vào khung."],
+      ["Chụp sao", "Đặt chân máy, mở F1.8, phơi sáng khoảng 15–20 giây."],
+      ["Không gian hẹp", "Chụp quán cà phê, xe hơi, phòng tắm cần góc rộng."]
+    ]
+  },
+  "e-15mm-f1-4-g": {
+    "segment": "E 15mm F1.4 G là ống một tiêu cự dòng G cho APS-C, tương đương 22,5 mm, khẩu F1.4.",
+    "audience": "Người quay vlog, chụp đường phố, chụp sao trên máy APS-C muốn ống góc rộng sáng và nét.",
+    "best": "Khẩu F1.4 sáng nhất trong các ống góc rộng APS-C của Sony, nét đều tới góc ảnh, chỉ 219 g.",
+    "points": [
+      "Có nút giữ nét và vòng khẩu với công tắc tắt tiếng click khi quay.",
+      "Thân chống bụi và ẩm.",
+      "Góc 22,5 mm vừa cho vlog, vừa cho ảnh đời thường."
+    ],
+    "uses": [
+      ["Vlog", "Tự quay cầm tay ở F1.4 trong quán tối vẫn đủ sáng."],
+      ["Đường phố", "Góc rộng vừa phải, đứng gần chủ thể để có chiều sâu."],
+      ["Chụp sao", "Mở F1.4, chân máy, phơi sáng ngắn để sao không bị kéo vệt."]
+    ]
+  },
+  "e-16-55mm-f2-8-g": {
+    "segment": "E 16-55mm F2.8 G là ống zoom tiêu chuẩn cao cấp nhất cho APS-C, tương đương 24–82,5 mm, khẩu F2.8 không đổi.",
+    "audience": "Người dùng A6700, A6600, FX30 cần một ống zoom chính để chụp sự kiện, cưới, chân dung và quay video.",
+    "best": "Khẩu F2.8 không đổi suốt dải zoom và độ nét gần ống một tiêu cự, thay cho cả ba ống 16, 35 và 50 mm.",
+    "points": [
+      "Lấy nét nhanh và êm bằng mô-tơ tuyến tính kép.",
+      "Thân chống bụi và ẩm, nút giữ nét.",
+      "Nặng 494 g, cân bằng tốt nhất trên thân có báng cầm sâu."
+    ],
+    "uses": [
+      ["Sự kiện, cưới", "Để F2.8 trong nhà, đi từ ảnh toàn cảnh 16 mm tới chân dung 55 mm."],
+      ["Chân dung", "Zoom 55 mm, mở F2.8, đứng gần để hậu cảnh mờ."],
+      ["Video", "Một ống cho cả cảnh rộng và cận, không phải đổi ống giữa buổi quay."]
+    ]
+  },
+  "e-16mm-f2-8": {
+    "segment": "E 16mm F2.8 là ống pancake siêu mỏng cho APS-C, tương đương 24 mm, chỉ 67 g.",
+    "audience": "Người muốn bộ máy APS-C bỏ túi để chụp đường phố, du lịch nhẹ.",
+    "best": "Mỏng và nhẹ nhất trong các ống APS-C của Sony, máy gắn ống vẫn bỏ vừa túi áo khoác.",
+    "points": [
+      "Gắn được ống chuyển đổi góc siêu rộng hoặc mắt cá của Sony.",
+      "Góc 24 mm quen thuộc cho phong cảnh và đường phố.",
+      "Không có OSS, cần tốc độ đủ nhanh khi cầm tay."
+    ],
+    "uses": [
+      ["Đường phố", "Khép F5.6–F8, chụp nhanh không cần ngắm lâu."],
+      ["Du lịch nhẹ", "Gắn lên A6100 hoặc A6400 cho bộ máy gọn nhất."],
+      ["Góc mắt cá", "Gắn ống chuyển đổi mắt cá cho ảnh vui, cảnh trượt ván."]
+    ]
+  },
+  "e-18-135mm-f3-5-5-6-oss": {
+    "segment": "E 18-135mm F3.5-5.6 OSS là ống zoom du lịch cho APS-C, tương đương 27–202,5 mm.",
+    "audience": "Người đi du lịch, chụp gia đình muốn một ống cho cả ngày, nặng hơn ống kit một chút nhưng zoom xa gấp ba.",
+    "best": "Dải zoom 7,5 lần trong ống chỉ 325 g, có OSS, nét tốt hơn nhiều ống zoom du lịch cùng tầm.",
+    "points": [
+      "Lấy nét êm bằng mô-tơ tuyến tính, hợp quay video.",
+      "Chống rung quang học OSS giữ ảnh ổn ở đầu tele.",
+      "Ren filter 55 mm, phụ kiện dễ tìm."
+    ],
+    "uses": [
+      ["Du lịch", "Để 18 mm cho phong cảnh, zoom 135 mm cho chân dung, chi tiết."],
+      ["Gia đình, trẻ con", "Đứng xa ở 135 mm, trẻ chơi tự nhiên mà không để ý máy."],
+      ["Sự kiện ngoài trời", "Chụp lễ, sân khấu ban ngày từ hàng ghế khán giả."]
+    ]
+  },
+  "e-18-200mm-f3-5-6-3-oss-le": {
+    "segment": "E 18-200mm F3.5-6.3 OSS LE là ống zoom siêu du lịch nhẹ cho APS-C, tương đương 27–300 mm.",
+    "audience": "Người du lịch cần zoom xa tới 300 mm tương đương trong một ống.",
+    "best": "Zoom 11 lần từ góc rộng tới tele xa, không phải mang thêm ống thứ hai.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Nặng 460 g, nhẹ hơn bản E PZ 18-200mm có zoom điện.",
+      "Khẩu nhỏ ở đầu tele, trong nhà cần tăng ISO."
+    ],
+    "uses": [
+      ["Du lịch", "Một ống cho phong cảnh, kiến trúc, thú vật ở xa."],
+      ["Thể thao ngoài trời", "Zoom 200 mm, chụp ban ngày với tốc độ nhanh."],
+      ["Chân dung xa", "Zoom 200 mm để hậu cảnh gần lại và mờ hơn."]
+    ]
+  },
+  "e-20mm-f2-8": {
+    "segment": "E 20mm F2.8 là ống pancake mỏng cho APS-C, tương đương 30 mm, chỉ 69 g.",
+    "audience": "Người chụp đường phố, đời thường muốn bộ máy nhỏ với góc nhìn gần mắt người.",
+    "best": "Ống pancake 69 g, góc 30 mm tự nhiên hơn 24 mm khi chụp người và đời thường.",
+    "points": [
+      "Gắn được ống chuyển đổi góc siêu rộng hoặc mắt cá của Sony.",
+      "Sáng hơn ống kit ở F2.8.",
+      "Không có OSS."
+    ],
+    "uses": [
+      ["Đường phố", "Gắn lên A6400, đeo cả ngày không nặng."],
+      ["Đồ ăn, góc quán", "Chụp từ trên xuống bàn ăn, góc không méo nhiều."],
+      ["Vlog gọn", "Tự quay với tay dài, góc 30 mm vừa mặt."]
+    ]
+  },
+  "e-30mm-f3-5-macro": {
+    "segment": "E 30mm F3.5 Macro là ống macro nhỏ cho APS-C, phóng đại 1:1, tương đương 45 mm.",
+    "audience": "Người mới tập chụp cận cảnh: hoa, côn trùng, đồ trang sức, sản phẩm nhỏ.",
+    "best": "Chụp vật nhỏ ở tỷ lệ thật 1:1 trong ống chỉ 138 g.",
+    "points": [
+      "Góc 45 mm tương đương, dùng được cho ảnh đời thường.",
+      "Khoảng cách làm việc ngắn, phải đặt ống rất gần vật.",
+      "Không có OSS, nên dùng chân máy khi chụp macro."
+    ],
+    "uses": [
+      ["Sản phẩm nhỏ", "Đặt chân máy, khép F8–F11, lấy nét tay để chọn đúng điểm nét."],
+      ["Hoa, lá", "Chụp ngoài trời lúc lặng gió, dùng ánh sáng tán."],
+      ["Đồ ăn", "Chụp cận kết cấu bánh, giọt nước."]
+    ]
+  },
+  "e-35mm-f1-8-oss": {
+    "segment": "E 35mm F1.8 OSS là ống một tiêu cự tiêu chuẩn cho APS-C, tương đương 52,5 mm, khẩu F1.8.",
+    "audience": "Người mới muốn ống một tiêu cự đầu tiên sau ống kit, để xóa phông và chụp thiếu sáng.",
+    "best": "Khẩu F1.8 có chống rung quang học OSS, xóa phông và chụp trong nhà tốt trên cả thân không có chống rung.",
+    "points": [
+      "Nhẹ 154 g, gọn trên ZV-E10, A6400.",
+      "Góc nhìn gần mắt người, dùng được cho hầu hết cảnh.",
+      "Ren filter 49 mm."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.8, chụp nửa người, hậu cảnh mờ."],
+      ["Livestream, bán hàng", "Đặt máy cố định, người ngồi cách 1–1,5 m."],
+      ["Đời thường", "Chụp trong nhà, quán cà phê không cần flash."]
+    ]
+  },
+  "e-50mm-f1-8-oss": {
+    "segment": "E 50mm F1.8 OSS là ống chân dung phổ thông cho APS-C, tương đương 75 mm, khẩu F1.8.",
+    "audience": "Người dùng ZV-E10, A6100, A6400 muốn ống chân dung đầu tiên.",
+    "best": "Tiêu cự 75 mm tương đương với F1.8 cho hậu cảnh mờ rõ, có OSS, trong ống 202 g.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Góc hẹp làm hậu cảnh gọn, ít chi tiết thừa.",
+      "Lấy nét chậm hơn các ống mới, đủ cho chân dung."
+    ],
+    "uses": [
+      ["Chân dung", "Đứng cách người 2–3 m, mở F1.8, nét vào mắt."],
+      ["Sự kiện", "Chụp người nói trên sân khấu nhỏ, hội trường."],
+      ["Chi tiết", "Chụp đồ ăn, hoa, chi tiết trang phục từ xa vừa phải."]
+    ]
+  },
+  "e-55-210mm-f4-5-6-3-oss": {
+    "segment": "E 55-210mm F4.5-6.3 OSS là ống zoom tele phổ thông cho APS-C, tương đương 82,5–315 mm.",
+    "audience": "Người đã có ống kit 16-50mm, muốn thêm ống tele để chụp xa với chi phí vừa phải.",
+    "best": "Tele tới 315 mm tương đương trong ống 345 g, có OSS.",
+    "points": [
+      "Cùng ống kit tạo thành bộ hai ống phủ 24–315 mm tương đương.",
+      "Chống rung quang học OSS.",
+      "Khẩu nhỏ, hợp chụp ban ngày."
+    ],
+    "uses": [
+      ["Thể thao trẻ em", "Chụp ngoài sân ban ngày, AF-C và tốc độ 1/1000 giây."],
+      ["Chân dung xa", "Zoom 210 mm, hậu cảnh gần lại và gọn."],
+      ["Thú vật", "Chụp thú ở sở thú, chim lớn trong công viên."]
+    ]
+  },
+  "e-70-350mm-f4-5-6-3-g-oss": {
+    "segment": "E 70-350mm F4.5-6.3 G OSS là ống siêu tele dòng G cho APS-C, tương đương 105–525 mm.",
+    "audience": "Người dùng A6700, A6600 chụp chim, động vật hoang dã, thể thao.",
+    "best": "Tầm với 525 mm tương đương trong ống 625 g, cầm tay cả buổi được.",
+    "points": [
+      "Lấy nét nhanh, bám chủ thể tốt khi chụp liên tiếp.",
+      "Chống rung quang học OSS, thân chống bụi ẩm.",
+      "Có nút giữ nét, gán được chức năng trên thân máy."
+    ],
+    "uses": [
+      ["Chim", "Zoom 350 mm, nhận diện Chim, tốc độ 1/1600 giây trở lên."],
+      ["Thể thao", "Chụp bóng đá, đua xe từ khán đài."],
+      ["Mặt trăng", "Đặt chân máy, zoom 350 mm, cắt cúp nhẹ."]
+    ]
+  },
+  "e-pz-10-20mm-f4-g": {
+    "segment": "E PZ 10-20mm F4 G là ống zoom điện góc siêu rộng dòng G cho APS-C, tương đương 15–30 mm.",
+    "audience": "Người quay vlog bằng ZV-E10, ZV-E10 II, A6700 cần ống góc rộng nhẹ, zoom êm.",
+    "best": "Zoom điện chỉ 178 g: zoom mượt bằng cần gạt trên máy, ống không dài ra khi zoom.",
+    "points": [
+      "Chiều dài không đổi khi zoom, cân bằng gimbal không phải chỉnh lại.",
+      "Khẩu F4 không đổi.",
+      "Không có OSS, dùng chống rung trong thân hoặc chống rung điện tử."
+    ],
+    "uses": [
+      ["Vlog", "Để 10 mm tự quay, zoom 20 mm khi quay cảnh."],
+      ["Gimbal", "Cân bằng một lần, zoom thoải mái khi quay."],
+      ["Bất động sản", "Quay đi bộ qua các phòng, zoom chậm để nhấn chi tiết."]
+    ]
+  },
+  "e-pz-16-50mm-f3-5-5-6-oss": {
+    "segment": "E PZ 16-50mm F3.5-5.6 OSS là ống kit thu gọn đi kèm nhiều máy APS-C, tương đương 24–75 mm.",
+    "audience": "Người mới mua ZV-E10, A6100, A6400 kèm ống kit.",
+    "best": "Thu gọn còn rất mỏng khi tắt máy, chỉ 116 g, có OSS và zoom điện.",
+    "points": [
+      "Zoom điện mượt khi quay video.",
+      "Chống rung quang học OSS.",
+      "Khẩu nhỏ, thiếu sáng cần ISO cao."
+    ],
+    "uses": [
+      ["Vlog", "Để 16 mm tự quay cầm tay, bật chống rung Active trên ZV-E10."],
+      ["Du lịch, gia đình", "Ống dùng hằng ngày cho phong cảnh, ảnh nhóm, đồ ăn."],
+      ["Học chụp", "Xem lại ảnh để biết mình hay chụp tiêu cự nào trước khi mua ống tiếp, ví dụ E 35mm F1.8 OSS."]
+    ]
+  },
+  "e-pz-16-50mm-f3-5-5-6-oss-ii": {
+    "segment": "E PZ 16-50mm F3.5-5.6 OSS II là đời thứ hai của ống kit 16-50mm, tương đương 24–75 mm, ra mắt cùng ZV-E10 II.",
+    "audience": "Người mua ZV-E10 II hoặc máy APS-C mới kèm ống kit.",
+    "best": "Nhẹ chỉ 107 g, gọn nhất trong các ống zoom APS-C của Sony, có OSS và zoom điện.",
+    "points": [
+      "Zoom điện, hợp quay video.",
+      "Chống rung quang học OSS.",
+      "Khẩu nhỏ, thiếu sáng cần ISO cao."
+    ],
+    "uses": [
+      ["Vlog", "Để 16 mm tự quay cầm tay, bật chống rung Active."],
+      ["Du lịch", "Bộ máy gọn nhất cho ngày dài, zoom 50 mm khi cần chân dung."],
+      ["Gia đình", "Ảnh nhóm, ảnh đời thường trong nhà đủ sáng. Tối thì thêm ống E 35mm F1.8 OSS."]
+    ]
+  },
+  "e-pz-18-105mm-f4-g-oss": {
+    "segment": "E PZ 18-105mm F4 G OSS là ống zoom điện dòng G cho APS-C, tương đương 27–157,5 mm, khẩu F4 không đổi.",
+    "audience": "Người quay video, sự kiện, phóng sự trên máy APS-C cần một ống zoom xa có zoom điện.",
+    "best": "Zoom điện mượt với khẩu F4 không đổi, zoom trong cảnh quay mà độ sáng không đổi.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Dải zoom 5,8 lần cho phần lớn tình huống sự kiện.",
+      "Nặng 427 g, cân bằng tốt trên gimbal nhỏ."
+    ],
+    "uses": [
+      ["Sự kiện", "Đứng một chỗ, zoom từ toàn cảnh sân khấu tới cận người nói."],
+      ["Phỏng vấn", "Zoom 105 mm, đặt máy xa để người được hỏi tự nhiên."],
+      ["Du lịch", "Một ống cho cả ngày khi cần quay nhiều."]
+    ]
+  },
+  "e-pz-18-110mm-f4-g-oss": {
+    "segment": "E PZ 18-110mm F4 G OSS là ống zoom điện kiểu máy quay chuyên nghiệp cho khổ Super 35 (APS-C).",
+    "audience": "Đội quay dùng FX30 hoặc máy quay Super 35 cần ống zoom servo cho sự kiện, truyền hình, phim tài liệu.",
+    "best": "Zoom servo với vòng lấy nét, zoom và khẩu riêng như ống máy quay, khẩu F4 không đổi.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Có cần zoom trên thân ống, zoom đều tốc độ như máy quay truyền hình.",
+      "Nặng 1105 g, cần chân máy hoặc vác vai."
+    ],
+    "uses": [
+      ["Sự kiện", "Gắn chân máy, zoom chậm theo người nói."],
+      ["Phim tài liệu", "Zoom 18–110 mm không phải đổi ống."],
+      ["Truyền hình", "Dùng cần zoom như máy quay chuyên dụng."]
+    ]
+  },
+  "e-pz-18-200mm-f3-5-6-3-oss": {
+    "segment": "E PZ 18-200mm F3.5-6.3 OSS là ống zoom điện siêu du lịch cho APS-C, tương đương 27–300 mm.",
+    "audience": "Người quay video sự kiện, du lịch cần một ống zoom xa có zoom điện.",
+    "best": "Zoom điện 11 lần, quay từ góc rộng tới tele xa như một máy quay cầm tay.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Lấy nét êm, ít tiếng mô-tơ lọt vào micro.",
+      "Nặng 649 g, nên dùng thân có báng cầm sâu."
+    ],
+    "uses": [
+      ["Sự kiện", "Zoom liền mạch trong một cảnh quay."],
+      ["Du lịch", "Một ống cho mọi cảnh khi quay video."],
+      ["Thể thao trẻ em", "Zoom 200 mm, quay ngoài sân ban ngày."]
+    ]
+  },
+  "sonnar-t-e-24mm-f1-8-za": {
+    "segment": "Sonnar T* E 24mm F1.8 ZA là ống một tiêu cự ZEISS cho APS-C, tương đương 36 mm, khẩu F1.8.",
+    "audience": "Người chụp đường phố, đời thường, du lịch muốn màu và độ tương phản ZEISS trên máy APS-C.",
+    "best": "Màu đậm, tương phản cao kiểu ZEISS ở góc 36 mm đa dụng, khẩu F1.8.",
+    "points": [
+      "Lấy nét gần 16 cm.",
+      "Thân kim loại chắc chắn, nặng 225 g.",
+      "Không có OSS."
+    ],
+    "uses": [
+      ["Đường phố", "Góc 36 mm, đứng gần chủ thể, chụp ngang tầm mắt."],
+      ["Đời thường", "Mở F1.8 trong nhà, chụp người thân."],
+      ["Đồ ăn", "Chụp gần món ăn ở F2.8 để có chiều sâu."]
+    ]
+  },
+  "vario-tessar-t-e-16-70mm-f4-za-oss": {
+    "segment": "Vario-Tessar T* E 16-70mm F4 ZA OSS là ống zoom tiêu chuẩn ZEISS cho APS-C, tương đương 24–105 mm, khẩu F4 không đổi.",
+    "audience": "Người muốn nâng cấp từ ống kit lên một ống zoom đa dụng gọn nhẹ.",
+    "best": "Dải 24–105 mm tương đương với F4 không đổi và OSS, trong ống chỉ 308 g.",
+    "points": [
+      "Màu và tương phản ZEISS.",
+      "Chống rung quang học OSS.",
+      "Thân kim loại, ren filter 55 mm."
+    ],
+    "uses": [
+      ["Du lịch", "Một ống cho phong cảnh, chân dung, chi tiết."],
+      ["Video", "Khẩu F4 không đổi, zoom trong cảnh quay mà độ sáng không đổi."],
+      ["Sự kiện ban ngày", "Chụp hội nghị, buổi lễ ngoài trời."]
+    ]
+  },
+  "distagon-t-fe-35mm-f1-4-za": {
+    "segment": "Distagon T* FE 35mm F1.4 ZA là ống một tiêu cự ZEISS cho full-frame, ra mắt năm 2015, khẩu F1.4.",
+    "audience": "Người chụp phóng sự, chân dung trong bối cảnh, đường phố đêm thích màu và độ tương phản ZEISS.",
+    "best": "Chất ảnh ZEISS ở F1.4: tương phản cao, màu đậm, hậu cảnh mờ nhưng vẫn giữ được bối cảnh của góc 35 mm.",
+    "points": [
+      "Vòng khẩu trên ống, có công tắc tắt tiếng click khi quay.",
+      "Thân kim loại chắc chắn, nặng 630 g.",
+      "Lấy nét chậm hơn các ống G Master đời mới."
+    ],
+    "uses": [
+      ["Chân dung trong bối cảnh", "Mở F1.4, đứng cách người 1,5–2 m, lấy cả không gian xung quanh."],
+      ["Đường phố đêm", "Mở F1.4–F2, giữ ISO thấp dưới đèn đường."],
+      ["Phóng sự", "Góc 35 mm kể chuyện tốt, đủ rộng mà không méo mặt người."]
+    ]
+  },
+  "fe-100-400mm-f4-5-gm-oss": {
+    "segment": "FE 100-400mm F4.5 GM OSS là ống siêu tele G Master khẩu F4.5 không đổi trên cả dải zoom.",
+    "audience": "Nhiếp ảnh gia thể thao, chim và động vật hoang dã chuyên nghiệp cần ống zoom sáng đều tới 400 mm.",
+    "best": "Khẩu F4.5 không đổi tới 400 mm, gắn được teleconverter 1.4x và 2.0x để lên 800 mm mà vẫn lấy nét tự động.",
+    "points": [
+      "Bốn mô-tơ tuyến tính XD, bám nét theo máy chụp liên tiếp tốc độ cao.",
+      "Chống rung quang học OSS có nhiều chế độ.",
+      "Có khe kính lọc thả sau, nặng 1840 g."
+    ],
+    "uses": [
+      ["Thể thao", "Chụp trong sân vận động tối, khẩu F4.5 giữ ISO thấp hơn ống F5.6."],
+      ["Chim, thú hoang dã", "Gắn teleconverter 1.4x hoặc 2.0x khi chủ thể ở rất xa."],
+      ["Máy bay, đua xe", "Chọn chế độ OSS lia máy để giữ chuyển động mượt."]
+    ]
+  },
+  "fe-100-400mm-f4-5-5-6-gm-oss": {
+    "segment": "FE 100-400mm F4.5-5.6 GM OSS là ống siêu tele G Master ra mắt năm 2017, từng là ống tele chính của nhiều người chụp thể thao và chim.",
+    "audience": "Người chụp chim, động vật, thể thao, máy bay cần tele 400 mm chất lượng cao, cầm tay được.",
+    "best": "Độ nét G Master tới 400 mm trong ống 1395 g, cầm tay cả buổi.",
+    "points": [
+      "Gắn được teleconverter 1.4x và 2.0x.",
+      "Vòng chỉnh độ nặng của vòng zoom.",
+      "Chống rung quang học OSS, thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Chim", "Zoom 400 mm, nhận diện Chim, tốc độ 1/2000 giây."],
+      ["Thể thao ngoài trời", "Bóng đá, đua xe ban ngày."],
+      ["Chân dung xa", "Zoom 400 mm để hậu cảnh mờ và gọn."]
+    ]
+  },
+  "fe-100-400mm-f5-6-8-oss": {
+    "segment": "FE 100-400mm F5.6-8 OSS là ống siêu tele dòng tiêu chuẩn cho full-frame, nhẹ nhất trong các ống 100-400mm của Sony.",
+    "audience": "Người mới chụp chim, thể thao, máy bay muốn tầm 400 mm trong ống nhẹ.",
+    "best": "Tầm với 400 mm có OSS trong ống chỉ 654 g, mang đi du lịch không nặng.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Khẩu F5.6–8, hợp chụp ban ngày.",
+      "Trên máy APS-C tương đương 150–600 mm."
+    ],
+    "uses": [
+      ["Chim trong công viên", "Chụp ban ngày, tốc độ 1/1000 giây, ISO tự động."],
+      ["Thể thao ngoài trời", "Chụp từ khán đài khi trời sáng."],
+      ["Du lịch", "Chụp chi tiết kiến trúc, thú vật ở xa."]
+    ]
+  },
+  "fe-100mm-f2-8-macro-gm-oss": {
+    "segment": "FE 100mm F2.8 Macro GM OSS là ống macro dòng G Master cho full-frame.",
+    "audience": "Người chụp macro côn trùng, hoa, sản phẩm, trang sức và cả chân dung cần ống macro chất lượng cao nhất.",
+    "best": "Độ nét G Master ở khoảng cách rất gần, kèm chống rung quang học để chụp cầm tay.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Tiêu cự 100 mm cho khoảng cách làm việc xa hơn ống macro 50 mm, ít làm côn trùng sợ.",
+      "Dùng được làm ống chân dung F2.8."
+    ],
+    "uses": [
+      ["Côn trùng", "Chụp sáng sớm khi côn trùng ít động, khép F8–F11."],
+      ["Sản phẩm, trang sức", "Đặt chân máy, chụp chồng nét rồi ghép."],
+      ["Chân dung", "Mở F2.8, chụp cận mặt, chi tiết mắt."]
+    ]
+  },
+  "fe-100mm-f2-8-stf-gm-oss": {
+    "segment": "FE 100mm F2.8 STF GM OSS là ống chân dung đặc biệt có kính lọc apodization, làm hậu cảnh mờ rất mịn.",
+    "audience": "Người chụp chân dung, hoa và nghệ thuật coi trọng độ mịn của vùng mờ hơn khẩu lớn.",
+    "best": "Hậu cảnh mờ mịn, viền đốm sáng mềm nhờ kính lọc apodization, khác hẳn ống chân dung thường.",
+    "points": [
+      "Khẩu F2.8 nhưng lượng sáng vào tương đương T5.6.",
+      "Có chế độ chụp gần (macro switch).",
+      "Chống rung quang học OSS."
+    ],
+    "uses": [
+      ["Chân dung", "Chụp ngoài trời có cây lá phía sau để thấy rõ vùng mờ mịn."],
+      ["Hoa", "Chụp cận hoa với hậu cảnh mềm như tranh."],
+      ["Trong nhà", "Ống tối như T5.6, cần đèn hoặc ISO cao hơn."]
+    ]
+  },
+  "fe-12-24mm-f2-8-gm": {
+    "segment": "FE 12-24mm F2.8 GM là ống zoom góc siêu rộng G Master, khẩu F2.8 không đổi.",
+    "audience": "Người chụp phong cảnh, kiến trúc, nội thất và chụp sao cần góc rất rộng với khẩu sáng.",
+    "best": "Góc 12 mm với khẩu F2.8, chụp sao và nội thất thiếu sáng ở góc cực rộng.",
+    "points": [
+      "Nét đều tới góc ảnh ở khẩu mở.",
+      "Không có ren filter phía trước, có khe kính lọc phía sau.",
+      "Nặng 847 g."
+    ],
+    "uses": [
+      ["Chụp sao", "Mở F2.8, góc 12 mm lấy cả dải Ngân Hà và tiền cảnh."],
+      ["Kiến trúc, nội thất", "Giữ máy thẳng, chụp phòng hẹp vẫn đủ không gian."],
+      ["Phong cảnh", "Đứng gần tiền cảnh để kéo dài chiều sâu."]
+    ]
+  },
+  "fe-12-24mm-f4-g": {
+    "segment": "FE 12-24mm F4 G là ống zoom góc siêu rộng dòng G cho full-frame, khẩu F4 không đổi.",
+    "audience": "Người chụp phong cảnh, kiến trúc, nội thất cần góc 12 mm trong ống nhẹ hơn bản G Master.",
+    "best": "Góc 12 mm trong ống 565 g, nhẹ hơn bản F2.8 khoảng 280 g.",
+    "points": [
+      "Khẩu F4 không đổi.",
+      "Không có ren filter phía trước.",
+      "Trên máy APS-C tương đương 18–36 mm."
+    ],
+    "uses": [
+      ["Kiến trúc", "Đặt chân máy, khép F8, giữ máy thẳng để tường và cột không nghiêng."],
+      ["Nội thất, bất động sản", "Chụp phòng nhỏ ở 12–16 mm cho đủ không gian, bật đèn trong phòng để cân sáng với cửa sổ."],
+      ["Phong cảnh", "Chụp ban ngày với tiền cảnh mạnh đặt sát ống."]
+    ]
+  },
+  "fe-135mm-f1-8-gm": {
+    "segment": "FE 135mm F1.8 GM là ống chân dung tele G Master, khẩu F1.8.",
+    "audience": "Người chụp chân dung, cưới, thời trang muốn hậu cảnh tách hẳn khỏi người.",
+    "best": "Tiêu cự 135 mm ở F1.8 cho hậu cảnh mờ và nén mạnh, chủ thể nổi bật rõ.",
+    "points": [
+      "Lấy nét nhanh bằng mô-tơ tuyến tính XD.",
+      "Vòng khẩu, nút giữ nét, thân chống bụi ẩm.",
+      "Nặng 950 g."
+    ],
+    "uses": [
+      ["Chân dung", "Đứng cách người 4–6 m, mở F1.8 cho ảnh nửa người."],
+      ["Cưới", "Chụp nghi lễ từ xa, không chen vào khoảnh khắc."],
+      ["Thể thao trong nhà", "Khẩu F1.8 giữ tốc độ nhanh dưới đèn yếu."]
+    ]
+  },
+  "fe-14mm-f1-8-gm": {
+    "segment": "FE 14mm F1.8 GM là ống góc siêu rộng G Master, khẩu F1.8, làm riêng cho chụp sao và phong cảnh.",
+    "audience": "Người chụp sao, Ngân Hà, phong cảnh đêm và kiến trúc.",
+    "best": "Góc 14 mm với khẩu F1.8 trong ống chỉ 460 g, điểm sao ở góc ảnh vẫn tròn và gọn.",
+    "points": [
+      "Không có ren filter phía trước, có khe kính lọc phía sau.",
+      "Vòng khẩu, thân chống bụi ẩm.",
+      "Nhẹ, mang lên núi dễ."
+    ],
+    "uses": [
+      ["Ngân Hà", "Mở F1.8, phơi sáng khoảng 10–15 giây, ISO 3200."],
+      ["Phong cảnh", "Góc rộng với tiền cảnh đá, cây."],
+      ["Kiến trúc", "Chụp nội thất nhà thờ, sảnh lớn."]
+    ]
+  },
+  "fe-16-25mm-f2-8-g": {
+    "segment": "FE 16-25mm F2.8 G là ống zoom góc siêu rộng dòng G, khẩu F2.8 không đổi, nhỏ nhẹ.",
+    "audience": "Người chụp phong cảnh, vlog, du lịch muốn ống góc rộng F2.8 nhẹ cho thân máy nhỏ như A7C II.",
+    "best": "Khẩu F2.8 không đổi trong ống chỉ 409 g, nhẹ hơn nhiều ống 16-35mm F2.8.",
+    "points": [
+      "Lấy nét gần 18 cm ở 16 mm.",
+      "Nút giữ nét, công tắc tắt tiếng click vòng khẩu.",
+      "Ren filter 67 mm, trên APS-C tương đương 24–37,5 mm."
+    ],
+    "uses": [
+      ["Vlog", "Để 16 mm tự quay, khẩu F2.8 đủ sáng trong nhà."],
+      ["Phong cảnh", "Gắn kính lọc 67 mm, chụp bình minh."],
+      ["Du lịch", "Cùng FE 24-50mm F2.8 G thành bộ nhẹ hai ống."]
+    ]
+  },
+  "fe-16-35mm-f2-8-gm": {
+    "segment": "FE 16-35mm F2.8 GM là ống zoom góc rộng G Master đời đầu, ra mắt năm 2017.",
+    "audience": "Người chụp phong cảnh, cưới, sự kiện cần ống góc rộng F2.8.",
+    "best": "Góc rộng F2.8 với độ nét G Master, nhận kính lọc tròn 82 mm.",
+    "points": [
+      "Thân chống bụi ẩm.",
+      "Nặng 680 g, nặng hơn bản II khoảng 130 g.",
+      "Không có vòng khẩu."
+    ],
+    "uses": [
+      ["Phong cảnh", "Gắn CPL hoặc ND 82 mm, khép F8–F11, phơi sáng chậm cho sông suối mềm."],
+      ["Cưới, sự kiện", "Ảnh toàn cảnh sảnh tiệc và nhóm đông người ở F2.8 trong nhà."],
+      ["Chụp sao", "Mở F2.8 ở 16 mm, phơi sáng khoảng 20 giây."]
+    ]
+  },
+  "fe-16-35mm-f2-8-gm-ii": {
+    "segment": "FE 16-35mm F2.8 GM II là đời thứ hai của ống zoom góc rộng G Master, ra mắt năm 2023.",
+    "audience": "Người chụp phong cảnh, cưới, sự kiện, quay video cần ống góc rộng F2.8 nhẹ hơn và lấy nét nhanh hơn.",
+    "best": "Nhẹ chỉ 547 g, nhẹ hơn đời đầu khoảng 130 g, lấy nét nhanh và êm hơn.",
+    "points": [
+      "Có vòng khẩu, công tắc tắt tiếng click.",
+      "Ren filter 82 mm.",
+      "Thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Phong cảnh", "Gắn kính lọc 82 mm, khép F8–F11."],
+      ["Sự kiện", "Chụp toàn cảnh, nhóm người trong nhà ở F2.8."],
+      ["Video", "Đổi khẩu bằng vòng khẩu không tiếng click khi quay."]
+    ]
+  },
+  "fe-16mm-f1-8-g": {
+    "segment": "FE 16mm F1.8 G là ống góc siêu rộng dòng G cho full-frame, khẩu F1.8, nhỏ gọn.",
+    "audience": "Người quay vlog, chụp sao, phong cảnh muốn ống góc siêu rộng sáng mà nhẹ.",
+    "best": "Góc 16 mm F1.8 trong ống chỉ 304 g, hợp thân máy nhỏ như A7C II và ZV-E1.",
+    "points": [
+      "Vòng khẩu, nút giữ nét.",
+      "Lấy nét gần, quay cận vật vẫn có bối cảnh.",
+      "Trên máy APS-C tương đương 24 mm."
+    ],
+    "uses": [
+      ["Vlog", "Tự quay cầm tay ở 16 mm, mở F1.8 khi quay đêm hay trong quán."],
+      ["Chụp sao", "Mở F1.8, chân máy, phơi sáng ngắn khoảng 15–20 giây."],
+      ["Du lịch", "Ống nhỏ cho phong cảnh, kiến trúc, phòng khách sạn hẹp."]
+    ]
+  },
+  "fe-20-70mm-f4-g": {
+    "segment": "FE 20-70mm F4 G là ống zoom tiêu chuẩn dòng G, bắt đầu từ 20 mm thay vì 24 mm như ống zoom thường.",
+    "audience": "Người du lịch, vlog, chụp đời thường muốn một ống rộng hơn ống 24-70mm.",
+    "best": "Góc 20 mm ở đầu rộng: thêm nhiều bối cảnh cho phong cảnh và vlog, vẫn tới 70 mm cho chân dung.",
+    "points": [
+      "Khẩu F4 không đổi.",
+      "Nặng 488 g.",
+      "Ren filter 72 mm."
+    ],
+    "uses": [
+      ["Du lịch", "Một ống cho phong cảnh 20 mm, phố 35 mm, chân dung 70 mm."],
+      ["Vlog", "Để 20 mm tự quay cầm tay, lấy cả mặt và bối cảnh."],
+      ["Video", "Khẩu F4 không đổi, zoom trong cảnh quay mà độ sáng không đổi."]
+    ]
+  },
+  "fe-200-600mm-f5-6-6-3-g-oss": {
+    "segment": "FE 200-600mm F5.6-6.3 G OSS là ống siêu tele dòng G zoom trong, tới 600 mm.",
+    "audience": "Người chụp chim, động vật hoang dã, thể thao, máy bay cần 600 mm.",
+    "best": "Tầm với 600 mm, ống không dài ra khi zoom, cân bằng tốt trên chân máy và gimbal head.",
+    "points": [
+      "Gắn được teleconverter 1.4x và 2.0x.",
+      "Chống rung quang học OSS.",
+      "Nặng 2115 g, nên dùng chân máy một chân."
+    ],
+    "uses": [
+      ["Chim", "Zoom 600 mm, nhận diện Chim, chân máy một chân, tốc độ 1/2000 giây."],
+      ["Thú hoang dã", "Chụp từ xa không làm thú sợ, gắn teleconverter 1.4x lên 840 mm."],
+      ["Máy bay", "Chọn chế độ OSS lia máy, lia theo máy bay cất cánh."]
+    ]
+  },
+  "fe-20mm-f1-8-g": {
+    "segment": "FE 20mm F1.8 G là ống góc siêu rộng dòng G cho full-frame, khẩu F1.8.",
+    "audience": "Người chụp sao, phong cảnh, kiến trúc, quay vlog.",
+    "best": "Góc 20 mm F1.8 nét đều, điểm sao gọn, trong ống 373 g.",
+    "points": [
+      "Vòng khẩu, công tắc tắt tiếng click.",
+      "Ren filter 67 mm.",
+      "Trên máy APS-C tương đương 30 mm."
+    ],
+    "uses": [
+      ["Chụp sao", "Đặt chân máy, mở F1.8, ISO 1600–3200, phơi sáng khoảng 13–15 giây để sao không bị kéo vệt."],
+      ["Phong cảnh", "Gắn kính lọc 67 mm, khép F8, đứng sát tiền cảnh đá hoặc cỏ để có chiều sâu."],
+      ["Vlog", "Tự quay cầm tay trên A7C II hoặc ZV-E1, góc 20 mm lấy cả mặt và phong cảnh phía sau."]
+    ]
+  },
+  "fe-24-105mm-f4-g-oss": {
+    "segment": "FE 24-105mm F4 G OSS là ống zoom đa dụng dòng G cho full-frame, khẩu F4 không đổi.",
+    "audience": "Người chụp du lịch, sự kiện, cưới cần một ống zoom xa hơn 24-70mm.",
+    "best": "Dải 24–105 mm có OSS, một ống cho phần lớn công việc.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Thân chống bụi ẩm.",
+      "Nặng 663 g, ren filter 77 mm."
+    ],
+    "uses": [
+      ["Du lịch", "Từ phong cảnh 24 mm tới chân dung 105 mm, không phải đổi ống trên đường."],
+      ["Sự kiện", "Zoom 105 mm chụp người nói trên sân khấu, 24 mm cho toàn cảnh hội trường."],
+      ["Video", "Khẩu F4 không đổi khi zoom, OSS giữ hình ổn khi quay cầm tay."]
+    ]
+  },
+  "fe-24-240mm-f3-5-6-3-oss": {
+    "segment": "FE 24-240mm F3.5-6.3 OSS là ống siêu du lịch cho full-frame, zoom 10 lần.",
+    "audience": "Người đi du lịch dùng máy full-frame, chỉ muốn mang một ống.",
+    "best": "Từ 24 mm tới 240 mm trong một ống có OSS.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Nặng 780 g.",
+      "Khẩu nhỏ ở đầu tele, thiếu sáng cần ISO cao."
+    ],
+    "uses": [
+      ["Du lịch", "Để 24 mm cho phong cảnh, zoom 240 mm cho chi tiết kiến trúc và người ở xa, không phải thay ống trên đường."],
+      ["Gia đình", "Đứng xa ở 200–240 mm khi trẻ chơi, ảnh tự nhiên vì trẻ không để ý máy."],
+      ["Sự kiện ngoài trời", "Chụp lễ hội, diễu hành ban ngày. Trong nhà nên tăng ISO vì khẩu nhỏ ở đầu tele."]
+    ]
+  },
+  "fe-24-50mm-f2-8-g": {
+    "segment": "FE 24-50mm F2.8 G là ống zoom tiêu chuẩn dòng G nhỏ gọn, khẩu F2.8 không đổi.",
+    "audience": "Người dùng thân máy nhỏ như A7C II, A7CR muốn ống zoom F2.8 nhẹ.",
+    "best": "Khẩu F2.8 không đổi trong ống chỉ 440 g, nhẹ hơn nhiều ống 24-70mm F2.8.",
+    "points": [
+      "Lấy nét nhanh và êm.",
+      "Nhẹ hơn FE 24-70mm F2.8 GM II khoảng 255 g.",
+      "Dải 24–50 mm đủ cho đời thường và du lịch."
+    ],
+    "uses": [
+      ["Du lịch", "Ghép FE 16-25mm F2.8 G thành bộ hai ống F2.8 nhẹ cho A7C II."],
+      ["Chân dung đời thường", "Zoom 50 mm, mở F2.8, đứng gần người."],
+      ["Vlog", "Để 24 mm tự quay trong nhà ở F2.8."]
+    ]
+  },
+  "fe-24-70mm-f2-8-gm": {
+    "segment": "FE 24-70mm F2.8 GM là ống zoom tiêu chuẩn G Master đời đầu, ra mắt năm 2016.",
+    "audience": "Người chụp cưới, sự kiện, phóng sự cần ống zoom chính F2.8.",
+    "best": "Độ nét G Master với F2.8 không đổi, ống chủ lực của nhiều thợ cưới.",
+    "points": [
+      "Thân chống bụi ẩm, nút giữ nét.",
+      "Nặng 886 g, nặng hơn bản II gần 200 g.",
+      "Ren filter 82 mm."
+    ],
+    "uses": [
+      ["Cưới", "Đi từ toàn cảnh 24 mm tới chân dung 70 mm không cần đổi ống, mở F2.8 trong nhà."],
+      ["Sự kiện", "Chụp hội nghị, tiệc tối ở F2.8, ISO thấp hơn ống kit hai stop."],
+      ["Phóng sự", "Một ống cho mọi tình huống khi không kịp thay ống."]
+    ]
+  },
+  "fe-24-70mm-f2-8-gm-ii": {
+    "segment": "FE 24-70mm F2.8 GM II là đời thứ hai của ống zoom tiêu chuẩn G Master, ra mắt năm 2022.",
+    "audience": "Người chụp cưới, sự kiện, quay video chuyên nghiệp cần ống zoom chính tốt nhất.",
+    "best": "Chỉ 695 g, nhẹ nhất trong các ống 24-70mm F2.8 khi ra mắt, nét hơn đời đầu.",
+    "points": [
+      "Bốn mô-tơ tuyến tính XD, lấy nét nhanh và êm.",
+      "Vòng khẩu, công tắc tắt tiếng click.",
+      "Ren filter 82 mm."
+    ],
+    "uses": [
+      ["Cưới", "Ống chính cả ngày: toàn cảnh 24 mm, chân dung 70 mm, không mỏi tay."],
+      ["Video", "Đổi khẩu bằng vòng khẩu không tiếng click, lấy nét êm khi quay."],
+      ["Sự kiện", "Mở F2.8 trong nhà thiếu sáng, bật AF-C và nhận diện người."]
+    ]
+  },
+  "fe-24mm-f1-4-gm": {
+    "segment": "FE 24mm F1.4 GM là ống góc rộng G Master, khẩu F1.4, nhỏ gọn.",
+    "audience": "Người chụp sao, phong cảnh đêm, phóng sự và quay vlog cần góc rộng 24 mm thật sáng mà ống vẫn nhỏ.",
+    "best": "Điểm sao tròn gọn tới góc ảnh ở F1.4, trong ống chỉ 445 g.",
+    "points": [
+      "Vòng khẩu, nút giữ nét.",
+      "Ren filter 67 mm.",
+      "Thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Ngân Hà", "Đặt chân máy, mở F1.4, ISO 1600–3200, phơi sáng khoảng 15 giây, lấy nét tay vào một ngôi sao sáng."],
+      ["Phóng sự", "Mở F1.4 trong nhà tối, đứng gần chủ thể để có cả người và bối cảnh."],
+      ["Vlog", "Tự quay cầm tay ở 24 mm, hậu cảnh mờ nhẹ, mặt người không bị méo như ống rộng hơn."]
+    ]
+  },
+  "fe-24mm-f2-8-g": {
+    "segment": "FE 24mm F2.8 G là ống góc rộng nhỏ gọn dòng G, cùng bộ ba với FE 40mm F2.5 G và FE 50mm F2.5 G.",
+    "audience": "Người dùng A7C, A7C II muốn ống góc rộng nhỏ cho du lịch, đường phố.",
+    "best": "Chỉ 162 g, thân kim loại có vòng khẩu, gọn nhất trong các ống 24 mm của Sony.",
+    "points": [
+      "Vòng khẩu, nút giữ nét.",
+      "Lấy nét gần, chụp cận đồ vật được.",
+      "Ren filter 49 mm."
+    ],
+    "uses": [
+      ["Du lịch", "Gắn lên A7C II cho bộ full-frame rất nhỏ."],
+      ["Đường phố", "Khép F5.6, chụp nhanh ở góc 24 mm."],
+      ["Vlog", "Tự quay cầm tay ở 24 mm, nhẹ nên dễ cầm lâu."]
+    ]
+  },
+  "fe-28-60mm-f4-5-6": {
+    "segment": "FE 28-60mm F4-5.6 là ống kit thu gọn cho full-frame, đi kèm A7C và A7C II.",
+    "audience": "Người mua máy full-frame nhỏ, muốn bộ máy gọn nhất.",
+    "best": "Chỉ 167 g, thu gọn khi tắt máy, giữ bộ full-frame nhỏ như máy APS-C.",
+    "points": [
+      "Khẩu F4–5.6, chụp ban ngày tốt.",
+      "Không có OSS, dựa vào chống rung trong thân.",
+      "Ren filter 40,5 mm."
+    ],
+    "uses": [
+      ["Du lịch", "Thu gọn ống khi không chụp, máy vừa túi áo khoác hoặc túi đeo nhỏ."],
+      ["Đời thường", "Chụp phố, gia đình ban ngày, để chống rung thân giữ ảnh nét."],
+      ["Học chụp", "Xem lại ảnh để biết mình cần tiêu cự nào trước khi mua ống tiếp theo."]
+    ]
+  },
+  "fe-28-70mm-f2-gm": {
+    "segment": "FE 28-70mm F2 GM là ống zoom G Master khẩu F2 không đổi, sáng hơn ống zoom F2.8 một stop.",
+    "audience": "Người chụp cưới, sự kiện, phóng sự cần một ống zoom thay cho nhiều ống một tiêu cự.",
+    "best": "Khẩu F2 trên cả dải zoom: hậu cảnh mờ và chụp thiếu sáng gần như ống một tiêu cự.",
+    "points": [
+      "Lấy nét nhanh, vòng khẩu, nút giữ nét.",
+      "Nặng 918 g.",
+      "Thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Cưới", "Mở F2 trong nhà thờ, tiệc tối, giữ ISO thấp."],
+      ["Chân dung", "Zoom 70 mm F2, hậu cảnh mờ gần như ống một tiêu cự."],
+      ["Phóng sự", "Một ống thay cho 28, 35 và 50 mm, không phải đổi ống giữa sự kiện."]
+    ]
+  },
+  "fe-28-70mm-f3-5-5-6-oss": {
+    "segment": "FE 28-70mm F3.5-5.6 OSS là ống kit phổ thông đi kèm nhiều máy dòng A7.",
+    "audience": "Người mới mua máy full-frame kèm ống kit.",
+    "best": "Ống zoom nhẹ 295 g có OSS, đủ cho phần lớn ảnh đời thường.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Khẩu nhỏ, thiếu sáng cần ISO cao.",
+      "Ren filter 55 mm."
+    ],
+    "uses": [
+      ["Đời thường, du lịch", "Để 28 mm cho phong cảnh và ảnh nhóm, zoom 70 mm cho chân dung nửa người."],
+      ["Học chụp", "Xem lại ảnh để biết mình hay dùng tiêu cự nào, rồi mua thêm ống một tiêu cự khẩu lớn đúng tiêu cự đó."],
+      ["Video ban ngày", "Quay cầm tay, OSS cùng chống rung thân giữ hình ổn khi đứng yên."]
+    ]
+  },
+  "fe-28-70mm-f3-5-5-6-oss-ii": {
+    "segment": "FE 28-70mm F3.5-5.6 OSS II là đời thứ hai của ống kit 28-70mm cho máy full-frame.",
+    "audience": "Người mua máy full-frame mới kèm ống kit.",
+    "best": "Ống zoom kit nhẹ 293 g có OSS, đủ cho ảnh đời thường và du lịch.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Khẩu F3.5–5.6, hợp chụp ban ngày.",
+      "Trên máy APS-C tương đương 42–105 mm."
+    ],
+    "uses": [
+      ["Đời thường, du lịch", "Để 28 mm cho phong cảnh và ảnh nhóm, zoom 70 mm cho chân dung nửa người."],
+      ["Học chụp", "Xem lại ảnh để biết mình hay dùng tiêu cự nào trước khi mua thêm ống một tiêu cự."],
+      ["Video ban ngày", "Quay cầm tay, OSS cùng chống rung thân giữ hình ổn khi đứng yên."]
+    ]
+  },
+  "fe-28mm-f2": {
+    "segment": "FE 28mm F2 là ống góc rộng dòng tiêu chuẩn cho full-frame, nhỏ, nhẹ, khẩu F2.",
+    "audience": "Người chụp đường phố, du lịch muốn ống góc rộng sáng mà nhẹ.",
+    "best": "Gắn được ống chuyển đổi góc siêu rộng 21 mm và mắt cá 16 mm của Sony, một ống thành ba góc.",
+    "points": [
+      "Nặng 200 g.",
+      "Khẩu F2.",
+      "Thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Đường phố", "Góc 28 mm, khép F5.6 cho vùng nét sâu, chụp nhanh."],
+      ["Du lịch", "Gắn ống chuyển đổi 21 mm khi cần chụp kiến trúc, nội thất rộng hơn."],
+      ["Vlog", "Tự quay cầm tay, khẩu F2 đủ sáng trong nhà."],
+      ["Ảnh vui", "Gắn ống chuyển đổi mắt cá 16 mm cho cảnh trượt ván, ảnh nhóm cong vui."]
+    ]
+  },
+  "fe-300mm-f2-8-gm-oss": {
+    "segment": "FE 300mm F2.8 GM OSS là ống tele một tiêu cự G Master cho thể thao chuyên nghiệp, khẩu F2.8.",
+    "audience": "Nhiếp ảnh gia thể thao, báo chí chụp trong sân vận động và nhà thi đấu.",
+    "best": "Khẩu F2.8 ở 300 mm trong ống chỉ 1470 g, cầm tay theo trận đấu được.",
+    "points": [
+      "Gắn được teleconverter 1.4x và 2.0x.",
+      "Chống rung quang học OSS.",
+      "Không có ren filter phía trước, có khe kính lọc thả phía sau."
+    ],
+    "uses": [
+      ["Thể thao trong nhà", "Mở F2.8, giữ tốc độ 1/1000 giây dưới đèn nhà thi đấu."],
+      ["Bóng đá, điền kinh", "Đứng sát sân, cầm tay hoặc chân máy một chân."],
+      ["Báo chí", "Gắn teleconverter 1.4x khi cần thêm tầm với."]
+    ]
+  },
+  "fe-35mm-f1-4-gm": {
+    "segment": "FE 35mm F1.4 GM là ống một tiêu cự G Master góc 35 mm, khẩu F1.4, nhỏ gọn.",
+    "audience": "Người chụp phóng sự, cưới, đường phố, vlog muốn một ống 35 mm sáng và nét nhất.",
+    "best": "Độ nét G Master ở F1.4 trong ống chỉ 524 g, nhẹ hơn ống ZEISS 35mm F1.4 khoảng 100 g.",
+    "points": [
+      "Vòng khẩu, công tắc tắt tiếng click, nút giữ nét.",
+      "Lấy nét nhanh và êm.",
+      "Ren filter 67 mm, thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Cưới, phóng sự", "Mở F1.4 trong nhà, kể chuyện bằng góc 35 mm."],
+      ["Chân dung trong bối cảnh", "Đứng cách người 2 m, giữ không gian xung quanh."],
+      ["Vlog", "Cầm tay hoặc gắn tripod nhỏ, mở F1.4 trong quán tối."]
+    ]
+  },
+  "fe-35mm-f1-8": {
+    "segment": "FE 35mm F1.8 là ống một tiêu cự dòng tiêu chuẩn cho full-frame, khẩu F1.8, nhẹ 280 g.",
+    "audience": "Người mới lên full-frame muốn ống một tiêu cự đầu tiên cho đời thường và du lịch.",
+    "best": "Góc 35 mm F1.8 nhẹ và nhỏ, cho đời thường, du lịch, đường phố.",
+    "points": [
+      "Nút giữ nét.",
+      "Lấy nét gần 22 cm.",
+      "Trên máy APS-C tương đương 52,5 mm."
+    ],
+    "uses": [
+      ["Đời thường", "Chụp gia đình trong nhà không cần flash, mở F1.8–F2.8."],
+      ["Đường phố", "Khép F4–F5.6 để vùng nét sâu, chụp nhanh."],
+      ["Chân dung", "Mở F1.8, đứng gần cho ảnh nửa người có bối cảnh."],
+      ["Trên máy APS-C", "Gắn lên ZV-E10 hoặc A6400 thành ống tương đương 52,5 mm, góc nhìn gần mắt người."]
+    ]
+  },
+  "fe-400-800mm-f6-3-8-g-oss": {
+    "segment": "FE 400-800mm F6.3-8 G OSS là ống siêu tele dòng G, tiêu cự dài nhất trong các ống zoom của Sony.",
+    "audience": "Người chụp chim nhỏ, động vật hoang dã, thể thao từ rất xa.",
+    "best": "Tầm với 800 mm có OSS, gắn teleconverter 2.0x lên tới 1600 mm mà vẫn lấy nét tự động.",
+    "points": [
+      "Chống rung quang học OSS nhiều chế độ.",
+      "Thân chống bụi ẩm.",
+      "Nặng 2475 g, cần chân máy hoặc chân máy một chân."
+    ],
+    "uses": [
+      ["Chim nhỏ", "Zoom 800 mm, nhận diện Chim, chân máy một chân."],
+      ["Thú hoang dã", "Chụp từ rất xa không làm thú sợ."],
+      ["Mặt trăng", "Đặt chân máy, gắn teleconverter khi cần ảnh trăng lớn."]
+    ]
+  },
+  "fe-400mm-f2-8-gm-oss": {
+    "segment": "FE 400mm F2.8 GM OSS là ống siêu tele cao cấp nhất cho thể thao chuyên nghiệp.",
+    "audience": "Nhiếp ảnh gia thể thao, báo chí chuyên nghiệp.",
+    "best": "Khẩu F2.8 ở 400 mm: hậu cảnh khán đài mờ hẳn, tốc độ nhanh dưới đèn sân.",
+    "points": [
+      "Gắn được teleconverter 1.4x và 2.0x.",
+      "Chống rung quang học OSS.",
+      "Nặng 2895 g, có khe kính lọc thả phía sau."
+    ],
+    "uses": [
+      ["Bóng đá đêm", "Mở F2.8 dưới đèn sân, tốc độ 1/1600 giây, chân máy một chân."],
+      ["Đua xe", "Chọn chế độ OSS lia máy, lia theo xe ở tốc độ chậm."],
+      ["Động vật", "Gắn teleconverter 1.4x để có 560 mm F4."]
+    ]
+  },
+  "fe-400mm-f4-5-gm-oss": {
+    "segment": "FE 400mm F4.5 GM OSS là ống tele một tiêu cự G Master nhẹ, chưa tới 1 kg.",
+    "audience": "Người chụp chim, động vật, thể thao muốn 400 mm một tiêu cự cầm tay được lâu.",
+    "best": "400 mm G Master chỉ 994 g, nhẹ hơn ống 400mm F2.8 gần 1,9 kg.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Khẩu F4.5 sáng hơn ống zoom tới 400 mm cùng dải.",
+      "Trên máy APS-C tương đương 600 mm."
+    ],
+    "uses": [
+      ["Chim", "Cầm tay đi bộ trong rừng, nhận diện Chim."],
+      ["Thể thao ngoài trời", "Chụp từ biên sân, tốc độ nhanh."],
+      ["Du lịch động vật", "Mang theo trong ba lô nhỏ cho chuyến safari."]
+    ]
+  },
+  "fe-40mm-f2-5-g": {
+    "segment": "FE 40mm F2.5 G là ống một tiêu cự nhỏ gọn dòng G, cùng bộ ba với FE 24mm F2.8 G và FE 50mm F2.5 G.",
+    "audience": "Người dùng A7C, A7C II thích góc nhìn tự nhiên cho đời thường.",
+    "best": "Góc 40 mm nằm giữa 35 và 50 mm, nhìn tự nhiên như mắt người, trong ống chỉ 173 g.",
+    "points": [
+      "Thân kim loại, vòng khẩu, nút giữ nét.",
+      "Lấy nét gần, chụp được đồ vật nhỏ.",
+      "Ren filter 49 mm."
+    ],
+    "uses": [
+      ["Đời thường", "Một ống gắn cả ngày cho gia đình, phố."],
+      ["Đồ ăn", "Chụp bàn ăn từ chỗ ngồi."],
+      ["Chân dung nhẹ", "Mở F2.5, chụp nửa người."]
+    ]
+  },
+  "fe-50-150mm-f2-gm": {
+    "segment": "FE 50-150mm F2 GM là ống zoom chân dung G Master khẩu F2 không đổi.",
+    "audience": "Người chụp cưới, chân dung, sự kiện muốn một ống thay cho 50, 85 và 135 mm.",
+    "best": "Khẩu F2 trên dải 50–150 mm: thay ba ống chân dung một tiêu cự, hậu cảnh mờ gần như ống một tiêu cự.",
+    "points": [
+      "Bốn mô-tơ tuyến tính XD, ba nút giữ nét.",
+      "Vòng khẩu có công tắc tắt tiếng click và khóa khẩu.",
+      "Nặng 1340 g, ren filter 95 mm, không gắn teleconverter."
+    ],
+    "uses": [
+      ["Cưới", "Đứng một chỗ trong lễ, zoom từ nửa người tới cận mặt ở F2."],
+      ["Chân dung", "Zoom 150 mm F2 cho hậu cảnh nén và mờ."],
+      ["Sự kiện trong nhà", "Khẩu F2 giữ tốc độ nhanh dưới đèn yếu."]
+    ]
+  },
+  "fe-50mm-f1-2-gm": {
+    "segment": "FE 50mm F1.2 GM là ống 50 mm sáng nhất của Sony, dòng G Master.",
+    "audience": "Người chụp chân dung, cưới, nghệ thuật muốn hậu cảnh mờ tối đa ở 50 mm.",
+    "best": "Khẩu F1.2 mà nét ngay ở khẩu mở, lấy nét nhanh bằng bốn mô-tơ XD.",
+    "points": [
+      "Vòng khẩu, công tắc tắt tiếng click, hai nút giữ nét.",
+      "Nặng 778 g, ren filter 72 mm.",
+      "Thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.2, nét vào mắt gần máy, hậu cảnh tan hoàn toàn."],
+      ["Cưới đêm", "Chụp tiệc tối ở ISO thấp, không cần flash."],
+      ["Đời thường nghệ thuật", "Tách chủ thể khỏi khung cảnh rối bằng vùng nét rất mỏng."]
+    ]
+  },
+  "fe-50mm-f1-4-gm": {
+    "segment": "FE 50mm F1.4 GM là ống 50 mm G Master nhỏ gọn, ra mắt năm 2023.",
+    "audience": "Người chụp chân dung, đời thường, cưới muốn chất lượng G Master mà nhẹ hơn bản F1.2.",
+    "best": "Độ nét G Master ở F1.4 trong ống 516 g, nhẹ hơn bản F1.2 khoảng 260 g.",
+    "points": [
+      "Vòng khẩu, công tắc tắt tiếng click, nút giữ nét.",
+      "Lấy nét nhanh và êm.",
+      "Ren filter 67 mm."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.4 cho ảnh nửa người hoặc ngang ngực, nét vào mắt."],
+      ["Cưới", "Ống một tiêu cự cho chi tiết trang phục và chân dung cô dâu."],
+      ["Đời thường", "Một ống nhẹ gắn cả ngày, mở F2 trong nhà, khép F5.6 ngoài phố."]
+    ]
+  },
+  "fe-50mm-f1-8": {
+    "segment": "FE 50mm F1.8 là ống 50 mm dòng tiêu chuẩn cho full-frame, khẩu F1.8, nhỏ và nhẹ 186 g.",
+    "audience": "Người mới lên full-frame muốn thử ống một tiêu cự khẩu lớn.",
+    "best": "Khẩu F1.8 xóa phông trong ống chỉ 186 g.",
+    "points": [
+      "Nhỏ, nhẹ, hợp thân máy nhỏ.",
+      "Lấy nét chậm và có tiếng hơn ống đời mới.",
+      "Trên máy APS-C tương đương 75 mm, thành ống chân dung."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.8, đứng cách người 1,5–2 m cho ảnh nửa người."],
+      ["Đời thường", "Chụp người thân trong nhà không cần flash."],
+      ["Học bố cục", "Dùng một tiêu cự để tập di chuyển chân thay cho zoom."],
+      ["Trên máy APS-C", "Gắn lên A6400 hoặc ZV-E10 thành ống chân dung tương đương 75 mm."]
+    ]
+  },
+  "fe-50mm-f2-5-g": {
+    "segment": "FE 50mm F2.5 G là ống 50 mm nhỏ gọn dòng G, cùng bộ ba với FE 24mm F2.8 G và FE 40mm F2.5 G.",
+    "audience": "Người dùng A7C, A7C II muốn ống 50 mm nhỏ có chất lượng dòng G.",
+    "best": "Thân kim loại có vòng khẩu, lấy nét nhanh và êm, chỉ 174 g.",
+    "points": [
+      "Vòng khẩu, nút giữ nét.",
+      "Lấy nét nhanh bằng mô-tơ tuyến tính.",
+      "Ren filter 49 mm."
+    ],
+    "uses": [
+      ["Chân dung nhẹ", "Mở F2.5, đứng gần cho ảnh nửa người."],
+      ["Du lịch", "Cùng FE 24mm F2.8 G thành bộ hai ống nhỏ cho A7C II."],
+      ["Video", "Lấy nét êm, đổi khẩu bằng vòng khẩu, hợp quay phỏng vấn cận."]
+    ]
+  },
+  "fe-50mm-f2-8-macro": {
+    "segment": "FE 50mm F2.8 Macro là ống macro phóng đại 1:1 dòng tiêu chuẩn cho full-frame.",
+    "audience": "Người mới chụp macro, sản phẩm, đồ ăn, tài liệu.",
+    "best": "Chụp vật nhỏ ở tỷ lệ thật 1:1 trong ống nhẹ 236 g.",
+    "points": [
+      "Có công tắc giới hạn khoảng lấy nét và nút giữ nét.",
+      "Khoảng cách làm việc ngắn, phải đặt ống gần vật.",
+      "Không có OSS, dựa vào chống rung trong thân."
+    ],
+    "uses": [
+      ["Sản phẩm", "Đặt chân máy, khép F8–F11, lấy nét tay để chọn đúng điểm nét."],
+      ["Tài liệu, tem, tiền xu", "Chụp phẳng từ trên xuống, hai đèn chiếu chéo để tránh lóa."],
+      ["Đồ ăn", "Chụp cận kết cấu món ăn, giọt nước, hạt muối."]
+    ]
+  },
+  "fe-600mm-f4-gm-oss": {
+    "segment": "FE 600mm F4 GM OSS là ống siêu tele cao cấp nhất cho chim, động vật hoang dã và thể thao chuyên nghiệp.",
+    "audience": "Nhiếp ảnh gia động vật hoang dã, thể thao chuyên nghiệp.",
+    "best": "600 mm F4 cho hậu cảnh mờ mịn và tốc độ nhanh khi trời tối.",
+    "points": [
+      "Gắn được teleconverter 1.4x và 2.0x.",
+      "Chống rung quang học OSS.",
+      "Nặng 3040 g, cần chân máy hoặc chân máy một chân."
+    ],
+    "uses": [
+      ["Chim", "Chụp lúc bình minh khi ánh sáng yếu, khẩu F4 giữ tốc độ nhanh."],
+      ["Thú hoang dã", "Chụp từ xa với hậu cảnh tan mềm, chân máy một chân."],
+      ["Thể thao", "Chụp từ cuối sân, gắn teleconverter 1.4x khi cần 840 mm."]
+    ]
+  },
+  "fe-600mm-f6-3-gm-oss": {
+    "segment": "FE 600mm F6.3 GM OSS là ống siêu tele một tiêu cự G Master nhẹ, chưa tới 1 kg.",
+    "audience": "Người chụp chim, động vật muốn 600 mm cầm tay đi bộ cả ngày.",
+    "best": "600 mm G Master chỉ 995 g, nhẹ hơn ống 600mm F4 khoảng 2 kg.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Khẩu F6.3, hợp chụp ban ngày.",
+      "Trên máy APS-C tương đương 900 mm."
+    ],
+    "uses": [
+      ["Chim", "Cầm tay đi bộ trong rừng, chọn nhận diện Chim, tốc độ 1/2000 giây."],
+      ["Du lịch động vật", "Mang theo ba lô nhỏ cho chuyến safari hay vườn quốc gia."],
+      ["Mặt trăng", "Đặt chân máy, chụp trăng lớn, hẹn giờ 2 giây để tránh rung."]
+    ]
+  },
+  "fe-70-200mm-f2-8-gm-oss": {
+    "segment": "FE 70-200mm F2.8 GM OSS là ống zoom tele G Master đời đầu, ra mắt năm 2016.",
+    "audience": "Người chụp cưới, thể thao, sự kiện cần ống tele F2.8.",
+    "best": "Tele 70–200 mm F2.8 có OSS, độ nét G Master.",
+    "points": [
+      "Gắn được teleconverter 1.4x và 2.0x.",
+      "Nặng 1480 g, nặng hơn bản II khoảng 435 g.",
+      "Ren filter 77 mm, thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Cưới", "Chụp nghi lễ từ cuối nhà thờ ở F2.8 mà không chen vào khoảnh khắc."],
+      ["Thể thao trong nhà", "Bóng rổ, cầu lông ở F2.8, tốc độ 1/1000 giây."],
+      ["Chân dung", "Zoom 200 mm F2.8, đứng xa người mẫu để hậu cảnh nén và mờ."]
+    ]
+  },
+  "fe-70-200mm-f2-8-gm-oss-ii": {
+    "segment": "FE 70-200mm F2.8 GM OSS II là đời thứ hai của ống zoom tele G Master, ra mắt năm 2021, zoom trong.",
+    "audience": "Người chụp cưới, thể thao, sự kiện, quay video chuyên nghiệp.",
+    "best": "Chỉ 1045 g, nhẹ hơn đời đầu khoảng 435 g, ống không dài ra khi zoom và lấy nét bằng bốn mô-tơ XD.",
+    "points": [
+      "Gắn được teleconverter 1.4x và 2.0x.",
+      "Chống rung OSS có 3 chế độ.",
+      "Nút giữ nét, công tắc giới hạn khoảng lấy nét."
+    ],
+    "uses": [
+      ["Thể thao", "Chụp liên tiếp, bám nét tốc độ cao."],
+      ["Cưới", "Ống tele cả ngày, không mỏi tay."],
+      ["Video", "Zoom trong, cân bằng gimbal không đổi khi zoom."]
+    ]
+  },
+  "fe-70-200mm-f4-g-oss": {
+    "segment": "FE 70-200mm F4 G OSS là ống zoom tele dòng G đời đầu, khẩu F4 không đổi.",
+    "audience": "Người chụp sự kiện, du lịch, chân dung ngoài trời muốn ống tele nhẹ hơn bản F2.8.",
+    "best": "Tele 70–200 mm F4 có OSS, nhẹ hơn bản F2.8 GM đời đầu khoảng 640 g.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Nặng 840 g, ren filter 72 mm.",
+      "Thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Sự kiện ngoài trời", "Chụp hội nghị, lễ ban ngày từ cuối hội trường."],
+      ["Chân dung", "Zoom 200 mm, đứng xa để hậu cảnh gọn và mờ."],
+      ["Du lịch", "Chụp chi tiết kiến trúc, người ở xa, OSS giữ ảnh nét ở tốc độ chậm."]
+    ]
+  },
+  "fe-70-200mm-f4-macro-g-oss-ii": {
+    "segment": "FE 70-200mm F4 Macro G OSS II là đời thứ hai của ống tele 70-200mm F4, thêm khả năng chụp cận phóng đại 0,5 lần.",
+    "audience": "Người chụp du lịch, chân dung, hoa, sản phẩm muốn một ống tele vừa chụp xa vừa chụp cận.",
+    "best": "Ống tele zoom trong mà chụp cận tới 0,5 lần: một ống cho cả cảnh xa lẫn hoa, côn trùng.",
+    "points": [
+      "Gắn được teleconverter 1.4x và 2.0x.",
+      "Nặng 794 g, ống không dài ra khi zoom.",
+      "Chống rung quang học OSS."
+    ],
+    "uses": [
+      ["Hoa, côn trùng", "Zoom 200 mm, lại gần tối đa, khép F8."],
+      ["Chân dung", "Zoom 200 mm F4, hậu cảnh nén."],
+      ["Du lịch", "Chụp chi tiết ở xa và đồ vật nhỏ bằng một ống."]
+    ]
+  },
+  "fe-70-300mm-f4-5-5-6-g-oss": {
+    "segment": "FE 70-300mm F4.5-5.6 G OSS là ống zoom tele dòng G cho full-frame, tới 300 mm.",
+    "audience": "Người chụp du lịch, thể thao ngoài trời, động vật cần tele 300 mm nhẹ hơn ống 100-400mm.",
+    "best": "Tầm với 300 mm có OSS trong ống 854 g, lấy nét gần 90 cm.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Thân chống bụi ẩm.",
+      "Trên máy APS-C tương đương 105–450 mm."
+    ],
+    "uses": [
+      ["Thể thao ngoài trời", "Chụp ban ngày ở tốc độ 1/1000 giây, AF-C bám cầu thủ."],
+      ["Thú vật", "Chụp sở thú, chim lớn trong công viên ở 300 mm."],
+      ["Hoa", "Zoom 300 mm, lại gần tới 90 cm để chụp cận hoa với hậu cảnh mờ."]
+    ]
+  },
+  "fe-8-14mm-f3-5-fisheye-g": {
+    "segment": "FE 8-14mm F3.5 Fisheye G là ống mắt cá zoom dòng G cho full-frame, khẩu F3.5 không đổi.",
+    "audience": "Người chụp sáng tạo, thể thao mạo hiểm, kiến trúc, chụp sao muốn góc nhìn mắt cá.",
+    "best": "Góc mắt cá cực rộng trong ống zoom chỉ 314 g, đổi mức cong của khung hình bằng vòng zoom.",
+    "points": [
+      "Khẩu F3.5 không đổi.",
+      "Không có ren filter phía trước.",
+      "Đường thẳng bị cong mạnh, cần chủ ý khi bố cục."
+    ],
+    "uses": [
+      ["Thể thao mạo hiểm", "Đặt máy sát ván trượt, xe đạp cho cảm giác tốc độ."],
+      ["Kiến trúc sáng tạo", "Chụp ngửa lên mái vòm, cầu thang xoắn."],
+      ["Chụp sao", "Lấy cả bầu trời vào khung."]
+    ]
+  },
+  "fe-85mm-f1-4-gm": {
+    "segment": "FE 85mm F1.4 GM là ống chân dung G Master đời đầu, ra mắt năm 2016.",
+    "audience": "Người chụp chân dung, cưới, thời trang.",
+    "best": "Hậu cảnh mờ mịn ở F1.4 với 11 lá khẩu, chất ảnh chân dung đặc trưng G Master.",
+    "points": [
+      "Vòng khẩu, công tắc tắt tiếng click, nút giữ nét.",
+      "Nặng 820 g, ren filter 77 mm.",
+      "Lấy nét chậm hơn bản II."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.4, đứng cách người 2–3 m, nét vào mắt gần máy."],
+      ["Cưới", "Chân dung cô dâu chú rể, chi tiết nhẫn, hoa ở F2."],
+      ["Thời trang", "Chụp nửa người ngoài trời lúc chiều, hậu cảnh tan mịn."]
+    ]
+  },
+  "fe-85mm-f1-4-gm-ii": {
+    "segment": "FE 85mm F1.4 GM II là đời thứ hai của ống chân dung G Master, ra mắt năm 2024.",
+    "audience": "Người chụp chân dung, cưới, thời trang chuyên nghiệp.",
+    "best": "Nhẹ hơn đời đầu khoảng 180 g, lấy nét nhanh hơn nhiều bằng mô-tơ tuyến tính XD.",
+    "points": [
+      "Vòng khẩu, công tắc tắt tiếng click, nút giữ nét.",
+      "Nặng 642 g.",
+      "Thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.4, bật Eye AF, chụp liên tiếp khi người mẫu xoay người hay bước đi."],
+      ["Cưới", "Chụp cô dâu đi vào lễ đường từ giữa lối đi, hậu cảnh khách mời tan mịn."],
+      ["Video chân dung", "Lấy nét êm, đổi khẩu bằng vòng khẩu với công tắc tắt tiếng click."]
+    ]
+  },
+  "fe-85mm-f1-8": {
+    "segment": "FE 85mm F1.8 là ống chân dung dòng tiêu chuẩn cho full-frame, khẩu F1.8.",
+    "audience": "Người mới chụp chân dung trên máy full-frame.",
+    "best": "Chân dung 85 mm F1.8 nhẹ 371 g, lấy nét nhanh nhờ mô-tơ tuyến tính kép.",
+    "points": [
+      "Nút giữ nét.",
+      "Ren filter 67 mm.",
+      "Trên máy APS-C tương đương 127,5 mm."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.8, đứng cách người 2–3 m cho ảnh nửa người, bật Eye AF."],
+      ["Sự kiện", "Chụp người nói trên sân khấu nhỏ, hội trường từ hàng ghế giữa."],
+      ["Thể thao trong nhà", "Khẩu F1.8 giữ tốc độ 1/500 giây dưới đèn nhà thi đấu mà ISO không quá cao."],
+      ["Trên máy APS-C", "Gắn lên A6700 hoặc ZV-E10 thành ống tele chân dung tương đương 127,5 mm."]
+    ]
+  },
+  "fe-90mm-f2-8-macro-g-oss": {
+    "segment": "FE 90mm F2.8 Macro G OSS là ống macro phóng đại 1:1 dòng G cho full-frame.",
+    "audience": "Người chụp macro côn trùng, hoa, sản phẩm và chân dung.",
+    "best": "Macro 1:1 có OSS, độ nét rất cao, khoảng cách làm việc đủ xa để không che sáng.",
+    "points": [
+      "Vòng lấy nét kéo về để chuyển nhanh sang lấy nét tay.",
+      "Nút giữ nét, công tắc giới hạn khoảng lấy nét.",
+      "Nặng 602 g, thân chống bụi ẩm."
+    ],
+    "uses": [
+      ["Côn trùng", "Cầm tay có OSS, khép F8, bật flash tán sáng để đóng băng chuyển động."],
+      ["Sản phẩm", "Đặt chân máy, chụp chồng nét rồi ghép trên máy tính."],
+      ["Chân dung", "Mở F2.8, chụp cận mặt và chi tiết mắt."]
+    ]
+  },
+  "fe-pz-16-35mm-f4-g": {
+    "segment": "FE PZ 16-35mm F4 G là ống zoom điện góc rộng dòng G, nhỏ nhẹ, làm cho quay video.",
+    "audience": "Người quay vlog, gimbal trên máy full-frame như ZV-E1, A7C II, FX3.",
+    "best": "Zoom điện, ống không dài ra khi zoom, chỉ 353 g.",
+    "points": [
+      "Zoom mượt bằng cần gạt trên thân máy hoặc vòng zoom.",
+      "Khẩu F4 không đổi, có vòng khẩu.",
+      "Trên máy APS-C tương đương 24–52,5 mm."
+    ],
+    "uses": [
+      ["Vlog", "Để 16 mm tự quay, zoom chậm bằng cần gạt khi quay cảnh."],
+      ["Gimbal", "Cân bằng một lần, zoom thoải mái vì ống không dài ra."],
+      ["Bất động sản", "Quay đi qua các phòng ở 16 mm, zoom chậm để nhấn chi tiết nội thất."]
+    ]
+  },
+  "fe-pz-28-135mm-f4-g-oss": {
+    "segment": "FE PZ 28-135mm F4 G OSS là ống zoom điện kiểu máy quay chuyên nghiệp cho full-frame.",
+    "audience": "Đội quay dùng FX6, FX9, FR7 cần ống zoom servo cho sự kiện, phim tài liệu.",
+    "best": "Zoom servo với ba vòng lấy nét, zoom, khẩu riêng như ống máy quay, khẩu F4 không đổi.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Hạn chế đổi khung hình khi lấy nét (focus breathing).",
+      "Nặng 1215 g."
+    ],
+    "uses": [
+      ["Sự kiện", "Gắn chân máy, zoom chậm theo người nói, khẩu F4 không đổi."],
+      ["Phim tài liệu", "Một ống 28–135 mm không phải đổi khi đi theo nhân vật."],
+      ["Livestream", "Gắn trên FR7, zoom và lấy nét từ bàn điều khiển."]
+    ]
+  },
+  "planar-t-fe-50mm-f1-4-za": {
+    "segment": "Planar T* FE 50mm F1.4 ZA là ống 50 mm ZEISS cho full-frame, khẩu F1.4.",
+    "audience": "Người chụp chân dung, đời thường thích màu và độ tương phản ZEISS.",
+    "best": "Chất ảnh ZEISS ở F1.4: nét cao, tương phản mạnh, màu đậm.",
+    "points": [
+      "Vòng khẩu, công tắc tắt tiếng click.",
+      "Nặng 778 g, ren filter 72 mm.",
+      "Lấy nét chậm hơn FE 50mm F1.4 GM."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.4–F2, đứng cách người khoảng 1,5 m cho ảnh nửa người."],
+      ["Đời thường đêm", "Chụp phố đêm, quán ăn dưới đèn vàng ở ISO thấp."],
+      ["Sản phẩm", "Khép F4 để món đồ cỡ vừa nét đều, màu ZEISS cho vật liệu kim loại, da trông đậm."]
+    ]
+  },
+  "sonnar-t-fe-35mm-f2-8-za": {
+    "segment": "Sonnar T* FE 35mm F2.8 ZA là ống ZEISS rất nhỏ, một trong những ống FE đầu tiên.",
+    "audience": "Người chụp đường phố, du lịch muốn bộ full-frame nhỏ gọn nhất.",
+    "best": "Chỉ 120 g, ống ZEISS nhỏ nhất cho full-frame của Sony.",
+    "points": [
+      "Màu và tương phản ZEISS.",
+      "Khẩu F2.8, hợp chụp ban ngày.",
+      "Ren filter 49 mm."
+    ],
+    "uses": [
+      ["Đường phố", "Khép F5.6–F8, lấy nét vùng, chụp nhanh mà không cần nhìn lâu vào máy."],
+      ["Du lịch", "Gắn lên A7C hoặc A7C II cho bộ full-frame nhỏ vừa túi áo khoác."],
+      ["Đời thường", "Góc 35 mm kể chuyện: người và bối cảnh cùng nằm trong khung, ánh sáng ban ngày là đủ."]
+    ]
+  },
+  "sonnar-t-fe-55mm-f1-8-za": {
+    "segment": "Sonnar T* FE 55mm F1.8 ZA là ống ZEISS tiêu chuẩn, nổi tiếng nét từ khẩu mở.",
+    "audience": "Người chụp chân dung, đời thường, sản phẩm thích độ nét và tương phản ZEISS.",
+    "best": "Rất nét ngay ở F1.8, màu ZEISS, chỉ 281 g.",
+    "points": [
+      "Thân kim loại, chống bụi ẩm.",
+      "Ren filter 49 mm.",
+      "Trên máy APS-C tương đương 82,5 mm, thành ống chân dung."
+    ],
+    "uses": [
+      ["Chân dung", "Mở F1.8, đứng cách người khoảng 1,5–2 m cho ảnh nửa người, nét vào mắt."],
+      ["Sản phẩm", "Khép F4–F5.6 cho món đồ nét đều từ trước ra sau, dùng ánh sáng cửa sổ."],
+      ["Trên máy APS-C", "Gắn lên A6400 hoặc A6700 thành ống chân dung tương đương 82,5 mm."]
+    ]
+  },
+  "vario-tessar-t-fe-16-35mm-f4-za-oss": {
+    "segment": "Vario-Tessar T* FE 16-35mm F4 ZA OSS là ống zoom góc rộng ZEISS cho full-frame, khẩu F4 không đổi.",
+    "audience": "Người chụp phong cảnh, kiến trúc, du lịch muốn ống góc rộng có OSS.",
+    "best": "Góc rộng 16–35 mm có OSS, quay video cầm tay ổn định trên thân không chống rung.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Nặng 518 g, ren filter 72 mm.",
+      "Màu và tương phản ZEISS."
+    ],
+    "uses": [
+      ["Phong cảnh", "Khép F8, gắn kính lọc CPL cho trời xanh và nước trong."],
+      ["Kiến trúc", "Giữ máy thẳng ở 16 mm để cột và tường không nghiêng."],
+      ["Video cầm tay", "OSS giúp quay đi bộ ổn hơn, nhất là trên thân máy không có chống rung."]
+    ]
+  },
+  "vario-tessar-t-fe-24-70mm-f4-za-oss": {
+    "segment": "Vario-Tessar T* FE 24-70mm F4 ZA OSS là ống zoom tiêu chuẩn ZEISS cho full-frame, khẩu F4 không đổi.",
+    "audience": "Người muốn ống zoom tiêu chuẩn nhẹ có OSS cho du lịch và đời thường.",
+    "best": "Dải 24–70 mm F4 có OSS trong ống chỉ 426 g.",
+    "points": [
+      "Chống rung quang học OSS.",
+      "Màu và tương phản ZEISS.",
+      "Ren filter 67 mm."
+    ],
+    "uses": [
+      ["Du lịch", "Một ống cho phong cảnh 24 mm, phố 35 mm và chân dung 70 mm."],
+      ["Video", "Khẩu F4 không đổi, zoom trong cảnh quay mà độ sáng không đổi, OSS giữ hình khi cầm tay."],
+      ["Sự kiện ban ngày", "Chụp hội nghị, lễ ngoài trời, ảnh nhóm."]
+    ]
+  }
+}
