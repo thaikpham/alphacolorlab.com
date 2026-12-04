@@ -517,10 +517,10 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
       if (e.idle) {
         if (armed && !reduce.matches) {
           let spinRate = SPIN;
-          // Ease-in spin resumption: ramp up from 0 over 0.4 seconds
+          // Spin resumes gradually: ramp up from 0 over 0.4 seconds
           if (e.spinResumeT !== null && e.T - e.spinResumeT < 0.4) {
             const k = (e.T - e.spinResumeT) / 0.4;
-            spinRate = SPIN * k * k; // quadratic ease-in
+            spinRate = SPIN * k * k; // quadratic ramp
           } else if (e.spinResumeT !== null) {
             e.spinResumeT = null;
           }
