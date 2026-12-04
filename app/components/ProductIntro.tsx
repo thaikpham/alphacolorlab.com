@@ -3,8 +3,8 @@ import { wiki } from "@/app/content";
 
 const t = wiki.product.about;
 
-/** Bài giới thiệu ngắn ở trang máy ảnh và ống kính, cột đọc rộng như bài viết. */
-export function ProductIntro({ intro }: { intro: Intro }) {
+/** Bài giới thiệu ngắn ở trang sản phẩm, cột đọc rộng như bài viết. */
+export function ProductIntro({ intro, kind }: { intro: Intro; kind: string }) {
   return (
     <section className="mb-8 max-w-article">
       <h2 className="text-title3 font-medium mb-3">{t.title}</h2>
@@ -23,7 +23,7 @@ export function ProductIntro({ intro }: { intro: Intro }) {
         ))}
       </ul>
 
-      <h3 className="text-body font-semibold mt-6 mb-2">{t.uses}</h3>
+      <h3 className="text-body font-semibold mt-6 mb-2">{kind === "accessory" ? t.usesAccessory : t.uses}</h3>
       <ul className="list-disc pl-5 space-y-1.5 text-body leading-relaxed">
         {intro.uses.map(([need, how]) => (
           <li key={need}>

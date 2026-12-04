@@ -1747,13 +1747,15 @@ export const wiki = {
     source: "Thông số theo trang Sony Nhật Bản",
     mentions: "Nhắc đến trong Kiến thức",
     review: "Bài đánh giá",
-    // Bài giới thiệu ngắn ở trang máy ảnh và ống kính (data/product-intros.json, app/components/ProductIntro.tsx)
+    // Bài giới thiệu ngắn ở trang sản phẩm (data/product-intros.json, app/components/ProductIntro.tsx)
     about: {
       title: "Giới thiệu",
       audience: "Hợp với ai",
       best: "Điểm mạnh nhất",
       points: "Điểm nổi bật",
       uses: "Quay chụp thế nào",
+      // Phụ kiện: dây đeo, bộ sạc, thẻ nhớ không "quay chụp"
+      usesAccessory: "Dùng thế nào",
     },
     cameras: {
       fullframe: "Máy ảnh full-frame",

@@ -1,6 +1,6 @@
 /**
- * Bài giới thiệu ngắn ở trang máy ảnh và ống kính của Product Wiki: phân khúc, hợp với ai,
- * điểm mạnh nhất, điểm nổi bật, cách dùng để quay chụp. Viết tay trong data/product-intros.json
+ * Bài giới thiệu ngắn ở mọi trang sản phẩm của Product Wiki (máy ảnh, ống kính, phụ kiện): phân khúc,
+ * hợp với ai, điểm mạnh nhất, điểm nổi bật, cách dùng. Viết tay trong data/product-intros.json
  * (khóa là slug sản phẩm), không sinh từ thông số; scripts/product-specs.ts không ghi file này.
  * Chỉ server: trang /wiki/san-pham/[slug] đọc, không vào bundle client.
  */

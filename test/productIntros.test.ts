@@ -11,13 +11,12 @@ const banned = (rules.bannedPhrases as { id: string; pattern: string; flags: str
   .filter((r) => r.max === undefined)
   .map((r) => ({ id: r.id, re: new RegExp(r.pattern, r.flags) }));
 
-const wanted = products.filter((p) => p.kind === "camera" || p.kind === "lens");
+const kindOf = new Map(products.map((p) => [p.slug, p.kind]));
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
 
-test("product intros: every camera and lens has one, nothing else does", () => {
-  const slugs = new Set(wanted.map((p) => p.slug));
-  assert.deepEqual(wanted.filter((p) => !productIntro(p.slug)).map((p) => p.slug), []);
-  assert.deepEqual(introSlugs().filter((s) => !slugs.has(s)), []);
+test("product intros: every product (camera, lens, accessory) has one, unknown slugs none", () => {
+  assert.deepEqual(products.filter((p) => !productIntro(p.slug)).map((p) => p.slug), []);
+  assert.deepEqual(introSlugs().filter((s) => !kindOf.has(s)), []);
   assert.equal(productIntro("$comment"), undefined);
 });
 
@@ -34,7 +33,9 @@ test("product intros: shape and length stay a short article", () => {
     }
     assert.equal(new Set(i.uses.map(([n]) => n)).size, i.uses.length, `${slug}: uses repeat`);
     const total = words([i.segment, i.audience, i.best, ...i.points, ...i.uses.flat()].join(" "));
-    assert.ok(total >= 95 && total <= 320, `${slug}: ${total} words`);
+    // Phụ kiện đơn giản (nắp, dây đeo) được ngắn hơn máy ảnh và ống kính
+    const min = kindOf.get(slug) === "accessory" ? 70 : 95;
+    assert.ok(total >= min && total <= 320, `${slug}: ${total} words`);
   }
 });
 

@@ -1,5 +1,5 @@
 {
-  "$comment": "Bài giới thiệu ngắn ở trang máy ảnh và ống kính (/wiki/san-pham/<slug>), khóa là slug trong data/products.json. Viết tay; luật câu chữ theo data/article-rules.json, kiểm bằng test/productIntros.test.ts. uses: [nhu cầu, cách dùng].",
+  "$comment": "Bài giới thiệu ngắn ở trang sản phẩm (/wiki/san-pham/<slug>): máy ảnh, ống kính và phụ kiện, khóa là slug trong data/products.json. Viết tay; luật câu chữ theo data/article-rules.json, kiểm bằng test/productIntros.test.ts. uses: [nhu cầu, cách dùng].",
   "a6100": {
     "segment": "A6100 là máy APS-C ống kính rời nhập môn của Sony, ra mắt năm 2019 cùng thế hệ với A6400 và A6600.",
     "audience": "Người mới chuyển từ điện thoại lên máy ảnh, cần một thân máy gọn để chụp gia đình, du lịch và tập chụp chân dung.",
@@ -1892,6 +1892,1927 @@
       ["Du lịch", "Một ống cho phong cảnh 24 mm, phố 35 mm và chân dung 70 mm."],
       ["Video", "Khẩu F4 không đổi, zoom trong cảnh quay mà độ sáng không đổi, OSS giữ hình khi cầm tay."],
       ["Sự kiện ban ngày", "Chụp hội nghị, lễ ngoài trời, ảnh nhóm."]
+    ]
+  },
+  "la-ea4": {
+    "segment": "LA-EA4 là bộ chuyển ngàm A sang ngàm E cho máy full-frame, có gương bán trong suốt và cụm lấy nét theo pha riêng.",
+    "audience": "Người đã có ống kính ngàm A (máy DSLR, SLT cũ của Sony hoặc Minolta) muốn dùng tiếp trên máy ngàm E.",
+    "best": "Lấy nét tự động được cả với ống ngàm A đời cũ dùng mô-tơ trong thân (trục vít), nhờ cụm lấy nét riêng trong bộ chuyển.",
+    "points": [
+      "Nặng 160 g.",
+      "Ống STF chỉ lấy nét tay, không dùng được với teleconverter.",
+      "Khi gắn bộ chuyển, máy lấy nét theo hệ của bộ chuyển, không dùng hệ lấy nét của máy."
+    ],
+    "uses": [
+      ["Dùng lại ống ngàm A", "Cập nhật firmware máy trước, gắn bộ chuyển rồi gắn ống như bình thường."],
+      ["Ống cũ giá trị", "Giữ ống Minolta, Sony ngàm A quen tay khi chuyển sang thân máy ngàm E."]
+    ]
+  },
+  "la-ea5": {
+    "segment": "LA-EA5 là bộ chuyển ngàm A sang ngàm E đời mới, mỏng nhẹ, dùng hệ lấy nét của thân máy ngàm E.",
+    "audience": "Người có ống kính ngàm A và dùng thân máy ngàm E đời mới.",
+    "best": "Mỏng và nhẹ chỉ 88 g, dùng được lấy nét theo mắt và bám chủ thể của máy ngàm E với ống ngàm A.",
+    "points": [
+      "Ống ngàm A trục vít chỉ lấy nét tự động trên thân máy có hỗ trợ, cần xem danh sách tương thích của Sony.",
+      "Ống STF chỉ lấy nét tay, không dùng được với teleconverter.",
+      "Cần cập nhật phần mềm máy lên bản mới nhất."
+    ],
+    "uses": [
+      ["Dùng lại ống ngàm A", "Kiểm tra thân máy và ống có trong danh sách tương thích, cập nhật phần mềm, rồi gắn."],
+      ["Chân dung với ống cũ", "Gắn ống chân dung ngàm A, bật Eye AF của thân máy ngàm E."]
+    ]
+  },
+  "np-bj1": {
+    "segment": "NP-BJ1 là pin sạc mỏng của máy siêu nhỏ RX0 II.",
+    "audience": "Người dùng RX0 II cần pin dự phòng khi quay hành động hoặc quay nhiều máy.",
+    "best": "Pin mỏng, nhẹ, mang theo vài viên không chiếm chỗ.",
+    "points": [
+      "Một lần sạc quay liên tục khoảng 60 phút hoặc chụp khoảng 240 tấm, theo trang Sony.",
+      "Dùng riêng cho dòng RX0."
+    ],
+    "uses": [
+      ["Quay hành động", "Mang thêm 2 đến 3 viên, thay pin giữa các lượt quay."],
+      ["Quay nhiều máy", "Sạc đầy mọi viên trước buổi quay, đánh dấu viên đã dùng."]
+    ]
+  },
+  "np-bn": {
+    "segment": "NP-BN là pin sạc nhỏ 600 mAh của máy compact Cyber-shot dòng W như W830.",
+    "audience": "Người dùng W830 cần pin dự phòng.",
+    "best": "Pin rất nhẹ, chỉ 15 g, bỏ túi áo cũng không thấy.",
+    "points": [
+      "Dung lượng 600 mAh, điện áp 3,6 V.",
+      "W830 chụp khoảng 210 tấm mỗi viên, nên mang thêm một viên khi đi chơi cả ngày."
+    ],
+    "uses": [
+      ["Du lịch", "Mang thêm một viên, thay khi máy báo pin yếu."],
+      ["Ảnh gia đình", "Sạc đầy trước buổi tiệc, sự kiện để không hết pin giữa chừng."]
+    ]
+  },
+  "np-bx1": {
+    "segment": "NP-BX1 là pin sạc 1240 mAh của nhiều máy compact Sony: dòng RX100, ZV-1 II, ZV-1F, HX99 và RX1R II.",
+    "audience": "Người dùng máy compact và máy vlog bỏ túi của Sony.",
+    "best": "Một loại pin chung cho nhiều máy compact, đổi máy vẫn dùng lại được pin cũ.",
+    "points": [
+      "Nặng 25 g, điện áp 3,6 V.",
+      "Máy compact thường chỉ chụp 220 đến 370 tấm mỗi viên, nên có ít nhất một viên dự phòng."
+    ],
+    "uses": [
+      ["Vlog cả ngày", "Mang thêm 2 viên khi quay ZV-1 II hoặc ZV-1F, quay video tốn pin hơn chụp ảnh."],
+      ["Du lịch", "Sạc qua cổng USB của máy hoặc bộ sạc rời để sạc nhiều viên cùng lúc."]
+    ]
+  },
+  "np-fm500h": {
+    "segment": "NP-FM500H là pin sạc 1600 mAh của máy ảnh ngàm A (dòng DSLR và SLT) của Sony.",
+    "audience": "Người còn dùng máy ngàm A đời trước của Sony.",
+    "best": "Pin dòng InfoLITHIUM báo phần trăm pin còn lại chính xác trên máy.",
+    "points": [
+      "Dung lượng 1600 mAh, điện áp 7,2 V.",
+      "Không dùng cho máy ngàm E, máy ngàm E dùng NP-FW50, NP-FZ100 hoặc NP-SA100."
+    ],
+    "uses": [
+      ["Máy ngàm A", "Thay pin dự phòng cho máy đời cũ đã yếu pin."],
+      ["Chụp sự kiện", "Mang thêm 1 đến 2 viên cho buổi chụp dài."]
+    ]
+  },
+  "np-fw50": {
+    "segment": "NP-FW50 là pin sạc 1020 mAh của nhiều máy ngàm E đời trước và một số máy compact: A6100, A6400, ZV-E10, A7S, RX10 IV, RX1R III.",
+    "audience": "Người dùng ZV-E10, A6400, A6100 và các máy cùng loại pin.",
+    "best": "Pin nhỏ nhẹ 42 g, mang 3 đến 4 viên vẫn gọn trong túi máy.",
+    "points": [
+      "Dung lượng 1020 mAh, điện áp 7,2 V.",
+      "Một viên chụp khoảng 410 đến 440 tấm trên A6400, ZV-E10, quay khoảng 75 đến 80 phút."
+    ],
+    "uses": [
+      ["Vlog với ZV-E10", "Mang ít nhất 2 viên dự phòng, quay 4K tốn pin nhanh."],
+      ["Du lịch", "Sạc qua cổng USB của máy ban đêm, hoặc dùng bộ sạc BC-TRW để sạc rời."],
+      ["Quay lâu tại chỗ", "Cắm nguồn USB vào máy khi quay livestream hoặc phỏng vấn dài."]
+    ]
+  },
+  "np-fz100": {
+    "segment": "NP-FZ100 là pin sạc 2280 mAh của hầu hết máy ngàm E đời mới: A7 III trở đi, A7C, A7C II, A7R, A9, A1, A6600, A6700, ZV-E10 II, ZV-E1 và RX10 V.",
+    "audience": "Người dùng máy Alpha full-frame và APS-C đời mới.",
+    "best": "Dung lượng gấp đôi NP-FW50, một viên chụp từ khoảng 520 tới hơn 800 tấm tùy máy.",
+    "points": [
+      "Nặng 83 g, điện áp 7,2 V.",
+      "Một loại pin chung cho rất nhiều máy, đổi thân máy vẫn giữ được pin cũ."
+    ],
+    "uses": [
+      ["Cưới, sự kiện", "Mang 3 viên cho một ngày chụp, thay pin ở lúc nghỉ giữa các phần."],
+      ["Quay video", "Quay 4K tốn pin hơn chụp ảnh, nên có viên dự phòng đã sạc đầy."],
+      ["Sạc nhanh", "Dùng bộ sạc đôi BC-ZD1 để sạc hai viên cùng lúc."]
+    ]
+  },
+  "np-sa100": {
+    "segment": "NP-SA100 là pin sạc thế hệ mới 2670 mAh, dùng cho A7R VI.",
+    "audience": "Người dùng A7R VI.",
+    "best": "Dung lượng 2670 mAh, cao hơn NP-FZ100, cho A7R VI chụp khoảng 710 tấm mỗi viên.",
+    "points": [
+      "Nặng 89 g, điện áp 7,82 V.",
+      "Không lắp lẫn với NP-FZ100.",
+      "Sạc bằng bộ sạc BC-SAD1, nguồn ngoài qua DC-C2."
+    ],
+    "uses": [
+      ["Phong cảnh, chụp xa", "Mang 2 viên khi lên núi, giữ pin dự phòng trong túi áo để pin không bị lạnh."],
+      ["Studio", "Dùng DC-C2 để cấp nguồn liên tục khi chụp cả ngày."]
+    ]
+  },
+  "mrw-e90": {
+    "segment": "MRW-E90 là đầu đọc thẻ hai khe, đọc được thẻ XQD và thẻ SD, cổng USB 3.1 Gen 1.",
+    "audience": "Người dùng máy có cả khe XQD và khe SD, hoặc có hai máy dùng hai loại thẻ khác nhau.",
+    "best": "Một đầu đọc cho cả thẻ XQD và thẻ SD, kể cả SD UHS-II.",
+    "points": [
+      "Hỗ trợ thẻ XQD và thẻ SDXC, SDHC loại UHS-II, UHS-I.",
+      "Nặng khoảng 52 g, cắm máy tính bằng cáp USB.",
+      "Đã ngừng bán ở cửa hàng Sony, chủ yếu còn hàng cũ."
+    ],
+    "uses": [
+      ["Chụp sự kiện hai thẻ", "Chép ảnh từ thẻ XQD và thẻ SD dự phòng vào máy tính mà không đổi đầu đọc."],
+      ["Chép ảnh sau buổi chụp", "Cắm cổng USB 3 của máy tính để chép nhanh hơn cổng USB 2."]
+    ]
+  },
+  "mrw-g1": {
+    "segment": "MRW-G1 là đầu đọc thẻ CFexpress Type B và XQD, cổng USB 3.1 Gen 2.",
+    "audience": "Người dùng máy có khe CFexpress Type B hoặc XQD, quay video dung lượng lớn hay chụp liên tiếp nhiều ảnh RAW.",
+    "best": "Cổng USB 3.1 Gen 2 tận dụng tốc độ đọc cao của thẻ CFexpress Type B.",
+    "points": [
+      "Đọc được cả thẻ XQD đời trước.",
+      "Cần cổng USB tốc độ cao trên máy tính để đạt tốc độ tối đa."
+    ],
+    "uses": [
+      ["Chép video 4K", "Chép cả thẻ đầy video vào ổ cứng ngay tại hiện trường."],
+      ["Thể thao, báo chí", "Chép nhanh loạt ảnh RAW để gửi ảnh kịp giờ."]
+    ]
+  },
+  "mrw-g3": {
+    "segment": "MRW-G3 là đầu đọc thẻ CFexpress Type A, cổng USB 40Gbps, kèm cáp USB Type-C hai đầu.",
+    "audience": "Người dùng máy có khe CFexpress Type A như dòng α1, α7S III, α7 IV, α9 III, quay video bitrate cao.",
+    "best": "Cổng USB 40Gbps giúp chép thẻ CFexpress Type A ở tốc độ cao, nhất là với thẻ CEA-G của Sony.",
+    "points": [
+      "Kèm sẵn cáp USB Type-C hai đầu.",
+      "Muốn đạt tốc độ tối đa thì máy tính cần cổng USB 40Gbps."
+    ],
+    "uses": [
+      ["Sao lưu tại hiện trường", "Chép thẻ CEA-G sang ổ SSD rời ngay giữa buổi quay."],
+      ["Dựng phim", "Chép cả thẻ video vào máy tính trước khi dựng."]
+    ]
+  },
+  "mrw-s1": {
+    "segment": "MRW-S1 là đầu đọc thẻ SD nhỏ gọn, hỗ trợ thẻ UHS-II, cổng USB 3.1 Gen 1.",
+    "audience": "Người dùng máy khe SD như ZV-E10, α6400, α7C II cần chép ảnh nhanh khi đi xa.",
+    "best": "Gọn nhẹ để mang theo trong túi máy, vẫn tận dụng được tốc độ của thẻ UHS-II.",
+    "points": [
+      "Đọc được cả thẻ SD UHS-I và thẻ thường.",
+      "Cắm thẳng vào máy tính, không cần nguồn riêng."
+    ],
+    "uses": [
+      ["Du lịch", "Chép ảnh mỗi tối sang máy tính xách tay rồi mới format thẻ."],
+      ["Chép file preset", "Chép bộ file Memory Recall M1–M4 vào thẻ SD trước khi cắm vào máy."]
+    ]
+  },
+  "qda-ex1": {
+    "segment": "QDA-EX1 là bộ chuyển thẻ XQD sang khe ExpressCard 34 hoặc ExpressCard 54 của máy tính.",
+    "audience": "Người dùng thẻ XQD có máy tính xách tay đời cũ còn khe ExpressCard.",
+    "best": "Đọc thẻ XQD qua khe ExpressCard, không cần đầu đọc USB rời.",
+    "points": [
+      "Cần cài driver của Sony trên máy tính trước khi dùng.",
+      "Đã ngừng bán, máy tính đời mới thường không còn khe ExpressCard."
+    ],
+    "uses": [
+      ["Máy tính cũ", "Cài driver, cắm bộ chuyển kèm thẻ XQD vào khe ExpressCard để chép file."],
+      ["Máy tính đời mới", "Dùng đầu đọc USB như MRW-G1 thay cho bộ chuyển này."]
+    ]
+  },
+  "qda-sb1": {
+    "segment": "QDA-SB1 là đầu đọc thẻ XQD, cổng USB 3.1 Gen 1.",
+    "audience": "Người dùng máy có khe XQD, ví dụ dòng máy ngàm A cao cấp và một số máy quay.",
+    "best": "Chép thẻ XQD qua cổng USB, dùng được với hầu hết máy tính.",
+    "points": [
+      "Chỉ đọc thẻ XQD, không đọc thẻ SD hay CFexpress.",
+      "Đã ngừng bán, chủ yếu còn hàng cũ."
+    ],
+    "uses": [
+      ["Chép ảnh sau buổi chụp", "Cắm đầu đọc vào cổng USB 3 của máy tính để chép nhanh."],
+      ["Máy dùng CFexpress", "Chọn MRW-G1 vì đọc được cả XQD lẫn CFexpress Type B."]
+    ]
+  },
+  "alc-b1em": {
+    "segment": "ALC-B1EM là nắp thân máy cho máy ngàm E, cùng loại với nắp đi kèm máy khi mua.",
+    "audience": "Người dùng máy Alpha ngàm E, máy Cinema Line hay máy quay ngàm E bị mất hoặc hỏng nắp thân.",
+    "best": "Che kín ngàm khi tháo ống, giữ bụi không lọt vào cảm biến.",
+    "points": [
+      "Vừa mọi máy ngàm E của Sony, kể cả Cinema Line.",
+      "Nên có sẵn một chiếc trong túi máy."
+    ],
+    "uses": [
+      ["Cất máy không ống", "Đậy nắp ngay sau khi tháo ống, quay ngàm máy xuống dưới khi đổi ống."],
+      ["Đi du lịch", "Tháo ống để máy và ống nằm gọn trong túi, đậy nắp thân và nắp sau ống."]
+    ]
+  },
+  "alc-b55": {
+    "segment": "ALC-B55 là nắp thân máy cho máy ngàm A (DSLR, SLT) của Sony, cùng loại với nắp đi kèm máy.",
+    "audience": "Người dùng máy ngàm A cần nắp thay thế.",
+    "best": "Che kín ngàm khi tháo ống, giữ bụi không lọt vào gương và cảm biến.",
+    "points": [
+      "Chỉ dùng cho ngàm A, không vừa ngàm E.",
+      "Hữu ích khi cất máy cũ lâu ngày."
+    ],
+    "uses": [
+      ["Cất máy lâu", "Đậy nắp, cho máy vào túi kín có gói hút ẩm."],
+      ["Đổi ống ngoài trời", "Đậy nắp ngay khi tháo ống, quay ngàm xuống dưới để bụi khó bay vào."]
+    ]
+  },
+  "alc-r1em": {
+    "segment": "ALC-R1EM là nắp sau ống kính ngàm E, cùng loại với nắp đi kèm ống khi mua.",
+    "audience": "Người có nhiều ống ngàm E, hay đổi ống hoặc làm mất nắp sau.",
+    "best": "Che phần ngàm và thấu kính sau của ống khi cất, tránh trầy và bụi.",
+    "points": [
+      "Vừa ống zoom, ống một tiêu cự, ống macro và ống chuyển đổi ngàm E.",
+      "Nên có dư một chiếc cho mỗi túi máy."
+    ],
+    "uses": [
+      ["Đổi ống", "Đậy nắp sau cho ống vừa tháo trước khi cất vào túi."],
+      ["Cất ống lâu", "Đậy cả nắp trước và nắp sau, để ống trong hộp chống ẩm."]
+    ]
+  },
+  "alc-r55": {
+    "segment": "ALC-R55 là nắp sau ống kính ngàm A, cùng loại với nắp đi kèm ống khi mua.",
+    "audience": "Người có ống ngàm A, kể cả người dùng ống ngàm A qua bộ chuyển LA-EA4 hoặc LA-EA5.",
+    "best": "Che phần ngàm và thấu kính sau của ống ngàm A khi cất.",
+    "points": [
+      "Vừa ống zoom, ống một tiêu cự, ống macro và teleconverter ngàm A.",
+      "Không vừa ống ngàm E."
+    ],
+    "uses": [
+      ["Dùng với bộ chuyển ngàm", "Khi tháo ống ngàm A khỏi bộ chuyển, đậy nắp sau ngay."],
+      ["Cất ống cũ", "Đậy cả nắp trước và nắp sau, để trong hộp chống ẩm."]
+    ]
+  },
+  "lcr-el": {
+    "segment": "LCR-EL là áo mưa cho máy ảnh cỡ L, dùng khi chụp dưới mưa hoặc tuyết.",
+    "audience": "Người chụp thể thao ngoài trời, động vật, sự kiện mà thời tiết khó đoán, nhất là khi gắn ống lớn.",
+    "best": "Vải chống nước mà vẫn thoáng khí, vẫn nhìn rõ kính ngắm và màn hình qua lớp phủ.",
+    "points": [
+      "Gắn tháo nhanh bằng khóa dán.",
+      "Gấp gọn vào túi liền kèm khi không dùng.",
+      "Có màu đen và màu trắng."
+    ],
+    "uses": [
+      ["Thể thao dưới mưa", "Trùm áo mưa trước khi trời mưa to, để chừa chỗ tay cầm và vòng zoom."],
+      ["Chụp tuyết, sương", "Giữ máy khô khi đứng chờ lâu ngoài trời."]
+    ]
+  },
+  "lcr-es": {
+    "segment": "LCR-ES là áo mưa cho máy ảnh cỡ S, dùng khi chụp dưới mưa hoặc tuyết.",
+    "audience": "Người chụp ngoài trời với máy và ống cỡ nhỏ, vừa.",
+    "best": "Vải chống nước mà vẫn thoáng khí, vẫn nhìn rõ kính ngắm và màn hình qua lớp phủ.",
+    "points": [
+      "Gắn tháo nhanh bằng khóa dán, có lỗ luồn dây đeo.",
+      "Gấp gọn vào túi liền kèm khi không dùng.",
+      "Có màu đen và màu trắng."
+    ],
+    "uses": [
+      ["Du lịch mùa mưa", "Để sẵn trong túi máy, trùm vào khi trời bắt đầu mưa."],
+      ["Sự kiện ngoài trời", "Chụp lễ, đám cưới ngoài trời khi trời mưa nhỏ."]
+    ]
+  },
+  "lcs-amb": {
+    "segment": "LCS-AMB là túi mềm đựng máy dùng được cho nhiều cỡ máy, có giá đỡ ống kính để giữ máy cố định.",
+    "audience": "Người cần một túi nhỏ đựng một máy gắn sẵn ống, đổi máy vẫn dùng lại được.",
+    "best": "Cắm ống kính vào giá đỡ là máy nằm chắc trong túi, vừa với nhiều cỡ thân máy.",
+    "points": [
+      "Vải polyester, cỡ khoảng 190 × 220 × 160 mm.",
+      "Nặng khoảng 330 g."
+    ],
+    "uses": [
+      ["Đi chơi một máy", "Cho máy gắn ống zoom kit vào túi, đeo vai đi cả ngày."],
+      ["Đựng trong ba lô", "Dùng làm túi lót bảo vệ máy khi cho vào ba lô thường."]
+    ]
+  },
+  "lcs-bbk": {
+    "segment": "LCS-BBK là túi mềm nhỏ kiểu túi lót (bag in bag), đựng máy gắn ống cùng ống phụ và pin dự phòng.",
+    "audience": "Người muốn mang máy trong túi xách, ba lô thường mà vẫn được bảo vệ.",
+    "best": "Vừa làm túi lót trong túi xách, vừa đeo riêng được khi gắn thêm dây.",
+    "points": [
+      "Đựng máy gắn ống, thêm một ống phụ và pin dự phòng.",
+      "Túi đựng ống đi kèm dùng riêng được.",
+      "Có màu đen và màu be."
+    ],
+    "uses": [
+      ["Đi làm, đi học", "Cho túi vào ba lô hằng ngày, máy không va vào đồ khác."],
+      ["Đi chơi", "Gắn dây đeo, mang riêng như một túi máy nhỏ."]
+    ]
+  },
+  "lcs-bbl": {
+    "segment": "LCS-BBL là túi mềm hình trụ đựng ống kính, kiểu túi lót đặt trong túi lớn.",
+    "audience": "Người mang thêm ống kính cỡ vừa trong túi xách hoặc ba lô thường.",
+    "best": "Giữ ống kính riêng, không va chạm với đồ khác khi mang trong túi thường.",
+    "points": [
+      "Vừa các ống như E 35mm F1.8 OSS, E 18-55mm và một số ống ngàm A cỡ vừa.",
+      "Nặng khoảng 90 g."
+    ],
+    "uses": [
+      ["Mang ống phụ", "Cho ống một tiêu cự vào túi, bỏ trong ba lô hằng ngày."],
+      ["Đi du lịch", "Đựng ống thứ hai, ống đã đậy nắp trước và nắp sau."]
+    ]
+  },
+  "lcs-bbm": {
+    "segment": "LCS-BBM là túi mềm hình trụ đựng ống kính nhỏ, kiểu túi lót đặt trong túi lớn.",
+    "audience": "Người dùng ống nhỏ như ống kit hoặc ống pancake muốn mang thêm trong túi thường.",
+    "best": "Vừa khít ống nhỏ như E PZ 16-50mm, E 16mm F2.8, E 20mm F2.8, gọn trong túi xách.",
+    "points": [
+      "Kiểu hình trụ, đặt dọc trong túi.",
+      "Nặng khoảng 70 g."
+    ],
+    "uses": [
+      ["Mang ống pancake", "Đựng E 16mm hoặc E 20mm khi đang gắn ống khác lên máy."],
+      ["Ống kit dự phòng", "Đựng ống E PZ 16-50mm khi dùng ống một tiêu cự cả ngày."]
+    ]
+  },
+  "lcs-bbn": {
+    "segment": "LCS-BBN là túi mềm nhỏ kiểu túi lót, vừa khít máy ngàm E nhỏ gắn ống E PZ 16-50mm.",
+    "audience": "Người dùng máy APS-C nhỏ với ống kit, muốn mang trong túi xách, ba lô thường.",
+    "best": "Vừa khít máy gắn ống kit, không thừa chỗ nên máy không xô trong túi.",
+    "points": [
+      "Dùng làm túi lót trong túi lớn.",
+      "Nặng khoảng 80 g."
+    ],
+    "uses": [
+      ["Mang máy hằng ngày", "Cho máy gắn ống kit vào túi, bỏ trong ba lô đi làm."],
+      ["Du lịch nhẹ", "Một túi nhỏ cho máy, không cần túi máy riêng."]
+    ]
+  },
+  "lcs-bbxl": {
+    "segment": "LCS-BBXL là túi mềm hình trụ đựng ống kính dài, kiểu túi lót đặt trong túi lớn.",
+    "audience": "Người mang thêm ống zoom dài hoặc ống lớn trong túi thường.",
+    "best": "Vừa các ống dài như E 18-200mm LE hay Sonnar T* FE 55mm F1.8 ZA, bảo vệ ống khi mang trong ba lô.",
+    "points": [
+      "Kiểu hình trụ, đặt dọc trong túi.",
+      "Nặng khoảng 130 g."
+    ],
+    "uses": [
+      ["Mang ống zoom dài", "Đựng ống du lịch khi đang dùng ống một tiêu cự trên máy."],
+      ["Cất ống", "Dùng làm túi cất ống ở nhà, kèm gói hút ẩm."]
+    ]
+  },
+  "lcs-bp2": {
+    "segment": "LCS-BP2 là ba lô máy ảnh có 3 cách mang, ngăn chính chia lại được theo bộ máy.",
+    "audience": "Người chụp ngoài trời, du lịch, cần mang thân máy, vài ống kính và phụ kiện.",
+    "best": "Ngăn chính đổi vách ngăn theo bộ máy, kèm áo mưa và nhiều túi phụ cho chuyến chụp ngoài trời.",
+    "points": [
+      "Mang được 3 kiểu.",
+      "Có áo mưa cho ba lô."
+    ],
+    "uses": [
+      ["Du lịch chụp ảnh", "Xếp thân máy gắn ống ở giữa, ống phụ hai bên, pin và thẻ ở túi trước."],
+      ["Chụp phong cảnh", "Mang chân máy bên ngoài, trùm áo mưa khi trời đổi."]
+    ]
+  },
+  "lcs-bp3": {
+    "segment": "LCS-BP3 là ba lô máy ảnh cao cấp làm cho người chụp chuyên nghiệp.",
+    "audience": "Thợ chụp cưới, sự kiện, phóng sự mang nhiều thân máy và ống kính.",
+    "best": "Thiết kế để lấy máy ra nhanh, chứa được bộ máy chuyên nghiệp.",
+    "points": [
+      "Dùng được với máy Alpha ngàm E, ngàm A và máy Cinema Line.",
+      "Vách ngăn linh hoạt theo bộ máy."
+    ],
+    "uses": [
+      ["Chụp cưới", "Xếp 2 thân máy và các ống zoom chính, lấy ra đổi nhanh giữa các phần lễ."],
+      ["Quay sự kiện", "Mang thân máy quay, micro, pin và thẻ trong một ba lô."]
+    ]
+  },
+  "lcs-ebe": {
+    "segment": "LCS-EBE là vỏ bọc thân máy (body case) bằng polyurethane cho máy ngàm E.",
+    "audience": "Người muốn giữ thân máy không trầy khi dùng hằng ngày.",
+    "best": "Vỏ bọc có báng cầm dễ nắm, đáy phẳng để máy tự đứng, vẫn bấm được các nút khi gắn vỏ.",
+    "points": [
+      "Gắn vào máy bằng ốc tay vặn.",
+      "Nặng khoảng 50 g, có màu đen và nâu."
+    ],
+    "uses": [
+      ["Dùng hằng ngày", "Gắn vỏ để thân máy không trầy khi đặt lên bàn, va chạm nhẹ."],
+      ["Đi phố", "Kết hợp với dây đeo, máy trông gọn và cổ điển hơn."]
+    ]
+  },
+  "lcs-ebf": {
+    "segment": "LCS-EBF là vỏ bọc thân máy bằng da thật cho A7R II, A7S II và A7 II.",
+    "audience": "Người dùng A7 đời II muốn bảo vệ thân máy và thích vẻ cổ điển.",
+    "best": "Da thật, vẫn thao tác được các nút và vẫn gắn được chân máy khi đang bọc vỏ.",
+    "points": [
+      "Gắn vào máy bằng ốc tay vặn.",
+      "Hợp với dây đeo da STP-XH70 cùng chất liệu."
+    ],
+    "uses": [
+      ["Đi phố", "Gắn vỏ và dây da, mang máy cả ngày không lo trầy."],
+      ["Chụp chân máy", "Không cần tháo vỏ khi gắn lên chân máy."]
+    ]
+  },
+  "lcs-elcc": {
+    "segment": "LCS-ELCC là túi da thật ôm khít A7S, A7 và A7R đời đầu.",
+    "audience": "Người dùng A7 đời đầu muốn túi da bảo vệ máy khi mang theo.",
+    "best": "Đựng được máy gắn ống tới cỡ Vario-Tessar T* FE 16-35mm F4 ZA OSS, kể cả khi lắp loa che nắng.",
+    "points": [
+      "Da thật, ôm khít thân máy.",
+      "Nặng khoảng 230 g, chụp nhanh được khi vẫn để máy trong túi."
+    ],
+    "uses": [
+      ["Đi phố", "Mở nắp túi là chụp được ngay."],
+      ["Du lịch", "Đựng máy gắn ống zoom góc rộng, đeo chéo cả ngày."]
+    ]
+  },
+  "lcs-emj": {
+    "segment": "LCS-EMJ là túi mềm đựng máy gắn sẵn ống, phần chứa ống nới dài ra được.",
+    "audience": "Người hay gắn ống zoom tele lên máy và không muốn tháo ống khi cất.",
+    "best": "Nới dài phần chứa ống để đựng cả máy gắn ống zoom tele, không cần tháo ống.",
+    "points": [
+      "Đựng được cả khi máy đang có vỏ bọc thân.",
+      "Có túi nhỏ bên trong cho thẻ SD và nắp ống."
+    ],
+    "uses": [
+      ["Chụp thể thao trẻ em", "Để máy gắn ống tele trong túi, lấy ra là chụp ngay."],
+      ["Du lịch", "Đổi chiều dài túi theo ống đang gắn."]
+    ]
+  },
+  "lcs-fea1": {
+    "segment": "LCS-FEA1 là túi mềm đựng ống kính khẩu lớn, dùng chung cho nhiều cỡ ống.",
+    "audience": "Người có ống khẩu lớn, ống G Master cỡ vừa cần túi riêng khi mang theo hoặc cất.",
+    "best": "Đệm và vách đổi được để vừa nhiều cỡ ống, khóa kéo đôi mở rộng dễ lấy ống.",
+    "points": [
+      "Có thẻ ghi tên để phân biệt khi cất nhiều ống.",
+      "Mang bằng quai tay, vòng luồn thắt lưng hoặc dây đeo vai đi kèm.",
+      "Nặng khoảng 175 g."
+    ],
+    "uses": [
+      ["Cưới, sự kiện", "Luồn túi vào thắt lưng, đổi ống nhanh mà không cần ba lô."],
+      ["Cất ống ở nhà", "Ghi tên ống lên thẻ, xếp nhiều túi trong tủ chống ẩm."]
+    ]
+  },
+  "lcs-ltl": {
+    "segment": "LCS-LTL là túi mềm cỡ L làm riêng cho ống siêu tele FE 600mm F4 GM OSS.",
+    "audience": "Người có FE 600mm F4 GM OSS, cần mang ống ra sân hoặc ra thực địa.",
+    "best": "Bảo vệ chắc chắn ống 600 mm mà vẫn dễ mang theo, xách tay hoặc đeo vai.",
+    "points": [
+      "Khóa kéo lớn, lấy ống ra và cất vào nhanh.",
+      "Nặng khoảng 775 g."
+    ],
+    "uses": [
+      ["Chụp chim, thú hoang dã", "Mang ống trong túi tới chỗ chụp, lắp lên chân máy rồi mới tháo túi."],
+      ["Thể thao", "Đeo vai từ xe vào sân, không cần vali cứng."]
+    ]
+  },
+  "lcs-ltm": {
+    "segment": "LCS-LTM là túi mềm cỡ M làm riêng cho ống siêu tele FE 400mm F2.8 GM OSS.",
+    "audience": "Người có FE 400mm F2.8 GM OSS, cần mang ống ra sân hoặc ra thực địa.",
+    "best": "Bảo vệ chắc chắn ống 400 mm mà vẫn dễ mang theo, xách tay hoặc đeo vai.",
+    "points": [
+      "Khóa kéo lớn, lấy ống ra và cất vào nhanh.",
+      "Nặng khoảng 695 g."
+    ],
+    "uses": [
+      ["Thể thao", "Đeo vai từ xe vào sân, lắp ống lên chân máy một chân rồi cất túi."],
+      ["Báo chí", "Xách tay giữa các khu vực chụp trong sân vận động."]
+    ]
+  },
+  "lcs-lts": {
+    "segment": "LCS-LTS là túi mềm cỡ S cho ống siêu tele, nhỏ nhất trong bộ ba túi LCS-LT.",
+    "audience": "Người có ống siêu tele cỡ vừa cần túi bảo vệ khi mang đi.",
+    "best": "Bảo vệ chắc chắn ống tele mà vẫn dễ mang theo, xách tay hoặc đeo vai.",
+    "points": [
+      "Khóa kéo lớn, lấy ống ra và cất vào nhanh.",
+      "Nặng khoảng 623 g."
+    ],
+    "uses": [
+      ["Chụp chim", "Mang ống trong túi tới chỗ chụp, giữ ống không va đập trên đường."],
+      ["Thể thao", "Đeo vai giữa các khu vực chụp."]
+    ]
+  },
+  "lcs-psc7": {
+    "segment": "LCS-PSC7 là hộp đựng hệ thống máy cao cấp, mỏng gọn nhưng chứa nhiều.",
+    "audience": "Người mang thân máy, vài ống kính, phụ kiện và máy tính bảng trong một túi gọn.",
+    "best": "Thân túi mỏng mà vẫn chứa được máy, ống kính, phụ kiện và cả máy tính bảng.",
+    "points": [
+      "Nhiều ngăn phụ cho máy tính bảng, tay cầm dọc và phụ kiện nhỏ.",
+      "Hợp mang đi làm việc cần cả máy và thiết bị xem ảnh."
+    ],
+    "uses": [
+      ["Chụp thương mại", "Xếp thân máy, 2 ống kính, flash và máy tính bảng để duyệt ảnh với khách."],
+      ["Đi công tác", "Một túi cho máy và đồ làm việc."]
+    ]
+  },
+  "lcs-sb1": {
+    "segment": "LCS-SB1 là túi đeo chéo một quai, mang hằng ngày.",
+    "audience": "Người muốn túi gọn đựng máy, một ống và máy tính bảng, đeo cả ngày.",
+    "best": "Mở khóa kéo là túi nới rộng thêm khoảng 60%, đựng nhiều hơn khi cần.",
+    "points": [
+      "Đựng ống tới cỡ 70-300mm, thêm máy tính bảng và đồ nhỏ.",
+      "Hộp lót bên trong tháo ra được, có túi nhỏ cho nắp ống, pin, điện thoại."
+    ],
+    "uses": [
+      ["Đi phố", "Đeo chéo, xoay túi ra trước để lấy máy nhanh."],
+      ["Du lịch", "Tháo hộp lót khi chỉ cần đựng đồ cá nhân."]
+    ]
+  },
+  "lcs-sc21": {
+    "segment": "LCS-SC21 là túi đeo vai đựng hệ thống máy, cỡ lớn.",
+    "audience": "Người mang một thân máy gắn ống zoom tiêu chuẩn và 2 ống phụ.",
+    "best": "Đựng máy gắn ống zoom tiêu chuẩn cùng 2 ống phụ và phụ kiện trong một túi.",
+    "points": [
+      "Nắp gập có khóa cài, lấy đồ nhanh mà vẫn an toàn.",
+      "Cỡ khoảng 370 × 255 × 240 mm, nặng khoảng 900 g."
+    ],
+    "uses": [
+      ["Chụp sự kiện", "Đeo vai, mở nắp lấy ống cần dùng giữa buổi."],
+      ["Du lịch", "Mang đủ bộ ống mà không cần ba lô."]
+    ]
+  },
+  "lcs-sc8": {
+    "segment": "LCS-SC8 là túi đeo vai đựng máy cỡ nhỏ.",
+    "audience": "Người mang một thân máy gắn ống zoom tiêu chuẩn, thêm ống phụ hoặc đèn flash.",
+    "best": "Gọn nhẹ mà vẫn đựng được máy gắn ống, ống phụ và đèn flash.",
+    "points": [
+      "Nắp gập có khóa cài.",
+      "Cỡ khoảng 270 × 240 × 200 mm, nặng khoảng 520 g."
+    ],
+    "uses": [
+      ["Đi chơi cuối tuần", "Máy gắn ống zoom, thêm một ống một tiêu cự."],
+      ["Chụp tiệc", "Đựng máy và đèn flash, lấy ra nhanh."]
+    ]
+  },
+  "pck-lg1": {
+    "segment": "PCK-LG1 là kính cường lực bảo vệ màn hình máy ảnh, vẫn chạm cảm ứng được.",
+    "audience": "Người dùng máy có màn hình cảm ứng muốn tránh trầy và vỡ màn hình.",
+    "best": "Kính độ cứng 9H, chống vỡ vụn, vẫn chạm cảm ứng bình thường.",
+    "points": [
+      "Phủ chống bám vân tay, chống bẩn.",
+      "Cỡ 52,1 × 70,8 mm, dày 0,51 mm. Xem danh sách máy tương thích trên trang Sony."
+    ],
+    "uses": [
+      ["Dán khi mua máy", "Lau sạch màn hình bằng khăn kèm theo, dán trong phòng ít bụi."],
+      ["Đi chụp ngoài trời", "Màn hình không trầy khi cọ vào khóa kéo, nút áo."]
+    ]
+  },
+  "pck-lg2": {
+    "segment": "PCK-LG2 là kính cường lực bảo vệ màn hình máy ảnh, vẫn chạm cảm ứng được.",
+    "audience": "Người dùng máy có màn hình cảm ứng muốn tránh trầy và vỡ màn hình.",
+    "best": "Kính độ cứng 9H, chống vỡ vụn, vẫn chạm cảm ứng bình thường.",
+    "points": [
+      "Phủ chống bám vân tay, chống bẩn.",
+      "Cỡ 49,5 × 73,2 mm, dày 0,6 mm. Xem danh sách máy tương thích trên trang Sony."
+    ],
+    "uses": [
+      ["Dán khi mua máy", "Lau sạch màn hình, dán trong phòng ít bụi."],
+      ["Vlog", "Màn hình lật ra ngoài thường xuyên, kính giúp tránh trầy."]
+    ]
+  },
+  "pck-lg3": {
+    "segment": "PCK-LG3 là kính cường lực bảo vệ màn hình cho máy có màn hình lật nhiều hướng (4 trục).",
+    "audience": "Người dùng máy có màn hình 4 trục muốn bảo vệ màn hình mà không vướng khi lật.",
+    "best": "Kính 9H mép bo tròn, dán không bọt khí, vẫn lật màn hình 4 trục bình thường.",
+    "points": [
+      "Độ trong khoảng 90%, chạm cảm ứng được.",
+      "Phủ chống bám vân tay, chống vỡ vụn, keo silicon."
+    ],
+    "uses": [
+      ["Dán khi mua máy", "Lau sạch màn hình, dán một lần, keo silicon tự trải đều."],
+      ["Chụp góc thấp, góc cao", "Lật màn hình thường xuyên mà không lo trầy."]
+    ]
+  },
+  "pck-lm14": {
+    "segment": "PCK-LM14 là tấm dán bảo vệ màn hình loại bán cứng cho A99 II và A77 II.",
+    "audience": "Người dùng A99 II, A77 II muốn tránh trầy màn hình.",
+    "best": "Tấm bán cứng trong suốt, bảo vệ màn hình khỏi trầy và bẩn.",
+    "points": [
+      "Dán thẳng lên màn hình.",
+      "Chỉ hợp với A99 II và A77 II."
+    ],
+    "uses": [
+      ["Máy ngàm A đang dùng", "Dán lại tấm mới khi tấm cũ đã trầy."],
+      ["Bán lại máy", "Giữ màn hình như mới để máy giữ giá."]
+    ]
+  },
+  "pck-lm16": {
+    "segment": "PCK-LM16 là tấm dán bảo vệ màn hình loại bán cứng cho A7R và A7 đời đầu.",
+    "audience": "Người dùng A7, A7R đời đầu.",
+    "best": "Phủ chống bám vân tay, bẩn thì lau sạch dễ.",
+    "points": [
+      "Tấm bán cứng, chống trầy tốt hơn phim mỏng.",
+      "Chỉ hợp với A7R và A7 đời đầu."
+    ],
+    "uses": [
+      ["Dùng hằng ngày", "Dán khi màn hình còn mới, thay khi tấm đã trầy."],
+      ["Đi chụp ngoài trời", "Màn hình không trầy khi cọ vào đồ trong túi."]
+    ]
+  },
+  "pck-lm17": {
+    "segment": "PCK-LM17 là tấm dán bảo vệ màn hình loại bán cứng cho A6000 và A6300.",
+    "audience": "Người dùng A6000, A6300.",
+    "best": "Tấm dày, dễ dán, phủ chống bám vân tay.",
+    "points": [
+      "Gắn lên máy có màn hình cảm ứng thì cảm ứng có thể không nhận.",
+      "Nặng khoảng 3 g."
+    ],
+    "uses": [
+      ["A6000, A6300", "Dán khi màn hình còn mới để tránh trầy."],
+      ["Máy cảm ứng", "Với A6400, A6500 nên dùng tấm phim PCK-LS1EM để giữ cảm ứng."]
+    ]
+  },
+  "pck-ls1em": {
+    "segment": "PCK-LS1EM là phim dán bảo vệ màn hình, dùng được với màn hình cảm ứng, cho A5100, A6000, A6300, A6400 và A6500.",
+    "audience": "Người dùng A6400 và các máy APS-C cùng cỡ màn hình.",
+    "best": "Phim mỏng 0,1 mm vẫn chạm cảm ứng được, chỉ nặng 0,5 g.",
+    "points": [
+      "Chất liệu PET, cỡ khoảng 76 × 44 mm.",
+      "Chống trầy và bẩn cho màn hình."
+    ],
+    "uses": [
+      ["A6400", "Dán để màn hình lật lên tự quay không bị trầy."],
+      ["Dán đúng cách", "Lau sạch màn hình, dán từ một mép, gạt bọt khí ra ngoài."]
+    ]
+  },
+  "stp-ss5": {
+    "segment": "STP-SS5 là dây đeo vai thiết kế đơn giản, có logo và đường kẻ nổi bật.",
+    "audience": "Người đeo máy cả ngày, nhất là máy gắn ống nặng.",
+    "best": "Bản rộng tới 40 mm, giảm áp lực lên vai và cổ khi đeo máy nặng.",
+    "points": [
+      "Chất liệu mềm, quấn quanh tay được (đoạn đeo vai dài 640 mm).",
+      "Mặt trong chống trượt, tổng dài khoảng 1070 mm."
+    ],
+    "uses": [
+      ["Chụp cả ngày", "Đeo chéo người để máy nằm bên hông, đỡ mỏi cổ."],
+      ["Chụp đường phố", "Quấn dây quanh cổ tay khi cầm máy chụp nhanh."]
+    ]
+  },
+  "stp-ws1": {
+    "segment": "STP-WS1 là dây đeo cổ tay bằng polyurethane và da, dài khoảng 180 mm.",
+    "audience": "Người dùng máy nhỏ, cầm tay chụp nhanh mà không muốn dây đeo vai.",
+    "best": "Ôm cổ tay gọn, giữ máy không rơi khi cầm chụp.",
+    "points": [
+      "Chịu tải tối đa 850 g, hợp máy nhỏ gắn ống nhẹ.",
+      "Nặng khoảng 8 g."
+    ],
+    "uses": [
+      ["Đi phố", "Luồn dây vào tay, cầm máy sẵn để chụp nhanh."],
+      ["Vlog", "Giữ máy an toàn khi cầm tay tự quay."]
+    ]
+  },
+  "stp-ws2": {
+    "segment": "STP-WS2 là dây đeo cổ tay có khóa chỉnh, ôm chặt cổ tay.",
+    "audience": "Người dùng máy nhỏ như ZV-E10, dòng RX100, ZV-1, cần giữ máy chắc khi cầm tay.",
+    "best": "Khóa chỉnh giúp dây ôm chặt cổ tay chỉ với một thao tác.",
+    "points": [
+      "Chịu tải tối đa 850 g, dài khoảng 255 mm.",
+      "Có màu đen, trắng, nâu và hồng."
+    ],
+    "uses": [
+      ["Vlog cầm tay", "Kéo khóa chỉnh cho dây ôm tay trước khi tự quay."],
+      ["Du lịch", "Giữ máy compact trên tay khi đi phố đông người."]
+    ]
+  },
+  "stp-xh70": {
+    "segment": "STP-XH70 là dây đeo vai dài bằng da thật, đeo chéo người.",
+    "audience": "Người dùng máy Alpha thích phong cách cổ điển, hay dùng vỏ bọc da của Sony.",
+    "best": "Da thật, chỉnh độ dài dễ, hợp với vỏ bọc da cùng chất liệu của Sony.",
+    "points": [
+      "Gắn nhanh, chỉnh dài ngắn dễ dàng.",
+      "Nặng khoảng 60 g."
+    ],
+    "uses": [
+      ["Đi phố", "Đeo chéo người, để máy ở hông, lấy ra chụp nhanh."],
+      ["Bộ đồ da", "Kết hợp với vỏ bọc thân LCS-EBF để đồng bộ chất liệu."]
+    ]
+  },
+  "bc-qz1": {
+    "segment": "BC-QZ1 là bộ sạc nhanh dành riêng cho pin NP-FZ100.",
+    "audience": "Người dùng máy Alpha đời mới, có nhiều pin NP-FZ100 cần sạc rời ngoài máy.",
+    "best": "Sạc pin rời trong khi vẫn dùng máy với pin khác, không phải cắm cả máy vào sạc.",
+    "points": [
+      "Sạc đầy một viên NP-FZ100 khoảng 150 phút, nguồn 100–240 V dùng được ở nước ngoài.",
+      "Đi kèm sẵn khi mua A9, A7R III và A7R IV."
+    ],
+    "uses": [
+      ["Chụp cưới, sự kiện", "Sạc pin vừa dùng trong giờ nghỉ, luân phiên 3 viên."],
+      ["Du lịch", "Sạc qua đêm ở khách sạn trong khi nạp ảnh vào máy tính."]
+    ]
+  },
+  "bc-sad1": {
+    "segment": "BC-SAD1 là bộ sạc hai pin NP-SA100 cùng lúc, cấp nguồn qua USB Power Delivery.",
+    "audience": "Người dùng A7R VI có từ hai pin NP-SA100.",
+    "best": "Sạc đầy hai pin cùng lúc trong khoảng 115 phút, một pin đầy trong khoảng 85 phút.",
+    "points": [
+      "Một pin đạt 80% sau khoảng 55 phút.",
+      "Dùng cục sạc USB PD có sẵn, gọn khi đi xa."
+    ],
+    "uses": [
+      ["Chụp phong cảnh", "Sạc hai viên qua đêm, sáng mang đi lên núi."],
+      ["Đi công tác", "Dùng chung cục sạc USB PD của máy tính xách tay."]
+    ]
+  },
+  "bc-trw": {
+    "segment": "BC-TRW là bộ sạc nhỏ gọn cho pin dòng W (NP-FW50).",
+    "audience": "Người dùng ZV-E10, α6400 và các máy dùng pin NP-FW50, có từ hai pin trở lên.",
+    "best": "Sạc pin rời ngoài máy, đèn LED báo rõ mức sạc.",
+    "points": [
+      "Nhỏ gọn, dễ mang theo khi đi xa.",
+      "Hợp với người mới mua pin dự phòng đầu tiên."
+    ],
+    "uses": [
+      ["Vlog cả ngày", "Sạc pin thứ hai trong khi máy vẫn quay bằng pin đầu."],
+      ["Du lịch", "Sạc pin qua đêm ở khách sạn, sáng mang đủ pin đầy."]
+    ]
+  },
+  "bc-zd1": {
+    "segment": "BC-ZD1 là bộ sạc hai pin NP-FZ100 cùng lúc, cấp nguồn qua USB Power Delivery.",
+    "audience": "Người dùng máy dùng pin NP-FZ100 như α7 III, α7 IV, α7C II, có từ hai pin.",
+    "best": "Sạc nhanh hai viên NP-FZ100 cùng lúc trong khoảng 155 phút.",
+    "points": [
+      "Dùng cục sạc USB PD có sẵn, không cần mang cục sạc riêng.",
+      "Nặng khoảng 149 g."
+    ],
+    "uses": [
+      ["Chụp cưới, sự kiện", "Sạc hai pin vừa dùng trong giờ nghỉ giữa các phần lễ."],
+      ["Đi công tác", "Dùng chung cục sạc USB PD của máy tính xách tay."]
+    ]
+  },
+  "dc-c1": {
+    "segment": "DC-C1 là bộ nguồn giả pin (DC coupler), cấp điện từ cục sạc USB Power Delivery thẳng vào máy.",
+    "audience": "Người livestream, quay phỏng vấn, quay timelapse hay chụp sản phẩm lâu giờ với máy dùng pin NP-FZ100 hoặc NP-FW50.",
+    "best": "Máy chạy liên tục nhiều giờ không phải thay pin, nguồn ổn định.",
+    "points": [
+      "Dùng cho máy dùng pin NP-FZ100 hoặc NP-FW50, xem danh sách máy trên trang Sony.",
+      "Nặng khoảng 184 g."
+    ],
+    "uses": [
+      ["Livestream", "Lắp giả pin, cắm cục sạc USB PD đủ công suất, để máy chạy suốt buổi."],
+      ["Timelapse", "Cắm sạc dự phòng USB PD khi quay ngoài trời nhiều giờ."]
+    ]
+  },
+  "dc-c2": {
+    "segment": "DC-C2 là bộ nguồn giả pin (DC coupler) cho máy dùng pin NP-SA100, cấp điện từ cục sạc USB Power Delivery.",
+    "audience": "Người livestream, quay phỏng vấn hay chụp studio lâu giờ với máy dùng pin NP-SA100.",
+    "best": "Máy chạy liên tục nhiều giờ không phải thay pin, nguồn ổn định.",
+    "points": [
+      "Chỉ dùng cho máy dùng pin NP-SA100.",
+      "Nặng khoảng 184 g."
+    ],
+    "uses": [
+      ["Chụp studio", "Lắp giả pin, cắm nguồn USB PD để chụp tethered cả ngày."],
+      ["Livestream", "Dùng cục sạc USB PD đủ công suất, để máy chạy suốt buổi."]
+    ]
+  },
+  "vf-dcpl1": {
+    "segment": "VF-DCPL1 là kính lọc phân cực tròn (CPL) kiểu cắm vào khe lọc của ống siêu tele.",
+    "audience": "Người dùng FE 300mm F2.8 GM OSS, FE 400mm F2.8 GM OSS hoặc FE 600mm F4 GM OSS.",
+    "best": "Xoay kính lọc từ bên ngoài ống ngay khi đang lắp, không phải tháo ra.",
+    "points": [
+      "Giảm phản chiếu trên mặt nước, mặt kính.",
+      "Làm trời xanh đậm hơn, màu sắc trong hơn."
+    ],
+    "uses": [
+      ["Chụp chim trên mặt nước", "Xoay kính lọc tới khi mặt nước hết lóa, thấy rõ chim và sóng nước."],
+      ["Thể thao ngoài trời", "Giảm lóa trên mặt sân ướt, trời xanh đậm hơn."]
+    ]
+  },
+  "fa-eba1": {
+    "segment": "FA-EBA1 là hộp pin ngoài cho đèn flash lớn của Sony, dùng pin AA.",
+    "audience": "Người chụp cưới, sự kiện bằng HVL-F60RM, HVL-F60RM2 hoặc HVL-F60M, cần đánh đèn liên tục.",
+    "best": "Rút ngắn thời gian hồi đèn và tăng số lần đánh đèn so với chỉ dùng pin trong đèn.",
+    "points": [
+      "Lắp tối đa 8 pin AA, dùng 4 pin cũng được.",
+      "Nặng khoảng 249 g, đeo bên hông hoặc gắn chân máy qua túi đi kèm.",
+      "Không dùng được với HVL-F45RM."
+    ],
+    "uses": [
+      ["Tiệc cưới", "Đeo hộp pin ở hông, đánh đèn liên tục suốt tiệc mà ít phải thay pin."],
+      ["Chụp sự kiện", "Dùng pin Ni-MH sạc lại để đèn hồi nhanh nhất."]
+    ]
+  },
+  "fa-rg1": {
+    "segment": "FA-RG1 là miếng chắn mưa gắn ở chân đế Multi Interface Shoe của đèn flash Sony.",
+    "audience": "Người dùng đèn flash Sony ngoài trời khi trời mưa nhỏ, sương ẩm.",
+    "best": "Hạn chế nước lọt vào chỗ tiếp xúc giữa đèn và hot shoe của máy.",
+    "points": [
+      "Rất nhẹ, khoảng 5 g.",
+      "Dùng thêm áo mưa cho máy khi trời mưa to."
+    ],
+    "uses": [
+      ["Cưới ngoài trời", "Gắn miếng chắn trước khi lắp đèn lên máy khi trời có mưa phùn."],
+      ["Sự kiện ngoài trời", "Giữ chân đèn khô khi đứng chụp lâu trong sương."]
+    ]
+  },
+  "fa-wrc1m": {
+    "segment": "FA-WRC1M là bộ phát sóng radio (commander) gắn trên máy, điều khiển đèn flash Sony từ xa.",
+    "audience": "Người chụp chân dung, sản phẩm, cưới dùng nhiều đèn flash đặt rời máy.",
+    "best": "Điều khiển đèn bằng sóng radio, không cần nhìn thấy đèn, khoảng cách tới khoảng 30 m.",
+    "points": [
+      "Chỉnh công suất từng nhóm đèn ngay trên bộ phát.",
+      "Nặng khoảng 93 g."
+    ],
+    "uses": [
+      ["Chân dung ngoài trời", "Đặt đèn sau softbox ở một bên, chỉnh công suất từ bộ phát trên máy."],
+      ["Tiệc cưới", "Đặt đèn ở góc sảnh để tạo viền sáng, kích từ xa."]
+    ]
+  },
+  "fa-wrr1": {
+    "segment": "FA-WRR1 là bộ thu sóng radio, giúp đèn flash Sony nhận lệnh từ bộ phát FA-WRC1M.",
+    "audience": "Người có đèn flash Sony đời chưa có radio muốn dùng trong hệ đèn radio, hoặc muốn kích máy ảnh thứ hai từ xa.",
+    "best": "Biến đèn flash Sony đời trước thành đèn nhận sóng radio, khoảng cách tới khoảng 30 m.",
+    "points": [
+      "Nối với máy có cổng Multi qua cáp VMC-MM1 để kích máy từ xa.",
+      "Nặng khoảng 85 g."
+    ],
+    "uses": [
+      ["Dùng lại đèn cũ", "Gắn đèn flash cũ lên bộ thu để đèn nhận lệnh từ FA-WRC1M."],
+      ["Kích máy thứ hai", "Nối bộ thu với máy đặt sẵn ở vị trí khác bằng cáp VMC-MM1."]
+    ]
+  },
+  "hvl-f28rm": {
+    "segment": "HVL-F28RM là đèn flash nhỏ gọn, chỉ số GN 28, có điều khiển không dây bằng sóng radio.",
+    "audience": "Người dùng máy Alpha nhỏ cần đèn gọn nhẹ để chụp tiệc, chân dung trong nhà.",
+    "best": "Nhỏ gọn mà đủ sáng, điều khiển chi tiết từ menu của máy tương thích.",
+    "points": [
+      "Kết nối không dây tối đa 15 đèn trong hệ đèn radio của Sony.",
+      "Nặng khoảng 219 g, đã ngừng bán tại cửa hàng Sony."
+    ],
+    "uses": [
+      ["Chụp tiệc trong nhà", "Xoay đầu đèn hắt lên trần để ánh sáng mềm hơn."],
+      ["Đèn phụ", "Đặt rời máy, kích bằng FA-WRC1M hoặc một đèn radio khác."]
+    ]
+  },
+  "hvl-f28rma": {
+    "segment": "HVL-F28RMA là đèn flash nhỏ gọn, chỉ số GN 28, có điều khiển không dây bằng sóng radio, bản thay cho HVL-F28RM.",
+    "audience": "Người dùng máy Alpha nhỏ như α7C II, α6400 cần đèn gọn nhẹ.",
+    "best": "Nhỏ gọn mà đủ sáng, điều khiển chi tiết từ menu của máy tương thích.",
+    "points": [
+      "Đánh đèn liên tục lâu mà vẫn ổn định.",
+      "Dùng được trong hệ đèn radio của Sony.",
+      "Nặng khoảng 226 g."
+    ],
+    "uses": [
+      ["Chụp tiệc trong nhà", "Xoay đầu đèn hắt lên trần để ánh sáng mềm hơn."],
+      ["Chân dung một đèn", "Đặt đèn rời bên cạnh mẫu, kích bằng FA-WRC1M."]
+    ]
+  },
+  "hvl-f32m": {
+    "segment": "HVL-F32M là đèn flash nhỏ gọn, chỉ số GN 32 ở 105 mm, ISO 100.",
+    "audience": "Người dùng dòng α7 cần đèn mỏng gọn, cân với thân máy.",
+    "best": "Thân mỏng, nhẹ, vừa với kích thước của dòng α7.",
+    "points": [
+      "Nặng khoảng 235 g.",
+      "Không có điều khiển bằng sóng radio.",
+      "Đã ngừng bán tại cửa hàng Sony."
+    ],
+    "uses": [
+      ["Chụp tiệc trong nhà", "Hắt đèn lên trần hoặc tường trắng để ánh sáng mềm."],
+      ["Chụp ngược sáng", "Đánh đèn nhẹ để mặt người không bị tối."]
+    ]
+  },
+  "hvl-f45rm": {
+    "segment": "HVL-F45RM là đèn flash cỡ vừa, chỉ số GN 45, có điều khiển không dây bằng sóng radio.",
+    "audience": "Người chụp cưới, sự kiện dùng dòng α7 cần đèn đủ mạnh mà không quá nặng.",
+    "best": "Nhỏ gọn mà đủ sáng để hắt trần hoặc đánh thẳng.",
+    "points": [
+      "Dùng được trong hệ đèn radio của Sony.",
+      "Nặng khoảng 317 g, đã ngừng bán tại cửa hàng Sony."
+    ],
+    "uses": [
+      ["Tiệc cưới", "Hắt đèn lên trần để da người mềm hơn."],
+      ["Chân dung ngoài trời", "Đánh đèn bù sáng khi mẫu đứng ngược nắng."]
+    ]
+  },
+  "hvl-f46rma": {
+    "segment": "HVL-F46RMA là đèn flash cỡ vừa, chỉ số GN 46, làm cho người chụp chuyên nghiệp.",
+    "audience": "Thợ chụp cưới, sự kiện cần đèn gọn mà vẫn bền và mạnh.",
+    "best": "Thân gọn mà khả năng phát sáng và độ bền đều nâng cấp so với đời trước.",
+    "points": [
+      "Có điều khiển không dây bằng sóng radio.",
+      "Kết nối với máy Alpha để chỉnh đèn từ menu của máy tương thích.",
+      "Nặng khoảng 317 g."
+    ],
+    "uses": [
+      ["Tiệc cưới", "Hắt đèn lên trần, đánh liên tục suốt tiệc."],
+      ["Đèn phụ", "Đặt rời máy làm đèn viền, kích bằng sóng radio."]
+    ]
+  },
+  "hvl-f60rm": {
+    "segment": "HVL-F60RM là đèn flash lớn, chỉ số GN 60, có điều khiển không dây bằng sóng radio.",
+    "audience": "Thợ chụp cưới, sự kiện, báo chí cần đèn mạnh và đánh liên tục ổn định.",
+    "best": "Công suất lớn mà vẫn đánh liên tục ổn định.",
+    "points": [
+      "Dùng được với hộp pin ngoài FA-EBA1.",
+      "Nặng khoảng 449 g, đã ngừng bán tại cửa hàng Sony."
+    ],
+    "uses": [
+      ["Sảnh tiệc lớn", "Hắt đèn lên trần cao mà vẫn đủ sáng."],
+      ["Chân dung ngoài trời", "Đặt đèn rời trong softbox, kích bằng sóng radio."]
+    ]
+  },
+  "hvl-f60rm2": {
+    "segment": "HVL-F60RM2 là đèn flash cao cấp của Sony, chỉ số GN 60, có điều khiển không dây bằng sóng radio.",
+    "audience": "Thợ chụp cưới, sự kiện, báo chí cần đèn mạnh, bền và thao tác nhanh.",
+    "best": "Công suất lớn, độ bền và thao tác đều nâng cấp so với HVL-F60RM.",
+    "points": [
+      "Dùng được với hộp pin ngoài FA-EBA1.",
+      "Chỉnh đèn từ menu của máy Alpha tương thích.",
+      "Nặng khoảng 439 g."
+    ],
+    "uses": [
+      ["Sảnh tiệc lớn", "Hắt đèn lên trần cao mà vẫn đủ sáng."],
+      ["Nhiều đèn", "Làm đèn chính trong hệ đèn radio, các đèn khác đặt rời."]
+    ]
+  },
+  "vmc-mm1": {
+    "segment": "VMC-MM1 là cáp nối bộ thu FA-WRR1 với cổng Multi của máy Alpha.",
+    "audience": "Người muốn kích máy ảnh thứ hai từ xa bằng hệ đèn radio của Sony.",
+    "best": "Cho phép bộ thu FA-WRR1 kích chụp máy ảnh đặt ở vị trí khác.",
+    "points": [
+      "Dài khoảng 80 cm, nặng khoảng 22 g.",
+      "Chỉ dùng cho máy có cổng Multi."
+    ],
+    "uses": [
+      ["Thể thao", "Đặt máy thứ hai sau khung thành, kích cùng lúc với máy cầm tay."],
+      ["Chụp động vật", "Đặt máy gần tổ chim, kích từ xa để không làm chim sợ."]
+    ]
+  },
+  "gp-vpt1": {
+    "segment": "GP-VPT1 là tay cầm quay chụp kiêm chân máy mini, có nút điều khiển và cáp nối cổng Multi.",
+    "audience": "Người vlog, quay video cầm tay lâu với máy nặng dưới 1 kg.",
+    "best": "Cầm lâu đỡ mỏi, bấm chụp, quay, zoom ngay trên tay cầm.",
+    "points": [
+      "Thiết kế dùng được cho cả tay phải và tay trái.",
+      "Mở chân ra là thành chân máy để bàn.",
+      "Kèm dây đeo tay, túi đựng và kẹp cáp."
+    ],
+    "uses": [
+      ["Vlog cầm tay", "Cầm tay cầm, quay màn hình về phía mình, bấm quay trên tay cầm."],
+      ["Quay để bàn", "Mở chân, đặt máy trên bàn để quay review sản phẩm."]
+    ]
+  },
+  "gp-vpt2bt": {
+    "segment": "GP-VPT2BT là tay cầm quay chụp kiêm chân máy mini, điều khiển máy qua Bluetooth.",
+    "audience": "Người vlog, quay video cầm tay, muốn điều khiển máy mà không cần cáp.",
+    "best": "Không dây nối, xoay góc tay cầm thoải mái mà vẫn bấm chụp, quay, zoom.",
+    "points": [
+      "Mở chân ra là thành chân máy để bàn.",
+      "Có màu đen và màu trắng, bản màu đen đã ngừng sản xuất.",
+      "Nặng khoảng 215 g."
+    ],
+    "uses": [
+      ["Vlog đi bộ", "Ghép đôi Bluetooth một lần, bấm quay và zoom trên tay cầm."],
+      ["Quay nhóm", "Mở chân đặt máy lên bàn, cầm điều khiển từ xa khi tháo tay cầm khỏi máy."]
+    ]
+  },
+  "gp-vpt3": {
+    "segment": "GP-VPT3 là tay cầm quay chụp không dây ba trong một: tay cầm, chân máy mini và điều khiển từ xa tháo rời.",
+    "audience": "Người vlog, quay video cầm tay với ZV-E10, α6400, α7C II.",
+    "best": "Tháo phần điều khiển ra khỏi tay cầm để bấm máy từ xa khi máy đặt trên chân.",
+    "points": [
+      "Kết nối không dây với máy.",
+      "Có màu đen và màu trắng.",
+      "Nặng khoảng 179 g."
+    ],
+    "uses": [
+      ["Vlog cầm tay", "Cầm tay cầm, bấm quay và zoom ngay dưới ngón cái."],
+      ["Chụp ảnh nhóm", "Mở chân, đặt máy, tháo điều khiển ra rồi vào khung hình bấm chụp."]
+    ]
+  },
+  "gp-x1em": {
+    "segment": "GP-X1EM là phần nối dài tay cầm, gắn dưới đáy máy để báng cầm cao hơn.",
+    "audience": "Người tay to dùng α9, α7R III, α7R II, α7 III, α7 II hoặc α7S II, ngón út hay bị hẫng.",
+    "best": "Ngón út có chỗ tựa, cầm máy gắn ống lớn chắc tay hơn.",
+    "points": [
+      "Bề mặt cùng chất liệu với tay cầm của máy.",
+      "Thân bằng nhôm, nặng khoảng 73 g."
+    ],
+    "uses": [
+      ["Ống tele nặng", "Gắn phần nối dài khi dùng ống 70-200mm cả ngày."],
+      ["Chụp cưới", "Cầm máy chắc hơn khi chụp liên tục nhiều giờ."]
+    ]
+  },
+  "gp-x2": {
+    "segment": "GP-X2 là phần nối dài tay cầm cho α7C II và α7CR, đi kèm sẵn khi mua α7CR.",
+    "audience": "Người dùng α7C II hay α7CR thấy báng cầm thấp, ngón út bị hẫng.",
+    "best": "Vẫn gắn chân máy và thay pin được khi đang lắp phần nối dài.",
+    "points": [
+      "Cầm chắc hơn khi gắn ống lớn.",
+      "Nặng khoảng 75 g."
+    ],
+    "uses": [
+      ["Ống zoom lớn", "Gắn phần nối dài khi dùng ống 24-70mm hay 70-200mm."],
+      ["Đi chơi gọn nhẹ", "Tháo ra khi dùng ống nhỏ để máy gọn nhất."]
+    ]
+  },
+  "vg-c3em": {
+    "segment": "VG-C3EM là báng dọc (vertical grip) cho α9, α7R III và α7 III.",
+    "audience": "Người chụp chân dung, cưới, thể thao hay cầm máy dọc.",
+    "best": "Cầm dọc thao tác như cầm ngang, có cần chọn điểm lấy nét riêng.",
+    "points": [
+      "Lắp được hai pin NP-FZ100, chụp lâu khoảng gấp đôi.",
+      "Vỏ hợp kim magie."
+    ],
+    "uses": [
+      ["Chụp chân dung", "Chụp ảnh dọc bằng nút chụp và cần chọn điểm nét trên báng dọc."],
+      ["Chụp cưới cả ngày", "Lắp hai pin để ít phải thay pin giữa lễ."]
+    ]
+  },
+  "vg-c4em": {
+    "segment": "VG-C4EM là báng dọc (vertical grip) cho các máy Alpha dùng pin NP-FZ100 đời sau, xem danh sách máy trên trang Sony.",
+    "audience": "Người chụp chân dung, cưới, thể thao hay cầm máy dọc.",
+    "best": "Lắp hai pin NP-FZ100, chụp lâu khoảng gấp đôi so với chỉ dùng thân máy.",
+    "points": [
+      "Cầm dọc thao tác như cầm ngang.",
+      "Thiết kế gọn, khớp với thân máy, nặng khoảng 290 g."
+    ],
+    "uses": [
+      ["Chụp chân dung", "Chụp ảnh dọc mà không phải nâng khuỷu tay."],
+      ["Chụp cưới cả ngày", "Lắp hai pin để ít phải thay pin giữa lễ."]
+    ]
+  },
+  "vg-c5": {
+    "segment": "VG-C5 là báng dọc (vertical grip) làm riêng cho α9 III.",
+    "audience": "Người chụp thể thao, báo chí bằng α9 III, hay cầm máy dọc và chụp nhiều giờ.",
+    "best": "Cầm dọc thao tác như cầm ngang, có nút C5, bánh xe trước và hai bánh xe sau L, R.",
+    "points": [
+      "Bánh xe sau bên phải có khóa, tránh xoay nhầm.",
+      "Nặng khoảng 236 g."
+    ],
+    "uses": [
+      ["Thể thao", "Chụp dọc cầu thủ mà vẫn chỉnh thông số bằng bánh xe trên báng dọc."],
+      ["Báo chí cả ngày", "Lắp thêm pin để ít phải thay pin giữa trận."]
+    ]
+  },
+  "vg-c6": {
+    "segment": "VG-C6 là báng dọc (vertical grip) cho máy Alpha dùng pin NP-SA100.",
+    "audience": "Người chụp chân dung, cưới, thể thao với máy dùng pin NP-SA100, hay cầm máy dọc.",
+    "best": "Cầm dọc thao tác như cầm ngang, chụp lâu hơn nhờ thêm pin.",
+    "points": [
+      "Chắc chắn, bền khi dùng cùng thân máy.",
+      "Hợp với người chụp nhiều giờ liền."
+    ],
+    "uses": [
+      ["Chụp chân dung", "Chụp ảnh dọc mà không phải nâng khuỷu tay."],
+      ["Chụp cưới cả ngày", "Lắp thêm pin để ít phải thay pin giữa lễ."]
+    ]
+  },
+  "vg-c77am": {
+    "segment": "VG-C77AM là báng dọc (vertical grip) cho máy ngàm A α77 và α77 II.",
+    "audience": "Người dùng α77, α77 II hay chụp dọc và chụp lâu giờ.",
+    "best": "Lắp tới hai pin NP-FM500H, máy dùng pin yếu hơn trước rồi tự chuyển sang pin còn lại.",
+    "points": [
+      "Màn hình máy báo dung lượng pin theo từng 1%.",
+      "Thiết kế hạn chế bụi và hơi ẩm.",
+      "Nặng khoảng 335 g."
+    ],
+    "uses": [
+      ["Chụp chân dung", "Chụp ảnh dọc bằng nút chụp trên báng dọc."],
+      ["Chụp sự kiện dài", "Lắp hai pin để chụp suốt buổi."]
+    ]
+  },
+  "ier-m500": {
+    "segment": "IER-M500 là tai nghe nhét tai kiểu in-ear monitor, làm cho người biểu diễn trên sân khấu.",
+    "audience": "Người quay video cần nghe kiểm tra tiếng thu mà không muốn đeo tai nghe chụp lớn.",
+    "best": "Nhỏ, nhẹ khoảng 7 g, nút tai cách âm giúp nghe rõ tiếng thu giữa nơi ồn.",
+    "points": [
+      "Màng loa 5 mm, trở kháng 16 Ω.",
+      "Kèm kẹp dây, túi đựng và nút tai cách âm.",
+      "Có màu đỏ xanh, đen và trong suốt."
+    ],
+    "uses": [
+      ["Quay vlog", "Cắm vào cổng tai nghe của máy để nghe tiếng micro khi tự quay."],
+      ["Quay sự kiện", "Đeo kín đáo khi quay sân khấu, kiểm tra tiếng có bị rè."]
+    ]
+  },
+  "mdr-7506": {
+    "segment": "MDR-7506 là tai nghe kiểm âm chuyên nghiệp gập được, dùng lâu năm trong phòng thu và ở hiện trường.",
+    "audience": "Người quay phim, thu âm cần tai nghe chụp kín để nghe kiểm tra tiếng thu.",
+    "best": "Chịu được tín hiệu lớn, gập gọn mang theo hiện trường.",
+    "points": [
+      "Màng loa 40 mm.",
+      "Dây xoắn gọn, giắc mạ vàng dùng được cả hai cỡ cổng.",
+      "Khung trượt có nấc, chỉnh vừa đầu nhanh."
+    ],
+    "uses": [
+      ["Quay phỏng vấn", "Cắm vào máy ảnh, nghe kiểm tra tiếng micro cài áo trước khi quay."],
+      ["Dựng video", "Nghe kỹ tiếng ồn nền khi dựng ở nhà."]
+    ]
+  },
+  "mdr-cd900st": {
+    "segment": "MDR-CD900ST là tai nghe kiểm âm chụp kín, quen thuộc trong phòng thu ở Nhật.",
+    "audience": "Người thu âm, dựng tiếng cần nghe đúng chi tiết, không tô màu.",
+    "best": "Tiếng rõ chi tiết, giúp nghe ra lỗi trong bản thu.",
+    "points": [
+      "Màng loa 40 mm, trở kháng 63 Ω.",
+      "Nặng khoảng 200 g.",
+      "Giắc cỡ lớn, cắm máy ảnh cần thêm đầu chuyển."
+    ],
+    "uses": [
+      ["Dựng tiếng", "Nghe lại tiếng thoại để lọc tiếng ồn, chỉnh âm lượng."],
+      ["Thu âm thoại", "Đeo khi thu giọng đọc ở nhà để nghe tiếng vọng phòng."]
+    ]
+  },
+  "mdr-ex800st": {
+    "segment": "MDR-EX800ST là tai nghe nhét tai kiểm âm cho phòng thu và sân khấu.",
+    "audience": "Người quay video cần tai nghe nhỏ gọn mà vẫn nghe đúng tiếng thu.",
+    "best": "Nhỏ, nhẹ khoảng 7 g, màng loa 16 mm cho tiếng rõ.",
+    "points": [
+      "Trở kháng 16 Ω, độ nhạy 108 dB.",
+      "Gọn hơn nhiều so với tai nghe chụp."
+    ],
+    "uses": [
+      ["Quay một mình", "Đeo khi tự quay để kiểm tra micro mà không lộ tai nghe trong khung hình."],
+      ["Du lịch", "Mang theo trong túi máy để nghe lại clip ngay tại chỗ."]
+    ]
+  },
+  "mdr-m1": {
+    "segment": "MDR-M1 là tai nghe kiểm âm chụp kín cho người làm nội dung, dải tần rất rộng.",
+    "audience": "Người làm video, podcast, nhạc cần nghe chính xác và cách âm tốt.",
+    "best": "Tiếng chính xác trên dải tần rộng, cách âm tốt để nghe rõ ở nơi ồn.",
+    "points": [
+      "Kèm hai dây 1,2 m và 2,5 m giắc 3,5 mm, thêm đầu chuyển sang giắc lớn.",
+      "Màng loa 40 mm, nặng khoảng 216 g."
+    ],
+    "uses": [
+      ["Quay ngoài hiện trường", "Dùng dây ngắn 1,2 m cắm vào máy ảnh để nghe kiểm tra tiếng."],
+      ["Dựng ở nhà", "Dùng dây dài 2,5 m với bàn dựng hay giao diện âm thanh."]
+    ]
+  },
+  "mdr-m1st": {
+    "segment": "MDR-M1ST là tai nghe kiểm âm chụp kín cho phòng thu, nghe được âm thanh độ phân giải cao.",
+    "audience": "Người thu âm, dựng tiếng cần tai nghe đúng tiếng để làm việc lâu.",
+    "best": "Tiếng rõ, chi tiết, đeo lâu vẫn dễ chịu.",
+    "points": [
+      "Màng loa 40 mm, trở kháng 24 Ω.",
+      "Nặng khoảng 215 g."
+    ],
+    "uses": [
+      ["Dựng tiếng", "Nghe lại tiếng thoại để lọc tiếng ồn, cân âm lượng."],
+      ["Thu nhạc", "Đeo khi thu nhạc cụ để tiếng tai nghe không lọt vào micro."]
+    ]
+  },
+  "mdr-mv1": {
+    "segment": "MDR-MV1 là tai nghe kiểm âm hở lưng (open-back) cho người làm nội dung, hợp làm âm thanh vòm.",
+    "audience": "Người dựng tiếng, mix nhạc, làm âm thanh không gian trong phòng yên tĩnh.",
+    "best": "Tái hiện không gian âm thanh chính xác nhờ cấu trúc hở lưng.",
+    "points": [
+      "Màng loa 40 mm, trở kháng 24 Ω, nặng khoảng 223 g.",
+      "Hở lưng nên lọt tiếng ra ngoài, không hợp đeo khi đang thu micro gần."
+    ],
+    "uses": [
+      ["Mix tiếng", "Cân tiếng thoại, nhạc nền và hiệu ứng khi dựng video."],
+      ["Quay ngoài trời", "Chọn tai nghe chụp kín như MDR-M1 để cách âm tốt hơn."]
+    ]
+  },
+  "1-4x-teleconverter": {
+    "segment": "1.4x Teleconverter (SEL14TC) là bộ nhân tiêu cự 1,4 lần cho ống tele G Master và G có hỗ trợ.",
+    "audience": "Người chụp chim, động vật, thể thao muốn thêm tầm với mà không mua ống dài hơn.",
+    "best": "Nhân tiêu cự 1,4 lần mà chỉ mất 1 stop sáng, vẫn giữ lấy nét tự động.",
+    "points": [
+      "Nặng 167 g, gắn giữa thân máy và ống kính.",
+      "Chỉ dùng với ống có hỗ trợ teleconverter, ví dụ FE 70-200mm F2.8 GM OSS II, FE 200-600mm G, FE 400mm F2.8 GM."
+    ],
+    "uses": [
+      ["Chim, động vật", "Gắn lên FE 200-600mm G để có 840 mm F9 ở đầu tele."],
+      ["Thể thao", "Gắn lên FE 70-200mm F2.8 GM OSS II để có 98–280 mm F4."]
+    ]
+  },
+  "2x-teleconverter": {
+    "segment": "2x Teleconverter (SEL20TC) là bộ nhân tiêu cự 2 lần cho ống tele G Master và G có hỗ trợ.",
+    "audience": "Người chụp chim, động vật, mặt trăng cần tầm với rất xa.",
+    "best": "Nhân đôi tiêu cự, biến ống 400 mm thành 800 mm, vẫn lấy nét tự động.",
+    "points": [
+      "Mất 2 stop sáng, cần nhiều ánh sáng hoặc ISO cao hơn.",
+      "Nặng 207 g, chỉ dùng với ống có hỗ trợ teleconverter."
+    ],
+    "uses": [
+      ["Chim xa", "Gắn lên FE 400mm F2.8 GM OSS để có 800 mm F5.6."],
+      ["Mặt trăng", "Gắn lên ống 600 mm, đặt chân máy, chụp trăng rất lớn."]
+    ]
+  },
+  "fisheye-converter-sel057fec": {
+    "segment": "Fisheye Converter SEL057FEC là ống chuyển đổi mắt cá gắn trước FE 28mm F2, đưa góc nhìn về 16 mm mắt cá.",
+    "audience": "Người dùng FE 28mm F2 muốn thêm góc mắt cá mà không mua ống riêng.",
+    "best": "Một ống FE 28mm F2 thành ống mắt cá 16 mm chỉ bằng cách vặn thêm bộ chuyển phía trước.",
+    "points": [
+      "Chỉ dùng với FE 28mm F2.",
+      "Nặng 418 g, vẫn lấy nét tự động."
+    ],
+    "uses": [
+      ["Thể thao mạo hiểm", "Đặt máy sát ván trượt, xe đạp cho hình cong ấn tượng."],
+      ["Kiến trúc sáng tạo", "Chụp ngửa lên mái vòm, cầu thang xoắn."]
+    ]
+  },
+  "fisheye-converter-vcl-ecf2": {
+    "segment": "Fisheye Converter VCL-ECF2 là ống chuyển đổi mắt cá cho ống pancake APS-C E 16mm F2.8 và E 20mm F2.8.",
+    "audience": "Người dùng ống pancake E 16mm hoặc E 20mm muốn thử góc mắt cá.",
+    "best": "Thêm góc mắt cá cho ống pancake nhỏ, gọn hơn nhiều so với mua ống mắt cá riêng.",
+    "points": [
+      "Nặng 150 g.",
+      "Chỉ dùng với E 16mm F2.8 và E 20mm F2.8."
+    ],
+    "uses": [
+      ["Ảnh vui, ảnh nhóm", "Đặt máy gần nhóm bạn, chụp từ dưới lên."],
+      ["Trượt ván, xe đạp", "Đặt máy sát chủ thể để có hình cong mạnh."]
+    ]
+  },
+  "ultra-wide-converter-sel075uwc": {
+    "segment": "Ultra Wide Converter SEL075UWC là ống chuyển đổi góc siêu rộng 0,75 lần gắn trước FE 28mm F2, đưa góc nhìn về 21 mm.",
+    "audience": "Người dùng FE 28mm F2 cần góc rộng hơn cho phong cảnh, kiến trúc.",
+    "best": "Một ống FE 28mm F2 thành ống 21 mm, không phải mang thêm ống góc rộng.",
+    "points": [
+      "Chỉ dùng với FE 28mm F2.",
+      "Nặng 267 g, vẫn lấy nét tự động."
+    ],
+    "uses": [
+      ["Phong cảnh", "Gắn khi cần lấy thêm bầu trời, tiền cảnh."],
+      ["Nội thất", "Chụp phòng hẹp, giữ máy thẳng để tường không nghiêng."]
+    ]
+  },
+  "ultra-wide-converter-vcl-ecu2": {
+    "segment": "Ultra Wide Converter VCL-ECU2 là ống chuyển đổi góc siêu rộng cho ống pancake APS-C E 16mm F2.8 và E 20mm F2.8.",
+    "audience": "Người dùng ống pancake E 16mm hoặc E 20mm cần góc rộng hơn.",
+    "best": "Thêm góc siêu rộng cho ống pancake chỉ với 125 g.",
+    "points": [
+      "Chỉ dùng với E 16mm F2.8 và E 20mm F2.8.",
+      "Gắn vặn phía trước ống, tháo lắp nhanh."
+    ],
+    "uses": [
+      ["Phong cảnh du lịch", "Gắn khi cảnh quá rộng so với ống pancake."],
+      ["Vlog", "Gắn lên E 16mm F2.8 để tự quay góc rộng hơn."]
+    ]
+  },
+  "cea-m": {
+    "segment": "CEA-M là dòng thẻ CFexpress Type A dung lượng lớn, 960 GB và 1920 GB.",
+    "audience": "Người quay video dài với máy có khe CFexpress Type A.",
+    "best": "Dung lượng rất lớn, ghi video ổn định trong thời gian dài.",
+    "points": [
+      "Đọc tối đa 800 MB/s, ghi tối đa 700 MB/s.",
+      "Kèm hộp đựng thẻ, đã ngừng sản xuất."
+    ],
+    "uses": [
+      ["Quay sự kiện dài", "Quay cả buổi hội thảo hay biểu diễn trên một thẻ."],
+      ["Chép thẻ", "Dùng đầu đọc MRW-G3 để chép nhanh dung lượng lớn."]
+    ]
+  },
+  "ceb-g": {
+    "segment": "CEB-G là dòng thẻ CFexpress Type B tốc độ cao, từ 128 GB tới 1920 GB.",
+    "audience": "Người dùng máy có khe CFexpress Type B, chụp liên tiếp RAW hay quay 4K bitrate cao.",
+    "best": "Đọc tối đa 1850 MB/s, ghi tối đa 1750 MB/s, xả bộ nhớ đệm nhanh khi chụp liên tiếp.",
+    "points": [
+      "Nhiều dung lượng để chọn theo nhu cầu.",
+      "Hợp với cả ảnh RAW liên tiếp lẫn video 4K."
+    ],
+    "uses": [
+      ["Thể thao", "Chụp liên tiếp RAW lâu hơn mà máy không bị chậm vì đầy bộ nhớ đệm."],
+      ["Chép thẻ", "Dùng đầu đọc MRW-G1 để chép nhanh."]
+    ]
+  },
+  "sf-m": {
+    "segment": "SF-M là dòng thẻ SD UHS-II, U3, Class 10, dung lượng 32 GB tới 128 GB.",
+    "audience": "Người dùng máy khe SD chụp liên tiếp và quay 4K, như ZV-E10, α6400.",
+    "best": "Đọc tối đa 260 MB/s, chép ảnh ra máy tính nhanh khi dùng đầu đọc UHS-II.",
+    "points": [
+      "Ghi tối đa 100 MB/s, đủ cho video 4K 100 Mbps.",
+      "Dùng được trong máy chỉ hỗ trợ UHS-I."
+    ],
+    "uses": [
+      ["Quay 4K", "Chọn thẻ 64 GB hoặc 128 GB để quay cả buổi."],
+      ["Chép file preset", "Chép bộ file M1–M4 vào thư mục đúng trên thẻ rồi cắm vào máy."]
+    ]
+  },
+  "sf-mt": {
+    "segment": "SF-M Tough là dòng thẻ SD UHS-II, U3, Class 10 thân cứng, chống nước, chống bụi, 64 GB tới 512 GB.",
+    "audience": "Người chụp ngoài trời, du lịch, thể thao, cần thẻ bền.",
+    "best": "Thân thẻ liền khối, chịu va đập và uốn tốt hơn thẻ SD thường.",
+    "points": [
+      "Đọc tối đa 277 MB/s, ghi tối đa 150 MB/s.",
+      "Dung lượng tới 512 GB cho video dài."
+    ],
+    "uses": [
+      ["Du lịch, leo núi", "Dùng làm thẻ chính khi đi nơi ẩm, bụi."],
+      ["Quay 4K", "Ghi đủ nhanh cho video 4K bitrate cao trên máy khe SD."]
+    ]
+  },
+  "sf-uz": {
+    "segment": "SF-UZ là dòng thẻ SD UHS-I, U3, Class 10, dung lượng 16 GB tới 64 GB.",
+    "audience": "Người mới dùng máy như ZV-E10, α6400 cần thẻ đủ nhanh cho video 4K.",
+    "best": "Đạt chuẩn U3, đủ ghi video 4K 100 Mbps.",
+    "points": [
+      "Đọc tối đa 95 MB/s, ghi tối đa 90 MB/s.",
+      "Dung lượng nhỏ, hợp làm thẻ dự phòng."
+    ],
+    "uses": [
+      ["Quay 4K", "Chọn thẻ 64 GB để quay đủ một buổi."],
+      ["Thẻ dự phòng", "Để sẵn trong túi máy khi thẻ chính đầy."]
+    ]
+  },
+  "c-100": {
+    "segment": "C-100 là micro tụ điện phòng thu hai màng thu (cao và trầm), đổi được hướng thu.",
+    "audience": "Người thu giọng hát, nhạc cụ, giọng đọc chất lượng cao ở phòng thu.",
+    "best": "Hai màng thu riêng cho tiếng cao và tiếng trầm, tiếng rộng và đầy.",
+    "points": [
+      "Hợp thu âm độ phân giải cao.",
+      "Nặng khoảng 290 g, cần nguồn phantom 48 V."
+    ],
+    "uses": [
+      ["Thu giọng đọc", "Thu lồng tiếng cho video qua giao diện âm thanh có nguồn phantom."],
+      ["Thu nhạc cụ", "Đổi hướng thu cho hợp với nhạc cụ và phòng."]
+    ]
+  },
+  "c-80": {
+    "segment": "C-80 là micro tụ điện một hướng, thu giọng hát, nhạc cụ và giọng đọc tại nhà.",
+    "audience": "Người làm podcast, lồng tiếng video, thu nhạc ở phòng thu tại nhà.",
+    "best": "Dùng màng thu phát triển từ C-100, độ nhạy cao, tiếng nổi rõ.",
+    "points": [
+      "Kèm giá treo chống rung và hộp đựng.",
+      "Nặng khoảng 215 g, cần nguồn phantom 48 V."
+    ],
+    "uses": [
+      ["Lồng tiếng video", "Đặt micro trên giá treo, nói cách micro một gang tay."],
+      ["Podcast", "Thu giọng qua giao diện âm thanh vào máy tính."]
+    ]
+  },
+  "ecm-100n": {
+    "segment": "ECM-100N là micro tụ điện electret đa hướng, thu cả tiếng trực tiếp và tiếng vọng của không gian.",
+    "audience": "Người thu âm không gian, dàn nhạc, hội trường ở chất lượng cao.",
+    "best": "Thu tiếng không tô màu, tới cả dải tần rất cao.",
+    "points": [
+      "Có bản ECM-100NMP gồm hai micro số sê-ri liền nhau để thu stereo.",
+      "Kèm giá kẹp, mút chắn gió, đầu chuyển chân và hộp đựng."
+    ],
+    "uses": [
+      ["Thu hòa nhạc", "Đặt cặp micro trước sân khấu để thu cả tiếng phòng."],
+      ["Thu tiếng môi trường", "Thu tiếng không gian cho phim tài liệu."]
+    ]
+  },
+  "ecm-100u": {
+    "segment": "ECM-100U là micro tụ điện electret một hướng, thu nhạc cụ ở chất lượng cao.",
+    "audience": "Người thu nhạc cụ, giọng hát cần tiếng nguyên bản, không tô màu.",
+    "best": "Thu đúng đặc trưng của nhạc cụ, ít lẫn tiếng phía sau.",
+    "points": [
+      "Có bản ECM-100UMP gồm hai micro số sê-ri liền nhau để thu stereo.",
+      "Kèm giá kẹp, mút chắn gió, đầu chuyển chân và hộp đựng."
+    ],
+    "uses": [
+      ["Thu guitar, piano", "Hướng micro vào nhạc cụ, cách khoảng 30 cm."],
+      ["Quay biểu diễn", "Thu tiếng riêng rồi ghép với hình quay bằng máy ảnh."]
+    ]
+  },
+  "ecm-b10": {
+    "segment": "ECM-B10 là micro shotgun nhỏ gọn ba hướng thu, gắn hot shoe Multi Interface có truyền tiếng số.",
+    "audience": "Người vlog, quay phỏng vấn với máy có hot shoe truyền tiếng số, xem danh sách máy trên trang Sony.",
+    "best": "Một micro ba hướng thu: siêu định hướng, một hướng và đa hướng, chỉ nặng khoảng 72 g.",
+    "points": [
+      "Không cần dây, không cần pin.",
+      "Tiếng truyền dạng số nên ít nhiễu."
+    ],
+    "uses": [
+      ["Vlog", "Chọn hướng thu phía sau để thu giọng mình khi tự quay."],
+      ["Phỏng vấn", "Chọn siêu định hướng để thu giọng người trước máy, giảm tiếng xung quanh."]
+    ]
+  },
+  "ecm-b1m": {
+    "segment": "ECM-B1M là micro shotgun đổi hướng thu, gắn hot shoe Multi Interface có truyền tiếng số.",
+    "audience": "Người quay phỏng vấn, sự kiện với máy có hot shoe truyền tiếng số.",
+    "best": "8 màng thu và bộ xử lý tín hiệu cho ba hướng thu trong một micro.",
+    "points": [
+      "Không cần dây, không cần pin.",
+      "Nặng khoảng 77 g."
+    ],
+    "uses": [
+      ["Phỏng vấn", "Chọn siêu định hướng để thu giọng người trước máy."],
+      ["Quay sự kiện", "Chọn đa hướng để thu cả tiếng không khí xung quanh."]
+    ]
+  },
+  "ecm-cg60": {
+    "segment": "ECM-CG60 là micro shotgun siêu định hướng, thu rõ tiếng ở phía trước.",
+    "audience": "Người quay phỏng vấn, phim ngắn cần thu tiếng nguồn chính, ít lẫn tiếng xung quanh.",
+    "best": "Kèm giá giảm rung, hạn chế tiếng tay cầm và tiếng máy.",
+    "points": [
+      "Dài khoảng 217 mm.",
+      "Một số máy quay Handycam cần thêm giá VCT-55LH."
+    ],
+    "uses": [
+      ["Phỏng vấn", "Gắn trên máy, hướng thẳng vào người nói."],
+      ["Phim ngắn", "Gắn lên cần micro, đưa sát người nói ngoài khung hình."]
+    ]
+  },
+  "ecm-g1": {
+    "segment": "ECM-G1 là micro shotgun siêu nhỏ, màng thu lớn, ít nhiễu, cắm cổng micro 3,5 mm.",
+    "audience": "Người vlog với máy nhỏ như ZV-E10, α6400, cần micro gọn mà tốt hơn micro trong máy.",
+    "best": "Chỉ nặng khoảng 34 g mà màng thu lớn, tiếng rõ, ít nhiễu.",
+    "points": [
+      "Cỡ khoảng 28 × 50,8 × 48,5 mm.",
+      "Gắn lên hot shoe, cắm dây vào cổng micro của máy."
+    ],
+    "uses": [
+      ["Vlog", "Gắn lên hot shoe, cắm cổng micro, quay mặt micro về phía người nói."],
+      ["Phỏng vấn ngắn", "Đứng gần người nói, thu giọng rõ hơn micro trong máy."]
+    ]
+  },
+  "ecm-gz1m": {
+    "segment": "ECM-GZ1M là micro shotgun gắn hot shoe Multi Interface, thu tiếng theo hướng ống kính.",
+    "audience": "Người quay video với máy Alpha, Handycam, Cyber-shot có hot shoe Multi Interface.",
+    "best": "Lấy nguồn qua hot shoe, không cần pin, không cần dây.",
+    "points": [
+      "Nhỏ nhẹ, khoảng 45 g.",
+      "Một số máy không tương thích, xem danh sách máy trên trang Sony."
+    ],
+    "uses": [
+      ["Quay gia đình", "Gắn lên máy, thu tiếng người ở phía trước rõ hơn micro trong máy."],
+      ["Quay sự kiện", "Thu tiếng sân khấu khi đứng ở xa."]
+    ]
+  },
+  "ecm-l1": {
+    "segment": "ECM-L1 là micro cài áo (lavalier) cao cấp, đa hướng.",
+    "audience": "Người quay phỏng vấn, phim tài liệu, podcast có hình cần giọng nói trung thực.",
+    "best": "Thân đồng thau tiện nguyên khối và dây đồng không oxy cho tiếng rõ, bền.",
+    "points": [
+      "Rất nhỏ, khó thấy trên áo.",
+      "Kết nối được với nhiều loại máy và bộ phát."
+    ],
+    "uses": [
+      ["Phỏng vấn", "Cài micro ngang ngực, cách miệng một gang tay."],
+      ["Quay không dây", "Nối với bộ phát không dây để người nói đi lại thoải mái."]
+    ]
+  },
+  "ecm-m1": {
+    "segment": "ECM-M1 là micro shotgun nhỏ gọn có 8 chế độ thu, gắn hot shoe Multi Interface có truyền tiếng số.",
+    "audience": "Người vlog, quay phỏng vấn, quay sự kiện cần một micro cho nhiều tình huống.",
+    "best": "8 chế độ thu đổi bằng một núm xoay, chọn đúng vùng tiếng cần thu.",
+    "points": [
+      "Không cần dây, không cần pin với máy tương thích.",
+      "Nặng khoảng 65 g."
+    ],
+    "uses": [
+      ["Vlog", "Chọn chế độ thu phía sau để thu giọng mình khi tự quay."],
+      ["Phỏng vấn", "Chọn chế độ siêu định hướng để thu người trước máy."]
+    ]
+  },
+  "ecm-pcv80u": {
+    "segment": "ECM-PCV80U là micro tụ điện thu giọng cho máy tính, kèm hộp âm thanh USB.",
+    "audience": "Người mới làm podcast, lồng tiếng video, livestream trên máy tính.",
+    "best": "Cắm USB là dùng được, kèm đủ chân bàn, giá kẹp và dây.",
+    "points": [
+      "Kèm hộp âm thanh USB, dây micro 2 m và dây USB 0,5 m.",
+      "Một hướng, giảm tiếng phía sau."
+    ],
+    "uses": [
+      ["Lồng tiếng video", "Đặt micro trên chân bàn, thu giọng thẳng vào phần mềm dựng."],
+      ["Livestream", "Dùng làm micro giọng nói khi phát trực tiếp từ máy tính."]
+    ]
+  },
+  "ecm-s1": {
+    "segment": "ECM-S1 là micro không dây kiêm micro livestream, nhỏ gọn, đa hướng.",
+    "audience": "Người quay video, livestream trong nhà và ngoài trời với máy Sony có hot shoe Multi Interface.",
+    "best": "Kết nối không dây với bộ thu gắn trên hot shoe Multi Interface của máy Sony.",
+    "points": [
+      "Nhỏ nhẹ, khoảng 157 g.",
+      "Dùng được cả khi quay và khi livestream."
+    ],
+    "uses": [
+      ["Livestream", "Đặt micro gần người nói, máy ảnh ở xa vẫn nhận tiếng rõ."],
+      ["Quay ngoài trời", "Đặt micro gần nguồn tiếng, máy đứng xa không cần dây."]
+    ]
+  },
+  "ecm-tl3": {
+    "segment": "ECM-TL3 là micro nhét tai ghi âm cuộc gọi điện thoại, thu cả giọng mình và giọng người bên kia.",
+    "audience": "Người làm báo, làm nội dung cần ghi lại phỏng vấn qua điện thoại bằng máy ghi âm.",
+    "best": "Thu giọng mình rõ nhờ truyền âm qua xương, không cần pin.",
+    "points": [
+      "Kèm nút tai cỡ S, M, L.",
+      "Nặng khoảng 8 g."
+    ],
+    "uses": [
+      ["Phỏng vấn qua điện thoại", "Đeo vào tai đang nghe điện thoại, cắm vào máy ghi âm."],
+      ["Ghi chú cuộc gọi", "Ghi lại cuộc gọi làm việc để chép lại nội dung sau."]
+    ]
+  },
+  "ecm-w1m": {
+    "segment": "ECM-W1M là micro không dây Bluetooth, bộ thu gắn hot shoe Multi Interface.",
+    "audience": "Người quay video gia đình, sự kiện với máy Sony đời trước có hot shoe Multi Interface.",
+    "best": "Bộ thu lấy nguồn qua hot shoe, thu tiếng ở xa máy.",
+    "points": [
+      "Nhỏ nhẹ, khoảng 19 g.",
+      "Một số máy không tương thích, xem danh sách máy trên trang Sony."
+    ],
+    "uses": [
+      ["Quay trẻ em", "Cho micro vào túi áo của bé, đứng xa vẫn thu rõ tiếng."],
+      ["Thuyết trình", "Đặt micro gần người nói, máy quay từ cuối phòng."]
+    ]
+  },
+  "ecm-w3": {
+    "segment": "ECM-W3 là bộ micro không dây hai kênh: một bộ thu và hai bộ phát kiêm micro.",
+    "audience": "Người quay phỏng vấn hai người, podcast có hình, vlog đôi.",
+    "best": "Thu giọng hai người cùng lúc vào một bộ thu trên máy.",
+    "points": [
+      "Micro đa hướng tín hiệu nhiễu thấp, có bộ lọc giảm tiếng ồn.",
+      "Mỗi bộ phát nặng khoảng 17 g."
+    ],
+    "uses": [
+      ["Phỏng vấn hai người", "Cài mỗi người một bộ phát ngang ngực."],
+      ["Vlog đôi", "Hai người đi lại thoải mái mà tiếng vẫn rõ."]
+    ]
+  },
+  "ecm-w3s": {
+    "segment": "ECM-W3S là bộ micro không dây một kênh: một bộ thu và một bộ phát kiêm micro.",
+    "audience": "Người vlog, quay phỏng vấn một người, giảng dạy trực tuyến.",
+    "best": "Thu giọng một người rõ ràng khi đứng xa máy.",
+    "points": [
+      "Micro đa hướng tín hiệu nhiễu thấp, có bộ lọc giảm tiếng ồn.",
+      "Bộ phát nặng khoảng 17 g."
+    ],
+    "uses": [
+      ["Vlog đi bộ", "Cài bộ phát lên cổ áo, đặt máy xa để quay toàn cảnh."],
+      ["Giảng dạy", "Cài micro khi đứng trước bảng, máy quay từ xa."]
+    ]
+  },
+  "ecm-w5": {
+    "segment": "ECM-W5 là bộ micro không dây gồm hai bộ phát kiêm micro và một bộ thu, ghi tối đa 4 kênh tiếng.",
+    "audience": "Người quay phỏng vấn hai người, podcast có hình, vlog cần tiếng an toàn.",
+    "best": "Ghi tiếng 32-bit float, tiếng nói nhỏ hay tiếng hét bất ngờ đều chỉnh lại được khi dựng.",
+    "points": [
+      "Micro đa hướng gắn sẵn trong bộ phát.",
+      "Mỗi bộ phát nặng khoảng 27 g."
+    ],
+    "uses": [
+      ["Phỏng vấn hai người", "Cài mỗi người một bộ phát, tách hai giọng ra hai kênh để dựng."],
+      ["Vlog ngoài trời", "Cài bộ phát lên cổ áo, đặt máy xa để quay toàn cảnh."]
+    ]
+  },
+  "ecm-w5r": {
+    "segment": "ECM-W5R là bộ thu bán rời của hệ micro không dây ECM-W5, nghe kiểm tra được qua tai nghe Bluetooth LE Audio của Sony.",
+    "audience": "Người đã có bộ phát ECM-W5T cần thêm bộ thu, hoặc muốn nghe kiểm tra tiếng không dây.",
+    "best": "Nghe kiểm tra tiếng thu qua tai nghe không dây của Sony có Bluetooth LE Audio.",
+    "points": [
+      "Gắn trên máy ảnh, nặng khoảng 35 g.",
+      "Dùng cùng bộ phát ECM-W5T."
+    ],
+    "uses": [
+      ["Quay một mình", "Đeo tai nghe không dây để nghe tiếng mà không vướng dây với máy."],
+      ["Thêm máy quay", "Gắn bộ thu thứ hai lên máy khác để quay nhiều góc."]
+    ]
+  },
+  "ecm-w5t": {
+    "segment": "ECM-W5T là bộ phát kiêm micro bán rời của hệ ECM-W5, có bộ nhớ trong 64 GB.",
+    "audience": "Người cần thêm bộ phát, hoặc muốn ghi âm riêng trên micro làm bản dự phòng.",
+    "best": "Tự ghi âm 32-bit float vào bộ nhớ trong, có bản dự phòng khi sóng không dây bị nhiễu.",
+    "points": [
+      "Micro đa hướng, nặng khoảng 27 g.",
+      "Dùng được như máy ghi âm riêng, không cần bộ thu."
+    ],
+    "uses": [
+      ["Phỏng vấn quan trọng", "Bật ghi âm trong bộ phát để có bản dự phòng."],
+      ["Ghi âm riêng", "Cài micro lên người nói, ghép tiếng vào video khi dựng."]
+    ]
+  },
+  "clm-fhd5": {
+    "segment": "CLM-FHD5 là màn hình rời 5 inch Full HD, gắn lên máy để lấy nét và kiểm tra sáng.",
+    "audience": "Người quay video cần màn hình lớn và rõ hơn màn hình máy, nhất là khi quay S-Log.",
+    "best": "Có phóng to, peaking và hỗ trợ hiển thị S-Log để kiểm tra nét, sáng ngay khi quay.",
+    "points": [
+      "Hai công cụ hỗ trợ kiểm tra phơi sáng.",
+      "Nặng khoảng 270 g, xoay đặt được nhiều góc."
+    ],
+    "uses": [
+      ["Quay S-Log", "Bật hỗ trợ hiển thị S-Log để nhìn hình gần với màu sau khi chỉnh."],
+      ["Lấy nét tay", "Bật peaking và phóng to khi quay ống lấy nét tay."]
+    ]
+  },
+  "clm-v55": {
+    "segment": "CLM-V55 là màn hình rời cắm HDMI, gắn lên máy để lấy nét chính xác ở nhiều góc.",
+    "audience": "Người quay video với máy có cổng HDMI cần màn hình thứ hai.",
+    "best": "Đặt màn hình ở vị trí và góc tùy ý, lấy nét chính xác hơn.",
+    "points": [
+      "Dùng được với máy ảnh ống kính rời và máy quay có cổng HDMI.",
+      "Không gắn được vào Smart Accessory Terminal, một số chức năng tùy cổng HDMI của máy."
+    ],
+    "uses": [
+      ["Quay góc thấp", "Xoay màn hình lên để nhìn khi đặt máy sát mặt đất."],
+      ["Người hỗ trợ", "Gắn màn hình để người kéo nét nhìn hình trong khi người quay cầm máy."]
+    ]
+  },
+  "acc-qz1k": {
+    "segment": "ACC-QZ1K là bộ kit gồm bộ sạc BC-QZ1 và một pin NP-FZ100.",
+    "audience": "Người mới mua máy dùng pin NP-FZ100 như α7 IV, α7C II, cần pin dự phòng và sạc rời cùng lúc.",
+    "best": "Có ngay pin thứ hai và bộ sạc nhanh trong một hộp.",
+    "points": [
+      "BC-QZ1 sạc nhanh pin NP-FZ100.",
+      "NP-FZ100 dung lượng 16,4 Wh, nặng khoảng 83 g."
+    ],
+    "uses": [
+      ["Chụp cả ngày", "Dùng một pin, sạc pin kia, đổi pin giữa buổi."],
+      ["Du lịch", "Sạc pin rời qua đêm, không phải cắm cả máy."]
+    ]
+  },
+  "acc-trw": {
+    "segment": "ACC-TRW là bộ kit gồm bộ sạc BC-TRW và một pin NP-FW50.",
+    "audience": "Người mới mua ZV-E10, α6400 hay máy khác dùng pin NP-FW50.",
+    "best": "Có ngay pin thứ hai và bộ sạc rời nhỏ gọn trong một hộp.",
+    "points": [
+      "Đèn LED báo rõ mức sạc.",
+      "Pin báo dung lượng còn lại theo từng 1% trên màn hình máy."
+    ],
+    "uses": [
+      ["Vlog cả ngày", "Mang hai pin đầy, quay hết pin này thì thay pin kia."],
+      ["Du lịch", "Sạc pin rời qua đêm, không phải cắm cả máy."]
+    ]
+  },
+  "acc-vpt3xk": {
+    "segment": "ACC-VPT3XK là bộ kit gồm tay cầm GP-VPT3 và một pin NP-BX1.",
+    "audience": "Người dùng máy compact dùng pin NP-BX1 như ZV-1, RX100, mới bắt đầu vlog.",
+    "best": "Có ngay tay cầm ba trong một và pin dự phòng trong một hộp.",
+    "points": [
+      "Tay cầm có điều khiển tháo rời, mở chân thành chân máy mini.",
+      "Tay cầm có màu đen và màu trắng."
+    ],
+    "uses": [
+      ["Vlog cầm tay", "Cầm tay cầm, bấm quay ngay dưới ngón cái, hết pin thì thay pin dự phòng."],
+      ["Chụp ảnh nhóm", "Mở chân, đặt máy, tháo điều khiển ra rồi vào khung hình bấm chụp."]
+    ]
+  },
+  "acc-vpt3zk": {
+    "segment": "ACC-VPT3ZK là bộ kit gồm tay cầm GP-VPT3 và một pin NP-FZ100.",
+    "audience": "Người dùng máy dùng pin NP-FZ100 như α7C II, α7 IV, mới bắt đầu vlog hoặc quay cầm tay.",
+    "best": "Có ngay tay cầm ba trong một và pin dự phòng dung lượng lớn trong một hộp.",
+    "points": [
+      "Tay cầm có điều khiển tháo rời, mở chân thành chân máy mini.",
+      "Tay cầm có màu đen và màu trắng."
+    ],
+    "uses": [
+      ["Vlog du lịch", "Quay cả ngày bằng hai pin, bấm quay trên tay cầm."],
+      ["Quay để bàn", "Mở chân, đặt máy, bấm điều khiển từ xa."]
+    ]
+  },
+  "acc-zd1k": {
+    "segment": "ACC-ZD1K là bộ kit gồm bộ sạc đôi BC-ZD1 và một pin NP-FZ100.",
+    "audience": "Người dùng máy dùng pin NP-FZ100 muốn có pin dự phòng và sạc hai pin cùng lúc.",
+    "best": "Sạc nhanh hai pin NP-FZ100 cùng lúc qua USB Power Delivery.",
+    "points": [
+      "Không kèm cục sạc USB PD và dây USB, cần dùng cái có sẵn.",
+      "NP-FZ100 dung lượng 16,4 Wh."
+    ],
+    "uses": [
+      ["Chụp cưới, sự kiện", "Sạc hai pin vừa dùng trong giờ nghỉ."],
+      ["Đi công tác", "Dùng chung cục sạc USB PD của máy tính xách tay."]
+    ]
+  },
+  "fa-shc1m": {
+    "segment": "FA-SHC1M là nắp đậy hot shoe Multi Interface, cùng loại với nắp đi kèm một số máy Sony.",
+    "audience": "Người dùng máy có hot shoe Multi Interface bị mất nắp đậy.",
+    "best": "Che chân tiếp xúc của hot shoe, giữ sạch bụi, tránh trầy.",
+    "points": [
+      "Dùng cho máy Alpha ngàm E, ngàm A, máy compact và máy quay có hot shoe Multi Interface.",
+      "Nên có dư một cái trong túi máy."
+    ],
+    "uses": [
+      ["Cất máy", "Đậy nắp khi không gắn micro hay đèn flash."],
+      ["Đi mưa, đi biển", "Đậy nắp để hơi nước và cát không bám vào chân tiếp xúc."]
+    ]
+  },
+  "vmc-sa1": {
+    "segment": "VMC-SA1 là cáp nối dài hot shoe Multi Interface, dùng cho phụ kiện âm thanh.",
+    "audience": "Người dùng XLR-A4 hoặc phụ kiện hot shoe khác nhưng cần để hot shoe của máy trống cho đèn, màn hình.",
+    "best": "Đặt bộ chuyển XLR ở vị trí khác trên khung máy, vẫn nối số với máy qua hot shoe.",
+    "points": [
+      "Dài khoảng 600 mm.",
+      "Nặng khoảng 93 g."
+    ],
+    "uses": [
+      ["Quay với khung máy (cage)", "Gắn XLR-A4 lên tay cầm trên của khung, nối cáp vào hot shoe."],
+      ["Cân bằng gimbal", "Đặt bộ chuyển XLR ngoài gimbal để máy nhẹ và dễ cân bằng hơn."]
+    ]
+  },
+  "rm-vpr1": {
+    "segment": "RM-VPR1 là điều khiển có dây cắm cổng Multi, bấm chụp, quay và zoom từ xa.",
+    "audience": "Người chụp phong cảnh, phơi sáng lâu, chụp sao, quay timelapse trên chân máy.",
+    "best": "Có khóa nút chụp để phơi sáng Bulb lâu mà không cần giữ tay.",
+    "points": [
+      "Kèm cáp cho cổng Remote của máy ngàm A đời trước, chụp ảnh được.",
+      "Kèm kẹp để gắn lên chân máy."
+    ],
+    "uses": [
+      ["Chụp đêm, chụp sao", "Đặt Bulb, khóa nút chụp, đếm thời gian rồi mở khóa."],
+      ["Chụp sản phẩm", "Bấm chụp bằng điều khiển để máy không rung khi chạm tay."]
+    ]
+  },
+  "rmt-dslr2": {
+    "segment": "RMT-DSLR2 là điều khiển hồng ngoại không dây, có nút bắt đầu và dừng quay video.",
+    "audience": "Người dùng máy có mắt nhận hồng ngoại, cần bấm máy từ xa khi tự chụp hay quay.",
+    "best": "Nhỏ nhẹ khoảng 27 g, có nút quay video riêng.",
+    "points": [
+      "Ngoài nút chụp, hẹn giờ và quay video, các nút khác chỉ dùng khi xem lại ảnh.",
+      "Cần đứng trước máy, hướng về mắt nhận hồng ngoại."
+    ],
+    "uses": [
+      ["Ảnh gia đình", "Đặt máy trên chân, vào khung hình rồi bấm chụp."],
+      ["Quay một mình", "Bấm quay khi đã đứng đúng vị trí trước máy."]
+    ]
+  },
+  "rmt-vp2": {
+    "segment": "RMT-VP2 là điều khiển không dây Bluetooth, chụp và quay từ xa khoảng 10 m.",
+    "audience": "Người tự chụp, vlog, chụp ảnh nhóm, chụp chân máy với máy Sony có Bluetooth.",
+    "best": "Kết nối Bluetooth ổn định hơn hồng ngoại, không cần hướng điều khiển về phía máy.",
+    "points": [
+      "Điều khiển chụp ảnh, quay video và các thao tác khác của máy.",
+      "Nặng khoảng 30 g."
+    ],
+    "uses": [
+      ["Ảnh nhóm", "Đặt máy trên chân, vào khung hình rồi bấm chụp, giấu điều khiển trong tay."],
+      ["Chụp động vật", "Đặt máy gần chỗ chim đậu, đứng xa bấm chụp."]
+    ]
+  },
+  "adp-ama": {
+    "segment": "ADP-AMA là bộ chuyển chân đế, cho phép gắn phụ kiện hot shoe Multi Interface lên máy có chân Auto-lock đời cũ.",
+    "audience": "Người dùng máy ngàm A đời cũ có chân Auto-lock muốn dùng đèn flash, micro đời mới.",
+    "best": "Dùng lại được phụ kiện Multi Interface trên máy đời cũ.",
+    "points": [
+      "Cùng loại với bộ chuyển đi kèm HVL-F60M và HVL-RL1.",
+      "Đã ngừng bán tại cửa hàng Sony."
+    ],
+    "uses": [
+      ["Máy ngàm A đời cũ", "Gắn bộ chuyển lên máy, rồi gắn đèn flash đời mới lên bộ chuyển."],
+      ["Mua đèn mới", "Giữ lại bộ chuyển để dùng chung đèn cho máy cũ và máy mới."]
+    ]
+  },
+  "adp-maa": {
+    "segment": "ADP-MAA là bộ chuyển chân đế, cho phép gắn phụ kiện chân Auto-lock đời cũ lên máy có hot shoe Multi Interface.",
+    "audience": "Người có đèn flash Sony hay Minolta chân Auto-lock muốn dùng với máy Alpha đời mới.",
+    "best": "Dùng lại đèn flash đời cũ trên máy ngàm E và máy ngàm A đời mới.",
+    "points": [
+      "Cùng loại với bộ chuyển đi kèm α99.",
+      "Dùng được với nhiều dòng máy có hot shoe Multi Interface."
+    ],
+    "uses": [
+      ["Dùng lại đèn cũ", "Gắn bộ chuyển lên hot shoe, rồi gắn đèn flash cũ lên bộ chuyển."],
+      ["Đèn rời", "Gắn đèn cũ lên bộ thu FA-WRR1 qua bộ chuyển khi cần."]
+    ]
+  },
+  "sl-m": {
+    "segment": "SL-M là dòng ổ SSD di động chắc chắn, dung lượng 500 GB, 1 TB và 2 TB.",
+    "audience": "Người chụp, quay nhiều cần sao lưu thẻ nhớ ngay tại hiện trường.",
+    "best": "Đọc và ghi tối đa khoảng 1000 MB/s, chép thẻ đầy nhanh.",
+    "points": [
+      "Kèm dây USB Type-C sang Type-C và Type-C sang Type-A.",
+      "Thân chắc, chịu được mang đi hiện trường."
+    ],
+    "uses": [
+      ["Sao lưu tại chỗ", "Chép thẻ sang SSD trước khi format thẻ để chụp tiếp."],
+      ["Dựng phim", "Dựng thẳng từ SSD để máy tính không đầy ổ."]
+    ]
+  },
+  "vct-mp1": {
+    "segment": "VCT-MP1 là chân máy một chân (monopod) đa năng, dùng được bốn kiểu.",
+    "audience": "Người chụp sự kiện, du lịch, vlog cần một món thay cho cả chân máy và gậy cầm tay.",
+    "best": "Đổi chiều dài từ 585 mm tới 1535 mm, kèm đầu bi và chân mini tháo rời.",
+    "points": [
+      "Chịu máy nặng tới 2 kg.",
+      "Nặng khoảng 935 g."
+    ],
+    "uses": [
+      ["Chụp sự kiện", "Dùng làm chân một chân để đỡ máy gắn ống tele."],
+      ["Vlog, quay cao", "Gắn chân mini, dựng đứng để quay từ trên cao."]
+    ]
+  },
+  "vct-p300": {
+    "segment": "VCT-P300 là chân máy du lịch gấp gọn, chân bằng hợp kim magie.",
+    "audience": "Người chụp phong cảnh, du lịch cần chân máy nhẹ mà vững.",
+    "best": "Chân gấp ngược nên rất gọn khi mang theo, nhẹ mà cứng nhờ hợp kim magie.",
+    "points": [
+      "Chân kéo dài tối đa 6 đoạn.",
+      "Có chức năng tiện cho chụp ảnh, dựng chân nhanh."
+    ],
+    "uses": [
+      ["Chụp phong cảnh", "Dựng chân thấp để chụp tiền cảnh, phơi sáng lâu khi hoàng hôn."],
+      ["Du lịch", "Gấp gọn, buộc ngoài ba lô."]
+    ]
+  },
+  "fda-ep10": {
+    "segment": "FDA-EP10 là miếng che mắt (eyecup) cho kính ngắm rời FDA-EV1S, cùng loại với miếng đi kèm.",
+    "audience": "Người dùng kính ngắm rời FDA-EV1S bị mất hoặc rách miếng che mắt.",
+    "best": "Che ánh sáng xung quanh, nhìn rõ hình trong kính ngắm.",
+    "points": [
+      "Cao su mềm, êm khi áp mắt.",
+      "Chỉ dùng cho FDA-EV1S."
+    ],
+    "uses": [
+      ["Chụp ngoài nắng", "Áp sát mắt vào miếng che để nhìn rõ hình."],
+      ["Thay miếng cũ", "Thay khi miếng cũ đã chai cứng hoặc rách."]
+    ]
+  },
+  "fda-ep12": {
+    "segment": "FDA-EP12 là miếng che mắt (eyecup) cho α77, cùng loại với miếng đi kèm máy.",
+    "audience": "Người dùng α77 bị mất hoặc rách miếng che mắt.",
+    "best": "Che ánh sáng xung quanh, nhìn rõ hình trong kính ngắm.",
+    "points": [
+      "Cao su mềm, êm khi áp mắt.",
+      "Lắp đúng như miếng gốc của máy."
+    ],
+    "uses": [
+      ["Chụp ngoài nắng", "Áp sát mắt vào miếng che để nhìn rõ hình."],
+      ["Thay miếng cũ", "Thay khi miếng cũ đã chai cứng hoặc rách."]
+    ]
+  },
+  "fda-ep17": {
+    "segment": "FDA-EP17 là miếng che mắt (eyecup) cho α6400 và α6500, cùng loại với miếng đi kèm máy.",
+    "audience": "Người dùng α6400, α6500 bị mất hoặc rách miếng che mắt.",
+    "best": "Lắp kiểu trượt nên khó rơi, chất liệu mềm áp mắt dễ chịu.",
+    "points": [
+      "Che ánh sáng xung quanh, nhìn rõ hình trong kính ngắm.",
+      "Lắp đúng như miếng gốc của máy."
+    ],
+    "uses": [
+      ["Chụp ngoài nắng", "Áp sát mắt vào miếng che để nhìn rõ hình."],
+      ["Thay miếng cũ", "Trượt miếng cũ ra, trượt miếng mới vào tới khi khớp."]
+    ]
+  },
+  "fda-ep18": {
+    "segment": "FDA-EP18 là miếng che mắt (eyecup) lắp kiểu trượt có khóa, dùng cho nhiều máy Alpha ngàm E và ngàm A.",
+    "audience": "Người dùng máy Alpha tương thích bị mất miếng che mắt hoặc muốn miếng chắc hơn.",
+    "best": "Lắp kiểu trượt có khóa nên khó rơi khi lấy máy ra khỏi túi.",
+    "points": [
+      "Chất liệu mềm, áp mắt dễ chịu.",
+      "Che ánh sáng lọt từ quanh mắt, nhìn rõ hình hơn.",
+      "Xem danh sách máy tương thích trên trang Sony."
+    ],
+    "uses": [
+      ["Chụp ngoài nắng", "Áp sát mắt vào miếng che để nhìn rõ hình."],
+      ["Đi chụp nhiều", "Thay miếng gốc dễ rơi bằng miếng có khóa."]
+    ]
+  },
+  "fda-ep19": {
+    "segment": "FDA-EP19 là miếng che mắt (eyecup) làm cho α7S III.",
+    "audience": "Người dùng α7S III bị mất hoặc rách miếng che mắt.",
+    "best": "Có cần khóa nên khó rơi khi lấy máy ra khỏi túi.",
+    "points": [
+      "Silicon mềm, áp mắt dễ chịu.",
+      "Che ánh sáng lọt từ quanh mắt, nhìn rõ hình hơn."
+    ],
+    "uses": [
+      ["Quay ngoài nắng", "Dùng kính ngắm thay màn hình khi màn hình bị chói."],
+      ["Thay miếng cũ", "Mở cần khóa, tháo miếng cũ, lắp miếng mới rồi khóa lại."]
+    ]
+  },
+  "fda-ep20": {
+    "segment": "FDA-EP20 là miếng che mắt (eyecup) cho α6700, cùng loại với miếng đi kèm máy.",
+    "audience": "Người dùng α6700 bị mất hoặc rách miếng che mắt.",
+    "best": "Che ánh sáng xung quanh, nhìn rõ hình trong kính ngắm.",
+    "points": [
+      "Lắp đúng như miếng gốc của máy.",
+      "Chỉ dùng cho α6700."
+    ],
+    "uses": [
+      ["Chụp ngoài nắng", "Áp sát mắt vào miếng che để nhìn rõ hình."],
+      ["Thay miếng cũ", "Thay khi miếng cũ đã chai cứng hoặc rách."]
+    ]
+  },
+  "fda-ep21": {
+    "segment": "FDA-EP21 là miếng che mắt (eyecup) loại sâu, cùng loại với miếng đi kèm α1 II.",
+    "audience": "Người dùng máy Alpha tương thích hay chụp ngoài nắng gắt.",
+    "best": "Dáng sâu và dày hơn đời trước, chắn ánh sáng bên ngoài tốt hơn.",
+    "points": [
+      "Cỡ khoảng 54,8 × 33,6 × 14,1 mm, nặng khoảng 6,2 g.",
+      "Xem danh sách máy tương thích trên trang Sony."
+    ],
+    "uses": [
+      ["Chụp ngoài nắng", "Áp sát mắt vào miếng che để nhìn rõ hình."],
+      ["Chụp thể thao", "Bám theo chủ thể trong kính ngắm không bị ánh sáng lọt vào làm rối."]
+    ]
+  },
+  "pdt-fp1": {
+    "segment": "PDT-FP1 là thiết bị truyền dữ liệu di động hỗ trợ mạng 5G, truyền hình ảnh tốc độ cao, độ trễ thấp.",
+    "audience": "Phóng viên ảnh, đội quay tin tức, livestream cần gửi ảnh và video ngay từ hiện trường.",
+    "best": "Gửi ảnh và video từ máy ảnh qua mạng di động nhanh, ổn định, thao tác đơn giản.",
+    "points": [
+      "Nặng khoảng 308 g.",
+      "Cần dùng mạng di động hỗ trợ tại nơi chụp."
+    ],
+    "uses": [
+      ["Báo chí thể thao", "Nối máy ảnh, gửi ảnh về tòa soạn ngay trong trận."],
+      ["Livestream", "Truyền hình từ máy ảnh lên nền tảng phát trực tiếp qua mạng di động."]
+    ]
+  },
+  "xlr-a4": {
+    "segment": "XLR-A4 là bộ chuyển XLR gắn hot shoe Multi Interface có truyền tiếng số, ghi tiếng tới 96 kHz 32-bit float.",
+    "audience": "Người quay phim, phỏng vấn dùng micro XLR chuyên nghiệp với máy Alpha có hot shoe truyền tiếng số.",
+    "best": "Ghi 32-bit float, tiếng nói thầm hay tiếng động lớn bất ngờ đều chỉnh lại được khi dựng.",
+    "points": [
+      "Tiếng truyền dạng số vào máy, không qua cổng micro 3,5 mm.",
+      "Nặng khoảng 198 g."
+    ],
+    "uses": [
+      ["Phỏng vấn", "Cắm micro shotgun XLR và micro cài áo, mỗi micro một kênh."],
+      ["Quay sự kiện", "Ghi 32-bit float khi không đoán trước được tiếng to nhỏ."]
+    ]
+  },
+  "xlr-k3m": {
+    "segment": "XLR-K3M là bộ kit chuyển XLR gắn hot shoe Multi Interface, kèm micro shotgun.",
+    "audience": "Người quay phim, phỏng vấn muốn dùng micro XLR với máy Alpha có hot shoe Multi Interface.",
+    "best": "Chuyển tiếng sang dạng số ngay trong bộ chuyển rồi truyền vào máy, không suy hao.",
+    "points": [
+      "Kết hợp được với nhiều micro và thiết bị âm thanh khác.",
+      "Micro kèm theo dài khoảng 162 mm, nặng khoảng 122 g."
+    ],
+    "uses": [
+      ["Phỏng vấn", "Gắn micro shotgun kèm theo lên máy, cắm thêm micro cài áo XLR."],
+      ["Phim ngắn", "Đưa micro lên cần, nối dây XLR dài về bộ chuyển trên máy."]
     ]
   }
 }
