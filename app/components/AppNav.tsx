@@ -16,7 +16,6 @@ const appColors = {
   "/colors": "bg-app-colors",
   "/wiki": "bg-app-wiki",
   "/blog": "bg-app-blog",
-  "/gallery": "bg-app-gallery",
 };
 
 const LG = "(width >= 64rem)";

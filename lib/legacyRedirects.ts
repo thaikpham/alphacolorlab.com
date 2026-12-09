@@ -170,6 +170,9 @@ export function legacyRedirects(): Redirect[] {
     // KOL pages removed 2026-11-20 (no accounts): the manager went to the profile page, public pages to Alpha Console
     ...anyLocale("/kol/sua", "/tai-khoan"),
     ...anyLocale("/kol/:handle", "/console"),
+    // Gallery removed 2026-12-09: shared links (projects, submit and judging pages) go home. Temporary: the app may come back
+    { source: "/gallery", destination: "/", permanent: false },
+    { source: "/gallery/:path*", destination: "/", permanent: false },
     // Wiki restructuring: /wiki/san-pham → /wiki, /wiki/kien-thuc → /blog/kien-thuc
     ...anyLocale("/wiki/san-pham", "/wiki"),
     ...anyLocale("/wiki/kien-thuc", "/blog/kien-thuc"),

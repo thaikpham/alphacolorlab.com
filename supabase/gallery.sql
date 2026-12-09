@@ -1,4 +1,4 @@
--- Gallery: dự án (folder), thí sinh, ảnh. Chủ dự án chạy tay trong SQL editor của Supabase, AI không tự áp dụng.
+-- Lịch sử: Gallery đã gỡ khỏi web 2026-12-09, file này chỉ để tra. Gallery: dự án (folder), thí sinh, ảnh. Chủ dự án chạy tay trong SQL editor của Supabase, AI không tự áp dụng.
 -- Ảnh nằm trên R2 (binding GALLERY trong wrangler.jsonc); bảng chỉ giữ khóa file và EXIF.
 -- Mọi đọc ghi đi qua Worker bằng khóa secret (GALLERY_SUPABASE_SECRET_KEY): bật RLS và không có policy nào, nên khóa anon không đọc ghi được gì.
 

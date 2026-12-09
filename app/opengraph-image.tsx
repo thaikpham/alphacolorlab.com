@@ -3,7 +3,7 @@ import { colors } from "@/design/tokens/out/tokens";
 import { seo } from "./content";
 
 // Satori has no CSS variables: take the colors from the generated token module (same source as globals.css).
-// Not read from app/globals.css on disk: the Worker bundle has no such file, so routes rendered at request time (Gallery) failed.
+// Not read from app/globals.css on disk: the Worker bundle has no such file, so routes rendered at request time failed.
 const token = (name: "bg" | "label" | "secondary") => colors.light[name];
 
 export const alt = seo.siteName;
