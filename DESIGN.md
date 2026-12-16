@@ -213,7 +213,10 @@ Ba mức: `shadow-card` (viền tóc + bóng 1–2px) cho thẻ; `shadow-thumb` 
 Bốn góc vuông mảnh, như khung theo dõi lấy nét trên máy Sony. Chỉ dùng cho nút đang chọn trên đồ thị. Avatar trên khung hồ sơ (`ProfileShell`) là hình tròn, không có khung này. Không bao quanh cả đồ thị, không dùng như trang trí ở chỗ khác.
 
 ### Dot meter
-Hàng chấm đếm theo bước hoặc tiến độ, chấm đầy màu `accent`, chấm trống `separator`, kèm số dạng `tabular-nums`. Túi đồ không dùng (không giới hạn số món).
+Hàng chấm đếm theo bước hoặc tiến độ, chấm đầy màu `accent`, chấm trống `separator`, kèm số dạng `tabular-nums`. Túi đồ không dùng (không giới hạn số món). Đang dùng ở trang lộ trình học (`PathSteps`): hàng chấm và số bước đã học, rồi một thẻ; mỗi hàng có nút tròn số thứ tự (vùng chạm 56px, bấm thì thành dấu kiểm `bg-success-fill text-success`) và liên kết tới bài.
+
+### Bộ lọc index (`FilterPanel`)
+Thẻ thu gọn (`details`) ở đầu cột index: tên bộ lọc, số chip đang bật trong viên `bg-accent`, mũi tên. Mở ra là các nhóm chip `h-9 rounded-full` (vùng chạm 44px) kèm số mục còn lại; chip không còn mục nào thì mờ và không bấm được. Dùng ở Product Wiki (ống kính) và Color Bank (tình huống). Giải thích đặt trong nút "i" cạnh tên nhóm.
 
 ### Gear bag (túi đồ)
 `GearManager`: một ô nhập tên hoặc mã (có gợi ý) và nút Thêm; không liệt kê catalog, không giới hạn số món. Món không có trong dự án thì hộp thoại "Sản phẩm này chưa được hỗ trợ". Đặt trong trang hồ sơ `/tai-khoan`. Chạy cả khi chưa đăng nhập.

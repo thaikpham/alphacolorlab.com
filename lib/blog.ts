@@ -5,6 +5,7 @@
 import articlesData from '../data/articles.json' with { type: 'json' }
 import learningPathsData from '../data/learning-paths.json' with { type: 'json' }
 import knowledgeData from '../data/knowledge.json' with { type: 'json' }
+import { entryHref, knowledgeBySlug } from './wiki.ts'
 
 export type Block =
   | { t: 'tldr'; items: readonly string[] }
@@ -131,6 +132,15 @@ export function publishedLearningPaths(): LearningPath[] {
   return learningPaths().filter((p) => !p.draft)
 }
 
+/** Các bước của lộ trình kèm đường dẫn và tên bài (ghi chú đã gộp thì dẫn tới bài gộp). Bước trỏ tới bài không có thì ném lỗi: build hỏng thay vì thiếu bước. */
+export function pathSteps(p: LearningPath): { href: string; title: string; reason: string }[] {
+  return p.steps.map(({ kind, id = '', slug = '', reason }) => {
+    const title = kind === 'blog' ? byId(id)?.title : knowledgeBySlug(slug)?.title
+    if (!title) throw new Error(`Lộ trình ${p.slug}: không có ${kind} "${id || slug}"`)
+    return { href: kind === 'blog' ? `/blog/${id}` : entryHref(slug), title, reason }
+  })
+}
+
 export function isPublished(item: { draft?: boolean }): boolean {
   return !item.draft || process.env.NODE_ENV !== 'production'
 }
@@ -138,7 +148,8 @@ export function isPublished(item: { draft?: boolean }): boolean {
 /** Ảnh đầu bài: khối figure đầu tiên. svg hiện nguyên (object-contain), còn lại là ảnh raster (object-cover). */
 export type Thumb = { src: string; svg: boolean }
 
-export type IndexItem = { href: string; title: string; read?: string; steps?: number; image?: Thumb }
+/** steps: đường dẫn các bước, chỉ có ở lộ trình học. */
+export type IndexItem = { href: string; title: string; read?: string; steps?: string[]; image?: Thumb }
 
 /** Khối của một bản; không truyền id thì lấy bản đầu (bản mặc định: ảnh đại diện, JSON-LD). */
 export function blocksOf(a: Article, variantId?: string): readonly Block[] {
@@ -172,6 +183,6 @@ export function blogIndex(): { group: string; items: IndexItem[] }[] {
   return [
     { group: 'highlight', items: pinned.map(articleItem) },
     ...(['newbie', 'mid', 'pro'] as const).map((group) => ({ group, items: ranked.filter((r) => levelOf(r.level) === group).map((r) => r.item) })),
-    { group: 'lo-trinh', items: learningPaths().filter(isPublished).map((p) => ({ href: `/blog/lo-trinh/${p.slug}`, title: p.title, steps: p.steps.length })) },
+    { group: 'lo-trinh', items: learningPaths().filter(isPublished).map((p) => ({ href: `/blog/lo-trinh/${p.slug}`, title: p.title, steps: pathSteps(p).map((s) => s.href) })) },
   ].filter((g) => g.items.length > 0)
 }

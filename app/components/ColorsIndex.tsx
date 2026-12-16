@@ -3,13 +3,18 @@
 import { keepRelated } from "@/lib/personal";
 import { usePersonal } from "@/lib/usePersonal";
 import { PersonalBar } from "./PersonalToggle";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
 import { colorBank } from "@/app/content";
 import { useModel } from "@/lib/model";
 import { useCart, writeCart, toggle, placeOf } from "@/lib/cart";
 import { useMods } from "@/lib/ppMods";
+import { matchTags } from "@/lib/lensTags";
+import { recipeScenes } from "@/lib/recipeScenes";
+import { FilterPanel } from "./FilterPanel";
 import { useSelectedLayoutSegments } from "next/navigation";
+
+const F = colorBank.filter;
 
 interface ColorsIndexProps {
   presets: typeof import("@/lib/zve10/presets").default;
@@ -26,7 +31,21 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
   // /colors chưa chọn gì thì cột phải mở sẵn PP-001 (app/colors/(split)/page.tsx), nên đánh dấu nó
   const activeId = segments?.[segments.length - 1] ?? "pp-001";
 
+  // Lọc theo tình huống: giữ lựa chọn khi đổi công thức vì index nằm ở layout
+  const [on, setOn] = useState<ReadonlySet<string>>(new Set());
+  const toggleScene = (id: string) =>
+    setOn((prev) => {
+      const next = new Set(prev);
+      if (!next.delete(id)) next.add(id);
+      return next;
+    });
+  const tagged = useMemo(() => allPresets.map((preset) => ({ preset, tags: recipeScenes(preset.id) })), [allPresets]);
+
   const groups = useMemo(() => {
+    if (on.size) {
+      const shown = matchTags(tagged, on, F.groups).map((t) => t.preset);
+      return new Map(shown.length ? [[F.count(shown.length), shown]] : []);
+    }
     // Tìm công thức dùng thanh tìm kiếm chung trên thanh điều hướng
     const grouped = new Map<string, typeof allPresets>();
     for (const preset of allPresets) {
@@ -36,11 +55,21 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
       grouped.get(preset.group)!.push(preset);
     }
     return grouped;
-  }, [allPresets]);
+  }, [allPresets, tagged, on]);
 
   return (
     <div className="space-y-6">
       <PersonalBar state={personal} />
+      <FilterPanel
+        label={F.label}
+        clearLabel={F.clear}
+        groups={F.groups}
+        tips={{ subject: F.hint }}
+        on={on}
+        count={(ids) => matchTags(tagged, ids, F.groups).length}
+        toggle={toggleScene}
+        clear={() => setOn(new Set())}
+      />
       {mods.length > 0 && (
         <section>
           <h2 className="mb-2 px-4 text-footnote text-secondary">{colorBank.mod.mine}</h2>
@@ -61,6 +90,7 @@ export function ColorsIndex({ presets: every }: ColorsIndexProps) {
           </div>
         </section>
       )}
+      {on.size > 0 && groups.size === 0 && <p className="rounded-card bg-card p-4 text-subhead text-secondary shadow-card">{F.empty}</p>}
       {Array.from(groups.entries()).map(([group, items]) => (
         <section key={group}>
           <h2 className="mb-2 px-4 text-footnote text-secondary">

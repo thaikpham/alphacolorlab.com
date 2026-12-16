@@ -6,8 +6,8 @@ import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { wiki } from "@/app/content";
 import { useIndexView } from "@/lib/indexView";
-import { matchLenses } from "@/lib/lensTags";
-import { InfoTip } from "./InfoTip";
+import { matchTags } from "@/lib/lensTags";
+import { FilterPanel } from "./FilterPanel";
 import { Segmented } from "./Segmented";
 
 const P = wiki.product;
@@ -60,7 +60,7 @@ export function ProductBrowseProvider({ items, children }: { items: IndexItem[];
 function browse(items: IndexItem[], kind: Kind, on: Set<string>) {
   const of = (k: Kind) => items.filter((i) => i.kind === k);
   const lenses = of("lens");
-  const shown = matchLenses(lenses, on, F.groups);
+  const shown = matchTags(lenses, on, F.groups);
   const groups: Group[] =
     kind === "camera"
       ? (["full-frame", "aps-c", "compact", "cinema"] as const).map((g) => ({
@@ -79,7 +79,7 @@ function browse(items: IndexItem[], kind: Kind, on: Set<string>) {
                 items: lenses.filter((i) => i.group === f.id && i.tags.includes(se.id)),
               })),
             );
-  return { lenses, shown, groups };
+  return { lenses, groups };
 }
 
 function ProductCard({ item, active, eager }: { item: IndexItem; active: boolean; eager: boolean }) {
@@ -109,7 +109,7 @@ export function ProductIndex() {
     shown.find((el) => el.offsetParent !== null)?.scrollIntoView({ block: "nearest" });
   }, [pathname, kind, view]);
 
-  const { lenses, shown, groups } = browse(items, kind, on);
+  const { lenses, groups } = browse(items, kind, on);
   const grid = view === "grid";
 
   return (
@@ -123,51 +123,17 @@ export function ProductIndex() {
       />
 
       {kind === "lens" && (
-        <details className={`disclosure group rounded-card bg-card shadow-card ${grid ? "md:max-w-2xl" : ""}`}>
-          <summary className="flex min-h-11 cursor-pointer items-center gap-3 px-4 py-2">
-            <span className="flex-1 text-subhead font-semibold">{F.label}</span>
-            {on.size > 0 && <span className="rounded-full bg-accent px-2 py-0.5 text-footnote font-semibold text-on-accent tabular-nums">{on.size}</span>}
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="text-tertiary transition duration-short ease-ios group-open:rotate-90">
-              <path d="M6 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </summary>
-          <div className="space-y-4 border-t border-separator px-4 pb-4 pt-3">
-            {F.groups.map((g) => (
-              <div key={g.id} role="group" aria-label={g.label}>
-                <div className="mb-2 flex items-center gap-1.5">
-                  <h3 className="text-footnote text-secondary">{g.label}</h3>
-                  {g.id === "focal" && <InfoTip entry={{ term: g.label, lines: [{ t: F.focalHint }] }} />}
-                  {g.id === "use" && <InfoTip entry={{ term: g.label, lines: [{ t: F.useHint }] }} />}
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  {g.chips.map(([id, label]) => {
-                    const pressed = on.has(id);
-                    const n = pressed ? shown.length : matchLenses(lenses, new Set([...on, id]), F.groups).length;
-                    return (
-                      <button
-                        key={id}
-                        type="button"
-                        aria-pressed={pressed}
-                        disabled={!pressed && n === 0}
-                        onClick={() => toggle(id)}
-                        className={`relative h-9 rounded-full px-3 text-footnote transition duration-micro ease-ios after:absolute after:inset-x-0 after:-inset-y-1 disabled:cursor-not-allowed disabled:opacity-40 ${
-                          pressed ? "bg-accent font-semibold text-on-accent" : "bg-fill font-medium text-label hover:bg-fill-strong"
-                        }`}
-                      >
-                        {label} <span className={`tabular-nums ${pressed ? "" : "text-secondary"}`}>{n}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-            ))}
-            {on.size > 0 && (
-              <button type="button" onClick={clear} className="h-11 text-subhead font-semibold text-accent-text hover:underline">
-                {F.clear}
-              </button>
-            )}
-          </div>
-        </details>
+        <FilterPanel
+          label={F.label}
+          clearLabel={F.clear}
+          groups={F.groups}
+          tips={{ focal: F.focalHint, use: F.useHint }}
+          on={on}
+          count={(ids) => matchTags(lenses, ids, F.groups).length}
+          toggle={toggle}
+          clear={clear}
+          className={grid ? "md:max-w-2xl" : ""}
+        />
       )}
 
       {kind === "accessory" && (

@@ -42,11 +42,11 @@ test('lensTags: every chip in the filter matches at least one lens, and every le
   for (const t of used) assert.ok(chips.has(t), `tag ${t} has no chip`)
 })
 
-test('matchLenses: OR inside an "any" group, AND across groups and inside an "all" group', async () => {
-  const { matchLenses } = await import('../lib/lensTags.ts')
+test('matchTags: OR inside an "any" group, AND across groups and inside an "all" group', async () => {
+  const { matchTags } = await import('../lib/lensTags.ts')
   const groups = wiki.product.lensFilter.groups
   const lenses = products.filter((p) => p.kind === 'lens').map((p) => ({ code: p.code, tags: lensTags(p) }))
-  const codes = (...on: string[]) => matchLenses(lenses, new Set(on), groups).map((l) => l.code)
+  const codes = (...on: string[]) => matchTags(lenses, new Set(on), groups).map((l) => l.code)
   assert.equal(codes().length, lenses.length)
   assert.ok(codes('apsc', 'portrait-half').includes('SEL35F18'))
   assert.ok(!codes('ff', 'portrait-half').includes('SEL35F18'))

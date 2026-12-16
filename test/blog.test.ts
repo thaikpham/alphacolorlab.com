@@ -185,15 +185,15 @@ test("Blog", async (t) => {
     assert.deepStrictEqual(invalid, []);
   });
 
-  await t.test("should exclude drafts in production mode", () => {
-    const learningPaths = JSON.parse(readFileSync(join(projectRoot, "data/learning-paths.json"), "utf-8"));
-
-    const paths = learningPaths as Array<{ slug: string; draft?: boolean }>;
-    const drafts = paths.filter((p) => p.draft === true);
-
-    // In production, drafts should not be in generateStaticParams
-    // This test just verifies they exist in the data
-    assert.ok(drafts.length > 0, "Should have at least one draft path for testing");
+  await t.test("publishedLearningPaths bỏ bản nháp; pathSteps cho đủ bước, không lặp đường dẫn", async () => {
+    const { learningPaths, publishedLearningPaths, pathSteps } = await import("../lib/blog.ts");
+    assert.deepStrictEqual(publishedLearningPaths(), learningPaths().filter((p) => !p.draft));
+    assert.ok(publishedLearningPaths().length > 0, "không còn lộ trình nào hiện trên web");
+    for (const p of learningPaths()) {
+      const hrefs = pathSteps(p).map((s) => s.href);
+      assert.strictEqual(hrefs.length, p.steps.length);
+      assert.strictEqual(new Set(hrefs).size, hrefs.length, `${p.slug}: hai bước cùng một bài`);
+    }
   });
 
   await t.test("blog index lists every article, post and visible learning path exactly once", async () => {

@@ -38,9 +38,9 @@ export function lensTags(p: Lens): string[] {
 
 type FilterGroup = { chips: [string, string][]; match: 'any' | 'all' }
 
-/** Lenses that pass every group: "any" = one selected chip of the group matches, "all" = every selected chip matches. */
-export function matchLenses<T extends { tags: string[] }>(lenses: T[], on: Set<string>, groups: FilterGroup[]): T[] {
-  return lenses.filter((l) =>
+/** Tagged items (lenses, Color Bank recipes) that pass every group: "any" = one selected chip of the group matches, "all" = every selected chip matches. */
+export function matchTags<T extends { tags: readonly string[] }>(items: T[], on: ReadonlySet<string>, groups: FilterGroup[]): T[] {
+  return items.filter((l) =>
     groups.every((g) => {
       const sel = g.chips.map(([id]) => id).filter((id) => on.has(id))
       if (!sel.length) return true

@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { blog } from "@/app/content";
 import type { IndexItem } from "@/lib/blog";
 import { useIndexView } from "@/lib/indexView";
+import { useLearned } from "@/lib/learned";
 import { keepRelated } from "@/lib/personal";
 import { usePersonal } from "@/lib/usePersonal";
 import { PersonalBar } from "./PersonalToggle";
@@ -18,15 +19,21 @@ const LIST_ONLY = "lo-trinh";
 // Nổi bật (bài ghim): thẻ lớn hơn, 2 cột từ sm
 const FEATURED = "highlight";
 
-const detailOf = (i: IndexItem) => i.read ?? (i.steps ? blog.split.steps(i.steps) : undefined);
+/** Dòng phụ: thời gian đọc, hoặc số bước của lộ trình (kèm số bước đã học khi đã bắt đầu). */
+function detailOf(i: IndexItem, learned: string[]) {
+  if (!i.steps) return i.read;
+  const done = i.steps.filter((href) => learned.includes(href)).length;
+  return done ? blog.path.progress(done, i.steps.length) : blog.split.steps(i.steps.length);
+}
 
 /** Index của /blog: Nổi bật (bài ghim), bài theo cấp độ (rồi lộ trình). Lưới: chỉ thẻ; Danh sách: chỉ dòng. */
 export function ArticleIndex({ groups: all }: { groups: ArticleGroup[] }) {
   const view = useIndexView("blog");
-  // Cá nhân hóa: chỉ giữ bài nối với túi đồ; không bài nào nối thì hiện đủ
+  const learned = useLearned();
+  // Cá nhân hóa: chỉ giữ bài nối với túi đồ; không bài nào nối thì hiện đủ. Lộ trình không có trên đồ thị nên luôn hiện đủ
   const personal = usePersonal();
-  const kept = new Set(keepRelated(all.flatMap((g) => g.items), (i) => i.href, personal.hrefs));
-  const groups = all.map((g) => ({ ...g, items: g.items.filter((i) => kept.has(i)) })).filter((g) => g.items.length);
+  const kept = new Set(keepRelated(all.filter((g) => g.key !== LIST_ONLY).flatMap((g) => g.items), (i) => i.href, personal.hrefs));
+  const groups = all.map((g) => ({ ...g, items: g.key === LIST_ONLY ? g.items : g.items.filter((i) => kept.has(i)) })).filter((g) => g.items.length);
   const pathname = usePathname();
   const grid = view === "grid";
   return (
@@ -50,7 +57,7 @@ export function ArticleIndex({ groups: all }: { groups: ArticleGroup[] }) {
               // Lộ trình trong Lưới: danh sách không kéo hết chiều rộng trang
               <div className={`overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator ${grid ? "md:max-w-2xl" : ""}`}>
                 {g.items.map((i) => (
-                  <IndexRow key={i.href} href={i.href} title={i.title} detail={detailOf(i)} />
+                  <IndexRow key={i.href} href={i.href} title={i.title} detail={detailOf(i, learned)} />
                 ))}
               </div>
             )}

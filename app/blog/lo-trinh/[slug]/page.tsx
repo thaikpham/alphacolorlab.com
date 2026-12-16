@@ -1,9 +1,7 @@
 import { notFound } from "next/navigation";
-import { learningPathBySlug, publishedLearningPaths, byId, isPublished } from "@/lib/blog";
-import { knowledgeBySlug } from "@/lib/wiki";
-import { entryHref } from "@/lib/wikilinks";
-import Link from "next/link";
+import { learningPathBySlug, pathSteps, publishedLearningPaths, isPublished } from "@/lib/blog";
 import { BackLink } from "@/app/components/BackLink";
+import { PathSteps } from "@/app/components/PathSteps";
 import { ShareSection } from "@/app/components/ShareBar";
 import { blog, seo } from "@/app/content";
 import { JsonLdScript } from "@/app/components/JsonLdScript";
@@ -53,51 +51,7 @@ export default async function LearningPathPage({ params }: { params: Promise<{ s
         <h1 className="text-display font-light mb-4 mt-4">{path.title}</h1>
         <p className="text-body text-secondary max-w-2xl mb-8">{path.lead}</p>
 
-        <div className="space-y-4">
-          {path.steps.map((step, idx) => {
-            let title = "";
-            let detail = "";
-            let href = "";
-
-            if (step.kind === "blog") {
-              const article = byId(step.id || "");
-              if (article) {
-                title = `Bước ${idx + 1}: ${article.title}`;
-                detail = article.dek;
-                href = `/blog/${article.id}`;
-              }
-            } else if (step.kind === "knowledge") {
-              const note = knowledgeBySlug(step.slug || "");
-              if (note) {
-                title = `Bước ${idx + 1}: ${note.title}`;
-                detail = note.summary;
-                // Use entryHref to resolve merged notes to their article
-                href = entryHref(note.slug);
-              }
-            }
-
-            if (!title) return null;
-
-            return (
-              <Link
-                key={idx}
-                href={href}
-                className="block rounded-card bg-card shadow-card p-4 hover:bg-separator transition-colors duration-micro ease-ios"
-              >
-                <div className="flex items-start justify-between gap-4">
-                  <div className="flex-1">
-                    <h2 className="text-subhead font-semibold mb-1">{title}</h2>
-                    <p className="text-footnote text-secondary mb-2">{detail}</p>
-                    <p className="text-footnote text-secondary italic">{step.reason}</p>
-                  </div>
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="flex-shrink-0 text-tertiary">
-                    <path d="M6 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                  </svg>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
+        <PathSteps steps={pathSteps(path)} />
         <JsonLdScript schema={breadcrumbLd([blog.list.title, "/blog"], [path.title, `/blog/lo-trinh/${path.slug}`])} />
         <ShareSection title={path.title} />
       </div>

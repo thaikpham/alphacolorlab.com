@@ -2,7 +2,7 @@
   {
     "slug": "tuan-dau-voi-may-anh",
     "title": "Tuần đầu với máy ảnh",
-    "draft": true,
+    "draft": false,
     "lead": "Sáu bài cho tuần đầu cầm máy. Chụp được ngay ở chế độ A, rồi sửa dần ba lỗi hay gặp: mất nét, rung tay và sai sáng.",
     "steps": [
       {
@@ -40,7 +40,7 @@
   {
     "slug": "lam-chu-phoi-sang",
     "title": "Làm chủ phơi sáng",
-    "draft": true,
+    "draft": false,
     "lead": "Đi từ tam giác phơi sáng tới chế độ M. Học xong, bạn tự đặt khẩu, tốc và ISO cho mọi cảnh.",
     "steps": [
       {
@@ -66,7 +66,7 @@
       {
         "kind": "blog",
         "id": "xoay-1-3-stop-tren-sony",
-        "reason": "Một nấc bánh xe là 1/3 stop: đếm nấc để đổi sáng chính xác."
+        "reason": "Với bước 0.3EV, mỗi nấc xoay là 1/3 stop: đếm nấc để đổi sáng chính xác."
       },
       {
         "kind": "blog",
@@ -83,7 +83,7 @@
   {
     "slug": "lay-net-chac-tay",
     "title": "Lấy nét chắc tay",
-    "draft": true,
+    "draft": false,
     "lead": "Bốn bài để ảnh luôn nét đúng chỗ, từ chọn chế độ lấy nét tới bám mắt và lấy nét bằng ngón cái.",
     "steps": [
       {
@@ -104,15 +104,15 @@
       {
         "kind": "blog",
         "id": "back-button-af",
-        "reason": "Tách lấy nét khỏi nút chụp bằng nút AF-ON."
+        "reason": "Tách lấy nét khỏi nút chụp bằng phím gán AF On."
       }
     ]
   },
   {
     "slug": "chup-sang-tao",
     "title": "Chụp sáng tạo",
-    "draft": true,
-    "lead": "Tám bài về bố cục và kỹ thuật sáng tạo. Mỗi bài có một bài tập ngắn để làm ngay.",
+    "draft": false,
+    "lead": "Tám bài về bố cục và kỹ thuật sáng tạo. Mỗi bài có danh sách kiểm để làm theo khi ra ngoài chụp.",
     "steps": [
       {
         "kind": "knowledge",
@@ -137,7 +137,7 @@
       {
         "kind": "blog",
         "id": "chup-silhouette-tren-sony",
-        "reason": "Chụp bóng đen trước nền trời bằng đo sáng điểm."
+        "reason": "Đo sáng cho bầu trời để chủ thể thành bóng đen."
       },
       {
         "kind": "blog",
@@ -159,7 +159,7 @@
   {
     "slug": "mau-va-sau-buoi-chup",
     "title": "Màu sắc và sau buổi chụp",
-    "draft": true,
+    "draft": false,
     "lead": "Sáu bài về màu và quy trình sau khi chụp: cân bằng trắng, Picture Profile, định dạng tập tin và lọc ảnh, chuyển ảnh sang điện thoại.",
     "steps": [
       {
@@ -180,12 +180,12 @@
       {
         "kind": "blog",
         "id": "raw-hay-jpeg-cho-nguoi-moi",
-        "reason": "Chọn RAW hay JPEG theo thời gian bạn dành cho hậu kỳ."
+        "reason": "Chọn RAW hay JPEG theo việc bạn làm sau khi chụp."
       },
       {
         "kind": "blog",
         "id": "loc-anh-sau-buoi-chup",
-        "reason": "Lọc, đặt tên và sao lưu ảnh sau buổi chụp."
+        "reason": "Đánh sao, đặt tên thư mục và lọc ảnh qua hai vòng."
       },
       {
         "kind": "blog",
@@ -197,7 +197,7 @@
   {
     "slug": "hieu-may-va-ong-kinh",
     "title": "Hiểu máy và ống kính",
-    "draft": true,
+    "draft": false,
     "lead": "Tám bài để đọc được bảng thông số trước khi mua máy hay ống kính: cảm biến, tiêu cự, khẩu độ, chống rung và các dòng ống kính Sony.",
     "steps": [
       {
@@ -245,13 +245,13 @@
   {
     "slug": "anh-sang-kho",
     "title": "Ánh sáng khó",
-    "draft": true,
+    "draft": false,
     "lead": "Năm bài cho những cảnh sáng dễ làm hỏng ảnh ở Việt Nam: nắng gắt giữa trưa, quán cà phê hai nguồn sáng, phố đèn neon, đèn LED gây sọc và trời đêm.",
     "steps": [
       {
         "kind": "blog",
         "id": "chan-dung-nang-gat-12-gio-trua",
-        "reason": "Bốn cách chụp chân dung khi nắng đứng bóng."
+        "reason": "Dùng bóng râm mở, đo sáng vào mặt và Fill-flash khi nắng đứng bóng."
       },
       {
         "kind": "blog",
@@ -278,7 +278,7 @@
   {
     "slug": "quay-phim-voi-may-sony",
     "title": "Quay phim với máy Sony",
-    "draft": true,
+    "draft": false,
     "lead": "Sáu bài để quay phim chắc tay trên máy Sony: chọn độ phân giải và tốc độ khung hình, tránh đèn nhấp nháy, chống rung, quay chậm, proxy và phát trực tiếp qua USB.",
     "steps": [
       {

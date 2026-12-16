@@ -1408,6 +1408,30 @@ export const colorBank = {
     lead: (n: number) => `${n} công thức Picture Profile kèm cân bằng trắng. ZV-E10 nạp thẳng vào M1–M4. A6400 cài tay theo giá trị của từng công thức.`,
     blocked: "Chỉ cài tay",
   },
+  // Bộ lọc tình huống ở đầu danh sách. Nhãn của từng công thức nằm ở lib/recipeScenes.ts
+  filter: {
+    label: "Lọc theo tình huống",
+    groups: [
+      {
+        id: "subject", label: "Chụp gì", match: "any",
+        chips: [
+          ["portrait", "Chân dung"], ["street", "Đường phố"], ["landscape", "Phong cảnh, biển"], ["daily", "Đời thường, du lịch"],
+          ["food", "Món ăn, chợ"], ["indoor", "Quán cà phê, trong nhà"], ["fashion", "Thời trang, sản phẩm"], ["festive", "Lễ, Tết"], ["live", "Livestream"],
+        ],
+      },
+      {
+        id: "light", label: "Ánh sáng", match: "any",
+        chips: [
+          ["day", "Ban ngày"], ["golden", "Giờ vàng, hoàng hôn"], ["harsh", "Nắng gắt"], ["backlit", "Ngược sáng"], ["overcast", "Âm u, mưa, bóng râm"],
+          ["window", "Cửa sổ, studio"], ["lamp", "Đèn vàng, đèn hỗn hợp"], ["night", "Chạng vạng, ban đêm"],
+        ],
+      },
+    ] as { id: string; label: string; match: "any" | "all"; chips: [string, string][] }[],
+    hint: "Nhãn lấy từ phần mô tả của từng công thức. Công thức không nêu tình huống thì không có nhãn, chỉ hiện khi chưa lọc.",
+    count: (n: number) => `${n} công thức`,
+    clear: "Bỏ lọc",
+    empty: "Không có công thức nào khớp. Bỏ bớt một lựa chọn.",
+  },
   recipe: {
     backLink: "Quay lại",
     whiteBalance: "Cân bằng trắng",
@@ -1523,6 +1547,15 @@ export const blog = {
   // Split view hints (md+)
   split: {
     steps: (n: number) => `${n} bước`,
+  },
+  // Trang lộ trình /blog/lo-trinh/[slug]
+  path: {
+    progress: (done: number, total: number) => `Đã học ${done}/${total} bước`,
+    mark: (title: string) => `Đánh dấu đã học: ${title}`,
+    tip: {
+      term: "Đánh dấu đã học",
+      lines: [{ t: "Bấm vòng tròn khi học xong một bài. Dấu này chỉ lưu trên trình duyệt này. Bài có trong nhiều lộ trình thì chỉ cần đánh dấu một lần." }],
+    },
   },
 };
 
