@@ -279,13 +279,16 @@ Cả trang chỉ có **một** ô tìm kiếm: `SearchField` trên thanh điều
 ### InfoTip
 Nút "i" cạnh nhãn, nội dung trong `app/content.ts`. Thay cho mọi dòng chữ phụ dưới tiêu đề.
 
-### Sơ đồ bài viết
-Sơ đồ SVG trong bài (`figure` với `src` là `/blog/<id>-dN.svg`), đặt trong `public/blog/`. Figure đầu tiên của bài nên là ảnh chụp: og:image lấy ảnh chụp đầu tiên và bỏ qua SVG (`lib/jsonld.ts`).
-- Khung `viewBox="0 0 720 480"`, nền trắng `card`, khung hiển thị tỉ lệ 3:2.
-- Chỉ dùng màu token. Hex dưới đây được phép vì file nằm trong `public/` và phải khớp `app/globals.css`: chữ `label` #0b0d12, `secondary` #4a5260, `tertiary` #7c8594 (chỉ nét trang trí), `separator` #e3e6eb, `bg` #f2f2f7, `accent` #c2410c (một điểm nhấn mỗi sơ đồ), `accent-text` #c2410c. `success` và `danger` chỉ cho đúng và sai.
-- Không gradient, bóng, emoji, mũi tên là ký tự. Mũi tên vẽ bằng nét SVG.
-- Chữ cỡ tối thiểu 24 đơn vị, font `'Noto Sans', system-ui, sans-serif`. SVG qua `<img>` không tải được font tự host, nên chữ phải đọc được cả khi rơi về font hệ thống.
-- Tối đa khoảng 8 nhãn mỗi sơ đồ.
+### Hình minh họa bài viết
+Hình SVG trong bài (`figure` với `src` là `/blog/<id>-dN.svg`, `width` 1200, `height` 800). Kiểu vẽ **low poly chibi** (chủ dự án duyệt 2026-12-22): khối 3D ít mặt, tô phẳng, người đầu to thân ngắn, máy ảnh đúng dáng A7 và A7C. Cách vẽ từng bước ở skill `.claude/skills/colorlab-illustration/SKILL.md`. Figure đầu tiên của bài nên là ảnh chụp: og:image lấy ảnh chụp đầu tiên và bỏ qua SVG (`lib/jsonld.ts`).
+
+- Hình do `scripts/illustrations/figures/<id>-dN.mjs` sinh ra bằng `npm run illustrations`. Không sửa tay file SVG của các hình này; `test/illustrations.test.ts` so file với lần dựng lại.
+- Mỗi hình một ý, tối đa khoảng 8 nhãn. Chi tiết không phục vụ ý đó thì bỏ.
+- Màu vật thể lấy từ bảng `K` trong `scripts/illustrations/models.mjs`, không phải token giao diện: hình là tranh, không phải UI. Cam chỉ dành cho nhân vật chính và điểm cần nhìn.
+- Không gradient, bóng đổ, phát sáng, đốm bokeh, hạt nhiễu, viên nhãn, thẻ bo góc, emoji, mũi tên là ký tự. Chỉ làm mờ khi độ mờ là nội dung bài.
+- Chữ tối thiểu 42 đơn vị trên khung 1200×800 (khoảng 12,5px trên điện thoại). SVG qua `<img>` không tải được font tự host, nên chữ phải đọc được cả khi rơi về font hệ thống.
+- Chỉ chuyển động khi chuyển động là nội dung (con số nhấp nháy), có nhánh `prefers-reduced-motion`.
+- Các sơ đồ cũ chưa có file trong `scripts/illustrations/figures/` giữ nguyên tới khi được vẽ lại theo kiểu này; không vẽ thêm sơ đồ theo kiểu cũ.
 
 ### Motion
 Spring từ token (`design/living-glass.md` mục M): `snappy` cho nhấn, toggle, núm segmented; `smooth` cho bố cục và đổi trạng thái; `bouncy` chỉ khi thả thứ người dùng vừa cầm; `sheet` cho menu, popover, dialog; `morph` cho nút → menu. CSS dùng `ease-spring-*` (`linear()` sinh từ token) đi cùng `--motion-spring-<tên>-duration`. Token CSS: `--ease-ios`, `--ease-spring-{snappy,smooth,bouncy,sheet,morph}`, `--motion-spring-<tên>-duration`, `--motion-duration-{micro,short,medium,long,glass-tint,ambient}`, `--motion-press-{button,card}`, `--motion-stagger-step`, `--motion-stagger-max-total`. Thời lượng là utility `duration-micro` (120ms), `duration-short` (200ms, trần khi Reduce Motion), `duration-medium` (320ms), `duration-long` (480ms), `duration-glass-tint` (180ms, đổi màu kính), `duration-ambient` (6000ms, chữ đổi sắc landing, lặp). Tailwind 4 không có namespace duration nên các utility này viết tay trong `app/globals.css`. Nhấn: nút co 0.96, thẻ 0.98. Stagger: bước 30ms, tối đa 8 mục và 240ms ở lần hiện đầu. `ease-ios` giữ cho chuyển màu/độ mờ. Không viết cứng thời lượng hay easing trong `.tsx` hay CSS (`npm run check:design`). Thoát nhanh hơn vào. Ngắt được giữa chừng. Đồ thị dùng nội suy riêng theo khung hình. `prefers-reduced-motion`: bỏ dịch chuyển và co giãn, giữ đổi độ mờ/màu ngắn.

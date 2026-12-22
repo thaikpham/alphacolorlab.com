@@ -692,9 +692,9 @@
         "t": "figure",
         "caption": "Ba dấu vết nhòe: cả khung dịch theo một hướng là rung tay, chủ thể nhòe trên nền sắc là chủ thể cử động, toàn ảnh mềm là hụt nét.",
         "src": "/blog/anh-mo-vi-rung-tay-d1.svg",
-        "alt": "Ba khung minh họa: cả khung dịch cùng hướng, chủ thể nhòe trên nền sắc, toàn ảnh mềm",
-        "width": 720,
-        "height": 480
+        "alt": "Ba khung cùng một cảnh: cả khung nhòe theo một hướng, người chạy nhòe trên nền sắc, toàn ảnh mềm",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -744,9 +744,9 @@
         "t": "figure",
         "caption": "Quy đổi tiêu cự trên máy APS-C: ống 50 mm tương đương 75 mm, nên tốc độ tối thiểu khoảng 1/80 s.",
         "src": "/blog/anh-mo-vi-rung-tay-d2.svg",
-        "alt": "Sơ đồ bốn bước: ống 50 mm, nhân với 1,5, tương đương 75 mm, tốc độ tối thiểu 1/80 s",
-        "width": 720,
-        "height": 480
+        "alt": "Khung cam trên ảnh chụp bằng ống 50 mm là phần cảm biến APS-C lấy; nhân 1,5 thành tương đương 75 mm, tốc độ tối thiểu 1/80 s",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -788,11 +788,11 @@
       },
       {
         "t": "figure",
-        "caption": "Tốc độ gợi ý tăng theo chủ thể. Thang tốc độ không tỷ lệ theo thời gian.",
+        "caption": "Chủ thể càng nhanh, tốc độ gợi ý càng cao.",
         "src": "/blog/anh-mo-vi-rung-tay-d3.svg",
-        "alt": "Bốn chấm tốc độ trên một thang: đứng yên 1/30, ngồi trò chuyện 1/125, người chạy 1/500, chim bay 1/1000",
-        "width": 720,
-        "height": 480
+        "alt": "Bốn chủ thể và tốc độ gợi ý: đứng yên 1/30, ngồi trò chuyện 1/125, người chạy 1/500, chim bay 1/1000",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -1075,9 +1075,9 @@
         "t": "figure",
         "caption": "Phạm vi bù sáng trên ZV-E10: cài đặt từ −5 đến +5 EV, khi chụp ảnh hiển thị từ −3 đến +3 EV, khi quay phim từ −2 đến +2 EV",
         "src": "/blog/anh-toi-anh-chay-bu-sang-d1.svg",
-        "alt": "Ba thanh phạm vi bù sáng: cài đặt từ −5 đến +5 EV, khi chụp ảnh từ −3 đến +3 EV, khi quay phim từ −2 đến +2 EV",
-        "width": 720,
-        "height": 480
+        "alt": "Dải ảnh sáng dần từ −5 đến +5 EV và ba thanh phạm vi bù sáng: cài đặt từ −5 đến +5, khi chụp ảnh từ −3 đến +3, khi quay phim từ −2 đến +2",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -1111,9 +1111,9 @@
         "t": "figure",
         "caption": "Ba dạng histogram: đồ thị dồn mép phải là cháy sáng, dồn mép trái là mất vùng tối, trải giữa là đủ chi tiết",
         "src": "/blog/anh-toi-anh-chay-bu-sang-d2.svg",
-        "alt": "Ba biểu đồ cột: dồn về bên phải, dồn về bên trái và trải đều ở giữa",
-        "width": 720,
-        "height": 480
+        "alt": "Ba tấm ảnh kèm histogram: ảnh cháy sáng dồn mép phải, ảnh mất vùng tối dồn mép trái, ảnh đủ chi tiết trải ở giữa",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -1594,9 +1594,9 @@
         "t": "figure",
         "caption": "Số f nhỏ làm nền mờ, chủ thể nổi bật. Số f lớn giữ rõ cả khung.",
         "src": "/blog/che-do-a-cho-ngay-dau-d1.svg",
-        "alt": "Hai khung minh họa: số f nhỏ làm nền mờ, số f lớn giữ rõ cả khung",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng một người trước núi: ở F3.5 nền mờ, ở F11 rõ cả khung",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -1698,9 +1698,9 @@
         "t": "figure",
         "caption": "Khi tốc độ nhấp nháy, đổi số f rồi chụp lại. Không nhấp nháy thì chụp.",
         "src": "/blog/che-do-a-cho-ngay-dau-d2.svg",
-        "alt": "Sơ đồ: đặt số f, máy chọn tốc độ, nếu tốc độ nhấp nháy thì đổi số f rồi chụp lại",
-        "width": 720,
-        "height": 480
+        "alt": "Hai máy ảnh nhìn từ lưng: tốc độ 1/4000 nhấp nháy ở F3.5 thì đổi số f, tốc độ 1/1600 đứng yên ở F8 thì chụp",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -5547,9 +5547,9 @@
         "t": "figure",
         "caption": "JPEG được máy xử lý trước khi ghi, còn RAW giữ dữ liệu cảm biến để chỉnh trên máy tính.",
         "src": "/blog/raw-hay-jpeg-cho-nguoi-moi-d1.svg",
-        "alt": "Sơ đồ JPEG qua xử lý trong máy, còn RAW chờ phần mềm trên máy tính",
-        "width": 720,
-        "height": 480
+        "alt": "Từ cảm biến có hai đường: xử lý trong máy thành JPEG, hoặc ghi dữ liệu thô thành RAW rồi chỉnh bằng phần mềm",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -5594,9 +5594,9 @@
         "t": "figure",
         "caption": "Dung lượng file giảm từ Extra fine đến Standard.",
         "src": "/blog/raw-hay-jpeg-cho-nguoi-moi-d2.svg",
-        "alt": "Ba cột JPEG Quality Extra fine, Fine, Standard: cột sau thấp hơn, file nhỏ dần",
-        "width": 720,
-        "height": 480
+        "alt": "Ba chồng khối dưới cùng một tấm ảnh, thấp dần từ Extra fine, Fine đến Standard",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -5629,9 +5629,9 @@
         "t": "figure",
         "caption": "RAW ghi một file, RAW & JPEG ghi hai file cùng lúc, JPEG ghi một file.",
         "src": "/blog/raw-hay-jpeg-cho-nguoi-moi-d3.svg",
-        "alt": "Ba cột File Format: RAW một file, RAW và JPEG hai file, JPEG một file",
-        "width": 720,
-        "height": 480
+        "alt": "Ba thẻ nhớ: RAW ghi 1 file, RAW & JPEG ghi 2 file, JPEG ghi 1 file",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "menu",
@@ -10313,9 +10313,9 @@
         "t": "figure",
         "caption": "Ba bước gửi ảnh: chọn ảnh trên máy, ghép nối với điện thoại, rồi ảnh về ứng dụng.",
         "src": "/blog/chuyen-anh-tu-may-sony-sang-dien-thoai-d1.svg",
-        "alt": "Sơ đồ ba bước gửi ảnh từ máy Sony: chọn ảnh, ghép nối bằng QR hoặc SSID, ảnh về điện thoại",
-        "width": 720,
-        "height": 480
+        "alt": "Ba bước gửi ảnh từ máy Sony: chọn ảnh trên máy, ghép nối bằng QR hoặc SSID, ảnh về điện thoại",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -10366,9 +10366,9 @@
         "t": "figure",
         "caption": "Ba lựa chọn quyết định file nào được gửi đi: cỡ ảnh, định dạng RAW và bản video.",
         "src": "/blog/chuyen-anh-tu-may-sony-sang-dien-thoai-d2.svg",
-        "alt": "Ba dòng tùy chọn gửi ảnh: kích thước Original hoặc 2M, định dạng JPEG, RAW hoặc cả hai, video Proxy hoặc Original",
-        "width": 720,
-        "height": 480
+        "alt": "Ba lựa chọn khi gửi ảnh: kích thước Original hoặc 2M, định dạng JPEG, RAW hoặc cả hai, video Proxy, Original hoặc cả hai",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
