@@ -3,6 +3,8 @@ import { wiki } from "@/app/content";
 import { BackLink } from "@/app/components/BackLink";
 import { Markdown } from "@/app/components/Markdown";
 import type { Place } from "@/lib/blog";
+import { OnYourCamera } from "@/app/components/OnYourCamera";
+import { applyOf } from "@/lib/apply";
 import { PhotoSim } from "@/app/components/PhotoSim";
 import { SIMS } from "@/lib/sim";
 import { LessonQuiz } from "@/app/components/LessonQuiz";
@@ -15,6 +17,7 @@ import { breadcrumbLd } from "@/lib/jsonld";
 /** Trang một ghi chú kiến thức; dùng chung cho /blog/kien-thuc và ghi chú sản phẩm ở /wiki/san-pham. */
 /** course: ghi chú nằm trong giáo trình Blog thì hiện quiz (bài chính) và thẻ "Giáo trình" (đã học, bài tiếp) trước thanh chia sẻ. */
 export function NotePage({ note, back, course }: { note: Knowledge; back: { href: string; label: string }; course?: { href: string; place?: Place } }) {
+  const apply = course && applyOf(course.href);
   return (
     <div className="min-h-dvh bg-bg text-label">
       <div className="max-w-page mx-auto px-4 sm:px-6 md:px-8 xl:px-12 pt-6 pb-24 sm:pt-8 md:pt-6">
@@ -38,6 +41,7 @@ export function NotePage({ note, back, course }: { note: Knowledge; back: { href
 
         {course?.place && (
           <div className="mb-12 max-w-article">
+            {apply && <OnYourCamera apply={apply} />}
             {SIMS[course.href] && <PhotoSim kind={SIMS[course.href]} />}
             {course.place.n && <LessonQuiz href={course.href} questions={quizOf(course.href)} />}
             <CourseNav href={course.href} place={course.place} />

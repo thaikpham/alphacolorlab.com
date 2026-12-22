@@ -1580,6 +1580,20 @@ export const blog = {
       ],
     },
   },
+  // Trên máy của bạn: cách làm theo máy, công thức màu, Tạo bộ M1–M4 (OnYourCamera). Nội dung từng bài ở data/apply.json
+  onCamera: {
+    title: "Trên máy của bạn",
+    tip: {
+      term: "Trên máy của bạn",
+      lines: [
+        { t: "Chọn máy bạn đang dùng để xem đúng nút và đúng đường dẫn menu. Lựa chọn này dùng chung cho cả trang web." },
+        { k: "Công thức màu:", t: "chỉnh trên ZV-E10. Máy khác nhập tay được các mục có cùng tên trong Picture Profile, màu có thể khác." },
+      ],
+    },
+    recipe: "Color Bank",
+    console: "Tạo bộ M1–M4 cho thẻ nhớ",
+    consoleApp: "Alpha Console",
+  },
   // Thử ngay: mô phỏng ảnh trong bài (PhotoSim, lib/sim.ts)
   sim: {
     title: "Thử ngay",

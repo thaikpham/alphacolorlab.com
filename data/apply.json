@@ -1,0 +1,131 @@
+{
+  "/blog/che-do-a-cho-ngay-dau": {
+    "zve10": "Máy không có bánh chế độ. Vào MENU › Cài đặt máy ảnh1 › Chế độ chụp › Ưu tiên khẩu độ, rồi xoay vòng xoay điều khiển để chọn số f.",
+    "a6400": "Xoay bánh chế độ về A, rồi xoay vòng xoay điều khiển để chọn số f.",
+    "a7c2": "Xoay bánh chế độ về A, rồi xoay vòng xoay trước hoặc vòng xoay sau L để chọn số f."
+  },
+  "/blog/anh-mo-vi-rung-tay": {
+    "zve10": "Thân máy không có chống rung: SteadyShot chỉ bật được khi tên ống có chữ OSS. Máy cũng không có mục tốc độ tối thiểu cho ISO AUTO, nên khi cần giữ tốc độ thì dùng chế độ S ở 1/125 giây.",
+    "a6400": "Thân máy không có chống rung: SteadyShot chỉ bật được khi tên ống có chữ OSS. Đặt tốc độ tối thiểu ở MENU › Cài đặt máy ảnh1 › Cài đặt ISO › ISO AUTO Min. SS, dùng cho chế độ P và A.",
+    "a7c2": "Thân máy có chống rung, chạy với mọi ống kính. Chống rung không cứu được người đang chạy, nên ở chỗ tối vẫn cần mở khẩu hoặc nâng ISO để có tốc độ nhanh."
+  },
+  "/blog/raw-hay-jpeg-cho-nguoi-moi": {
+    "zve10": "File Format có RAW, RAW & JPEG và JPEG, không có HEIF. Mở RAW trên máy tính bằng Imaging Edge Desktop.",
+    "a6400": "File Format có RAW, RAW & JPEG và JPEG, không có HEIF. Mở RAW trên máy tính bằng Imaging Edge.",
+    "a7c2": "Có thêm RAW & HEIF và HEIF, nhưng thiết bị xem ảnh phải hỗ trợ HEIF. JPEG có thêm mức Light. Mở RAW trên máy tính bằng Imaging Edge Desktop."
+  },
+  "/blog/chuyen-anh-tu-may-sony-sang-dien-thoai": {
+    "zve10": "Ứng dụng là Imaging Edge Mobile. Khi xem ảnh, vào MENU › Network › Send to Smartphone Func. rồi quét mã QR hiện trên máy.",
+    "a6400": "Ứng dụng là PlayMemories Mobile. Vào MENU › Network › Send to Smartphone Func., chọn ảnh trên máy hoặc chọn thẳng trên điện thoại.",
+    "a7c2": "Ứng dụng là Creators' App. Ghép nối bằng Smartphone Connection trước, rồi vào MENU › Network › Cnct./PC Remote › Select on Cam & Send."
+  },
+  "/blog/anh-toi-anh-chay-bu-sang": {
+    "zve10": "Nhấn phía bù sáng trên bánh xe điều khiển rồi xoay. Màn hình chỉ hiện từ −3,0 đến +3,0 EV, bù ngoài khoảng đó thì chụp thử rồi xem lại.",
+    "a6400": "Nhấn phía bù sáng trên bánh xe điều khiển rồi xoay. Không bù được ở Intelligent Auto, Superior Auto và các chế độ cảnh.",
+    "a7c2": "Vòng xoay sau R được gán sẵn bù sáng, xoay là đổi, từ −5,0 đến +5,0 EV."
+  },
+  "/blog/chon-metering-mode": {
+    "zve10": "Đo sáng Điểm chỉ đo ở giữa khung. Đưa mặt vào giữa, giữ nút đã gán AEL hold để khóa phơi sáng, rồi bố cục lại.",
+    "a6400": "Đặt Spot Metering Point là Focus Point Link và dùng Flexible Spot: vòng đo sẽ đi theo khung lấy nét.",
+    "a7c2": "Đo sáng Điểm có cỡ Standard và Large. Đặt Spot Metering Point là Focus Point Link để vòng đo đi theo khung lấy nét."
+  },
+  "/blog/che-do-m-ba-buoc": {
+    "zve10": "Vào MENU › Cài đặt máy ảnh1 › Chế độ chụp › Manual Exposure. Vòng xoay điều khiển chỉnh khẩu, bánh xe điều khiển chỉnh tốc.",
+    "a6400": "Xoay bánh chế độ về M. Vòng xoay điều khiển chỉnh khẩu, bánh xe điều khiển chỉnh tốc.",
+    "a7c2": "Xoay bánh chế độ về M. Vòng xoay sau R được gán sẵn bù sáng, và chỉ có tác dụng khi ISO đặt AUTO."
+  },
+  "/blog/af-c-tracking-eye-af": {
+    "zve10": "Vùng lấy nét chọn Tracking: Zone, rồi bật Face/Eye Priority in AF trong MENU › Cài đặt máy ảnh1 › Face/Eye AF Set.",
+    "a6400": "Bật Face/Eye Priority in AF trong MENU › Cài đặt máy ảnh1 › Face/Eye AF Set., cần firmware 2.00 trở lên. Muốn dùng Tracking thì Subject Detection phải là Human.",
+    "a7c2": "Trong tab Lấy nét, bật Subject Recog in AF rồi chọn Recognition Target là Human hoặc Animal/Bird."
+  },
+  "/blog/bat-luoi-1-3-va-bon-bo-cuc": {
+    "zve10": "MENU › Cài đặt máy ảnh2 › Đường lưới › Lưới quy tắc 1/3.",
+    "a6400": "MENU › Cài đặt máy ảnh2 › Đường lưới › Lưới quy tắc 1/3.",
+    "a7c2": "MENU › Chụp › Shooting Display: bật Grid Line Display, rồi chọn kiểu ở Grid Line Type."
+  },
+  "/blog/xoa-phong-voi-ong-kit": {
+    "zve10": "Bấm nút Background Defocus để đổi nhanh giữa Defocus và Clear. Bấm nút Still/Movie/S&Q để về chụp bình thường.",
+    "a6400": "Xoay bánh chế độ về A, zoom về tiêu cự dài, rồi xoay vòng xoay điều khiển tới số f nhỏ nhất.",
+    "a7c2": "Bài này viết cho ống kit của máy APS-C, nhưng bốn yếu tố làm nền mờ vẫn đúng. Chọn chế độ A rồi thử lần lượt từng yếu tố."
+  },
+  "/blog/chup-silhouette-tren-sony": {
+    "zve10": "Đo sáng Điểm chỉ đo ở giữa khung: hướng giữa khung vào vùng trời sáng cạnh mặt trời rồi chụp thử.",
+    "a6400": "Chọn Spot: Standard hoặc Spot: Large để đổi cỡ vòng đo khi đo vào vùng trời.",
+    "a7c2": "Đo sáng Điểm có cỡ Standard và Large. Bù sáng bằng vòng xoay sau R.",
+    "recipes": ["pp-051"]
+  },
+  "/blog/san-mau-va-lop-canh-30-phut": {
+    "zve10": "MENU › Cài đặt máy ảnh1 › Cân bằng trắng › Ánh sáng ban ngày.",
+    "a6400": "MENU › Cài đặt máy ảnh1 › Cân bằng trắng › Ánh sáng ban ngày. Tốc độ nhấp nháy là máy chưa đủ sáng ở khẩu đó.",
+    "a7c2": "Nút C1 được gán sẵn cân bằng trắng: bấm C1 rồi chọn Ánh sáng ban ngày.",
+    "recipes": ["pp-078", "pp-055"]
+  },
+  "/blog/khi-nao-roi-awb": {
+    "zve10": "Chọn C.Temp./Filter trong Cân bằng trắng rồi xoay vòng xoay điều khiển để đổi số K. Đo Custom thì vùng trắng phải phủ kín khung đo.",
+    "a6400": "Chọn C.Temp./Filter trong Cân bằng trắng rồi xoay vòng xoay điều khiển để đổi số K. Khung đo Custom là vòng tròn giữa màn hình.",
+    "a7c2": "Bấm C1 để mở cân bằng trắng. Ở C.Temp./Filter, xoay vòng xoay sau L hoặc R để đổi số K.",
+    "recipes": ["pp-061"]
+  },
+  "/blog/kien-thuc/picture-profile": {
+    "zve10": "MENU › Cài đặt máy ảnh1 › Picture Profile. Chọn một PP rồi bấm cạnh phải bánh xe điều khiển để vào từng mục.",
+    "a6400": "MENU › Cài đặt máy ảnh1 › Picture Profile. Chọn một PP rồi bấm cạnh phải bánh xe điều khiển để vào từng mục.",
+    "a7c2": "MENU › Phơi sáng/màu › Màu/tông màu › Picture Profile. PP11 mặc định là S-Cinetone.",
+    "recipes": ["pp-049", "pp-001", "pp-015"],
+    "console": true
+  },
+  "/blog/kien-thuc/bo-nho-cai-dat-va-memory-recall": {
+    "zve10": "Gọi lại bằng MENU › Cài đặt máy ảnh1 › Chế độ chụp › MR. Mục MR Memory là để lưu, chọn nhầm sẽ ghi đè.",
+    "a6400": "Lưu và gọi lại bằng bộ nhớ của chính máy. Trang chưa tạo được file M1–M4 cho máy này.",
+    "a7c2": "Thân máy lưu 3 bộ, gọi bằng vòng chế độ 1, 2, 3. Lưu ở MENU › Chụp › Chế độ chụp › Bộ nhớ cài đặt.",
+    "console": true
+  },
+  "/blog/loc-anh-sau-buoi-chup": {
+    "zve10": "Đánh sao ở MENU › Playback › Rating, hoặc gán Rating cho một nút bằng Custom Key.",
+    "a6400": "Đánh sao ở MENU › Playback › Rating, hoặc gán Rating cho một nút bằng Custom Key.",
+    "a7c2": "Rating nằm trong nhóm Selection/Memo của tab Playback."
+  },
+  "/blog/chan-dung-nang-gat-12-gio-trua": {
+    "zve10": "Đo sáng Điểm luôn đo ở giữa khung: đặt mặt vào giữa, khóa phơi sáng rồi bố cục lại. DRO nằm trong mục DRO/Auto HDR.",
+    "a6400": "Đặt Spot Metering Point là Focus Point Link để vòng đo đi theo điểm lấy nét trên mặt. DRO nằm trong mục DRO/Auto HDR.",
+    "a7c2": "Đặt Spot Metering Point là Focus Point Link để vòng đo đi theo điểm lấy nét trên mặt. DRO nằm ở Phơi sáng/màu › Màu/tông màu.",
+    "recipes": ["pp-052"]
+  },
+  "/blog/can-bang-trang-quan-ca-phe-hai-nguon-sang": {
+    "zve10": "Lưu Custom 1 cho bàn cạnh cửa sổ và Custom 2 cho bàn dưới đèn, rồi đổi ô khi đổi bàn. Mục nằm ở MENU › Cài đặt máy ảnh1 › Cân bằng trắng.",
+    "a6400": "Lưu Custom 1 cho bàn cạnh cửa sổ và Custom 2 cho bàn dưới đèn, rồi đổi ô khi đổi bàn. Mục nằm ở MENU › Cài đặt máy ảnh1 › Cân bằng trắng.",
+    "a7c2": "Shutter AWB Lock giữ màu không nhảy giữa các tấm khi dùng AWB. Mục nằm ở MENU › Phơi sáng/màu › Cân bằng trắng.",
+    "recipes": ["pp-061", "pp-079"]
+  },
+  "/blog/chup-pho-dem-den-neon-bien-led": {
+    "zve10": "Chuyển sang P, A, S hoặc M trước, vì ở chế độ tự động máy khóa đo sáng ở Đa điểm. Màn hình chỉ hiện bù sáng tới −3,0 EV.",
+    "a6400": "Bù sáng chỉnh được từ −5,0 đến +5,0 EV. Máy không có mục chống nhấp nháy, gặp sọc thì đổi tốc độ rồi chụp lại.",
+    "a7c2": "Bật chống nhấp nháy ở MENU › Chụp › Shutter/Silent › Anti-flicker Set. khi biển đèn làm ảnh có sọc.",
+    "recipes": ["pp-062", "pp-063"]
+  },
+  "/blog/chup-im-lang-va-soc-ngang-duoi-den": {
+    "zve10": "Mục Silent Shooting nằm ở Cài đặt máy ảnh2. Ảnh có sọc ngang thì tắt mục này rồi chụp lại.",
+    "a6400": "Mục Silent Shooting nằm ở Cài đặt máy ảnh2. Ảnh có sọc ngang thì tắt mục này rồi chụp lại.",
+    "a7c2": "Mục nằm ở MENU › Chụp › Shutter/Silent › Silent Mode Settings. Anti-flicker Shoot cần màn trập cơ, nên tắt Silent Mode trước."
+  },
+  "/blog/den-led-nhap-nhay-khi-quay-video": {
+    "zve10": "Ở chế độ quay phim, chọn Shutter Priority trong Chế độ chụp rồi đặt 1/50 giây khi quay 25p. Máy không có mục chống nhấp nháy.",
+    "a6400": "Đặt bánh chế độ ở Movie, chọn Shutter Priority trong Exposure Mode rồi đặt 1/50 giây khi quay 25p. Máy không có mục chống nhấp nháy.",
+    "a7c2": "Bật Var. Shutter ở MENU › Chụp › Shutter/Silent › Anti-flicker Set., rồi chỉnh màn trập tới khi sọc biến mất."
+  },
+  "/blog/active-steadyshot-cat-bao-nhieu-khung-hinh": {
+    "zve10": "Có Off, Standard và Active. Active là chống rung điện tử và làm góc quay hẹp hơn.",
+    "a6400": "Chỉ có On và Off, dùng chống rung của ống kính.",
+    "a7c2": "Có Off, Standard, Active và Dynamic active. Dynamic active hẹp nhất và tắt Clear Image Zoom."
+  },
+  "/blog/quay-cham-tua-nhanh-bang-s-and-q": {
+    "zve10": "Nhấn nút Still/Movie/S&Q tới chế độ S&Q, rồi đặt Record Setting và Frame Rate trong S&Q Settings.",
+    "a6400": "Đặt bánh chế độ ở S&Q Motion, rồi vào MENU › Cài đặt máy ảnh2 › S&Q Settings.",
+    "a7c2": "Xoay vòng Still/Movie/S&Q sang S&Q, rồi vào MENU › Chụp › Image Quality/Rec › S&Q Settings."
+  },
+  "/blog/proxy-recording-tren-sony": {
+    "zve10": "MENU › Cài đặt máy ảnh2 › Proxy Recording › On. Proxy ghi 1280×720 ở 9 Mbps.",
+    "a6400": "MENU › Cài đặt máy ảnh2 › Proxy Recording › On. Clip XAVC S 4K chỉ gửi sang điện thoại được bằng bản proxy.",
+    "a7c2": "MENU › Chụp › Image Quality/Rec › Proxy Settings. Chọn được proxy 1080p hoặc 720p."
+  }
+}

@@ -1,5 +1,7 @@
 import { notFound } from "next/navigation";
 import { list, byId, posts, blocksOf, placeOf, prerequisitesOf, type Block } from "@/lib/blog";
+import { OnYourCamera } from "@/app/components/OnYourCamera";
+import { applyOf } from "@/lib/apply";
 import { PhotoSim } from "@/app/components/PhotoSim";
 import { SIMS } from "@/lib/sim";
 import { PhotoCheck } from "@/app/components/PhotoCheck";
@@ -97,6 +99,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
   // Vị trí trong giáo trình: quiz của bài chính, rồi thẻ "Giáo trình" (đã học, bài tiếp) đứng ngay sau thân bài
   const place = placeOf(`/blog/${article.id}`);
 
+  const apply = applyOf(`/blog/${article.id}`);
   const sim = SIMS[`/blog/${article.id}`];
   const practice = (practiceData as Record<string, Practice>)[article.id];
 
@@ -107,6 +110,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
   // Phần sau thân bài, dùng chung cho mọi bản
   const after = (
     <>
+      {apply && <OnYourCamera apply={apply} />}
       {sim && <PhotoSim kind={sim} />}
       {practice && <PhotoCheck practice={practice} />}
       {place?.n && <LessonQuiz href={`/blog/${article.id}`} questions={quizOf(`/blog/${article.id}`)} />}

@@ -294,8 +294,9 @@ Hình SVG trong bài (`figure` với `src` là `/blog/<id>-dN.svg`, `width` 1200
 - Các sơ đồ cũ chưa có file trong `scripts/illustrations/figures/` giữ nguyên tới khi được vẽ lại theo kiểu này; không vẽ thêm sơ đồ theo kiểu cũ.
 
 ### Thử ngay và Thực hành
-Trong bài học, thứ tự sau thân bài là **Thử ngay** (`PhotoSim`), **Thực hành** (`PhotoCheck`), Kiểm tra bài học, Giáo trình. Cả hai cùng khuôn: `h2` `text-title3 font-medium` kèm nút "i", rồi một thẻ `divide-y`, không nút cam.
+Trong bài học, thứ tự sau thân bài là **Trên máy của bạn** (`OnYourCamera`), **Thử ngay** (`PhotoSim`), **Thực hành** (`PhotoCheck`), Kiểm tra bài học, Giáo trình. Ba phần đầu cùng khuôn: `h2` `text-title3 font-medium` kèm nút "i", rồi một thẻ `divide-y`, không nút cam.
 
+- **Trên máy của bạn**: `Segmented` chọn một trong ba máy, một đoạn `text-callout`, rồi các `LinkRow` tới công thức màu và Alpha Console.
 - **Thử ngay**: tranh mô phỏng 3:2 tràn mép thẻ (canvas 600×400, màu lấy từ tranh `public/sim/`, không viết màu trong `.tsx`), một dòng kết quả `text-callout font-semibold`, các thanh kéo gốc của trình duyệt `h-11 accent-accent` (nhãn trái, giá trị phải `tabular-nums`; 1 cột, 2 cột từ sm), cuối thẻ là nhiệm vụ với vòng tròn thành dấu kiểm `success` khi làm được. Ảnh đổi ngay theo tay kéo, không chuyển động riêng.
 - **Thực hành**: đề bài, nút chọn ảnh `bg-fill`, ảnh vừa chọn, dòng thông số `text-footnote text-secondary`, rồi mỗi tiêu chí một hàng: dấu tròn 28px (`success`, `danger`, hoặc xám khi file không ghi), tên tiêu chí, số đo được, cách sửa khi chưa đạt. Trạng thái luôn có chữ cho trình đọc màn hình.
 
