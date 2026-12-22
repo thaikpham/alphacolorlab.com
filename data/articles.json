@@ -1928,9 +1928,9 @@
         "t": "figure",
         "caption": "Thứ tự chọn trong chế độ M là khẩu, rồi tốc, rồi ISO theo thước M.M.",
         "src": "/blog/che-do-m-ba-buoc-d1.svg",
-        "alt": "Ba ô nối bằng mũi tên: chọn khẩu, chọn tốc, chỉnh ISO",
-        "width": 720,
-        "height": 480
+        "alt": "Ba khung cùng cảnh người chạy: chọn khẩu thì nền mờ, chọn tốc thì người hết nhòe, chỉnh ISO thì ảnh đủ sáng",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -1979,9 +1979,9 @@
         "t": "figure",
         "caption": "Thước M.M. có số 0 ở giữa. Phía dương là sáng hơn, phía âm là tối hơn.",
         "src": "/blog/che-do-m-ba-buoc-d2.svg",
-        "alt": "Thước đo có vạch 0 ở giữa, một đầu ghi sáng hơn, đầu kia ghi tối hơn",
-        "width": 720,
-        "height": 480
+        "alt": "Thước đo từ −2 đến +2, phía trên là ba tấm ảnh: tối, vừa sáng và quá sáng, kim cam chỉ số 0",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -2260,9 +2260,9 @@
         "t": "figure",
         "caption": "Đa điểm đo cả khung thành nhiều ô, còn Điểm chỉ đo vùng giữa.",
         "src": "/blog/chon-metering-mode-d1.svg",
-        "alt": "Bên trái khung chia nhiều ô đo, bên phải chỉ có một vòng đo ở giữa",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng một cảnh: bên trái nhiều ô đo phủ khắp khung, bên phải một vòng đo ở giữa khung",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -2330,9 +2330,9 @@
         "t": "figure",
         "caption": "Trên ZV-E10, khi chụp ngược sáng: đưa mặt vào giữa khung, khóa phơi sáng, rồi bố cục lại và chụp.",
         "src": "/blog/chon-metering-mode-d2.svg",
-        "alt": "Ba khung nối bằng mũi tên: mặt vào vùng giữa, khóa phơi sáng, bố cục lại rồi chụp",
-        "width": 720,
-        "height": 480
+        "alt": "Ba khung ảnh: mặt nằm trong vòng đo ở giữa, khóa phơi sáng bằng AEL, rồi người lệch sang phải khung",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -6849,11 +6849,11 @@
       },
       {
         "t": "figure",
-        "caption": "Ba nấc 1/3 stop từ 1/60 đến 1/125 s cộng lại thành một stop.",
+        "caption": "Ba nấc 1/3 stop từ 1/60 đến 1/125 s cộng lại thành một stop, ánh sáng còn một nửa.",
         "src": "/blog/xoay-1-3-stop-tren-sony-d1.svg",
-        "alt": "Trục tốc độ từ 1/60 s đến 1/125 s, chia thành ba khoảng bằng nhau",
-        "width": 720,
-        "height": 480
+        "alt": "Bốn bậc thang thấp dần ghi 1/60, 1/80, 1/100, 1/125, một cậu bé đứng trên bậc cao nhất",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -6886,9 +6886,9 @@
         "t": "figure",
         "caption": "Khép khẩu hai stop, ánh sáng chỉ còn một phần tư. Bù hai stop ở tốc hoặc ở ISO thì độ sáng trở lại.",
         "src": "/blog/xoay-1-3-stop-tren-sony-d2.svg",
-        "alt": "Ba cột: cột đầu cao, cột giữa chỉ còn một phần tư, cột cuối cao lại như cột đầu",
-        "width": 720,
-        "height": 480
+        "alt": "Ba tấm ảnh cùng cảnh: đủ sáng, tối đi khi khép khẩu hai stop, rồi sáng như cũ khi bù hai stop",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -7740,9 +7740,9 @@
         "t": "figure",
         "caption": "Năm mức trên A6400: mức nhanh hơn để ISO tăng sớm, mức chậm hơn để ISO tăng muộn.",
         "src": "/blog/iso-auto-min-ss-d1.svg",
-        "alt": "Thang năm mức ISO AUTO Min. SS trên A6400, từ FASTER đến SLOWER",
-        "width": 720,
-        "height": 480
+        "alt": "Năm khung người chạy từ FASTER đến SLOWER: hai khung đầu nét, các khung sau nhòe dần",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -7833,9 +7833,9 @@
         "t": "figure",
         "caption": "ZV-E10 đặt dải ISO AUTO, không đặt tốc độ. Ở chế độ S, tốc độ cố định còn ISO đổi trong dải bạn chọn.",
         "src": "/blog/iso-auto-min-ss-d3.svg",
-        "alt": "Sơ đồ chế độ S trên ZV-E10: tốc độ cố định, ISO đổi trong dải đã đặt",
-        "width": 720,
-        "height": 480
+        "alt": "Ba khung trưa, chiều, tối ở chế độ S: người chạy luôn nét vì tốc độ giữ nguyên, cột ISO cao dần",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "callout",
@@ -7855,9 +7855,9 @@
         "t": "figure",
         "caption": "Khi ánh sáng yếu, máy so tốc độ tính được với mức Min. SS. Nếu ISO đã lên tối đa mà vẫn thiếu sáng, tốc độ chậm hơn mức bạn đặt.",
         "src": "/blog/iso-auto-min-ss-d2.svg",
-        "alt": "Sơ đồ ba bước: ánh sáng yếu, ISO tối đa, thiếu sáng và tốc độ chậm hơn Min. SS",
-        "width": 720,
-        "height": 480
+        "alt": "Ba khung người chạy khi trời tối dần: ISO tăng, ISO chạm mức tối đa, rồi người bị nhòe vì tốc độ chậm lại",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
