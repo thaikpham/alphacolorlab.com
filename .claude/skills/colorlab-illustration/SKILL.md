@@ -16,7 +16,7 @@ Hình phải dạy được một ý khi người đọc chỉ liếc qua trên 
 5. **Nhìn hình thật**, ở khoảng 670px và 340px bề ngang (cỡ hiện trong bài trên máy tính và điện thoại). Không báo xong khi chưa nhìn.
 6. **Cắt bớt.** Với từng vật trong hình, hỏi: bỏ đi thì ý còn không? Còn thì bỏ.
 7. **Cập nhật bài:** khối `figure` có `width: 1200, height: 800`, `alt` tả đúng thứ đang thấy, `caption` không nhắc chi tiết đã bỏ.
-8. **Phong cách mới hoặc cả loạt hình:** gửi chủ dự án vài mẫu để duyệt trước, sửa xong mới đưa vào bài.
+8. **Phong cách mới hoặc cả loạt hình:** đặt file ở `scripts/illustrations/drafts/`, gửi chủ dự án duyệt, sửa xong mới chuyển sang `figures/`, dựng và cập nhật khối `figure`. File trong `drafts/` không được dựng vào `public/`.
 
 ## Luật vẽ
 
