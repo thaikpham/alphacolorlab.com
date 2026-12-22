@@ -101,3 +101,17 @@ export const af = (x, y, w, h, c = K.orange, sw = 9, l = 0.28) => { const a = Ma
 export const ganh = () => [limb(K.wood, [-104, 122, 4], [0, 130, 4], 3, 3.6, 5), limb(K.wood, [0, 130, 4], [104, 122, 4], 3.6, 3, 5), ...[-98, 98].flatMap((x) => [...[-20, 20].map((d) => limb(K.wood, [x, 123, 4], [x + d, 52, 4], 1.4, 1.4, 4)), loft("#c9a466", [ring(30, 20, 9, { x, z: 4 }), ring(54, 29, 9, { x, z: 4 })]), blob(C.leaf, 17, x, 60, 4)])];
 /** Trời hoàng hôn trên biển, dải màu phẳng. sun: [x, y, r]. */
 export const sunset = (w, h, hz, [sx, sy, r]) => `<rect x="-20" y="-20" width="${w + 40}" height="${h + 40}" fill="#e28a5c"/><rect x="-20" y="${hz * 0.34}" width="${w + 40}" height="${h}" fill="#eca468"/><rect x="-20" y="${hz * 0.64}" width="${w + 40}" height="${h}" fill="#f5c283"/><circle cx="${sx}" cy="${sy}" r="${r}" fill="#fff3d2"/><rect x="-20" y="${hz}" width="${w + 40}" height="${h}" fill="#a8695a"/><rect x="${sx - r * 0.8}" y="${hz + 12}" width="${r * 1.6}" height="9" fill="#f5c283"/><rect x="${sx - r * 0.5}" y="${hz + 34}" width="${r}" height="8" fill="#f5c283"/>`;
+
+/* ---------- Trong nhà ---------- */
+/** Đèn treo, bóng ở gốc, dây lên trên. */
+export const pendant = (r = 46, cord = 200, c = C.teal) => [limb(K.ink, [0, r * 0.9, 0], [0, cord, 0], 1.6, 1.6, 4), loft(c, [ring(0, r, 10), ring(r * 0.62, r * 0.46, 10), ring(r * 0.9, r * 0.2, 10)]), blob("#ffe9a8", r * 0.42, 0, -r * 0.06, 0)];
+/** Tách trắng trên đĩa trắng, có cà phê. */
+export const cup = (c = "#ffffff") => [loft(c, [ring(0, 20, 10), ring(4, 34, 10)]), loft(c, [ring(4, 13, 10), ring(20, 21, 10), ring(32, 23, 10)]), loft("#5a3b2a", [ring(32, 20, 10), ring(32.6, 20, 10)]), limb(c, [21, 26, 0], [33, 22, 0], 3, 3, 5), limb(c, [33, 22, 0], [20, 12, 0], 3, 3, 5)];
+/** Thư mục giấy đứng, mặt trước nghiêng, ảnh thò lên. */
+export const folder = (c = C.mustard, d = "#c9972f") => [box(d, [-80, 80], [0, 112], [-10, -6]), box(d, [-80, -22], [110, 126], [-10, -6]), box("#ffffff", [-64, 40], [20, 128], [-4, -2]), box("#cfe0e6", [-56, 32], [40, 120], [-2, -1]), box("#ffffff", [-40, 64], [16, 120], [2, 4]), box("#e9b98a", [-32, 56], [36, 112], [4, 5]), loft(c, [[[-82, 0, 6], [82, 0, 6], [82, 0, 11], [-82, 0, 11]], [[-86, 90, 22], [86, 90, 22], [86, 90, 27], [-86, 90, 27]]])];
+/** Va li đứng. */
+export const suitcase = (c = C.teal) => [box(c, [-34, 34], [8, 96], [-15, 15]), ...[-18, 0, 18].map((x) => box("#2f6b70", [x - 2, x + 2], [14, 90], [15, 17])), limb(K.metal, [-14, 96, 0], [-14, 128, 0], 2, 2, 4), limb(K.metal, [14, 96, 0], [14, 128, 0], 2, 2, 4), limb(K.ink, [-17, 129, 0], [17, 129, 0], 4, 4, 5), ...[-24, 24].map((x) => tubeZ(K.ink, x, 5, [[-6, 6], [6, 6]], 8))];
+/** Ngôi sao năm cánh phẳng, trả chuỗi SVG. */
+export const star = (x, y, r, c = K.orange) => `<polygon points="${Array.from({ length: 10 }, (_, i) => { const a = (i * Math.PI) / 5 - Math.PI / 2, q = i % 2 ? r * 0.46 : r; return `${(x + Math.cos(a) * q).toFixed(1)},${(y + Math.sin(a) * q).toFixed(1)}`; }).join(" ")}" fill="${c}"/>`;
+/** Bộ lọc nhân màu theo ba kênh. */
+export const tint = (id, r, g, b) => `<filter id="${id}" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix values="${r} 0 0 0 0 0 ${g} 0 0 0 0 0 ${b} 0 0 0 0 0 1 0"/></filter>`;

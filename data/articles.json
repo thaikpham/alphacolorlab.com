@@ -3281,9 +3281,9 @@
         "t": "figure",
         "caption": "Ba lựa chọn Ưu tiên trong AWB và cách mỗi lựa chọn giữ tông màu",
         "src": "/blog/khi-nao-roi-awb-d1.svg",
-        "alt": "Ba thẻ Standard, Ambience và White, mỗi thẻ ghi một cách xử lý tông màu",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng một cô gái ngồi ở bàn cà phê dưới đèn vàng: Standard còn hơi ấm, Ambience giữ ánh vàng của đèn, White cho tách và tường trắng trông trắng",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "menu",
@@ -3340,9 +3340,9 @@
         "t": "figure",
         "caption": "Đo Custom trên ZV-E10 qua bốn bước, giá trị giữ đến khi ghi đè",
         "src": "/blog/khi-nao-roi-awb-d2.svg",
-        "alt": "Bốn bước đo Custom: chọn ô Custom, đưa vùng trắng vào khung, bấm giữa để đo, máy ghi nhớ giá trị",
-        "width": 720,
-        "height": 480
+        "alt": "Bốn bước trên ZV-E10: chọn biểu tượng Custom, đưa tờ giấy trắng phủ kín khung đo, ngón tay bấm nút giữa bánh xe, ảnh trên màn hình hết ám vàng",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -3365,9 +3365,9 @@
         "t": "figure",
         "caption": "Nhiều nguồn sáng: đo theo đèn chính, nguồn phụ thành màu không khí",
         "src": "/blog/khi-nao-roi-awb-d3.svg",
-        "alt": "Đèn vàng được chọn làm chuẩn, cửa sổ thành màu không khí, mặt người nằm ở đích của đo theo đèn vàng",
-        "width": 720,
-        "height": 480
+        "alt": "Cô gái dưới đèn vàng trước cửa sổ chiều tối: đo theo đèn vàng thì mặt gần trung tính và cửa sổ xanh đậm, đo theo cửa sổ thì mặt ngả cam",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -4208,9 +4208,9 @@
         "t": "figure",
         "caption": "Ba bước lọc ảnh: đánh sao khi xem lại, đặt tên thư mục khi chép thẻ, rồi chọn qua hai vòng trên máy tính.",
         "src": "/blog/loc-anh-sau-buoi-chup-d1.svg",
-        "alt": "Sơ đồ ba bước lọc ảnh sau buổi chụp: đánh sao, đặt tên thư mục, chọn hai vòng",
-        "width": 720,
-        "height": 480
+        "alt": "Bàn làm việc có máy ảnh hiện ảnh kèm hàng sao, thư mục giấy cạnh thẻ nhớ, và máy tính hiện lưới ảnh có ba ảnh bị gạch, một ảnh viền cam",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -4257,9 +4257,9 @@
         "t": "figure",
         "caption": "Tên thư mục gồm năm phần, mỗi phần giúp tìm lại ảnh theo một cách: ngày, địa điểm, ngày thứ mấy, số thẻ, chi tiết buổi chụp.",
         "src": "/blog/loc-anh-sau-buoi-chup-d2.svg",
-        "alt": "Sơ đồ năm phần của tên thư mục ảnh: ngày, địa điểm, ngày thứ mấy, số thẻ, chi tiết buổi chụp",
-        "width": 720,
-        "height": 480
+        "alt": "Thư mục lớn tên 20261108 - DaLat - Day 1 - Card 1 - Wedding, bên trong là tờ lịch, đồi thông, va li, thẻ nhớ và cặp cô dâu chú rể",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -4314,9 +4314,9 @@
         "t": "figure",
         "caption": "Vòng một bỏ các khung hỏng. Vòng hai giữ một khung tốt nhất trong các khung còn lại của cùng một khoảnh khắc.",
         "src": "/blog/loc-anh-sau-buoi-chup-d3.svg",
-        "alt": "Sơ đồ hai vòng chọn ảnh: vòng một bỏ ảnh hỏng, vòng hai giữ một ảnh tốt nhất",
-        "width": 720,
-        "height": 480
+        "alt": "Vòng một có năm khung, ba khung bị gạch vì nhắm mắt, hụt nét và rung tay; vòng hai so hai khung còn lại và giữ khung có viền cam",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",

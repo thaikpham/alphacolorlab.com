@@ -9,10 +9,10 @@ const hr = (y, rx, rz, dz = 0) => tpl.map(([x, z]) => [x * rx, y, z * rz + dz]);
 const FZ = 39, FACE = [[-43, 20, 20, 8], [-29, 38, 33, FZ - 33], [-4, 45, 39, 0], [16, 45, 39, 0], [38, 34, 33, 0], [50, 13, 15, 0]];
 const decal = (c, pts) => ({ c, flat: true, two: true, f: [pts.map(([x, y, z = 0]) => [x, y, FZ + 0.8 + z])] });
 
-/** style: bob | pony | short */
-export function head({ skin = K.skin, hair = K.hair, style = "bob" } = {}) {
+/** style: bob | pony | short; eyes: open | closed */
+export function head({ skin = K.skin, hair = K.hair, style = "bob", eyes = "open" } = {}) {
   const p = [loft(skin, FACE.map((r) => hr(...r)))];
-  const eye = (x) => [decal("#2a211f", [[x - 4.2, -13], [x - 4.2, -3], [x, 1.5], [x + 4.2, -3], [x + 4.2, -13], [x, -17]]), decal("#ffffff", [[x - 0.6, -3.4, 0.4], [x + 2.6, -4.4, 0.4], [x + 2.2, -0.8 - 1.4, 0.4]])];
+  const eye = (x) => eyes === "closed" ? [decal("#2a211f", [[x - 6.4, -7], [x - 5.2, -4.6], [x, -8], [x + 5.2, -4.6], [x + 6.4, -7], [x, -11.4]])] : [decal("#2a211f", [[x - 4.2, -13], [x - 4.2, -3], [x, 1.5], [x + 4.2, -3], [x + 4.2, -13], [x, -17]]), decal("#ffffff", [[x - 0.6, -3.4, 0.4], [x + 2.6, -4.4, 0.4], [x + 2.2, -0.8 - 1.4, 0.4]])];
   p.push(...eye(-14.5), ...eye(14.5), decal("#b9503d", [[-4.6, -20.5], [4.6, -20.5], [0, -25]]));
   const low = style === "bob" ? -36 : style === "pony" ? -14 : -8;
   const R = [[low, 49, 42, -5], [-4, 51, 45, -3], [18, 52, 46, -2], [42, 42, 41, -2], [58, 16, 18, -3]].map((r) => hr(...r)), f = [];
@@ -39,7 +39,7 @@ export const POSE = {
   run: { hip: [0, 72, 0], sh: [0, 122, 14], hd: [0, 157, 24], aL: [[-38, 98, 34], [-36, 104, 58]], aR: [[39, 102, -12], [36, 84, 10]], lL: [[-13, 48, -22], [-13, 54, -54]], lR: [[13, 62, 32], [13, 34, 30]], ft: [82, 8] },
 };
 /** look: quay riêng đầu về phía người xem (độ). */
-export function person({ pose = "stand", shirt = K.orange, pants = K.denim, shoes = K.white, skin = K.skin, hair = K.hair, style = "bob", look = 0 } = {}) {
+export function person({ pose = "stand", shirt = K.orange, pants = K.denim, shoes = K.white, skin = K.skin, hair = K.hair, style = "bob", look = 0, eyes = "open" } = {}) {
   const P = POSE[pose], [hx, hy, hz] = P.hip, [sx, sy, sz] = P.sh;
   const T = (t, rx, rz) => tpl.map(([x, z]) => [hx + (sx - hx) * t + x * rx, hy + (sy - hy) * t, hz + (sz - hz) * t + z * rz]);
   const parts = [loft(shirt, [T(-0.1, 27, 20), T(0.35, 28, 21), T(0.85, 25, 18), T(1.06, 14, 11)])];
@@ -49,7 +49,7 @@ export function person({ pose = "stand", shirt = K.orange, pants = K.denim, shoe
     const shoe = loft(shoes, [[[-10, -13, -11], [10, -13, -11], [11, -13, 21], [-11, -13, 21]], [[-9, 2, -10], [9, 2, -10], [7, -3, 16], [-7, -3, 16]]]);
     parts.push(...move(rot([shoe], "x", a), ...an));
   }
-  return [...parts, ...move(rot(scale(head({ skin, hair, style }), 0.8), "y", look), ...P.hd)];
+  return [...parts, ...move(rot(scale(head({ skin, hair, style, eyes }), 0.8), "y", look), ...P.hd)];
 }
 
 /** Chim tròn bay sang phải (+x). */
