@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import { list, byId, posts, blocksOf, type Block } from "@/lib/blog";
+import { list, byId, posts, blocksOf, placeOf, type Block } from "@/lib/blog";
+import { CourseNav } from "@/app/components/CourseNav";
 import { blog, seo } from "@/app/content";
 import { BackLink } from "@/app/components/BackLink";
 import { ArticleBody } from "@/app/components/ArticleBody";
@@ -85,9 +86,14 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
     (knowledgeData as Array<{ slug: string; title: string }>).map((k) => [k.slug, k])
   );
 
+  // Vị trí trong giáo trình: thẻ "Giáo trình" (đánh dấu đã học, bài tiếp) đứng ngay sau thân bài
+  const place = placeOf(`/blog/${article.id}`);
+
   // Phần sau thân bài, dùng chung cho mọi bản
   const after = (
     <>
+      {place && <CourseNav href={`/blog/${article.id}`} place={place} />}
+
       {/* Related knowledge */}
       {relatedKnowledge.length > 0 && (
         <section className="mb-12">

@@ -3,13 +3,15 @@ import { wiki } from "@/app/content";
 import { BackLink } from "@/app/components/BackLink";
 import { LinkRow } from "@/app/components/LinkRow";
 import { Markdown } from "@/app/components/Markdown";
-import { list as listArticles } from "@/lib/blog";
+import { list as listArticles, type Place } from "@/lib/blog";
+import { CourseNav } from "@/app/components/CourseNav";
 import { ShareSection } from "@/app/components/ShareBar";
 import { JsonLdScript } from "@/app/components/JsonLdScript";
 import { breadcrumbLd } from "@/lib/jsonld";
 
 /** Trang một ghi chú kiến thức; dùng chung cho /blog/kien-thuc và ghi chú sản phẩm ở /wiki/san-pham. */
-export function NotePage({ note, back }: { note: Knowledge; back: { href: string; label: string } }) {
+/** course: ghi chú nằm trong giáo trình Blog thì hiện thẻ "Giáo trình" (đánh dấu đã học, bài tiếp) trước thanh chia sẻ. */
+export function NotePage({ note, back, course }: { note: Knowledge; back: { href: string; label: string }; course?: { href: string; place?: Place } }) {
   const noteBacklinks = backlinks(note.slug);
   const articles = listArticles();
   const relatedArticles = articles.filter((a) => a.meta?.related?.some((r) => r.kind === "knowledge" && r.id === note.slug));
@@ -35,6 +37,11 @@ export function NotePage({ note, back }: { note: Knowledge; back: { href: string
           <Markdown body={(note as any).body || ""} />
         </div>
 
+        {course?.place && (
+          <div className="mb-12 max-w-article">
+            <CourseNav href={course.href} place={course.place} />
+          </div>
+        )}
         {(noteBacklinks.length > 0 || relatedArticles.length > 0) && (
           <section>
             <h2 className="text-title3 font-medium mb-3">{wiki.note.backlinks}</h2>
@@ -60,7 +67,7 @@ export function NotePage({ note, back }: { note: Knowledge; back: { href: string
             </div>
           </section>
         )}
-        <JsonLdScript schema={breadcrumbLd([wiki.list.title, "/wiki"], [back.label, back.href], [note.title, entryHref(note.slug)])} />
+        <JsonLdScript schema={course ? breadcrumbLd([back.label, back.href], [note.title, entryHref(note.slug)]) : breadcrumbLd([wiki.list.title, "/wiki"], [back.label, back.href], [note.title, entryHref(note.slug)])} />
         <ShareSection title={note.title} />
       </div>
     </div>

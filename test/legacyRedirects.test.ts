@@ -9,7 +9,7 @@ const redirects = legacyRedirects();
 
 // Every page path this app serves that a redirect may point at.
 const pages = new Set([
-  "/", "/blog", "/blog/kien-thuc", "/search", "/colors", "/wiki", "/wiki/san-pham/so-sanh", "/tai-khoan", "/console",
+  "/", "/blog", "/search", "/colors", "/wiki", "/wiki/san-pham/so-sanh", "/tai-khoan", "/console",
   ...["console", "colors", "wiki", "blog"].map((app) => `/do-thi/${app}`),
   ...list().map((a) => `/blog/${a.id}`),
   ...posts().map((p) => `/blog/${p.slug}`),
@@ -61,7 +61,8 @@ test("exact ids come before the section fallbacks", () => {
 test("Product Wiki and Blog knowledge move: old wiki URLs land on the new pages", () => {
   const to = (source: string) => redirects.find((r) => r.source === source)?.destination;
   assert.equal(to("/wiki/san-pham"), "/wiki");
-  assert.equal(to("/wiki/kien-thuc"), "/blog/kien-thuc");
+  assert.equal(to("/wiki/kien-thuc"), "/blog");
+  assert.equal(to("/blog/kien-thuc"), "/blog");
   assert.equal(to("/wiki/kien-thuc/:path*"), "/blog/kien-thuc/:path*");
   // path-to-regexp has no "$" anchor: a literal "$" makes the rule never match
   for (const r of redirects) assert.ok(!r.source.includes("$"), r.source);

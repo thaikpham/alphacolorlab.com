@@ -173,7 +173,7 @@ test("Blog", async (t) => {
     const invalid: string[] = [];
 
     for (const path of learningPaths) {
-      for (const step of path.steps) {
+      for (const step of [...path.steps, ...(path.more ?? [])]) {
         if (step.kind === "blog" && !articleIds.has(step.id)) {
           invalid.push(`${path.slug}: step id "${step.id}" is not an existing article`);
         }
@@ -196,28 +196,47 @@ test("Blog", async (t) => {
     }
   });
 
-  await t.test("blog index lists every article, post and visible learning path exactly once", async () => {
-    const { blogIndex, list, posts, learningPaths } = await import("../lib/blog.ts");
-    const hrefs = blogIndex().flatMap((g) => g.items.map((i) => i.href));
+  await t.test("giáo trình: mọi bài viết và mọi ghi chú kiến thức nằm ở đúng một chặng", async () => {
+    const { course, list, posts } = await import("../lib/blog.ts");
+    const { knowledge, entryHref } = await import("../lib/wiki.ts");
+    const hrefs = course().flatMap((c) => [...c.lessons, ...c.more, ...c.terms].map((l) => l.href));
     const expected = [
       ...list().map((a) => `/blog/${a.id}`),
       ...posts().map((p) => `/blog/${p.slug}`),
-      ...learningPaths().map((p) => `/blog/lo-trinh/${p.slug}`), // tests run outside production, so drafts show
+      ...knowledge().filter((n) => n.home === "knowledge").map((n) => entryHref(n.slug)),
     ];
-    assert.deepStrictEqual([...hrefs].sort(), [...expected].sort());
-    assert.strictEqual(new Set(hrefs).size, hrefs.length, "no item twice");
+    const seen = new Map<string, number>();
+    for (const h of hrefs) seen.set(h, (seen.get(h) ?? 0) + 1);
+    assert.deepStrictEqual([...seen].filter(([, n]) => n > 1), [], "mục nằm ở hai chỗ");
+    assert.deepStrictEqual(expected.filter((h) => !seen.has(h)), [], "mục chưa thuộc chặng nào");
+    assert.deepStrictEqual(hrefs.filter((h) => !expected.includes(h)), [], "mục lạ");
   });
 
-  await t.test("blog index: bài ghim đứng đầu theo pinned, không lặp ở nhóm cấp độ", async () => {
-    const { blogIndex, list } = await import("../lib/blog.ts");
-    const pinned = list().filter((a) => a.pinned !== undefined).sort((a, b) => (a.pinned ?? 0) - (b.pinned ?? 0));
-    const ids = pinned.map((a) => `/blog/${a.id}`);
-    assert.deepStrictEqual(ids, ["/blog/menu-may-anh-toi-uu-nguoi-moi", "/blog/zv-e10-may-hybrid-aps-c"]);
-    assert.strictEqual(new Set(pinned.map((a) => a.pinned)).size, pinned.length, "pinned values unique");
-    const groups = blogIndex();
-    assert.strictEqual(groups[0].group, "highlight");
-    assert.deepStrictEqual(groups[0].items.map((i) => i.href), ids);
-    const levelHrefs = groups.slice(1).flatMap((g) => g.items.map((i) => i.href));
-    for (const href of ids) assert.ok(!levelHrefs.includes(href), `${href} lặp ở nhóm cấp độ`);
+  await t.test("giáo trình: 8 chặng đánh số liên tục, chặng nào cũng có bài chính và mỗi bài chính có lý do", async () => {
+    const { course } = await import("../lib/blog.ts");
+    const chapters = course();
+    assert.strictEqual(chapters.length, 8);
+    chapters.forEach((c, i) => {
+      assert.strictEqual(c.n, i + 1);
+      assert.strictEqual(c.href, `/blog/lo-trinh/${c.slug}`);
+      assert.ok(c.lessons.length > 0, c.slug);
+      for (const l of c.lessons) assert.ok(l.reason, `${c.slug}: ${l.href} thiếu lý do`);
+      for (const l of c.terms) assert.ok(l.note, `${c.slug}: ${l.href} ở Thuật ngữ nhưng không phải ghi chú`);
+    });
+    assert.strictEqual(chapters[0].lessons[0].href, "/blog/kien-thuc/he-menu-legacy-va-new-gen", "người mới bắt đầu từ hệ menu");
+  });
+
+  await t.test("placeOf: số bài, bài tiếp trong chặng, hết chặng thì sang bài đầu chặng sau", async () => {
+    const { course, placeOf } = await import("../lib/blog.ts");
+    const [c1, c2] = course();
+    const first = placeOf(c1.lessons[0].href)!;
+    assert.deepStrictEqual([first.n, first.total, first.next?.href], [1, c1.lessons.length, c1.lessons[1].href]);
+    const last = placeOf(c1.lessons.at(-1)!.href)!;
+    assert.strictEqual(last.next?.href, c2.lessons[0].href);
+    const extra = placeOf(c1.terms[0].href)!;
+    assert.strictEqual(extra.n, undefined);
+    assert.strictEqual(extra.next, undefined, "đọc thêm không có bài tiếp");
+    assert.strictEqual(extra.chapter.href, c1.href);
+    assert.strictEqual(placeOf("/blog/khong-co"), undefined);
   });
 });

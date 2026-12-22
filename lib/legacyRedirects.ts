@@ -175,8 +175,10 @@ export function legacyRedirects(): Redirect[] {
     { source: "/gallery/:path*", destination: "/", permanent: false },
     // Wiki restructuring: /wiki/san-pham → /wiki, /wiki/kien-thuc → /blog/kien-thuc
     ...anyLocale("/wiki/san-pham", "/wiki"),
-    ...anyLocale("/wiki/kien-thuc", "/blog/kien-thuc"),
+    ...anyLocale("/wiki/kien-thuc", "/blog"),
     ...anyLocale("/wiki/kien-thuc/:path*", "/blog/kien-thuc/:path*"),
+    // Blog became one course (2026-12-22): the Kiến thức máy ảnh list is gone, its notes sit in the chapters; note pages keep their URLs
+    { source: "/blog/kien-thuc", destination: "/blog", permanent: true },
     // The two menu articles merged into one with a variant switch; each old slug opens its variant
     ...anyLocale("/blog/menu-may-anh-toi-uu-nguoi-moi-legacy-menu", "/blog/menu-may-anh-toi-uu-nguoi-moi?menu=legacy"),
     ...anyLocale("/blog/menu-may-anh-toi-uu-nguoi-moi-new-gen-menu", "/blog/menu-may-anh-toi-uu-nguoi-moi?menu=new-gen"),
@@ -193,6 +195,6 @@ export function legacyRedirects(): Redirect[] {
     ...anyLocale("/recipe/:path*", "/colors", false),
     ...anyLocale("/colorlab/:path*", "/colors", false),
     ...anyLocale("/cameras/:path*", "/wiki", false),
-    ...anyLocale("/learn/:path*", "/blog/kien-thuc", false),
+    ...anyLocale("/learn/:path*", "/blog", false),
   ];
 }

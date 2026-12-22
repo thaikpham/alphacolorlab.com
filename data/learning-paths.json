@@ -3,17 +3,22 @@
     "slug": "tuan-dau-voi-may-anh",
     "title": "Tuần đầu với máy ảnh",
     "draft": false,
-    "lead": "Sáu bài cho tuần đầu cầm máy. Chụp được ngay ở chế độ A, rồi sửa dần ba lỗi hay gặp: mất nét, rung tay và sai sáng.",
+    "lead": "Bắt đầu từ đây. Biết máy của bạn dùng hệ menu nào, cài menu cho gọn, chụp được ngay ở chế độ A, rồi sửa dần hai lỗi hay gặp nhất: rung tay và sai sáng.",
     "steps": [
+      {
+        "kind": "knowledge",
+        "slug": "he-menu-legacy-va-new-gen",
+        "reason": "Biết máy bạn dùng hệ menu nào để tìm cài đặt nhanh."
+      },
+      {
+        "kind": "blog",
+        "id": "menu-may-anh-toi-uu-nguoi-moi",
+        "reason": "Cài sẵn những mục menu người mới hay dùng trước buổi chụp đầu."
+      },
       {
         "kind": "blog",
         "id": "che-do-a-cho-ngay-dau",
         "reason": "Chụp được ngay: bạn chọn khẩu độ, máy lo tốc độ."
-      },
-      {
-        "kind": "blog",
-        "id": "af-s-af-c-dmf-chon-mot",
-        "reason": "Chọn chế độ lấy nét hợp với chủ thể đứng yên hay chuyển động."
       },
       {
         "kind": "blog",
@@ -31,9 +36,31 @@
         "reason": "Chọn RAW hay JPEG trước khi đi chụp buổi đầu."
       },
       {
+        "kind": "blog",
+        "id": "chuyen-anh-tu-may-sony-sang-dien-thoai",
+        "reason": "Gửi ảnh sang điện thoại ngay tại buổi chụp để đăng sớm."
+      }
+    ],
+    "more": [
+      {
         "kind": "knowledge",
-        "slug": "he-menu-legacy-va-new-gen",
-        "reason": "Biết máy bạn dùng hệ menu nào để tìm cài đặt nhanh."
+        "slug": "che-do-chup-p-a-s-m"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "bu-sang"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "raw-jpeg-va-heif"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "bo-nho-cai-dat-va-memory-recall"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "pin-may-anh-sony"
       }
     ]
   },
@@ -78,6 +105,20 @@
         "id": "che-do-m-ba-buoc",
         "reason": "Ghép tất cả lại ở chế độ M theo ba bước."
       }
+    ],
+    "more": [
+      {
+        "kind": "blog",
+        "id": "iso-auto-min-ss"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "stop-va-ev"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "do-sang"
+      }
     ]
   },
   {
@@ -106,13 +147,14 @@
         "id": "back-button-af",
         "reason": "Tách lấy nét khỏi nút chụp bằng phím gán AF On."
       }
-    ]
+    ],
+    "more": []
   },
   {
     "slug": "chup-sang-tao",
-    "title": "Chụp sáng tạo",
+    "title": "Bố cục và chụp sáng tạo",
     "draft": false,
-    "lead": "Tám bài về bố cục và kỹ thuật sáng tạo. Mỗi bài có danh sách kiểm để làm theo khi ra ngoài chụp.",
+    "lead": "Chọn chủ thể, đặt khung, đổi góc máy rồi thử các kỹ thuật sáng tạo. Mỗi bài có danh sách kiểm để làm theo khi ra ngoài chụp.",
     "steps": [
       {
         "kind": "knowledge",
@@ -154,13 +196,31 @@
         "id": "san-mau-va-lop-canh-30-phut",
         "reason": "Đi bộ 30 phút săn một màu và xếp ba lớp cảnh."
       }
+    ],
+    "more": [
+      {
+        "kind": "blog",
+        "id": "khung-doc-hay-ngang"
+      },
+      {
+        "kind": "blog",
+        "id": "khung-trong-khung-tien-canh"
+      },
+      {
+        "kind": "blog",
+        "id": "chong-anh"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "do-sau-truong-anh-va-xoa-phong"
+      }
     ]
   },
   {
     "slug": "mau-va-sau-buoi-chup",
     "title": "Màu sắc và sau buổi chụp",
     "draft": false,
-    "lead": "Sáu bài về màu và quy trình sau khi chụp: cân bằng trắng, Picture Profile, định dạng tập tin và lọc ảnh, chuyển ảnh sang điện thoại.",
+    "lead": "Cho màu ra đúng ngay trong máy bằng cân bằng trắng và Picture Profile, rồi lọc ảnh gọn gàng sau mỗi buổi chụp.",
     "steps": [
       {
         "kind": "knowledge",
@@ -179,18 +239,56 @@
       },
       {
         "kind": "blog",
-        "id": "raw-hay-jpeg-cho-nguoi-moi",
-        "reason": "Chọn RAW hay JPEG theo việc bạn làm sau khi chụp."
-      },
-      {
-        "kind": "blog",
         "id": "loc-anh-sau-buoi-chup",
         "reason": "Đánh sao, đặt tên thư mục và lọc ảnh qua hai vòng."
+      }
+    ],
+    "more": []
+  },
+  {
+    "slug": "anh-sang-kho",
+    "title": "Ánh sáng khó",
+    "draft": false,
+    "lead": "Những cảnh sáng dễ làm hỏng ảnh ở Việt Nam: nắng gắt giữa trưa, quán cà phê hai nguồn sáng, phố đèn neon, đèn LED gây sọc và trời đêm.",
+    "steps": [
+      {
+        "kind": "blog",
+        "id": "chan-dung-nang-gat-12-gio-trua",
+        "reason": "Dùng bóng râm mở, đo sáng vào mặt và Fill-flash khi nắng đứng bóng."
       },
       {
         "kind": "blog",
-        "id": "chuyen-anh-tu-may-sony-sang-dien-thoai",
-        "reason": "Gửi ảnh sang điện thoại ngay tại buổi chụp để đăng sớm."
+        "id": "can-bang-trang-quan-ca-phe-hai-nguon-sang",
+        "reason": "Chọn một nguồn sáng làm chuẩn khi đèn vàng lẫn ánh cửa sổ."
+      },
+      {
+        "kind": "blog",
+        "id": "chup-pho-dem-den-neon-bien-led",
+        "reason": "Đo sáng theo biển hiệu để màu đèn không cháy trắng."
+      },
+      {
+        "kind": "blog",
+        "id": "chup-im-lang-va-soc-ngang-duoi-den",
+        "reason": "Biết khi nào tắt chụp im lặng để ảnh không có sọc ngang."
+      },
+      {
+        "kind": "blog",
+        "id": "bright-monitoring-chup-sao-va-canh-dem",
+        "reason": "Bật Bright Monitoring để thấy khung hình khi chụp trời đêm."
+      }
+    ],
+    "more": [
+      {
+        "kind": "blog",
+        "id": "body-ev-vs-flash-ev-sony-flash-ttl"
+      },
+      {
+        "kind": "blog",
+        "id": "dong-bo-man-sau-voi-flash"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "dong-bo-man-sau"
       }
     ]
   },
@@ -198,7 +296,7 @@
     "slug": "hieu-may-va-ong-kinh",
     "title": "Hiểu máy và ống kính",
     "draft": false,
-    "lead": "Tám bài để đọc được bảng thông số trước khi mua máy hay ống kính: cảm biến, tiêu cự, khẩu độ, chống rung và các dòng ống kính Sony.",
+    "lead": "Đọc được bảng thông số trước khi mua máy hay ống kính: cảm biến, tiêu cự, khẩu độ, chống rung và các dòng ống kính Sony.",
     "steps": [
       {
         "kind": "knowledge",
@@ -240,38 +338,23 @@
         "slug": "dong-ong-kinh-g-va-g-master",
         "reason": "Phân biệt các dòng G Master, G, ZEISS và tiêu chuẩn."
       }
-    ]
-  },
-  {
-    "slug": "anh-sang-kho",
-    "title": "Ánh sáng khó",
-    "draft": false,
-    "lead": "Năm bài cho những cảnh sáng dễ làm hỏng ảnh ở Việt Nam: nắng gắt giữa trưa, quán cà phê hai nguồn sáng, phố đèn neon, đèn LED gây sọc và trời đêm.",
-    "steps": [
+    ],
+    "more": [
       {
         "kind": "blog",
-        "id": "chan-dung-nang-gat-12-gio-trua",
-        "reason": "Dùng bóng râm mở, đo sáng vào mặt và Fill-flash khi nắng đứng bóng."
+        "id": "zv-e10-may-hybrid-aps-c"
       },
       {
-        "kind": "blog",
-        "id": "can-bang-trang-quan-ca-phe-hai-nguon-sang",
-        "reason": "Chọn một nguồn sáng làm chuẩn khi đèn vàng lẫn ánh cửa sổ."
+        "kind": "knowledge",
+        "slug": "bo-xu-ly-hinh-anh"
       },
       {
-        "kind": "blog",
-        "id": "chup-pho-dem-den-neon-bien-led",
-        "reason": "Đo sáng theo biển hiệu để màu đèn không cháy trắng."
+        "kind": "knowledge",
+        "slug": "do-phan-giai-anh-tinh"
       },
       {
-        "kind": "blog",
-        "id": "chup-im-lang-va-soc-ngang-duoi-den",
-        "reason": "Biết khi nào tắt chụp im lặng để ảnh không có sọc ngang."
-      },
-      {
-        "kind": "blog",
-        "id": "bright-monitoring-chup-sao-va-canh-dem",
-        "reason": "Bật Bright Monitoring để thấy khung hình khi chụp trời đêm."
+        "kind": "knowledge",
+        "slug": "kich-thuoc-filter"
       }
     ]
   },
@@ -279,7 +362,7 @@
     "slug": "quay-phim-voi-may-sony",
     "title": "Quay phim với máy Sony",
     "draft": false,
-    "lead": "Sáu bài để quay phim chắc tay trên máy Sony: chọn độ phân giải và tốc độ khung hình, tránh đèn nhấp nháy, chống rung, quay chậm, proxy và phát trực tiếp qua USB.",
+    "lead": "Quay phim chắc tay trên máy Sony: chọn độ phân giải và tốc độ khung hình, tránh đèn nhấp nháy, chống rung, quay chậm, proxy và phát trực tiếp qua USB.",
     "steps": [
       {
         "kind": "knowledge",
@@ -310,6 +393,16 @@
         "kind": "blog",
         "id": "dung-may-sony-lam-webcam-qua-usb",
         "reason": "Dùng máy làm webcam và phát trực tiếp qua cáp USB."
+      }
+    ],
+    "more": [
+      {
+        "kind": "knowledge",
+        "slug": "chong-rung-dien-tu"
+      },
+      {
+        "kind": "knowledge",
+        "slug": "power-zoom"
       }
     ]
   }

@@ -790,11 +790,16 @@ export const help = {
         {
           q: "Máy ảnh nào được hỗ trợ?",
           link: { href: "/console", label: "Mở Alpha Console" },
-          a: "Hướng dẫn menu hỗ trợ ZV-E10, A6400 và A7C II, đường dẫn menu theo đúng từng máy, trong hai bài viết của Blog. Tạo file Memory Recall M1–M4 hiện chỉ dành cho ZV-E10.",
+          a: "Hướng dẫn menu hỗ trợ ZV-E10, A6400 và A7C II, đường dẫn menu theo đúng từng máy, trong bài Menu máy ảnh tối ưu cho người mới ở chặng 1 của Blog. Tạo file Memory Recall M1–M4 hiện chỉ dành cho ZV-E10.",
         },
         {
           q: "\"Của tôi\" và \"Tất cả\" khác nhau thế nào?",
-          a: "Thêm máy và ống kính vào túi đồ ở menu cài đặt (bánh răng) › Hồ sơ và túi đồ, rồi cuộn xuống đồ thị ở trang chủ và bấm Tối ưu nội dung và Truy cập. Từ đó Blog, Color Bank và các đồ thị chỉ hiện nội dung nối với sản phẩm của bạn: bài viết, bước cài, công thức màu. Product Wiki luôn hiện đủ sản phẩm. Chọn Tất cả ở đầu danh sách hoặc trong menu cài đặt để xem toàn bộ. Mục nào không có nội dung nối với túi đồ thì vẫn hiện đủ.",
+          a: "Thêm máy và ống kính vào túi đồ ở menu cài đặt (bánh răng) › Hồ sơ và túi đồ, rồi cuộn xuống đồ thị ở trang chủ và bấm Tối ưu nội dung và Truy cập. Từ đó Color Bank và các đồ thị chỉ hiện nội dung nối với sản phẩm của bạn: bài viết, bước cài, công thức màu. Giáo trình Blog luôn hiện đủ bài để bạn học theo thứ tự. Product Wiki luôn hiện đủ sản phẩm. Chọn Tất cả ở đầu danh sách hoặc trong menu cài đặt để xem toàn bộ. Mục nào không có nội dung nối với túi đồ thì vẫn hiện đủ.",
+        },
+        {
+          q: "Người mới nên đọc Blog từ đâu?",
+          link: { href: "/blog", label: "Mở Blog" },
+          a: "Blog là một giáo trình 8 chặng, đi từ ngày đầu cầm máy tới phơi sáng, lấy nét, bố cục, màu sắc, ánh sáng khó, thông số máy và quay phim. Bấm Bắt đầu ở đầu trang Blog để mở bài đầu tiên. Học xong thì bấm Đánh dấu đã học ở cuối bài, rồi mở Bài tiếp. Nút Học tiếp luôn đưa bạn tới bài chính đầu tiên chưa học. Dấu đã học chỉ lưu trên trình duyệt này.",
         },
         {
           q: "Có cần đăng nhập Google không?",
@@ -1500,7 +1505,7 @@ export const blog = {
   // Page index /blog
   list: {
     title: "Blog",
-    lead: "Bài viết chụp ảnh và kiến thức máy ảnh từ lấy nét đến bù sáng, bố cục đến kỹ thuật sáng tạo.",
+    lead: "Giáo trình chụp ảnh cho máy Sony Alpha: đi từ ngày đầu cầm máy tới phơi sáng, lấy nét, bố cục, màu sắc và quay phim.",
   },
   // Topic labels (6 chủ đề)
   topics: {
@@ -1511,9 +1516,7 @@ export const blog = {
     color: "Màu sắc",
     video: "Quay phim",
   },
-  // Nhóm bài ghim (trường pinned) đứng đầu danh sách bài viết
-  highlight: "Nổi bật",
-  // Ba cấp độ, cũng là ba nhóm trong danh sách bài viết
+  // Ba cấp độ của bài viết
   levels: {
     newbie: "Căn bản",
     mid: "Nâng cao",
@@ -1523,16 +1526,10 @@ export const blog = {
   categories: {
     "ky-thuat": "Kỹ thuật chụp",
     "ky-nang": "Kỹ năng",
-    "lo-trinh": "Lộ trình học",
-  },
-  // Segmented control labels for blog index
-  parts: {
-    articles: "Bài viết",
-    knowledge: "Kiến thức máy ảnh",
   },
   // Detail page /blog/[id]
   detail: {
-    back: "Bài viết",
+    back: "Blog",
     relatedKnowledge: "Kiến thức liên quan",
     relatedArticles: "Bài liên quan",
     toc: "Trong bài",
@@ -1544,17 +1541,33 @@ export const blog = {
     checkLabel: "Kiểm:",
     variants: "Bản menu",
   },
-  // Split view hints (md+)
-  split: {
-    steps: (n: number) => `${n} bước`,
-  },
-  // Trang lộ trình /blog/lo-trinh/[slug]
-  path: {
-    progress: (done: number, total: number) => `Đã học ${done}/${total} bước`,
+  // Giáo trình: /blog là 8 chặng (data/learning-paths.json), trang chặng /blog/lo-trinh/[slug], thẻ "Giáo trình" cuối mỗi bài
+  course: {
+    label: "Giáo trình",
+    chapter: (n: number, title: string) => `Chặng ${n}: ${title}`,
+    lesson: (n: number) => `Bài ${n}`,
+    lessonOf: (n: number, total: number) => `Bài ${n}/${total} của chặng`,
+    extra: "Đọc thêm trong chặng",
+    note: "Kiến thức",
+    progress: (done: number, total: number) => `Đã học ${done}/${total} bài`,
+    chapterProgress: (done: number, total: number) => `${done}/${total}`,
+    start: (title: string) => `Bắt đầu: ${title}`,
+    resume: (title: string) => `Học tiếp: ${title}`,
+    finished: "Bạn đã học hết các bài chính. Phần Đọc thêm của mỗi chặng vẫn chờ bạn.",
+    more: "Đọc thêm",
+    terms: "Thuật ngữ",
+    prev: "Chặng trước",
+    next: "Chặng tiếp",
+    nextLesson: "Bài tiếp",
+    learned: "Đã học",
+    markShort: "Đánh dấu đã học",
     mark: (title: string) => `Đánh dấu đã học: ${title}`,
     tip: {
-      term: "Đánh dấu đã học",
-      lines: [{ t: "Bấm vòng tròn khi học xong một bài. Dấu này chỉ lưu trên trình duyệt này. Bài có trong nhiều lộ trình thì chỉ cần đánh dấu một lần." }],
+      term: "Giáo trình",
+      lines: [
+        { t: "Blog là một giáo trình 8 chặng, đi từ dễ tới khó. Mỗi chặng có các bài học chính theo thứ tự, rồi phần Đọc thêm và Thuật ngữ." },
+        { t: "Bấm vòng tròn khi học xong một bài, hoặc bấm Đánh dấu đã học ở cuối bài. Dấu này chỉ lưu trên trình duyệt này." },
+      ],
     },
   },
 };
@@ -1829,7 +1842,7 @@ export const community = {
 export const seo = {
   siteName: "alphacolorlab.com",
   homeTitle: "Cài đặt và kiến thức máy ảnh Sony Alpha",
-  blogTitle: "Blog · Bài viết và kiến thức chụp ảnh",
+  blogTitle: "Blog · Giáo trình chụp ảnh cho máy Sony Alpha",
   searchTitle: "Tìm kiếm",
   blogSuffix: " · Blog",
   wikiSuffix: " · Product Wiki",

@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 
-/** Bài đã học trong các lộ trình (/blog/lo-trinh/[slug]): đường dẫn bài, chỉ lưu trên máy này. Một bài có ở nhiều lộ trình thì dùng chung một dấu. */
+/** Bài đã học trong giáo trình Blog (các chặng /blog/lo-trinh/[slug], thẻ Giáo trình cuối bài): đường dẫn bài, chỉ lưu trên máy này. */
 export const MAX_LEARNED = 300;
 const KEY = "learned";
 const EVENT = "learned";

@@ -19,7 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...products().map((p): Entry => [productHref(p.slug), 0.6]),
     ["/wiki/san-pham/so-sanh", 0.6],
     ["/blog", 0.8],
-    ["/blog/kien-thuc", 0.7],
     // Notes merged into an article live at that article's URL, already listed below.
     ...knowledge().filter((n) => n.home === "knowledge").map((n): Entry => [entryHref(n.slug), 0.6]),
     ...list().map((a): Entry => [`/blog/${a.id}`, 0.7, a.updatedAt]),

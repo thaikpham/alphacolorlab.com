@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
-import { learningPathBySlug, pathSteps, publishedLearningPaths, isPublished } from "@/lib/blog";
+import { course } from "@/lib/blog";
 import { BackLink } from "@/app/components/BackLink";
+import { LinkRow } from "@/app/components/LinkRow";
 import { PathSteps } from "@/app/components/PathSteps";
 import { ShareSection } from "@/app/components/ShareBar";
 import { blog, seo } from "@/app/content";
@@ -8,52 +9,68 @@ import { JsonLdScript } from "@/app/components/JsonLdScript";
 import { breadcrumbLd } from "@/lib/jsonld";
 import { SITE_URL } from "@/lib/site";
 
-// Only publish non-draft paths at build time. Draft paths render in dev only.
+const C = blog.course;
+
+// Mọi chặng đã mở; chặng nháp chỉ hiện khi chạy dev (course() lọc theo isPublished)
 export async function generateStaticParams() {
-  const paths = publishedLearningPaths();
-  if (paths.length === 0) {
-    // Return a dummy param to satisfy Next.js requirements, will 404 at runtime
-    return [{ slug: '__placeholder__' }];
-  }
-  return paths.map((p) => ({ slug: p.slug }));
+  const chapters = course();
+  return chapters.length ? chapters.map((c) => ({ slug: c.slug })) : [{ slug: "__placeholder__" }];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const slug = (await params).slug;
-  const path = learningPathBySlug(slug);
-
-  if (!path || !isPublished(path)) return {};
-
+  const c = course().find((x) => x.slug === slug);
+  if (!c) return {};
   return {
-    title: `${path.title}${seo.blogSuffix}`,
-    description: path.lead,
-    alternates: {
-      canonical: `${SITE_URL}/blog/lo-trinh/${slug}`,
-    },
+    title: `${C.chapter(c.n, c.title)}${seo.blogSuffix}`,
+    description: c.lead,
+    alternates: { canonical: `${SITE_URL}${c.href}` },
   };
 }
 
-// Blocking route: notFound() runs before the response starts, so a missing path keeps its 404 status.
+// Blocking route: notFound() runs before the response starts, so a missing chapter keeps its 404 status.
 export const instant = false;
 
-export default async function LearningPathPage({ params }: { params: Promise<{ slug: string }> }) {
+/** Trang một chặng: bài học chính (đánh số, tiến độ), Đọc thêm, Thuật ngữ, rồi chặng trước và chặng tiếp. */
+export default async function ChapterPage({ params }: { params: Promise<{ slug: string }> }) {
   const slug = (await params).slug;
-  const path = learningPathBySlug(slug);
-
-  if (!path || !isPublished(path)) {
-    notFound();
-  }
+  const chapters = course();
+  const c = chapters.find((x) => x.slug === slug);
+  if (!c) notFound();
+  const prev = chapters[c.n - 2];
+  const next = chapters[c.n];
 
   return (
     <div className="min-h-dvh bg-bg text-label">
-      <div className="max-w-page mx-auto px-4 sm:px-6 md:px-8 pt-6 pb-8 sm:pt-8 md:pt-6">
+      <div className="max-w-page mx-auto px-4 sm:px-6 md:px-8 xl:px-12 pt-6 pb-24 sm:pt-8 md:pt-6">
         <BackLink href="/blog">{blog.detail.back}</BackLink>
-        <h1 className="text-display font-light mb-4 mt-4">{path.title}</h1>
-        <p className="text-body text-secondary max-w-2xl mb-8">{path.lead}</p>
+        <h1 className="text-title font-normal mb-3 mt-4">{C.chapter(c.n, c.title)}</h1>
+        <p className="text-body text-secondary max-w-article mb-8">{c.lead}</p>
 
-        <PathSteps steps={pathSteps(path)} />
-        <JsonLdScript schema={breadcrumbLd([blog.list.title, "/blog"], [path.title, `/blog/lo-trinh/${path.slug}`])} />
-        <ShareSection title={path.title} />
+        <div className="max-w-article space-y-10">
+          <PathSteps steps={c.lessons} />
+          {c.more.length > 0 && (
+            <section>
+              <h2 className="mb-3 text-title3 font-medium">{C.more}</h2>
+              <PathSteps steps={c.more} numbered={false} />
+            </section>
+          )}
+          {c.terms.length > 0 && (
+            <section>
+              <h2 className="mb-3 text-title3 font-medium">{C.terms}</h2>
+              <PathSteps steps={c.terms} numbered={false} />
+            </section>
+          )}
+          {(prev || next) && (
+            <div className="overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator">
+              {prev && <LinkRow href={prev.href} title={C.chapter(prev.n, prev.title)} detail={C.prev} />}
+              {next && <LinkRow href={next.href} title={C.chapter(next.n, next.title)} detail={C.next} />}
+            </div>
+          )}
+        </div>
+
+        <JsonLdScript schema={breadcrumbLd([blog.list.title, "/blog"], [C.chapter(c.n, c.title), c.href])} />
+        <ShareSection title={C.chapter(c.n, c.title)} />
       </div>
     </div>
   );

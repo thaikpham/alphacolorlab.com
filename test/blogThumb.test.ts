@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { blogIndex, list, thumbOf } from '../lib/blog.ts'
+import { course, list, thumbOf } from '../lib/blog.ts'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 
@@ -18,9 +18,9 @@ test('mọi bài có ảnh đầu, và file nằm trong public/', () => {
   }
 })
 
-test('blogIndex: bài có ảnh đầu, mục khác (bài viết ngắn, lộ trình) thì không', () => {
+test('giáo trình: bài viết có ảnh đầu, ghi chú kiến thức thì không', () => {
   const byHref = new Map(list().map((a) => [`/blog/${a.id}`, a]))
-  for (const item of blogIndex().flatMap((g) => g.items)) {
+  for (const item of course().flatMap((c) => [...c.lessons, ...c.more, ...c.terms])) {
     const article = byHref.get(item.href)
     if (article) assert.deepEqual(item.image, thumbOf(article), article.id)
     else assert.equal(item.image, undefined, item.href)

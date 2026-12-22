@@ -72,8 +72,6 @@ export type Article = {
   readonly meta: ArticleMeta
   readonly updatedAt?: string
   readonly category?: string
-  /** Thứ tự ghim vào nhóm Nổi bật đầu /blog (1, 2, …). Không có thì bài nằm theo cấp độ. */
-  readonly pinned?: number
 }
 
 export type LearningPathStep = {
@@ -83,12 +81,14 @@ export type LearningPathStep = {
   reason: string
 }
 
+/** Một chặng của giáo trình Blog. steps: bài học chính, có lý do; more: đọc thêm và thuật ngữ, không tính vào tiến độ. */
 export type LearningPath = {
   slug: string
   title: string
   draft: boolean
   lead: string
   steps: LearningPathStep[]
+  more?: { kind: 'blog' | 'knowledge'; id?: string; slug?: string }[]
 }
 
 export type Knowledge = {
@@ -148,9 +148,6 @@ export function isPublished(item: { draft?: boolean }): boolean {
 /** Ảnh đầu bài: khối figure đầu tiên. svg hiện nguyên (object-contain), còn lại là ảnh raster (object-cover). */
 export type Thumb = { src: string; svg: boolean }
 
-/** steps: đường dẫn các bước, chỉ có ở lộ trình học. */
-export type IndexItem = { href: string; title: string; read?: string; steps?: string[]; image?: Thumb }
-
 /** Khối của một bản; không truyền id thì lấy bản đầu (bản mặc định: ảnh đại diện, JSON-LD). */
 export function blocksOf(a: Article, variantId?: string): readonly Block[] {
   if (!a.variants) return a.blocks ?? []
@@ -167,22 +164,60 @@ export function thumbOf(a: Article): Thumb | undefined {
   return figure ? { src: figure.src, svg: figure.src.endsWith('.svg') } : undefined
 }
 
-const levelRank: Record<string, number> = { newbie: 0, 'cơ bản': 0, mid: 1, 'nâng cao': 1, pro: 2 }
+/** Một mục của giáo trình Blog: bài viết (có ảnh đầu, thời gian đọc) hoặc ghi chú kiến thức. */
+export type Lesson = { href: string; title: string; reason?: string; read?: string; image?: Thumb; note: boolean }
 
-const articleItem = (a: Article): IndexItem => ({ href: `/blog/${a.id}`, title: a.title, read: a.read, image: thumbOf(a) })
+/** Một chặng của giáo trình: bài học chính (theo thứ tự, tính vào tiến độ), rồi đọc thêm (bài viết) và thuật ngữ (ghi chú). */
+export type Chapter = { slug: string; href: string; n: number; title: string; lead: string; lessons: Lesson[]; more: Lesson[]; terms: Lesson[] }
 
-/** Left column of /blog: pinned articles (`highlight`, by `pinned`), then articles and posts grouped by level (Căn bản, Nâng cao, Chuyên nghiệp), then learning paths (drafts only outside production). A pinned article is not repeated in its level group. */
-export function blogIndex(): { group: string; items: IndexItem[] }[] {
-  const pinned = list().filter((a) => a.pinned !== undefined).sort((a, b) => (a.pinned ?? 0) - (b.pinned ?? 0))
-  const pinnedIds = new Set(pinned.map((a) => a.id))
-  const ranked = [
-    ...list().filter((a) => !pinnedIds.has(a.id)).map((a) => ({ level: a.level as string, item: articleItem(a) })),
-    ...posts().map((p) => ({ level: p.level as string, item: { href: `/blog/${p.slug}`, title: p.title } })),
-  ].sort((a, b) => a.item.title.localeCompare(b.item.title, 'vi'))
-  const levelOf = (l: string) => (['newbie', 'mid', 'pro'] as const)[levelRank[l] ?? 0]
-  return [
-    { group: 'highlight', items: pinned.map(articleItem) },
-    ...(['newbie', 'mid', 'pro'] as const).map((group) => ({ group, items: ranked.filter((r) => levelOf(r.level) === group).map((r) => r.item) })),
-    { group: 'lo-trinh', items: learningPaths().filter(isPublished).map((p) => ({ href: `/blog/lo-trinh/${p.slug}`, title: p.title, steps: pathSteps(p).map((s) => s.href) })) },
-  ].filter((g) => g.items.length > 0)
+function lessonOf(p: LearningPath, { kind, id = '', slug = '', reason }: { kind: 'blog' | 'knowledge'; id?: string; slug?: string; reason?: string }): Lesson {
+  if (kind === 'blog') {
+    const a = byId(id)
+    if (!a) throw new Error(`Chặng ${p.slug}: không có bài "${id}"`)
+    return { href: `/blog/${id}`, title: a.title, reason, read: a.read, image: thumbOf(a), note: false }
+  }
+  const n = knowledgeBySlug(slug)
+  if (!n) throw new Error(`Chặng ${p.slug}: không có ghi chú "${slug}"`)
+  const href = entryHref(slug)
+  // Ghi chú đã gộp vào một bài: mục là bài đó
+  const merged = href.startsWith('/blog/kien-thuc/') ? undefined : byId(href.slice('/blog/'.length))
+  return merged ? { href, title: merged.title, reason, read: merged.read, image: thumbOf(merged), note: false } : { href, title: n.title, reason, note: true }
 }
+
+/** Giáo trình Blog: các chặng đã mở, theo thứ tự trong data/learning-paths.json. Mỗi bài viết và mỗi ghi chú kiến thức thuộc đúng một chặng (test/blog.test.ts). */
+export function course(): Chapter[] {
+  return learningPaths().filter(isPublished).map((p, i) => {
+    const extra = (p.more ?? []).map((m) => lessonOf(p, m))
+    return {
+      slug: p.slug,
+      href: `/blog/lo-trinh/${p.slug}`,
+      n: i + 1,
+      title: p.title,
+      lead: p.lead,
+      lessons: p.steps.map((st) => lessonOf(p, st)),
+      more: extra.filter((l) => !l.note),
+      terms: extra.filter((l) => l.note),
+    }
+  })
+}
+
+/** Vị trí của một bài trong giáo trình: chặng, số thứ tự và bài kế tiếp (chỉ bài học chính; hết chặng thì bài đầu chặng sau). */
+export type Place = { chapter: { href: string; n: number; title: string }; n?: number; total: number; next?: { href: string; title: string } }
+
+export function placeOf(href: string): Place | undefined {
+  const all = course()
+  for (const [ci, c] of all.entries()) {
+    const at = c.lessons.findIndex((l) => l.href === href)
+    if (at < 0 && ![...c.more, ...c.terms].some((l) => l.href === href)) continue
+    // Đọc thêm và Thuật ngữ không nằm trong thứ tự học: không có bài tiếp, chỉ dẫn về chặng
+    const following = at < 0 ? undefined : at + 1 < c.lessons.length ? c.lessons[at + 1] : all[ci + 1]?.lessons[0]
+    return {
+      chapter: { href: c.href, n: c.n, title: c.title },
+      n: at >= 0 ? at + 1 : undefined,
+      total: c.lessons.length,
+      next: following && { href: following.href, title: following.title },
+    }
+  }
+  return undefined
+}
+
