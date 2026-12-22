@@ -1,4 +1,4 @@
-// Đạo cụ và bối cảnh low poly: chó, mèo, chim đậu, cây tròn, nhà, ghế, hoa, bọ rùa, ngón tay, máy ZV-E10.
+// Đạo cụ và bối cảnh low poly: chó, mèo, chim đậu, cây, nhà, ghế, nón lá, xe hàng rong, xe tay ga, đèn lồng, dừa, thuyền, ruộng bậc thang, hoa, bọ rùa, ngón tay, máy ZV-E10.
 // Động vật và người nhìn về +z. Chân vật ở y = 0.
 import { loft, ring, box, extrude, tubeZ, limb, sheet, move, rot, scale } from "./poly.mjs";
 import { K, bird, ground } from "./models.mjs";
@@ -32,6 +32,31 @@ export const house = (w, h, c, roof, d = 90) => [box(c, [-w / 2, w / 2], [0, h],
   box(K.wood, [-w * 0.13, w * 0.13], [0, h * 0.4], [d / 2, d / 2 + 2]), ...[-0.3, 0.3].map((x) => box(K.white, [x * w - w * 0.12, x * w + w * 0.12], [h * 0.56, h * 0.84], [d / 2, d / 2 + 2])), ...[-0.3, 0.3].map((x) => box("#7d9db0", [x * w - w * 0.09, x * w + w * 0.09], [h * 0.59, h * 0.81], [d / 2 + 2, d / 2 + 3]))];
 export const pot = (h = 60) => [loft(C.brick, [ring(0, h * 0.2, 7), ring(h * 0.38, h * 0.28, 7)]), ...[[-0.5, 0.95], [-0.2, 1.15], [0.12, 1.2], [0.42, 1.02], [0.6, 0.8]].map(([x, y], i) => sheet(i % 2 ? C.leaf : K.moss, [[[0, h * 0.36, 0], [x * h * 0.55 - h * 0.13, h * 0.75, 4 - i * 2], [x * h, y * h, 3]], [[0, h * 0.36, 0], [x * h, y * h, 3], [x * h * 0.55 + h * 0.13, h * 0.68, 5 - i]]]))];
 export const lawn = (c = "#a9cb87", w = 620, z0 = -380, z1 = 760) => ground(c, [-w, w, 9], [z0, z1, 6], () => -4);
+
+/* ---------- Đời thường Việt Nam ---------- */
+/** Nón lá cho nhân vật; hd là vị trí đầu trong POSE. */
+export const nonla = (hd = [0, 151, 2], c = "#ead9ae") => [loft(c, [ring(hd[1] + 24, 60, 10, { x: hd[0], z: hd[2] - 2 }), ring(hd[1] + 76, 1.5, 10, { x: hd[0], z: hd[2] - 2 })])];
+/** Mũ bảo hiểm nửa đầu cho người đi xe. */
+export const helmet = (hd = [0, 151, 2], c = C.mustard) => [loft(c, [[8, 47], [26, 45], [40, 33], [48, 14]].map(([y, r]) => ring(hd[1] + y, r, 10, { x: hd[0], z: hd[2] - 3 }))), loft(K.ink, [ring(hd[1] + 5, 48.5, 10, { x: hd[0], z: hd[2] - 3 }), ring(hd[1] + 10, 48.5, 10, { x: hd[0], z: hd[2] - 3 })])];
+/** Ô che hàng, cán ở gốc. */
+export const parasol = (h = 210, r = 95, c1 = K.orange, c2 = K.white) => [limb(K.wood, [0, 0, 0], [0, h, 0], 3.4, 3, 6), ...Array.from({ length: 8 }, (_, i) => { const a = (i / 8) * Math.PI * 2, b = ((i + 1) / 8) * Math.PI * 2, P = (t) => [Math.cos(t) * r, h - 26, Math.sin(t) * r]; return sheet(i % 2 ? c1 : c2, [[[0, h + 14, 0], P(a), P(b)]]); })];
+/** Xe hàng rong: thùng gỗ, mặt bàn, nồi chè, bánh xe. */
+export const cart = (c = C.teal) => [box(c, [-62, 62], [26, 84], [-26, 26]), box(K.wood, [-70, 70], [84, 91], [-32, 32]), ...[-40, 0, 40].map((x, i) => loft([C.mustard, K.metal, C.rose][i], [ring(91, 13, 8, { x }), ring(112, 14.5, 8, { x })])), ...[-40, 40].map((x) => tubeZ(K.ink, x, 18, [[27, 18], [33, 18]], 10)), ...[-40, 40].map((x) => tubeZ(K.metal, x, 18, [[32, 6], [35, 6]], 8))];
+/** Xe tay ga, đầu xe quay về +x. */
+export function scooter(c = C.teal) {
+  const w = (x) => [tubeZ(K.ink, x, 21, [[-6, 21], [6, 21]], 12), tubeZ(K.metal, x, 21, [[-7.5, 10], [7.5, 10]], 10)];
+  return [...w(-52), ...w(56), extrude(c, [[-74, 40], [-34, 24], [-20, 34], [-16, 70], [-70, 66]], -14, 14, 2), extrude(c, [[-34, 20], [38, 20], [38, 29], [-34, 32]], -13, 13, 1.5), extrude(c, [[30, 22], [42, 22], [52, 98], [40, 102]], -15, 15, 2), extrude(K.dark, [[-72, 66], [-14, 70], [-16, 80], [-70, 79]], -13, 13, 2), limb(c, [54, 30, 0], [48, 60, 0], 9, 6), limb(K.key, [44, 100, 0], [42, 112, 0], 4, 4), limb(K.dark, [40, 113, -26], [40, 113, 26], 3.4, 3.4, 6), box("#f6e6b4", [50, 57], [84, 95], [-7, 7]), box(K.orange, [-79, -73], [50, 60], [-7, 7])];
+}
+/** Đèn lồng treo, tâm ở 0,0,0. */
+export const lantern = (c, r = 30) => [loft(c, [[-0.95, 0.4], [-0.5, 0.92], [0.05, 1.08], [0.55, 0.9], [0.95, 0.4]].map(([h, q]) => ring(h * r, r * q, 9))), loft(K.wood, [ring(r * 0.94, r * 0.34, 8), ring(r * 1.1, r * 0.34, 8)]), loft(K.wood, [ring(-r * 1.1, r * 0.34, 8), ring(-r * 0.94, r * 0.34, 8)]), limb(C.mustard, [0, -r * 1.1, 0], [0, -r * 1.9, 0], r * 0.09, r * 0.16, 6)];
+export const palm = (h = 220) => { const top = [h * 0.16, h, 0]; return [limb(K.wood, [0, 0, 0], [h * 0.05, h * 0.5, 0], 9, 7, 6), limb(K.wood, [h * 0.05, h * 0.5, 0], top, 7, 5, 6), ...Array.from({ length: 7 }, (_, i) => { const a = (i / 7) * Math.PI * 2 + 0.3, u = [Math.cos(a), Math.sin(a)], q = [-u[1], u[0]], P = (r, y, k) => [top[0] + u[0] * r + q[0] * k, top[1] + y, u[1] * r + q[1] * k]; return sheet(i % 2 ? K.moss : C.leaf, [[P(0, 4, 0), P(h * 0.2, h * 0.08, h * 0.07), P(h * 0.2, h * 0.08, -h * 0.07)], [P(h * 0.2, h * 0.08, h * 0.07), P(h * 0.42, -h * 0.13, 0), P(h * 0.2, h * 0.08, -h * 0.07)]]); })]; };
+/** Thuyền gỗ, mũi về +x. */
+export const boat = (c = C.teal) => [loft(c, [[[-52, 0, -14], [44, 0, -14], [58, 0, 0], [44, 0, 14], [-52, 0, 14]], [[-66, 26, -23], [54, 26, -23], [88, 34, 0], [54, 26, 23], [-66, 26, 23]]]), loft(K.wood, [[[-62, 26, -20], [52, 26, -20], [78, 31, 0], [52, 26, 20], [-62, 26, 20]], [[-62, 28, -20], [52, 28, -20], [78, 33, 0], [52, 28, 20], [-62, 28, 20]]]), box(C.cream, [-40, -4], [28, 54], [-14, 14]), box(C.brick, [-45, 1], [54, 59], [-18, 18])];
+export const lamppost = (h = 240, c = K.body) => [limb(c, [0, 0, 0], [0, h, 0], 5, 3.6, 6), limb(c, [0, h, 0], [34, h + 8, 0], 3.4, 3, 6), box("#f6e6b4", [24, 52], [h - 2, h + 6], [-7, 7]), box(c, [22, 54], [h + 6, h + 11], [-8, 8])];
+/** Đám mây phẳng đáy. */
+export const cloud = (s = 1, c = "#ffffff") => scale([blob(c, 30, -36, 0, 0), blob(c, 42, 6, 8, 0), blob(c, 28, 48, -2, 0)], s);
+/** Ruộng bậc thang: các tấm xếp lùi dần về sau. */
+export const terraces = (n = 7, w = 700) => Array.from({ length: n }, (_, i) => { const y = i * 26, z = 220 - i * 78, k = 9, edge = Array.from({ length: k + 1 }, (_, j) => { const x = -w / 2 + (j / k) * w; return [x, z + Math.sin(x / 95 + i * 1.7) * 26]; }); return [sheet(i % 3 === 1 ? "#d8c25a" : i % 3 === 2 ? "#8fbf6b" : "#b4cf6a", edge.slice(0, -1).map(([x, q], j) => [[x, y, q], [edge[j + 1][0], y, edge[j + 1][1]], [edge[j + 1][0], y, z - 130], [x, y, z - 130]])), sheet("#8a7a4e", edge.slice(0, -1).map(([x, q], j) => [[x, y - 26, q], [edge[j + 1][0], y - 26, edge[j + 1][1]], [edge[j + 1][0], y, edge[j + 1][1]], [x, y, q]]))]; }).flat();
 
 /* ---------- Cận cảnh ---------- */
 /** Hoa nhìn chếch từ trên, tâm ở 0,0,0. */
@@ -72,3 +97,7 @@ export function zve10({ focusRing = K.dark, wheel = K.key } = {}) {
 export { move, rot, scale };
 /** Khung lấy nét kiểu bốn góc. */
 export const af = (x, y, w, h, c = K.orange, sw = 9, l = 0.28) => { const a = Math.min(w, h) * l; return `<path d="M${x} ${y + a}V${y}H${x + a}M${x + w - a} ${y}H${x + w}V${y + a}M${x + w} ${y + h - a}V${y + h}H${x + w - a}M${x + a} ${y + h}H${x}V${y + h - a}" fill="none" stroke="${c}" stroke-width="${sw}"/>`; };
+/** Quang gánh trên vai trái phải cho nhân vật đứng. */
+export const ganh = () => [limb(K.wood, [-104, 122, 4], [0, 130, 4], 3, 3.6, 5), limb(K.wood, [0, 130, 4], [104, 122, 4], 3.6, 3, 5), ...[-98, 98].flatMap((x) => [...[-20, 20].map((d) => limb(K.wood, [x, 123, 4], [x + d, 52, 4], 1.4, 1.4, 4)), loft("#c9a466", [ring(30, 20, 9, { x, z: 4 }), ring(54, 29, 9, { x, z: 4 })]), blob(C.leaf, 17, x, 60, 4)])];
+/** Trời hoàng hôn trên biển, dải màu phẳng. sun: [x, y, r]. */
+export const sunset = (w, h, hz, [sx, sy, r]) => `<rect x="-20" y="-20" width="${w + 40}" height="${h + 40}" fill="#e28a5c"/><rect x="-20" y="${hz * 0.34}" width="${w + 40}" height="${h}" fill="#eca468"/><rect x="-20" y="${hz * 0.64}" width="${w + 40}" height="${h}" fill="#f5c283"/><circle cx="${sx}" cy="${sy}" r="${r}" fill="#fff3d2"/><rect x="-20" y="${hz}" width="${w + 40}" height="${h}" fill="#a8695a"/><rect x="${sx - r * 0.8}" y="${hz + 12}" width="${r * 1.6}" height="9" fill="#f5c283"/><rect x="${sx - r * 0.5}" y="${hz + 34}" width="${r}" height="8" fill="#f5c283"/>`;

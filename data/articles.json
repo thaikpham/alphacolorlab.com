@@ -1346,9 +1346,9 @@
         "t": "figure",
         "caption": "Chia khung thành chín ô: đặt chủ thể ở một trong bốn giao điểm và chừa khoảng trống phía trước.",
         "src": "/blog/bat-luoi-1-3-va-bon-bo-cuc-d1.svg",
-        "alt": "Lưới 1/3 trên màn hình với chủ thể đặt ở giao điểm và khoảng trống phía trước",
-        "width": 720,
-        "height": 480
+        "alt": "Bãi biển chia lưới 1/3 thành chín ô, cô gái đứng ở giao điểm bên phải, nhìn sang khoảng trống có thuyền và biển",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -1367,9 +1367,9 @@
         "t": "figure",
         "caption": "Chân trời ở đường dưới cho trời chiếm hai phần ba khung, ở đường trên thì mặt đất chiếm hai phần ba.",
         "src": "/blog/bat-luoi-1-3-va-bon-bo-cuc-d2.svg",
-        "alt": "Hai khung hình: chân trời ở đường dưới cho trời hai phần ba, ở đường trên cho đất hai phần ba",
-        "width": 720,
-        "height": 480
+        "alt": "Hoàng hôn trên biển có chân trời ở đường dưới, trời chiếm hai phần ba; ruộng bậc thang có chân trời ở đường trên, đất chiếm hai phần ba",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -1397,9 +1397,9 @@
         "t": "figure",
         "caption": "Đường dẫn chạy từ góc dưới khung tới chủ thể đặt ở giao điểm của lưới.",
         "src": "/blog/bat-luoi-1-3-va-bon-bo-cuc-d3.svg",
-        "alt": "Đường dẫn từ góc dưới khung kéo mắt tới chủ thể gần giao điểm của lưới 1/3",
-        "width": 720,
-        "height": 480
+        "alt": "Con đường làng giữa hai hàng cây chạy từ góc dưới trái khung tới người đứng gần giao điểm trên bên phải của lưới 1/3",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -2581,9 +2581,9 @@
         "t": "figure",
         "caption": "Thang bù sáng trên ZV-E10: silhouette thường nằm quanh −1 đến −2 EV khi đo Multi.",
         "src": "/blog/chup-silhouette-tren-sony-d2.svg",
-        "alt": "Thang bù sáng từ −5 đến +5 EV, đánh dấu khoảng −3 đến +3 màn hình hiện và vùng −1 đến −2 EV cho silhouette",
-        "width": 720,
-        "height": 480
+        "alt": "Mười một tấm ảnh hoàng hôn sáng dần từ −5 đến +5 EV, khung cam bao hai tấm −2 và −1, thanh bên dưới ghi màn hình hiện −3 đến +3",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -2606,11 +2606,11 @@
       },
       {
         "t": "figure",
-        "caption": "Sơ đồ nhìn từ hông: mặt trời sau chủ thể, máy đặt thấp, vòng đo Spot chỉ vào vùng trời.",
+        "caption": "Nhìn từ hông: mặt trời sau chủ thể, máy đặt thấp, vòng đo Spot chỉ vào vùng trời.",
         "src": "/blog/chup-silhouette-tren-sony-d1.svg",
-        "alt": "Sơ đồ bên hông: máy đặt thấp, chủ thể đứng giữa máy và mặt trời, vòng đo chỉ vào vùng trời",
-        "width": 720,
-        "height": 480
+        "alt": "Bãi biển lúc hoàng hôn nhìn từ bên hông: máy đặt thấp ngước lên, người gánh hàng đứng trước mặt trời, vòng đo chỉ vào vùng trời",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -2693,9 +2693,9 @@
         "t": "figure",
         "caption": "Hai khung: bên đúng, trời có màu và chủ thể đen; bên sai, trời cháy trắng và chủ thể xám.",
         "src": "/blog/chup-silhouette-tren-sony-d3.svg",
-        "alt": "Hai khung cạnh nhau: bên đúng bầu trời có màu và dáng đen, bên sai trời cháy trắng và dáng xám",
-        "width": 720,
-        "height": 480
+        "alt": "Hai ảnh người gánh hàng lúc hoàng hôn: bên đúng trời cam còn màu và dáng đen, bên sai trời cháy trắng và dáng xám",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -3558,9 +3558,9 @@
         "t": "figure",
         "caption": "Khung ngang giữ bối cảnh quanh người, khung dọc đưa người lên gần hết chiều cao khung.",
         "src": "/blog/khung-doc-hay-ngang-d1.svg",
-        "alt": "Hai khung ngang và dọc cùng chụp một người, khung dọc tách người khỏi bối cảnh",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng một cô gái trên ruộng bậc thang: khung ngang thấy núi, nhà và hàng dừa, khung dọc người cao gần hết khung",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -3629,9 +3629,9 @@
         "t": "figure",
         "caption": "Bốn tỷ lệ cùng chiều rộng: tỷ lệ càng vuông thì khung càng cao.",
         "src": "/blog/khung-doc-hay-ngang-d2.svg",
-        "alt": "Bốn khung 3:2, 4:3, 16:9 và 1:1 cùng chiều rộng, khung 1:1 cao nhất",
-        "width": 720,
-        "height": 480
+        "alt": "Phòng tranh treo bốn khung cùng chiều rộng, cao dần từ 16:9, 3:2, 4:3 đến 1:1",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -3909,9 +3909,9 @@
         "t": "figure",
         "caption": "Khép khẩu thì cả khung và chủ thể đều nét; mở khẩu thì khung tan, chủ thể vẫn nét.",
         "src": "/blog/khung-trong-khung-tien-canh-d1.svg",
-        "alt": "Hai khung cùng chủ thể nét: khung rõ khi khép khẩu đến f/8, khung mờ khi mở khẩu lớn sát ống kính.",
-        "width": 720,
-        "height": 480
+        "alt": "Nhìn qua cửa sổ gỗ ra sân có cô gái: khép khẩu F8 thì cửa và người đều nét, mở hết khẩu thì cửa mờ thành mảng nâu, người vẫn nét.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -3961,9 +3961,9 @@
         "t": "figure",
         "caption": "Đặt vùng lấy nét lên khung làm chủ thể mờ. Đặt lên chủ thể thì khung tự mờ đi.",
         "src": "/blog/khung-trong-khung-tien-canh-d2.svg",
-        "alt": "Vùng lấy nét đặt trên khung làm chủ thể mờ; đặt trên chủ thể thì chủ thể nét, khung mờ.",
-        "width": 720,
-        "height": 480
+        "alt": "Nhìn qua tán phượng đỏ: khung lấy nét đặt trên hoa thì cô gái mờ, đặt trên mặt cô gái thì cô gái nét và hoa mờ.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -4519,9 +4519,9 @@
         "t": "figure",
         "caption": "Nhìn từ bên hông: máy đặt cao, ngang mắt hoặc thấp so với chủ thể, mỗi độ cao cho một góc máy.",
         "src": "/blog/mot-chu-the-ba-goc-may-d1.svg",
-        "alt": "Sơ đồ bên hông ba vị trí máy: góc cao, ngang mắt và góc thấp so với chủ thể.",
-        "width": 720,
-        "height": 480
+        "alt": "Nhìn từ bên hông, ba máy ở ba độ cao cùng hướng về một người: góc cao nhìn xuống, ngang mắt nhìn thẳng, góc thấp nhìn lên.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -4557,9 +4557,9 @@
         "t": "figure",
         "caption": "Cùng một chủ thể chụp từ góc cao, ngang tầm mắt và góc thấp. Khung ngang tầm mắt là mốc để so sánh.",
         "src": "/blog/mot-chu-the-ba-goc-may-d2.svg",
-        "alt": "Ba khung minh họa cùng một chủ thể chụp từ góc cao, ngang tầm mắt và góc thấp.",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng một cô gái: góc cao người nhỏ lại trên nền sân gạch, ngang mắt có nhà và cây phía sau, góc thấp người lớn lên trên nền trời.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -5902,9 +5902,9 @@
         "t": "figure",
         "caption": "Ba cách phối trên bánh xe màu: tương đồng cho cảm giác êm, bổ túc cho cảm giác mạnh, bộ ba cho cảm giác sống động.",
         "src": "/blog/san-mau-va-lop-canh-30-phut-d1.svg",
-        "alt": "Ba bánh xe màu: hai màu cạnh nhau, hai màu đối diện, và ba màu cách đều nhau",
-        "width": 720,
-        "height": 480
+        "alt": "Ba bánh xe màu kèm đèn lồng cùng màu: đỏ, cam, vàng cạnh nhau; cam và xanh dương đối diện; đỏ, vàng, xanh dương cách đều",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -5962,9 +5962,9 @@
         "t": "figure",
         "caption": "Ba lớp cảnh: tiền cảnh gần và lớn, trung cảnh là chỗ lấy nét, hậu cảnh xa và nhỏ.",
         "src": "/blog/san-mau-va-lop-canh-30-phut-d2.svg",
-        "alt": "Sơ đồ ba lớp cảnh: tiền cảnh gần và lớn, trung cảnh được lấy nét, hậu cảnh xa và nhỏ",
-        "width": 720,
-        "height": 480
+        "alt": "Khung phố ba lớp: tán lá, đèn lồng và chậu cây lớn ở gần; người đi xe tay ga trong khung lấy nét; dãy nhà và núi nhỏ ở xa",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -6504,11 +6504,11 @@
       },
       {
         "t": "figure",
-        "caption": "Hai khoảng cách cần chỉnh khi xóa phông: từ máy tới người, và từ người tới nền. Đẩy nền ra xa thì nền nhòe hơn.",
+        "caption": "Máy và người giữ nguyên chỗ. Nền càng xa sau lưng người thì trong ảnh nền càng nhòe.",
         "src": "/blog/xoa-phong-voi-ong-kit-d1.svg",
-        "alt": "Sơ đồ từ trên xuống: máy ảnh, người và nền. Đẩy nền ra xa người làm nền nhòe hơn.",
-        "width": 720,
-        "height": 480
+        "alt": "Hai cách đứng nhìn từ bên hông: hàng cây sát sau lưng người thì trong ảnh cây còn rõ, hàng cây ở xa thì trong ảnh cây nhòe hẳn.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -6523,9 +6523,9 @@
         "t": "figure",
         "caption": "Cùng chỗ đứng, khung tiêu cự dài kéo người lớn hơn và phóng to nền, nên nền nhòe mềm hơn khung tiêu cự ngắn.",
         "src": "/blog/xoa-phong-voi-ong-kit-d2.svg",
-        "alt": "So sánh hai khung tiêu cự ngắn và tiêu cự dài cùng chỗ đứng: khung tiêu cự dài kéo người lớn hơn và nền nhòe mềm hơn.",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng chỗ đứng trên phố: tiêu cự ngắn thấy cả dãy nhà và người nhỏ, tiêu cự dài cho người lớn hơn và dãy nhà nhòe.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -8377,9 +8377,9 @@
         "t": "figure",
         "caption": "Ba bước dọn khung: đảo mép, đổi góc hoặc bước lại gần, rồi đặt khung lấy nét lên chủ thể.",
         "src": "/blog/chu-the-chinh-d3.svg",
-        "alt": "Ba khung minh họa: bỏ vật thừa ở mép, đổi góc hoặc bước lại gần, rồi đặt khung lấy nét lên chủ thể.",
-        "width": 720,
-        "height": 480
+        "alt": "Ba khung: khoanh biển đỏ, cột đèn và người bị cắt ở mép; bước lại gần thì chúng ra khỏi khung; đặt khung lấy nét lên mặt cô gái.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -8403,9 +8403,9 @@
         "t": "figure",
         "caption": "Khung Vùng lấy nét đặt lên chủ thể chính, vai phụ nằm ngoài khung.",
         "src": "/blog/chu-the-chinh-d1.svg",
-        "alt": "Màn hình máy có khung lấy nét nhỏ bao quanh người đứng giữa, vai phụ nằm ở rìa khung.",
-        "width": 720,
-        "height": 480
+        "alt": "Màn hình ZV-E10 chụp một con phố: khung lấy nét đặt lên bà bán chè đội nón lá, hai người qua đường nằm ngoài khung.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -8445,9 +8445,9 @@
         "t": "figure",
         "caption": "Hai chủ thể ngang sức làm ảnh chia đôi. Một vai chính rõ giúp người xem biết nhìn vào đâu.",
         "src": "/blog/chu-the-chinh-d2.svg",
-        "alt": "Hai người ngang nhau chia đôi khung bên trái, bên phải một người lớn nổi bật trong khung lấy nét.",
-        "width": 720,
-        "height": 480
+        "alt": "Bên trái hai xe tay ga bằng nhau chia đôi khung; bên phải một xe lớn và nét trong khung lấy nét, xe kia nhỏ và mờ ở xa.",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
