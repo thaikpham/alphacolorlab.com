@@ -1,49 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="Noto Sans, system-ui, sans-serif">
-<title>Cây thư mục trên thẻ nhớ: PRIVATE, SONY, SETTING, E10 và bốn file CAMPR01P.DAT đến CAMPR04P.DAT</title>
-<defs>
-<path id="folder" d="M0 2h11l4 5h13v15H0z" fill="#f2f2f7" stroke="#4a5260" stroke-width="2" stroke-linejoin="round"/>
-<path id="file" d="M2 0h14l8 8v16H2z" fill="#ffffff" stroke="#4a5260" stroke-width="2" stroke-linejoin="round"/>
-<path id="card" d="M2 0h16l8 8v16H2z" fill="#f2f2f7" stroke="#0b0d12" stroke-width="2" stroke-linejoin="round"/>
-<path id="arrow" d="M0 0h40m-9 -7l9 7l-9 7" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-</defs>
-<rect width="720" height="480" fill="#ffffff"/>
-<text x="24" y="40" font-size="26" font-weight="700" fill="#0b0d12">Bốn file nằm ở đâu trên thẻ nhớ</text>
-<g fill="none" stroke="#7c8594" stroke-width="2">
-<path d="M37 96v24h19"/>
-<path d="M73 136v24h19"/>
-<path d="M109 176v24h19"/>
-<path d="M145 216v24h19"/>
-<path d="M181 256v144h19M181 280h19M181 320h19M181 360h19"/>
-</g>
-<use href="#card" x="24" y="66"/>
-<use href="#folder" x="60" y="108"/>
-<use href="#folder" x="96" y="148"/>
-<use href="#folder" x="132" y="188"/>
-<use href="#folder" x="168" y="228"/>
-<use href="#file" x="204" y="266"/>
-<use href="#file" x="204" y="306"/>
-<use href="#file" x="204" y="346"/>
-<use href="#file" x="204" y="386"/>
-<g font-size="24" fill="#0b0d12">
-<text x="62" y="88" font-weight="700">Thẻ nhớ</text>
-<text x="98" y="128">PRIVATE</text>
-<text x="134" y="168">SONY</text>
-<text x="170" y="208">SETTING</text>
-<text x="206" y="248">E10</text>
-<text x="242" y="288">CAMPR01P.DAT</text>
-<text x="242" y="328">CAMPR02P.DAT</text>
-<text x="242" y="368">CAMPR03P.DAT</text>
-<text x="242" y="408">CAMPR04P.DAT</text>
-</g>
-<use href="#arrow" x="462" y="280"/>
-<use href="#arrow" x="462" y="320"/>
-<use href="#arrow" x="462" y="360"/>
-<use href="#arrow" x="462" y="400"/>
-<g font-size="24" font-weight="700" fill="#c2410c">
-<text x="518" y="288">Ô M1</text>
-<text x="518" y="328">Ô M2</text>
-<text x="518" y="368">Ô M3</text>
-<text x="518" y="408">Ô M4</text>
-</g>
-<text x="24" y="458" font-size="24" fill="#4a5260">Đuôi P là hệ PAL, đuôi N là hệ NTSC</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="'Noto Sans','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" data-kit="colorlab-illustration">
+<title>Thẻ nhớ nối tới thư mục giấy, đường dẫn PRIVATE, SONY, SETTING, E10. Bên trong là bốn file CAMPR01P.DAT đến CAMPR04P.DAT ứng với ô M1 đến M4.</title><style>.p path{stroke-width:1px;stroke-linejoin:round;vector-effect:non-scaling-stroke}</style>
+<rect width="1200" height="800" fill="#ffffff"/>
+<rect x="0" y="0" width="1200" height="336" fill="#ead9c0"/><rect y="262" width="1200" height="74" fill="#c9a988"/><g class="p"><path d="M185.6 133.9L185.9 133.8L73.8 130.9L73.4 131Z" fill="#f5f1e7" stroke="#f5f1e7"/><path d="M54.3 275.2L185.6 278.6L185.6 86.1L170.9 69.1L54.3 66Z" fill="#59637c" stroke="#59637c"/><path d="M73 131.2L185.1 134.1L185.6 133.9L73.4 131Z" fill="#f5f1e7" stroke="#f5f1e7"/><path d="M185.9 133.8L185.1 134.1L185.1 255.9L185.9 255.5Z" fill="#c5c2c1" stroke="#c5c2c1"/><path d="M185.6 278.6L205.5 279.2L205.5 109.2L185.6 86.1Z" fill="#59637c" stroke="#59637c"/><path d="M185.1 134.1L73 131.2L73 252.9L185.1 255.9Z" fill="#f4f0e7" stroke="#f4f0e7"/><path d="M51.3 62.4L51.3 278.8L54.3 275.2L54.3 66Z" fill="#5d677f" stroke="#5d677f"/><path d="M173.4 65.5L51.3 62.4L54.3 66L170.9 69.1Z" fill="#6a7388" stroke="#6a7388"/><path d="M209.7 107.1L170.9 69.1L205.5 109.2Z" fill="#57627b" stroke="#57627b"/><path d="M209.7 107.1L173.4 65.5L170.9 69.1Z" fill="#59637c" stroke="#59637c"/><path d="M209.7 282.9L209.7 107.1L205.5 109.2L205.5 279.2Z" fill="#485470" stroke="#485470"/><path d="M51.3 278.8L209.7 282.9L205.5 279.2L54.3 275.2Z" fill="#414c67" stroke="#414c67"/><path d="M176.4 64.3L54.3 61.1L51.3 62.4L173.4 65.5Z" fill="#5e6880" stroke="#5e6880"/><path d="M212.7 105.8L176.4 64.3L173.4 65.5L209.7 107.1Z" fill="#4f5b75" stroke="#4f5b75"/><path d="M212.7 281.6L212.7 105.8L209.7 107.1L209.7 282.9Z" fill="#3d4662" stroke="#3d4662"/></g><path d="M258 172H330M304 146L332 172L304 198" fill="none" stroke="#d9531a" stroke-width="12"/><g class="p"><path d="M445.5 133.9L445.5 136.5L446.3 135.6L446.3 132.9Z" fill="#987530" stroke="#987530"/><path d="M367.4 132L582.9 137.2L583.6 136.3L368.2 131Z" fill="#cfa346" stroke="#cfa346"/><path d="M446.3 114.2L445.5 115.1L445.5 133.9L446.3 132.9Z" fill="#987530" stroke="#987530"/><path d="M367.4 113.2L445.5 115.1L446.3 114.2L368.2 112.3Z" fill="#d0a448" stroke="#d0a448"/><path d="M583.6 136.3L582.9 137.2L582.9 287.2L583.6 286.3Z" fill="#957230" stroke="#957230"/><path d="M582.9 137.2L367.4 132L367.4 282L582.9 287.2Z" fill="#cd9f3e" stroke="#cd9f3e"/><path d="M445.5 115.1L367.4 113.2L367.4 134.6L445.5 136.5Z" fill="#cd9e3c" stroke="#cd9e3c"/><path d="M388.2 112L528.2 115.4L528.6 114.9L388.6 111.5Z" fill="#fffefc" stroke="#fffefc"/><path d="M528.6 114.9L528.2 115.4L528.2 260.1L528.6 259.6Z" fill="#c2c2c9" stroke="#c2c2c9"/><path d="M528.2 115.4L388.2 112L388.2 256.6L528.2 260.1Z" fill="#fffffe" stroke="#fffffe"/><path d="M398.8 123.2L517.3 126.1L517.5 125.9L399 123Z" fill="#d6e4e7" stroke="#d6e4e7"/><path d="M517.5 125.9L517.3 126.1L517.3 233.2L517.5 233Z" fill="#a2afba" stroke="#a2afba"/><path d="M517.3 126.1L398.8 123.2L398.8 230.4L517.3 233.2Z" fill="#d2e2e6" stroke="#d2e2e6"/><path d="M419.4 124.9L559.4 128.3L559.8 127.9L419.8 124.4Z" fill="#fffefd" stroke="#fffefd"/><path d="M559.8 127.9L559.4 128.3L559.4 267.6L559.8 267.1Z" fill="#cbcbd1" stroke="#cbcbd1"/><path d="M559.4 128.3L419.4 124.9L419.4 264.2L559.4 267.6Z" fill="#fffffe" stroke="#fffffe"/><path d="M430 136.1L548.5 139L548.7 138.8L430.1 135.9Z" fill="#ebc095" stroke="#ebc095"/><path d="M548.7 138.8L548.5 139L548.5 240.8L548.7 240.6Z" fill="#b89476" stroke="#b89476"/><path d="M548.5 139L430 136.1L430 237.9L548.5 240.8Z" fill="#eabd91" stroke="#eabd91"/><path d="M353.1 168.9L584.7 174.6L585.7 173.4L354 167.8Z" fill="#e5b25b" stroke="#e5b25b"/><path d="M584.7 174.6L353.1 168.9L361.5 285.9L582.4 291.3Z" fill="#e1a746" stroke="#e1a746"/><path d="M585.7 173.4L584.7 174.6L582.4 291.3L583.3 290.1Z" fill="#ae823e" stroke="#ae823e"/></g><text x="650" y="142" font-size="56" font-weight="700" fill="#24262b" text-anchor="start">PRIVATE / SONY</text><text x="650" y="216" font-size="56" font-weight="700" fill="#24262b" text-anchor="start">/ SETTING / E10</text><path d="M40 376H132L162 406V520H40Z" fill="#3f7f86"/><path d="M132 376L162 406H132Z" fill="#ffffff" opacity="0.55"/><text x="101" y="480" font-size="54" font-weight="700" fill="#ffffff" text-anchor="middle">M1</text><text x="188" y="468" font-size="48" font-weight="700" fill="#24262b" text-anchor="start">CAMPR01P.DAT</text><path d="M610 376H702L732 406V520H610Z" fill="#4a5672"/><path d="M702 376L732 406H702Z" fill="#ffffff" opacity="0.55"/><text x="671" y="480" font-size="54" font-weight="700" fill="#ffffff" text-anchor="middle">M2</text><text x="758" y="468" font-size="48" font-weight="700" fill="#24262b" text-anchor="start">CAMPR02P.DAT</text><path d="M40 546H132L162 576V690H40Z" fill="#c98a7c"/><path d="M132 546L162 576H132Z" fill="#ffffff" opacity="0.55"/><text x="101" y="650" font-size="54" font-weight="700" fill="#ffffff" text-anchor="middle">M3</text><text x="188" y="638" font-size="48" font-weight="700" fill="#24262b" text-anchor="start">CAMPR03P.DAT</text><path d="M610 546H702L732 576V690H610Z" fill="#d9531a"/><path d="M702 546L732 576H702Z" fill="#ffffff" opacity="0.55"/><text x="671" y="650" font-size="54" font-weight="700" fill="#ffffff" text-anchor="middle">M4</text><text x="758" y="638" font-size="48" font-weight="700" fill="#24262b" text-anchor="start">CAMPR04P.DAT</text><text x="600" y="756" font-size="44" font-weight="400" fill="#5d6068" text-anchor="middle">Đuôi P là hệ PAL, đuôi N là hệ NTSC</text>
 </svg>

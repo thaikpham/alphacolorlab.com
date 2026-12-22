@@ -6231,9 +6231,9 @@
         "t": "figure",
         "caption": "Cùng tiêu cự 50mm, giữ f/3.5 cần lỗ gần 14 mm, còn f/5.6 chỉ cần khoảng 9 mm.",
         "src": "/blog/so-f-tren-ong-kit-d1.svg",
-        "alt": "Hai vòng tròn cùng tiêu cự 50mm: vòng lớn cho f/3.5, vòng nhỏ cho f/5.6",
-        "width": 720,
-        "height": 480
+        "alt": "Hai máy ZV-E10 nhìn từ phía trước: ống giữ f/3.5 ở 50mm to và dài với lỗ khoảng 14 mm, ống kit nhỏ gọn với lỗ khoảng 9 mm",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "callout",
@@ -6253,9 +6253,9 @@
         "t": "figure",
         "caption": "Zoom từ 16mm lên 50mm, khẩu khép từ f/3.5 đến f/5.6, tức tối hơn khoảng 1,4 stop.",
         "src": "/blog/so-f-tren-ong-kit-d2.svg",
-        "alt": "Trục từ 16mm đến 50mm với hai mốc khẩu f/3.5 và f/5.6",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng một căn phòng: ở 16mm với f/3.5 thấy cả phòng và sáng, zoom tới 50mm với f/5.6 thì cô gái đầy khung và ảnh tối hơn",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -10553,9 +10553,9 @@
         "t": "figure",
         "caption": "Ở ảnh M 12M, ZV-E10 cho khoảng 1,4× khi chỉ zoom quang học (có smart zoom), 2,8× với zoom rõ nét và 5,7× với zoom số.",
         "src": "/blog/clear-image-zoom-ong-fix-thanh-hai-tieu-cu-d1.svg",
-        "alt": "Ba thanh hệ số zoom của ZV-E10 ở ảnh M 12M: zoom quang học 1,4×, zoom rõ nét 2,8×, zoom số 5,7×",
-        "width": 720,
-        "height": 480
+        "alt": "Ba tấm cùng chỗ đứng nhìn cô gái trên đồi: zoom quang học 1,4× còn nhỏ, zoom rõ nét 2,8× lớn hơn và vẫn nét, zoom số 5,7× lớn nhất nhưng mềm",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -10681,9 +10681,9 @@
         "t": "figure",
         "caption": "Với APS-C S35 (Super 35mm) Shooting bật On, ống 50 mm cho góc nhìn như ống khoảng 75 mm trên A7C II.",
         "src": "/blog/clear-image-zoom-ong-fix-thanh-hai-tieu-cu-d2.svg",
-        "alt": "Khung APS-C nằm giữa khung full-frame của A7C II, góc nhìn gấp khoảng 1,5 lần tiêu cự ống kính",
-        "width": 720,
-        "height": 480
+        "alt": "Cảnh hồ có tháp và cầu đỏ chụp ở khung full-frame, khung cam nhỏ hơn ở giữa là vùng APS-C",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -11978,11 +11978,11 @@
       },
       {
         "t": "figure",
-        "caption": "Hai khổ cảm biến vẽ cùng tỉ lệ: khung cam là 23,5 × 15,6 mm của ZV-E10, khung xám là khổ crop 1,6.",
+        "caption": "Hai khổ cảm biến vẽ cùng tỉ lệ: khung cam là 23,5 × 15,6 mm của ZV-E10, khung trắng bên trong là khổ crop 1,6.",
         "src": "/blog/zv-e10-may-hybrid-aps-c-d1.svg",
-        "alt": "Sơ đồ so sánh diện tích cảm biến APS-C crop 1,5 và crop 1,6, chênh khoảng 10%",
-        "width": 720,
-        "height": 480
+        "alt": "Cảnh hồ nằm trong khung cảm biến ZV-E10, khung trắng nhỏ hơn bên trong là khổ crop 1,6, dải cam giữa hai khung là phần rộng hơn khoảng 10%",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -12144,9 +12144,9 @@
         "t": "figure",
         "caption": "Bốn file của bộ nằm trong PRIVATE/SONY/SETTING/E10 trên thẻ nhớ, mỗi file là một ô. Đuôi P là hệ PAL, đuôi N là hệ NTSC.",
         "src": "/blog/zv-e10-may-hybrid-aps-c-d3.svg",
-        "alt": "Sơ đồ cây thư mục trên thẻ nhớ: PRIVATE, SONY, SETTING, E10 và bốn file CAMPR01P.DAT đến CAMPR04P.DAT ứng với ô M1 đến M4",
-        "width": 720,
-        "height": 480
+        "alt": "Thẻ nhớ dẫn tới thư mục PRIVATE, SONY, SETTING, E10, bên trong là bốn file CAMPR01P.DAT đến CAMPR04P.DAT ứng với ô M1 đến M4",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "steps",
@@ -12168,11 +12168,11 @@
       },
       {
         "t": "figure",
-        "caption": "Sơ đồ đường gọi lại một ô: MENU, Camera Settings1, Shoot Mode, MR, rồi chọn ô. Ô 1 lưu trong thân máy, M1 đến M4 đọc từ thẻ nhớ.",
+        "caption": "Đường gọi lại một ô: MENU, Camera Settings1, Shoot Mode, MR, rồi chọn ô. Ô 1 lưu trong thân máy, M1 đến M4 đọc từ thẻ nhớ.",
         "src": "/blog/zv-e10-may-hybrid-aps-c-d4.svg",
-        "alt": "Sơ đồ đường gọi lại ô nhớ trên ZV-E10 từ MENU tới MR và năm ô 1, M1, M2, M3, M4",
-        "width": 720,
-        "height": 480
+        "alt": "Bốn bước gọi lại ô nhớ trên ZV-E10: bấm MENU, trong Shoot Mode chọn MR, chọn ô M4, rồi bấm nút giữa bánh xe",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "figure",
@@ -12340,9 +12340,9 @@
         "t": "figure",
         "caption": "Khoảng cách đủ sáng của iM20 theo mức đèn ở ISO 800, khẩu F4, tính từ chỉ số GN 5,6. Vùng xám là khoảng dưới 1 m, gần hơn mức Sony khuyên khi chụp flash.",
         "src": "/blog/zv-e10-may-hybrid-aps-c-d2.svg",
-        "alt": "Biểu đồ khoảng cách đủ sáng của Godox iM20 theo năm mức đèn ở ISO 800, khẩu F4",
-        "width": 720,
-        "height": 480
+        "alt": "Phòng tối có máy ảnh gắn đèn chiếu sang phải, năm con mèo ngồi ở 1, 1,4, 2, 2,8 và 4 mét ứng với mức đèn 1/16, 1/8, 1/4, 1/2 và 1/1",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
