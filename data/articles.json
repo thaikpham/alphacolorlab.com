@@ -8841,11 +8841,11 @@
       },
       {
         "t": "figure",
-        "caption": "Sơ đồ minh họa: cùng một cảnh tối trước và sau khi bật Bright Monitoring.",
+        "caption": "Cùng một cảnh tối trên màn hình trước và sau khi bật Bright Monitoring.",
         "src": "/blog/bright-monitoring-chup-sao-va-canh-dem-d1.svg",
-        "alt": "Hai màn hình mô phỏng: trước khi bật thì chủ thể khó thấy, sau khi bật thì thấy rõ khung hình",
-        "width": 720,
-        "height": 480
+        "alt": "Hai màn hình cùng cảnh cắm trại đêm: chưa bật thì gần như tối đen, đã bật thì thấy rõ cô gái, lều, thông và núi",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -8875,9 +8875,9 @@
         "t": "figure",
         "caption": "Trình tự bật, chụp và tắt Bright Monitoring bằng phím đã gán.",
         "src": "/blog/bright-monitoring-chup-sao-va-canh-dem-d2.svg",
-        "alt": "Các bước: nhấn phím đã gán, chụp ảnh, độ sáng vẫn giữ, nhấn lại phím để tắt",
-        "width": 720,
-        "height": 480
+        "alt": "Bốn bước trên ZV-E10: nhấn phím đã gán thì màn hình sáng lên, bấm chụp, màn hình vẫn sáng, nhấn lại phím thì màn hình tối về mức thường",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -8943,11 +8943,11 @@
       },
       {
         "t": "figure",
-        "caption": "Sơ đồ minh họa Focus Magnifier: khung toàn cảnh bên trái, vùng phóng to bên phải.",
+        "caption": "Focus Magnifier: chọn vùng trong khung toàn cảnh bên trái, xem vùng đó phóng to bên phải.",
         "src": "/blog/bright-monitoring-chup-sao-va-canh-dem-d3.svg",
-        "alt": "Khung toàn cảnh có vùng chọn, bên cạnh là vùng phóng to của Focus Magnifier",
-        "width": 720,
-        "height": 480
+        "alt": "Cảnh biển đêm có hải đăng nhỏ trong ô cam, bên cạnh là đúng vùng đó phóng to để kiểm tra độ nét",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "menu",
@@ -9142,11 +9142,11 @@
       },
       {
         "t": "figure",
-        "caption": "Sơ đồ đơn giản: ánh ban ngày từ cửa sổ bên trái và đèn trần vàng phía trên cùng rọi vào một bàn cà phê.",
+        "caption": "Ánh ban ngày từ cửa sổ bên trái và đèn trần vàng bên phải cùng rọi vào một bàn cà phê.",
         "src": "/blog/can-bang-trang-quan-ca-phe-hai-nguon-sang-d1.svg",
-        "alt": "Cửa sổ bên trái gửi ánh ban ngày, đèn trần vàng phía trên bên phải, cả hai rọi vào bàn cà phê có máy ảnh phía dưới.",
-        "width": 720,
-        "height": 480
+        "alt": "Góc quán cà phê: nửa gần cửa sổ ngả xanh lạnh, nửa dưới đèn trần ngả vàng, hai vùng gặp nhau trên mặt cô gái và mặt bàn",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -9170,9 +9170,9 @@
         "t": "figure",
         "caption": "Ba lựa chọn của Priority Set in AWB trên ZV-E10. Ambience được tô cam vì hợp với bàn cà phê có đèn vàng.",
         "src": "/blog/can-bang-trang-quan-ca-phe-hai-nguon-sang-d2.svg",
-        "alt": "Ba thẻ Standard, Ambience và White, mỗi thẻ có một vòng tròn minh họa; thẻ Ambience được tô cam.",
-        "width": 720,
-        "height": 480
+        "alt": "Ba tấm cùng một bàn cà phê có mèo trắng: Standard hơi ấm, Ambience ấm vàng trong viền cam, White cho tách và mèo trắng hẳn",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "menu",
@@ -9227,9 +9227,9 @@
         "t": "figure",
         "caption": "Ba bước trên ZV-E10: chọn ô Custom, phủ kín khung bằng vùng trắng, rồi bấm giữa để lưu.",
         "src": "/blog/can-bang-trang-quan-ca-phe-hai-nguon-sang-d3.svg",
-        "alt": "Ba cột: chọn Custom 1, đặt vùng trắng phủ kín khung chụp, rồi bấm giữa để lưu giá trị đã đăng ký.",
-        "width": 720,
-        "height": 480
+        "alt": "Ba bước tại bàn cà phê: chọn biểu tượng Custom trên ZV-E10, giữ khăn giấy trắng phủ kín khung, ngón tay bấm nút giữa bánh xe",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "menu",
@@ -9416,11 +9416,11 @@
       },
       {
         "t": "figure",
-        "caption": "Minh họa: tường chắn nắng bên phải chủ thể, bầu trời mở làm nguồn sáng chính.",
+        "caption": "Tường chắn nắng sau lưng chủ thể, bầu trời mở phía trước làm nguồn sáng chính.",
         "src": "/blog/chan-dung-nang-gat-12-gio-trua-d1.svg",
-        "alt": "Chủ thể nằm trong bóng tường chắn nắng, mặt trời ở phía sau tường, bầu trời mở là nguồn sáng chính.",
-        "width": 720,
-        "height": 480
+        "alt": "Buổi trưa, cô gái đứng sâu trong bóng bức tường vàng, mặt trời ở sau tường, ánh sáng mềm từ khoảng trời mở chiếu vào mặt",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -9480,9 +9480,9 @@
         "t": "figure",
         "caption": "Ngược sáng: đo vào nền sáng làm mặt tối, còn vòng Spot đặt lên mặt cho kết quả đúng hơn.",
         "src": "/blog/chan-dung-nang-gat-12-gio-trua-d2.svg",
-        "alt": "Máy đo vào nền sáng phía trên bên phải theo mũi tên cam, vòng Spot xanh đặt lên mặt chủ thể đứng giữa.",
-        "width": 720,
-        "height": 480
+        "alt": "Hai chân dung ngược sáng: vòng đo đặt vào vùng trời có mặt trời thì mặt tối, vòng Spot đặt lên mặt thì mặt sáng rõ",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -9535,9 +9535,9 @@
         "t": "figure",
         "caption": "Hai tấm cùng một khuôn mặt: không flash bên trái, Fill-flash bên phải với khung cam.",
         "src": "/blog/chan-dung-nang-gat-12-gio-trua-d3.svg",
-        "alt": "Hai khuôn mặt cạnh nhau: bên trái không flash bị tối, bên phải Fill-flash sáng hơn và có khung cam.",
-        "width": 720,
-        "height": 480
+        "alt": "Hai chân dung giữa trưa: không flash có bóng sâu dưới mắt và cằm, Fill-flash trong khung cam làm các vùng bóng sáng lên",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -9762,9 +9762,9 @@
         "t": "figure",
         "caption": "Các thiết lập bị khóa khi Silent Mode bật trên A7C II.",
         "src": "/blog/chup-im-lang-va-soc-ngang-duoi-den-d1.svg",
-        "alt": "Bốn dòng: Silent Mode On, Shutter Type khóa ở Electronic Shutter, Audio Signal khóa Off, Flash shooting không dùng được.",
-        "width": 720,
-        "height": 480
+        "alt": "Máy A7C II cạnh con mèo ngồi yên, bên phải là ba điều khi bật Silent Mode: màn trập khóa ở điện tử, tiếng báo khóa ở tắt, flash không dùng được",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -9777,11 +9777,11 @@
       },
       {
         "t": "figure",
-        "caption": "Chuỗi từ đèn nhấp nháy đến ảnh có sọc, rồi bước thử tắt chụp im lặng.",
+        "caption": "Đèn nhấp nháy có thể làm ảnh chụp im lặng bị sọc ngang. Tắt chụp im lặng rồi chụp lại cùng cảnh để so sánh.",
         "src": "/blog/chup-im-lang-va-soc-ngang-duoi-den-d2.svg",
-        "alt": "Bốn dòng: đèn nhấp nháy, chụp im lặng bật, ảnh có sọc ngang, rồi tắt chụp im lặng và chụp lại để so sánh.",
-        "width": 720,
-        "height": 480
+        "alt": "Lớp học dưới đèn tuýp: ảnh chụp im lặng có nhiều sọc ngang tối, ảnh chụp lại sau khi tắt chụp im lặng không còn sọc",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -10025,9 +10025,9 @@
         "t": "figure",
         "caption": "Minh họa: khung Highlight đặt quanh biển neon, nền phố tối nằm ngoài vùng đo chính.",
         "src": "/blog/chup-pho-dem-den-neon-bien-led-d1.svg",
-        "alt": "Biển neon hai vạch cam trên nền đen, khung đứt nét bao quanh biển là vùng đo Highlight.",
-        "width": 720,
-        "height": 480
+        "alt": "Phố đêm xanh tối có biển neon hình tô phở, khung nét đứt màu cam bao quanh biển là vùng Highlight đo theo",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -10050,11 +10050,11 @@
       },
       {
         "t": "figure",
-        "caption": "Thang bù sáng trên màn hình ZV-E10, vạch cam ở -1.0 EV là điểm bắt đầu.",
+        "caption": "Bảy mức bù sáng trong khoảng màn hình ZV-E10 hiện được. Khung cam ở -1.0 EV là điểm bắt đầu.",
         "src": "/blog/chup-pho-dem-den-neon-bien-led-d2.svg",
-        "alt": "Thang từ -3.0 đến +3.0 EV, vạch cam đánh dấu -1.0 EV, bên trái ghi tối hơn và bên phải sáng hơn.",
-        "width": 720,
-        "height": 480
+        "alt": "Bảy tấm cùng biển neon sáng dần từ −3 đến +3 EV, tấm −1 trong khung cam còn rõ biển và phố, từ +1 trở lên biển cháy dần",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -10079,9 +10079,9 @@
         "t": "figure",
         "caption": "Ba bước đăng ký Custom WB trên ZV-E10. Bấm giữa lần hai để lưu giá trị.",
         "src": "/blog/chup-pho-dem-den-neon-bien-led-d3.svg",
-        "alt": "Ba bước: chọn Custom 1 đến 3, phủ vùng trắng kín khung, bấm giữa để chụp.",
-        "width": 720,
-        "height": 480
+        "alt": "Ba bước ngoài phố đêm: chọn biểu tượng Custom trên ZV-E10, giơ tờ giấy trắng phủ kín khung, bấm nút giữa rồi bấm lại để lưu",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "callout",
