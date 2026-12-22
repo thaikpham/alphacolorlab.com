@@ -28,12 +28,6 @@ export function knowledgeBySlug(slug: string): Knowledge | undefined {
   return knowledge().find((k) => k.slug === slug)
 }
 
-export function backlinks(slug: string): readonly Knowledge[] {
-  const note = knowledgeBySlug(slug)
-  if (!note) return []
-  return knowledge().filter((k) => (k.links as any)?.includes((note as any).title) || false)
-}
-
 /** Single source of truth for note URLs. */
 export function entryHref(slug: string): string {
   const note = knowledgeBySlug(slug)

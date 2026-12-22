@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { parseMarkdown } from '../lib/markdown.ts'
 import { wiki } from '../app/content.ts'
-import { backlinks, entryHref } from '../lib/wiki.ts'
+import { entryHref } from '../lib/wiki.ts'
 import { specRows } from '../lib/productSpecs.ts'
 import { resolve } from '../lib/wikilinks.ts'
 
@@ -35,16 +35,11 @@ test('every knowledge body parses without a leftover "# " title line', () => {
   assert.deepEqual(leftovers, [])
 })
 
-test('backlinks mirror links: every linked note lists the linking note', () => {
-  const slugOf = new Map<string, string>(knowledge.map((n: { slug: string; title: string }) => [n.title, n.slug]))
+test('every note links only to notes that exist', () => {
+  const titles = new Set<string>(knowledge.map((n: { title: string }) => n.title))
   for (const n of knowledge) {
-    for (const title of n.links) {
-      const target = slugOf.get(title)
-      assert(target, `${n.slug} links to unknown note "${title}"`)
-      assert(backlinks(target).some((b) => b.slug === n.slug), `${target} is missing backlink from ${n.slug}`)
-    }
+    for (const title of n.links) assert(titles.has(title), `${n.slug} links to unknown note "${title}"`)
   }
-  assert.deepEqual(backlinks('khong-co-ghi-chu-nay'), [])
 })
 
 test('entryHref covers all notes', () => {

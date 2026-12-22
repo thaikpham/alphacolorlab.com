@@ -1853,10 +1853,6 @@ export const wiki = {
       missing: "—",
     },
   },
-  // Knowledge page sections
-  note: {
-    backlinks: "Liên kết đến trang này",
-  },
   // Back button
   graphHubs: { accessory: "Phụ kiện" },
 };
