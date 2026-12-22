@@ -81,12 +81,13 @@ export type LearningPathStep = {
   reason: string
 }
 
-/** Một chặng của giáo trình Blog. steps: bài học chính, có lý do; more: đọc thêm và thuật ngữ, không tính vào tiến độ. */
+/** Một chặng của giáo trình Blog. goals: ba điều làm được sau chặng; steps: bài học chính, có lý do; more: đọc thêm và thuật ngữ, không tính vào tiến độ. */
 export type LearningPath = {
   slug: string
   title: string
   draft: boolean
   lead: string
+  goals: string[]
   steps: LearningPathStep[]
   more?: { kind: 'blog' | 'knowledge'; id?: string; slug?: string }[]
 }
@@ -168,7 +169,7 @@ export function thumbOf(a: Article): Thumb | undefined {
 export type Lesson = { href: string; title: string; reason?: string; read?: string; image?: Thumb; note: boolean }
 
 /** Một chặng của giáo trình: bài học chính (theo thứ tự, tính vào tiến độ), rồi đọc thêm (bài viết) và thuật ngữ (ghi chú). */
-export type Chapter = { slug: string; href: string; n: number; title: string; lead: string; lessons: Lesson[]; more: Lesson[]; terms: Lesson[] }
+export type Chapter = { slug: string; href: string; n: number; title: string; lead: string; goals: string[]; lessons: Lesson[]; more: Lesson[]; terms: Lesson[] }
 
 function lessonOf(p: LearningPath, { kind, id = '', slug = '', reason }: { kind: 'blog' | 'knowledge'; id?: string; slug?: string; reason?: string }): Lesson {
   if (kind === 'blog') {
@@ -194,10 +195,22 @@ export function course(): Chapter[] {
       n: i + 1,
       title: p.title,
       lead: p.lead,
+      goals: p.goals,
       lessons: p.steps.map((st) => lessonOf(p, st)),
       more: extra.filter((l) => !l.note),
       terms: extra.filter((l) => l.note),
     }
+  })
+}
+
+/** Bài và ghi chú cần biết trước khi đọc một bài (meta.prerequisites). Trong giáo trình, chúng luôn đứng trước bài đó (test/blog.test.ts). */
+export function prerequisitesOf(a: Article): { href: string; title: string }[] {
+  return a.meta.prerequisites.map((id) => {
+    const article = byId(id)
+    if (article) return { href: `/blog/${id}`, title: article.title }
+    const note = knowledgeBySlug(id)
+    if (!note) throw new Error(`Bài ${a.id}: không có kiến thức "${id}"`)
+    return { href: entryHref(id), title: note.title }
   })
 }
 

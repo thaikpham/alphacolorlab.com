@@ -799,7 +799,7 @@ export const help = {
         {
           q: "Người mới nên đọc Blog từ đâu?",
           link: { href: "/blog", label: "Mở Blog" },
-          a: "Blog là một giáo trình 8 chặng, đi từ ngày đầu cầm máy tới phơi sáng, lấy nét, bố cục, màu sắc, ánh sáng khó, thông số máy và quay phim. Bấm Bắt đầu ở đầu trang Blog để mở bài đầu tiên. Học xong thì bấm Đánh dấu đã học ở cuối bài, rồi mở Bài tiếp. Nút Học tiếp luôn đưa bạn tới bài chính đầu tiên chưa học. Dấu đã học chỉ lưu trên trình duyệt này.",
+          a: "Blog là một giáo trình 9 chặng, đi từ ngày đầu cầm máy tới phơi sáng, lấy nét, bố cục, màu sắc, ánh sáng khó, thông số máy, quay phim và kỹ thuật nâng cao. Bấm Bắt đầu ở đầu trang Blog để mở bài đầu tiên. Bài nào cần kiến thức khác thì ghi ở ô Cần biết trước đầu bài. Danh sách kiểm trong bài tick được khi bạn làm theo. Học xong thì bấm Đánh dấu đã học ở cuối bài, rồi mở Bài tiếp. Nút Học tiếp luôn đưa bạn tới bài chính đầu tiên chưa học. Dấu đã học và dấu tick chỉ lưu trên trình duyệt này.",
         },
         {
           q: "Có cần đăng nhập Google không?",
@@ -1540,8 +1540,12 @@ export const blog = {
     tldrLabel: "Tóm tắt",
     checkLabel: "Kiểm:",
     variants: "Bản menu",
+    checklistTip: {
+      term: "Danh sách kiểm",
+      lines: [{ t: "Tick từng việc khi làm xong. Dấu tick chỉ lưu trên trình duyệt này." }],
+    },
   },
-  // Giáo trình: /blog là 8 chặng (data/learning-paths.json), trang chặng /blog/lo-trinh/[slug], thẻ "Giáo trình" cuối mỗi bài
+  // Giáo trình: /blog là 9 chặng (data/learning-paths.json), trang chặng /blog/lo-trinh/[slug], thẻ "Giáo trình" cuối mỗi bài
   course: {
     label: "Giáo trình",
     chapter: (n: number, title: string) => `Chặng ${n}: ${title}`,
@@ -1554,8 +1558,11 @@ export const blog = {
     start: (title: string) => `Bắt đầu: ${title}`,
     resume: (title: string) => `Học tiếp: ${title}`,
     finished: "Bạn đã học hết các bài chính. Phần Đọc thêm của mỗi chặng vẫn chờ bạn.",
+    goals: "Học xong bạn làm được",
+    lessons: "Bài học",
     more: "Đọc thêm",
     terms: "Thuật ngữ",
+    needs: "Cần biết trước",
     prev: "Chặng trước",
     next: "Chặng tiếp",
     nextLesson: "Bài tiếp",
@@ -1566,7 +1573,7 @@ export const blog = {
     tip: {
       term: "Giáo trình",
       lines: [
-        { t: "Blog là một giáo trình 8 chặng, đi từ dễ tới khó. Mỗi chặng có các bài học chính theo thứ tự, rồi phần Đọc thêm và Thuật ngữ." },
+        { t: "Blog là một giáo trình 9 chặng, đi từ dễ tới khó. Mỗi chặng có các bài học chính theo thứ tự, rồi phần Đọc thêm và Thuật ngữ." },
         { t: "Bấm vòng tròn khi học xong một bài, hoặc bấm Đánh dấu đã học ở cuối bài. Dấu này chỉ lưu trên trình duyệt này." },
       ],
     },

@@ -212,18 +212,44 @@ test("Blog", async (t) => {
     assert.deepStrictEqual(hrefs.filter((h) => !expected.includes(h)), [], "mục lạ");
   });
 
-  await t.test("giáo trình: 8 chặng đánh số liên tục, chặng nào cũng có bài chính và mỗi bài chính có lý do", async () => {
+  await t.test("giáo trình: 9 chặng đánh số liên tục, chặng nào cũng có ba mục tiêu, bài chính và mỗi bài chính có lý do", async () => {
     const { course } = await import("../lib/blog.ts");
     const chapters = course();
-    assert.strictEqual(chapters.length, 8);
+    assert.strictEqual(chapters.length, 9);
     chapters.forEach((c, i) => {
       assert.strictEqual(c.n, i + 1);
       assert.strictEqual(c.href, `/blog/lo-trinh/${c.slug}`);
       assert.ok(c.lessons.length > 0, c.slug);
+      assert.strictEqual(new Set(c.goals).size, 3, `${c.slug}: cần đúng ba mục tiêu`);
       for (const l of c.lessons) assert.ok(l.reason, `${c.slug}: ${l.href} thiếu lý do`);
       for (const l of c.terms) assert.ok(l.note, `${c.slug}: ${l.href} ở Thuật ngữ nhưng không phải ghi chú`);
     });
     assert.strictEqual(chapters[0].lessons[0].href, "/blog/kien-thuc/he-menu-legacy-va-new-gen", "người mới bắt đầu từ hệ menu");
+  });
+
+  await t.test("giáo trình: bài cần biết trước luôn đứng trước; đọc thêm chỉ cần kiến thức của chặng đó hoặc chặng trước", async () => {
+    const { course, list, prerequisitesOf } = await import("../lib/blog.ts");
+    const needs = new Map(list().map((a) => [`/blog/${a.id}`, prerequisitesOf(a)]));
+    const seen = new Set<string>();
+    const bad: string[] = [];
+    for (const c of course()) {
+      for (const l of c.lessons) {
+        for (const p of needs.get(l.href) ?? []) if (!seen.has(p.href)) bad.push(`${c.slug}: ${l.href} cần ${p.href}`);
+        seen.add(l.href);
+      }
+      for (const l of c.more) for (const p of needs.get(l.href) ?? []) if (!seen.has(p.href)) bad.push(`${c.slug} (đọc thêm): ${l.href} cần ${p.href}`);
+    }
+    assert.deepStrictEqual(bad, [], "kiến thức cần biết trước phải là bài chính đã học qua");
+  });
+
+  await t.test("giáo trình: bài cấp chuyên nghiệp chỉ nằm ở chặng cuối; lead và mục tiêu theo luật câu chữ", async () => {
+    const { byId, learningPaths } = await import("../lib/blog.ts");
+    const paths = learningPaths();
+    const pro = paths.slice(0, -1).flatMap((p) => [...p.steps, ...(p.more ?? [])]).filter((s) => s.id && byId(s.id)?.level === "pro");
+    assert.deepStrictEqual(pro.map((s) => s.id), []);
+    const bad = paths.flatMap((p) => [p.lead, ...p.goals, ...p.steps.map((s) => s.reason)]).flatMap((text) =>
+      rules.bannedPhrases.filter((r: { pattern: string; flags: string; max?: number }) => !r.max && new RegExp(r.pattern, r.flags).test(text)).map((r: { id: string }) => `${r.id}: ${text}`));
+    assert.deepStrictEqual(bad, []);
   });
 
   await t.test("placeOf: số bài, bài tiếp trong chặng, hết chặng thì sang bài đầu chặng sau", async () => {

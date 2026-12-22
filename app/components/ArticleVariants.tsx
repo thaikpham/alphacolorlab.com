@@ -19,10 +19,12 @@ export type VariantTab = {
  * Server và lần hydrate đều dựng bản đầu (máy mặc định của `useModel` là zve10); sau khi mount mới đọc `?menu=`,
  * không có thì theo máy đã chọn. Mọi bản đều có trong HTML, bản không chọn để `hidden`.
  */
-export function ArticleVariants({ tocLabel, switchLabel, variants, children }: {
+export function ArticleVariants({ tocLabel, switchLabel, variants, before, children }: {
   tocLabel: string;
   switchLabel: string;
   variants: VariantTab[];
+  /** Phần trước công tắc (ô "Cần biết trước"), trong cột đọc. */
+  before?: ReactNode;
   /** Phần sau thân bài (liên kết, nguồn, bình luận): nằm trong cột đọc, dùng chung cho mọi bản. */
   children: ReactNode;
 }) {
@@ -48,6 +50,7 @@ export function ArticleVariants({ tocLabel, switchLabel, variants, children }: {
     <>
       <ArticleToc label={tocLabel} items={current.toc} />
       <div className="min-w-0 max-w-article">
+        {before}
         <Segmented
           label={switchLabel}
           className="mb-6"

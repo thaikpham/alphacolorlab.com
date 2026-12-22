@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 // Blocking route: notFound() runs before the response starts, so a missing chapter keeps its 404 status.
 export const instant = false;
 
-/** Trang một chặng: bài học chính (đánh số, tiến độ), Đọc thêm, Thuật ngữ, rồi chặng trước và chặng tiếp. */
+/** Trang một chặng: ba điều làm được sau chặng, bài học chính (đánh số, tiến độ), Đọc thêm, Thuật ngữ, rồi chặng trước và chặng tiếp. */
 export default async function ChapterPage({ params }: { params: Promise<{ slug: string }> }) {
   const slug = (await params).slug;
   const chapters = course();
@@ -48,7 +48,18 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
         <p className="text-body text-secondary max-w-article mb-8">{c.lead}</p>
 
         <div className="max-w-article space-y-10">
-          <PathSteps steps={c.lessons} />
+          <section>
+            <h2 className="mb-3 text-title3 font-medium">{C.goals}</h2>
+            <ul className="overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator">
+              {c.goals.map((g) => (
+                <li key={g} className="px-4 py-3 text-callout text-label text-pretty">{g}</li>
+              ))}
+            </ul>
+          </section>
+          <section>
+            <h2 className="mb-3 text-title3 font-medium">{C.lessons}</h2>
+            <PathSteps steps={c.lessons} />
+          </section>
           {c.more.length > 0 && (
             <section>
               <h2 className="mb-3 text-title3 font-medium">{C.more}</h2>

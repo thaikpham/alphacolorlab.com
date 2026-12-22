@@ -3,7 +3,12 @@
     "slug": "tuan-dau-voi-may-anh",
     "title": "Tuần đầu với máy ảnh",
     "draft": false,
-    "lead": "Bắt đầu từ đây. Biết máy của bạn dùng hệ menu nào, cài menu cho gọn, chụp được ngay ở chế độ A, rồi sửa dần hai lỗi hay gặp nhất: rung tay và sai sáng.",
+    "lead": "Bắt đầu từ đây. Biết máy của bạn dùng hệ menu nào, cài menu cho gọn, chụp được ngay ở chế độ A, giữ ảnh khỏi mờ rồi gửi ảnh sang điện thoại.",
+    "goals": [
+      "Tìm được cài đặt trong menu của đúng máy bạn.",
+      "Chụp ở chế độ A và tự chọn khẩu độ.",
+      "Giữ tốc độ đủ nhanh để ảnh cầm tay không mờ."
+    ],
     "steps": [
       {
         "kind": "knowledge",
@@ -16,9 +21,24 @@
         "reason": "Cài sẵn những mục menu người mới hay dùng trước buổi chụp đầu."
       },
       {
+        "kind": "knowledge",
+        "slug": "tam-giac-phoi-sang",
+        "reason": "Nắm ba yếu tố quyết định độ sáng của ảnh."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "khau-do",
+        "reason": "Khẩu độ đổi độ sáng và độ xóa phông."
+      },
+      {
         "kind": "blog",
         "id": "che-do-a-cho-ngay-dau",
         "reason": "Chụp được ngay: bạn chọn khẩu độ, máy lo tốc độ."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "toc-do-man-trap",
+        "reason": "Tốc độ màn trập đổi độ sáng và cách ghi chuyển động."
       },
       {
         "kind": "blog",
@@ -26,9 +46,9 @@
         "reason": "Hiểu vì sao ảnh mờ và tốc độ tối thiểu theo tiêu cự."
       },
       {
-        "kind": "blog",
-        "id": "anh-toi-anh-chay-bu-sang",
-        "reason": "Sửa ảnh tối hoặc cháy sáng bằng bù sáng và biểu đồ."
+        "kind": "knowledge",
+        "slug": "raw-jpeg-va-heif",
+        "reason": "Biết RAW, JPEG và HEIF khác nhau ở đâu."
       },
       {
         "kind": "blog",
@@ -44,18 +64,6 @@
     "more": [
       {
         "kind": "knowledge",
-        "slug": "che-do-chup-p-a-s-m"
-      },
-      {
-        "kind": "knowledge",
-        "slug": "bu-sang"
-      },
-      {
-        "kind": "knowledge",
-        "slug": "raw-jpeg-va-heif"
-      },
-      {
-        "kind": "knowledge",
         "slug": "bo-nho-cai-dat-va-memory-recall"
       },
       {
@@ -68,27 +76,22 @@
     "slug": "lam-chu-phoi-sang",
     "title": "Làm chủ phơi sáng",
     "draft": false,
-    "lead": "Đi từ tam giác phơi sáng tới chế độ M. Học xong, bạn tự đặt khẩu, tốc và ISO cho mọi cảnh.",
+    "lead": "Đi từ ISO và bù sáng tới chế độ M. Học xong, bạn tự đặt khẩu, tốc và ISO cho mọi cảnh.",
+    "goals": [
+      "Sửa ảnh tối hoặc cháy sáng bằng bù sáng và biểu đồ.",
+      "Chọn kiểu đo sáng hợp với cảnh.",
+      "Tự đặt khẩu độ, tốc độ và ISO ở chế độ M."
+    ],
     "steps": [
-      {
-        "kind": "knowledge",
-        "slug": "tam-giac-phoi-sang",
-        "reason": "Nắm ba yếu tố quyết định độ sáng của ảnh."
-      },
-      {
-        "kind": "knowledge",
-        "slug": "khau-do",
-        "reason": "Khẩu độ đổi độ sáng và độ xóa phông."
-      },
-      {
-        "kind": "knowledge",
-        "slug": "toc-do-man-trap",
-        "reason": "Tốc độ màn trập đổi độ sáng và cách ghi chuyển động."
-      },
       {
         "kind": "knowledge",
         "slug": "iso",
         "reason": "ISO bù sáng khi thiếu sáng, đổi lại ảnh nhiễu hơn."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "stop-va-ev",
+        "reason": "Nắm đơn vị chung để so khẩu độ, tốc độ và ISO."
       },
       {
         "kind": "blog",
@@ -96,9 +99,29 @@
         "reason": "Với bước 0.3EV, mỗi nấc xoay là 1/3 stop: đếm nấc để đổi sáng chính xác."
       },
       {
+        "kind": "knowledge",
+        "slug": "bu-sang",
+        "reason": "Biết khi nào cần bảo máy chụp sáng hơn hoặc tối hơn."
+      },
+      {
+        "kind": "blog",
+        "id": "anh-toi-anh-chay-bu-sang",
+        "reason": "Sửa ảnh tối hoặc cháy sáng bằng bù sáng và biểu đồ."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "do-sang",
+        "reason": "Hiểu máy đọc độ sáng của cảnh như thế nào."
+      },
+      {
         "kind": "blog",
         "id": "chon-metering-mode",
         "reason": "Chọn kiểu đo sáng để máy đo đúng chỗ bạn cần."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "che-do-chup-p-a-s-m",
+        "reason": "Biết ai chọn khẩu độ và tốc độ ở từng chế độ."
       },
       {
         "kind": "blog",
@@ -110,14 +133,6 @@
       {
         "kind": "blog",
         "id": "iso-auto-min-ss"
-      },
-      {
-        "kind": "knowledge",
-        "slug": "stop-va-ev"
-      },
-      {
-        "kind": "knowledge",
-        "slug": "do-sang"
       }
     ]
   },
@@ -125,7 +140,12 @@
     "slug": "lay-net-chac-tay",
     "title": "Lấy nét chắc tay",
     "draft": false,
-    "lead": "Bốn bài để ảnh luôn nét đúng chỗ, từ chọn chế độ lấy nét tới bám mắt và lấy nét bằng ngón cái.",
+    "lead": "Ba bài để ảnh luôn nét đúng chỗ, từ chọn chế độ lấy nét tới bám mắt.",
+    "goals": [
+      "Chọn đúng AF-S, AF-C hay DMF cho cảnh đang chụp.",
+      "Đặt vùng lấy nét vào chủ thể.",
+      "Để máy tự bám mắt khi chụp người."
+    ],
     "steps": [
       {
         "kind": "knowledge",
@@ -141,11 +161,6 @@
         "kind": "blog",
         "id": "af-c-tracking-eye-af",
         "reason": "Ba cài đặt để máy tự bám mắt người."
-      },
-      {
-        "kind": "blog",
-        "id": "back-button-af",
-        "reason": "Tách lấy nét khỏi nút chụp bằng phím gán AF On."
       }
     ],
     "more": []
@@ -154,12 +169,22 @@
     "slug": "chup-sang-tao",
     "title": "Bố cục và chụp sáng tạo",
     "draft": false,
-    "lead": "Chọn chủ thể, đặt khung, đổi góc máy rồi thử các kỹ thuật sáng tạo. Mỗi bài có danh sách kiểm để làm theo khi ra ngoài chụp.",
+    "lead": "Chọn chủ thể, đặt khung, đổi góc máy rồi xóa phông và chụp ngược sáng. Mỗi bài có danh sách kiểm để làm theo khi ra ngoài chụp.",
+    "goals": [
+      "Đặt chủ thể vào khung theo bốn kiểu bố cục.",
+      "Xóa phông bằng ống kit đang có.",
+      "Chụp chủ thể thành bóng đen trên nền trời."
+    ],
     "steps": [
       {
-        "kind": "knowledge",
-        "slug": "chu-the-chinh",
+        "kind": "blog",
+        "id": "chu-the-chinh",
         "reason": "Bắt đầu từ câu hỏi: ảnh này kể về ai, về cái gì."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "do-sau-truong-anh-va-xoa-phong",
+        "reason": "Hiểu vùng nét dày hay mỏng, vì sao nền mờ."
       },
       {
         "kind": "blog",
@@ -183,16 +208,6 @@
       },
       {
         "kind": "blog",
-        "id": "panning-tren-sony",
-        "reason": "Lia máy theo chủ thể để nền nhòe thành vệt."
-      },
-      {
-        "kind": "blog",
-        "id": "phoi-sang-dai-tren-sony",
-        "reason": "Phơi sáng dài biến nước và đèn xe thành vệt mượt."
-      },
-      {
-        "kind": "blog",
         "id": "san-mau-va-lop-canh-30-phut",
         "reason": "Đi bộ 30 phút săn một màu và xếp ba lớp cảnh."
       }
@@ -205,14 +220,6 @@
       {
         "kind": "blog",
         "id": "khung-trong-khung-tien-canh"
-      },
-      {
-        "kind": "blog",
-        "id": "chong-anh"
-      },
-      {
-        "kind": "knowledge",
-        "slug": "do-sau-truong-anh-va-xoa-phong"
       }
     ]
   },
@@ -221,6 +228,11 @@
     "title": "Màu sắc và sau buổi chụp",
     "draft": false,
     "lead": "Cho màu ra đúng ngay trong máy bằng cân bằng trắng và Picture Profile, rồi lọc ảnh gọn gàng sau mỗi buổi chụp.",
+    "goals": [
+      "Nhận ra lúc cân bằng trắng tự động cho màu sai.",
+      "Chỉnh màu trong máy bằng Picture Profile.",
+      "Lọc ảnh sau buổi chụp qua hai vòng."
+    ],
     "steps": [
       {
         "kind": "knowledge",
@@ -250,6 +262,11 @@
     "title": "Ánh sáng khó",
     "draft": false,
     "lead": "Những cảnh sáng dễ làm hỏng ảnh ở Việt Nam: nắng gắt giữa trưa, quán cà phê hai nguồn sáng, phố đèn neon, đèn LED gây sọc và trời đêm.",
+    "goals": [
+      "Chụp chân dung giữa trưa mà bóng trên mặt không gắt.",
+      "Giữ màu đèn neon không cháy trắng.",
+      "Tránh sọc ngang khi chụp dưới đèn LED."
+    ],
     "steps": [
       {
         "kind": "blog",
@@ -277,26 +294,18 @@
         "reason": "Bật Bright Monitoring để thấy khung hình khi chụp trời đêm."
       }
     ],
-    "more": [
-      {
-        "kind": "blog",
-        "id": "body-ev-vs-flash-ev-sony-flash-ttl"
-      },
-      {
-        "kind": "blog",
-        "id": "dong-bo-man-sau-voi-flash"
-      },
-      {
-        "kind": "knowledge",
-        "slug": "dong-bo-man-sau"
-      }
-    ]
+    "more": []
   },
   {
     "slug": "hieu-may-va-ong-kinh",
     "title": "Hiểu máy và ống kính",
     "draft": false,
     "lead": "Đọc được bảng thông số trước khi mua máy hay ống kính: cảm biến, tiêu cự, khẩu độ, chống rung và các dòng ống kính Sony.",
+    "goals": [
+      "Đọc được tiêu cự và số f ghi trên ống kính.",
+      "Biết máy và ống của bạn chống rung bằng cách nào.",
+      "Chọn được giữa ống zoom và ống fix."
+    ],
     "steps": [
       {
         "kind": "knowledge",
@@ -363,6 +372,11 @@
     "title": "Quay phim với máy Sony",
     "draft": false,
     "lead": "Quay phim chắc tay trên máy Sony: chọn độ phân giải và tốc độ khung hình, tránh đèn nhấp nháy, chống rung, quay chậm, proxy và phát trực tiếp qua USB.",
+    "goals": [
+      "Chọn độ phân giải và tốc độ khung hình trước khi quay.",
+      "Quay dưới đèn LED mà hình không nhấp nháy.",
+      "Quay cầm tay đỡ rung và biết khung hình bị cắt bao nhiêu."
+    ],
     "steps": [
       {
         "kind": "knowledge",
@@ -373,6 +387,11 @@
         "kind": "blog",
         "id": "den-led-nhap-nhay-khi-quay-video",
         "reason": "Đặt tốc độ màn trập theo điện 50 Hz để đèn LED không nhấp nháy."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "chong-rung-dien-tu",
+        "reason": "Hiểu vì sao chống rung điện tử làm hẹp góc nhìn."
       },
       {
         "kind": "blog",
@@ -398,12 +417,57 @@
     "more": [
       {
         "kind": "knowledge",
-        "slug": "chong-rung-dien-tu"
-      },
-      {
-        "kind": "knowledge",
         "slug": "power-zoom"
       }
     ]
+  },
+  {
+    "slug": "ky-thuat-nang-cao",
+    "title": "Kỹ thuật nâng cao",
+    "draft": false,
+    "lead": "Nên học xong chặng 1 đến 3 trước. Chặng này có lấy nét bằng ngón cái, lia máy, phơi sáng dài, chồng ảnh và chụp với flash.",
+    "goals": [
+      "Tách lấy nét khỏi nút chụp bằng phím dưới ngón cái.",
+      "Chọn tốc độ để lia máy và phơi sáng dài.",
+      "Cân độ sáng của flash với nền."
+    ],
+    "steps": [
+      {
+        "kind": "blog",
+        "id": "back-button-af",
+        "reason": "Tách lấy nét khỏi nút chụp bằng phím gán AF On."
+      },
+      {
+        "kind": "blog",
+        "id": "panning-tren-sony",
+        "reason": "Lia máy theo chủ thể để nền nhòe thành vệt."
+      },
+      {
+        "kind": "blog",
+        "id": "phoi-sang-dai-tren-sony",
+        "reason": "Phơi sáng dài biến nước và đèn xe thành vệt mượt."
+      },
+      {
+        "kind": "blog",
+        "id": "chong-anh",
+        "reason": "Chụp hai khung riêng để ghép thành một ảnh."
+      },
+      {
+        "kind": "blog",
+        "id": "body-ev-vs-flash-ev-sony-flash-ttl",
+        "reason": "Tách độ sáng của nền và của chủ thể khi dùng flash."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "dong-bo-man-sau",
+        "reason": "Hiểu vì sao flash nổ ở cuối khung thì vệt nằm phía sau."
+      },
+      {
+        "kind": "blog",
+        "id": "dong-bo-man-sau-voi-flash",
+        "reason": "Cài đồng bộ màn sau và cân flash với nền."
+      }
+    ],
+    "more": []
   }
 ]

@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
-import { list, byId, posts, blocksOf, placeOf, type Block } from "@/lib/blog";
+import { list, byId, posts, blocksOf, placeOf, prerequisitesOf, type Block } from "@/lib/blog";
 import { CourseNav } from "@/app/components/CourseNav";
+import { Prerequisites } from "@/app/components/Prerequisites";
 import { blog, seo } from "@/app/content";
 import { BackLink } from "@/app/components/BackLink";
 import { ArticleBody } from "@/app/components/ArticleBody";
@@ -73,7 +74,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
     label: v.label,
     models: v.models,
     toc: tocOf(v.blocks, `${v.id}-section`),
-    body: <ArticleBody blocks={v.blocks} idPrefix={`${v.id}-section`} eager={i === 0} />,
+    body: <ArticleBody blocks={v.blocks} articleId={article.id} idPrefix={`${v.id}-section`} eager={i === 0} />,
   }));
 
   const topicLabel = blog.topics[article.topic];
@@ -88,6 +89,10 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
 
   // Vị trí trong giáo trình: thẻ "Giáo trình" (đánh dấu đã học, bài tiếp) đứng ngay sau thân bài
   const place = placeOf(`/blog/${article.id}`);
+
+  // Ô "Cần biết trước" mở đầu cột đọc, thẳng mép với thân bài
+  const needs = prerequisitesOf(article);
+  const before = needs.length > 0 && <Prerequisites items={needs} />;
 
   // Phần sau thân bài, dùng chung cho mọi bản
   const after = (
@@ -195,7 +200,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
         <div className="@container">
         <div className={hasToc ? "@3xl:grid @3xl:grid-cols-[14rem_minmax(0,1fr)] @3xl:gap-x-8" : undefined}>
         {tabs ? (
-          <ArticleVariants tocLabel={blog.detail.toc} switchLabel={blog.detail.variants} variants={tabs}>
+          <ArticleVariants tocLabel={blog.detail.toc} switchLabel={blog.detail.variants} variants={tabs} before={before}>
             {after}
           </ArticleVariants>
         ) : (
@@ -204,8 +209,9 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
 
             {/* Reading column: at most max-w-article, left against the contents; what is left on the right is the safe margin */}
             <div className="min-w-0 max-w-article">
+            {before}
             <div className="mb-16">
-              <ArticleBody blocks={blocksOf(article)} />
+              <ArticleBody blocks={blocksOf(article)} articleId={article.id} />
             </div>
 
             {after}

@@ -18,7 +18,7 @@ function currentChapter(chapters: Chapter[], pathname: string, learned: string[]
   return (here ?? chapters.find((c) => c.lessons.some((l) => !learned.includes(l.href))) ?? chapters[0])?.slug;
 }
 
-/** Cột trái của Blog (luôn 2 cột): tiến độ và nút Học tiếp, rồi cây 8 chặng. Mỗi chặng là một hàng (tên dẫn tới trang chặng, nút mũi tên mở hoặc đóng);
+/** Cột trái của Blog (luôn 2 cột): tiến độ và nút Học tiếp, rồi cây 9 chặng. Mỗi chặng là một hàng (tên dẫn tới trang chặng, nút mũi tên mở hoặc đóng);
  * mở ra thì có bài chính đánh số, Đọc thêm và Thuật ngữ. Chặng chứa trang đang đọc tự mở và hàng đang đọc được cuộn vào vùng nhìn của cột. */
 export function CourseTree({ chapters }: { chapters: Chapter[] }) {
   const learned = useLearned();
@@ -158,7 +158,7 @@ function Resume({ chapters, learned, compact = false }: { chapters: Chapter[]; l
   );
 }
 
-/** Cột phải của /blog khi chưa chọn bài (md+): tiêu đề, tiến độ với nút cam Học tiếp, rồi 8 thẻ chặng (ảnh bìa là ảnh đầu bài chính đầu tiên có ảnh). */
+/** Cột phải của /blog khi chưa chọn bài (md+): tiêu đề, tiến độ với nút cam Học tiếp, rồi 9 thẻ chặng (ảnh bìa là ảnh đầu bài chính đầu tiên có ảnh). */
 export function CourseOverview({ chapters }: { chapters: Chapter[] }) {
   const learned = useLearned();
   return (

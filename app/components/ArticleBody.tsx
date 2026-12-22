@@ -7,6 +7,7 @@ import presetSetsJson from "@/data/preset-sets.json";
 import { RichText } from "./RichText";
 import { DataTable } from "./DataTable";
 import { SetActions, SetSlots } from "./SetDetail";
+import { Checklist } from "./Checklist";
 import { ArticleIcon, isArticleIcon } from "./ArticleIcon";
 
 // Chỉ bộ công khai mới nhúng được vào bài (khối set); bộ unlisted và id lạ không hiện
@@ -16,14 +17,6 @@ function MenuChevron() {
   return (
     <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" className="inline text-tertiary">
       <path d="M4 2l3 3-3 3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  );
-}
-
-function CheckIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="text-accent-text flex-shrink-0">
-      <path d="M13 4l-7.5 8L3 8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
@@ -55,8 +48,8 @@ function SetBlock({ set }: { set: PresetSet }) {
   );
 }
 
-/** `idPrefix` đặt id đề mục (`${idPrefix}-${i}`, khớp với mục lục); `eager` cho ảnh đầu tải sớm (tắt cho bản không hiện). */
-export function ArticleBody({ blocks, idPrefix = "section", eager = true }: { blocks: readonly Block[]; idPrefix?: string; eager?: boolean }) {
+/** `articleId` là khóa lưu dấu tick của danh sách kiểm; `idPrefix` đặt id đề mục (`${idPrefix}-${i}`, khớp với mục lục); `eager` cho ảnh đầu tải sớm (tắt cho bản không hiện). */
+export function ArticleBody({ blocks, articleId, idPrefix = "section", eager = true }: { blocks: readonly Block[]; articleId: string; idPrefix?: string; eager?: boolean }) {
   if (!blocks.length) return null;
 
   // Find first figure for priority
@@ -155,19 +148,7 @@ export function ArticleBody({ blocks, idPrefix = "section", eager = true }: { bl
 
           case "checklist":
             return (
-              <div key={idx}>
-                <div className="mb-2 px-4 text-footnote font-semibold text-secondary">{block.label}</div>
-                <ul className="rounded-card bg-card shadow-card divide-y divide-separator">
-                  {block.items.map((item, i) => (
-                    <li key={i} className="flex items-start gap-3 px-4 py-3">
-                      <span className="pt-1"><CheckIcon /></span>
-                      <span className="text-callout text-label">
-                        <RichText text={item} />
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <Checklist key={idx} articleId={articleId} label={block.label} items={block.items.map((text) => ({ text, node: <RichText text={text} /> }))} />
             );
 
           case "steps":
