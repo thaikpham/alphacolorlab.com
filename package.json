@@ -16,6 +16,7 @@
     "check:sources": "node --experimental-strip-types scripts/check-sources.ts",
     "illustrations": "node scripts/illustrations/build.mjs",
     "decode:scan": "node --experimental-strip-types scripts/decode-scan.ts",
+    "advisor:bench": "node --experimental-strip-types scripts/advisor-bench.ts",
     "stats": "node --experimental-strip-types scripts/stats.ts",
     "lighthouse": "node scripts/lighthouse.mjs",
     "qr": "node --experimental-strip-types scripts/gen-qr.mts",
@@ -27,6 +28,7 @@
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
     "next": "16.4.5",
     "react": "19.3.0",
     "react-dom": "19.3.0"

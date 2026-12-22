@@ -16,6 +16,12 @@ const FORBIDDEN = [
   "lib/decode/matrix.ts",
   "lib/decode/table.ts",
   "lib/decode/scanFs.ts",
+  "lib/advisor/catalog.ts",
+  "lib/advisor/check.ts",
+  "lib/advisor/prompt.ts",
+  "lib/advisor/ask.ts",
+  "lib/advisor/pick.ts",
+  "data/advisor-rules.json",
 ];
 
 const USE_CLIENT = /^(\s|\/\/[^\n]*|\/\*[\s\S]*?\*\/)*["']use client["']/;

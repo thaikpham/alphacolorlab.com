@@ -18,6 +18,7 @@ test("sitemap: absolute, unique, every article, post, path and product", () => {
     ...publishedLearningPaths().map((p) => `/blog/lo-trinh/${p.slug}`),
     ...products().map((p) => `/wiki/san-pham/${p.slug}`),
     "/skill",
+    "/wiki/tu-van",
   ];
   for (const path of expected) assert.ok(urls.includes(`${SITE_URL}${path}`), path);
   assert.ok(!urls.some((u) => u.includes("/admin")));

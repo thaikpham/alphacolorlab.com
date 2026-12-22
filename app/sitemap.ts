@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 // Relative imports so test/seo.test.ts can run this file under plain node.
+import { ADVISOR_OPEN } from "../lib/advisor/open.ts";
 import { SITE_URL } from "../lib/site.ts";
 import { list, posts, publishedLearningPaths } from "../lib/blog.ts";
 import { entryHref, knowledge, productHref, products } from "../lib/wiki.ts";
@@ -18,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/wiki", 0.8],
     ...products().map((p): Entry => [productHref(p.slug), 0.6]),
     ["/wiki/san-pham/so-sanh", 0.6],
+    ...(ADVISOR_OPEN ? [["/wiki/tu-van", 0.7] as Entry] : []),
     ["/blog", 0.8],
     // Notes merged into an article live at that article's URL, already listed below.
     ...knowledge().filter((n) => n.home === "knowledge").map((n): Entry => [entryHref(n.slug), 0.6]),

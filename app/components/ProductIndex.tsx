@@ -7,6 +7,7 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
 import { wiki } from "@/app/content";
 import { useIndexView } from "@/lib/indexView";
 import { matchTags } from "@/lib/lensTags";
+import { buttonClass } from "./Button";
 import { FilterPanel } from "./FilterPanel";
 import { Segmented } from "./Segmented";
 
@@ -34,6 +35,9 @@ function useBrowse(): Browse {
   if (!ctx) throw new Error("ProductBrowseProvider is missing");
   return ctx;
 }
+
+/** Mọi sản phẩm (tên, ảnh, đường dẫn) cho phần Tư vấn combo. */
+export const useWikiItems = () => useBrowse().items;
 
 /** Trạng thái chung của Product Wiki (loại, bộ lọc ống kính) cho cột index và lưới ở cột phải. Layout bọc quanh cả hai. */
 export function ProductBrowseProvider({ items, children }: { items: IndexItem[]; children: ReactNode }) {
@@ -97,7 +101,7 @@ function ProductCard({ item, active, eager }: { item: IndexItem; active: boolean
 }
 
 /** Index của Product Wiki: núm loại, bộ lọc ống kính (thu gọn), nhóm món. Lưới: chỉ thẻ; Danh sách: chỉ dòng. Khi Lưới, cột này hiện ở mọi kích thước (SplitLayout browse). */
-export function ProductIndex() {
+export function ProductIndex({ advisor }: { advisor?: boolean }) {
   // Không lọc theo túi đồ: Product Wiki luôn hiện đủ sản phẩm, vì người dùng có thể mua thêm bất kỳ món nào
   const { items, kind, setKind, on, toggle, clear } = useBrowse();
   const view = useIndexView("wiki");
@@ -114,6 +118,9 @@ export function ProductIndex() {
 
   return (
     <div className="space-y-6">
+      {/* Nút cam của /wiki; ở trang khác (cột index trái) là nút phụ */}
+      {advisor && <Link href="/wiki/tu-van" aria-current={pathname === "/wiki/tu-van" ? "page" : undefined} className={buttonClass(pathname === "/wiki" ? "primary" : "secondary")}>{wiki.advisor.open}</Link>}
+
       <Segmented
         className={grid ? "md:max-w-md" : ""}
         options={(Object.keys(P.tabs) as Kind[]).map((k) => ({ value: k, label: P.tabs[k] }))}

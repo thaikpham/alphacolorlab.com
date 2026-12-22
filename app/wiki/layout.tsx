@@ -5,6 +5,7 @@ import { CompareDock } from "@/app/components/Compare";
 import { products, productHref } from "@/lib/wiki";
 import { productDetail } from "@/lib/productSpecs";
 import { lensTags } from "@/lib/lensTags";
+import { ADVISOR_OPEN } from "@/lib/advisor/open";
 
 const items = products().map((p) => ({
   slug: p.slug,
@@ -27,7 +28,7 @@ export default function WikiLayout({ children }: { children: React.ReactNode }) 
             <h1 className="text-display font-light">{wiki.product.title}</h1>
           </>
         }
-        index={<ProductIndex />}
+        index={<ProductIndex advisor={ADVISOR_OPEN} />}
         browse="wiki"
       >
         {children}

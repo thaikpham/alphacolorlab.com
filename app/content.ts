@@ -1985,6 +1985,101 @@ export const wiki = {
       missing: "—",
     },
   },
+  // Tư vấn combo (/wiki/tu-van). Câu hỏi và mã đáp án ở đây; lib/advisor đọc để kiểm câu trả lời và chọn combo.
+  // only: câu chỉ hỏi khi chưa có máy ("new") hoặc đã có máy ("own"). max: số đáp án được chọn (mặc định 1).
+  advisor: {
+    title: "Tìm combo hợp với bạn",
+    description: "Trả lời vài câu về cách bạn chụp để nhận ba mức máy và ống kính Sony, kèm công năng từng món và lợi ích khi nâng cấp.",
+    open: "Tìm combo hợp với bạn",
+    tip: {
+      term: "Combo được chọn thế nào",
+      lines: [
+        { t: "Trang này chọn theo quy tắc có sẵn: câu trả lời của bạn được so với danh mục Sony trong Product Wiki. Cùng câu trả lời thì luôn ra cùng kết quả." },
+        { t: "Lợi ích khi lên mức tính từ thông số từng món. Mở trang từng món để xem thông số trước khi mua. Chưa có giá ở bản này." },
+        { t: "Câu trả lời không được lưu trên máy chủ và không gửi cho bên thứ ba. Kết quả lưu trên trình duyệt này." },
+      ],
+    },
+    // Chỉ dùng khi ADVISOR_AI bật (lib/advisor/open.ts)
+    tipAi: {
+      term: "AI chọn thế nào",
+      lines: [
+        { t: "Claude đọc câu trả lời và danh mục Sony trong Product Wiki rồi chọn ba mức mua. Máy chủ kiểm lại từng món có thật, ống hợp máy, pin đúng loại." },
+        { t: "AI vẫn có thể nhầm. Mở trang từng món để xem thông số trước khi mua. Chưa có giá ở bản này." },
+        { t: "Chỉ câu trả lời và tên món bạn đang có được gửi tới Anthropic, nơi chạy Claude, và được giữ 30 ngày. Kết quả lưu trên trình duyệt này." },
+      ],
+    },
+    questions: [
+      { id: "start", q: "Bạn đã có máy ảnh Sony chưa?", options: [["new", "Chưa có, mua bộ đầu tiên"], ["own", "Có rồi, muốn nâng cấp"]] },
+      {
+        id: "use", only: "new", max: 2, q: "Tuần tới bạn cầm máy đi đâu, chụp ai?",
+        options: [
+          ["family", "Ở nhà, chụp con, người thân, thú cưng"], ["travel", "Đi chơi, du lịch, cà phê với bạn bè"], ["content", "Quay video cho kênh của mình"],
+          ["client", "Chụp cưới, sự kiện, chân dung cho khách"], ["action", "Thể thao, biểu diễn, chim thú"], ["product", "Sản phẩm, món ăn để bán hàng"],
+        ],
+      },
+      {
+        id: "pain", only: "own", max: 2, q: "Điều gì ở ảnh hoặc video hiện tại làm bạn khó chịu nhất?",
+        options: [
+          ["blur", "Ảnh hay mờ, nhòe, trượt nét"], ["noise", "Chụp tối bị nhiễu hạt"], ["bokeh", "Hậu cảnh không mờ như ý"], ["reach", "Chủ thể ở xa, chụp ra bé xíu"],
+          ["wide", "Lùi hết cỡ vẫn không lấy đủ cảnh"], ["shake", "Video cầm tay bị rung"], ["sound", "Tiếng trong video nhỏ hoặc ồn"], ["heavy", "Bộ máy nặng, ngại mang theo"], ["color", "Màu không giống ảnh mình thích"],
+        ],
+      },
+      { id: "medium", q: "Bạn chụp ảnh hay quay video nhiều hơn?", options: [["photo", "Gần như chỉ chụp ảnh"], ["video", "Gần như chỉ quay video"], ["both", "Cả hai ngang nhau"]] },
+      { id: "place", max: 2, q: "Bạn hay chụp ở đâu?", options: [["sun", "Ngoài trời ban ngày"], ["indoor", "Trong nhà, quán cà phê"], ["stage", "Sân khấu, tiệc, sảnh cưới"], ["night", "Ngoài đường buổi tối"]] },
+      { id: "motion", q: "Chủ thể của bạn thường thế nào?", options: [["still", "Đứng yên hoặc tạo dáng"], ["walk", "Đi lại, nói chuyện"], ["fast", "Chạy nhảy, khó đoán"]] },
+      { id: "look", q: "Lướt mạng, bạn hay dừng lại ở ảnh nào?", options: [["bokeh", "Người nổi bật, phía sau mờ mịn"], ["scene", "Người nhỏ trong khung cảnh rộng"], ["story", "Khoảnh khắc đời thường, rõ cả xung quanh"], ["detail", "Cận cảnh chi tiết: mắt, món ăn, đồ vật"]] },
+      { id: "tone", q: "Màu nào giống gu của bạn nhất?", options: [["natural", "Tự nhiên, giống mắt nhìn"], ["warm", "Ấm, vàng nhẹ như nắng chiều"], ["airy", "Sáng, trong, nhạt màu"], ["film", "Trầm, đậm như phim điện ảnh"], ["unsure", "Chưa biết"]] },
+      { id: "carry", q: "Máy nặng tới đâu thì bạn sẽ để ở nhà?", options: [["pocket", "Quá 500 g là ngại"], ["day", "Quá 800 g là ngại"], ["bag", "Khoảng 1,5 kg vẫn ổn"], ["any", "Nặng cũng mang"]] },
+      { id: "pace", q: "Bạn định mua thế nào?", options: [["once", "Mua một lần, dùng vài năm"], ["grow", "Mua dần từng món"], ["try", "Thử trước xem có hợp không"]] },
+    ] as { id: string; only?: "new" | "own"; max?: number; q: string; options: [string, string][] }[],
+    upTo: (n: number) => `Chọn tối đa ${n}`,
+    gear: {
+      q: "Bạn đang dùng máy và ống nào?",
+      body: "Máy ảnh",
+      lens: "Ống kính hay dùng",
+      noBody: "Chọn máy",
+      noLens: "Chưa có hoặc không nhớ",
+      fromBag: "Lấy từ túi đồ của bạn",
+      edit: "Sửa túi đồ",
+    },
+    progress: (n: number, total: number) => `Câu ${n}/${total}`,
+    back: "Quay lại",
+    next: "Tiếp",
+    submit: "Xem combo",
+    waiting: {
+      title: "Đang chọn combo",
+      think: "Đang đối chiếu câu trả lời với danh mục Sony",
+      write: "Đang viết ba mức mua",
+      check: "Đang kiểm máy, ống và pin có khớp nhau",
+      fix: "Có món chưa khớp, đang chọn lại",
+      time: "Thường mất dưới hai phút. Giữ trang này mở.",
+      cancel: "Dừng",
+    },
+    errors: {
+      "no-key": "Máy chủ chưa có khóa API của Claude. Đặt ANTHROPIC_API_KEY trong file .env.local rồi chạy lại npm run dev.",
+      busy: "Claude đang quá tải. Thử lại sau ít phút.",
+      unusable: "Chưa chọn được combo khớp với danh mục. Thử lại, hoặc đổi một câu trả lời.",
+      failed: "Không kết nối được. Kiểm tra mạng rồi thử lại.",
+      retry: "Thử lại",
+    } as Record<string, string>,
+    result: {
+      title: "Combo hợp với bạn",
+      wait: "Bạn chưa cần mua ngay",
+      tiersLabel: "Ba mức mua",
+      tiers: { good: "Đủ dùng", better: "Tốt hơn", best: "Tốt nhất" },
+      pick: "Nên mua",
+      body: "Dùng với",
+      owned: "máy đang có",
+      gain: { good: "Bạn làm được", better: "Lên mức này, bạn làm thêm được", best: "Lên mức này, bạn làm thêm được" },
+      stop: "Dừng ở đây nếu",
+      why: "Vì sao chọn mức này",
+      next: "Món nên mua tiếp theo",
+      more: "Màu và bài học đi kèm",
+      recipe: "Color Bank",
+      lesson: "Blog",
+      again: "Trả lời lại",
+    },
+  },
   // Back button
   graphHubs: { accessory: "Phụ kiện" },
 };
