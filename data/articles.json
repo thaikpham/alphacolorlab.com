@@ -8601,11 +8601,11 @@
       },
       {
         "t": "figure",
-        "caption": "Sơ đồ minh họa cách Active thu hẹp góc quay. Khung giữ lại nằm trong vùng ảnh đầy đủ, không theo tỉ lệ thật.",
+        "caption": "Minh họa cách Active thu hẹp góc quay từ cùng một chỗ đứng. Khung cam là phần giữ lại, không theo tỉ lệ thật.",
         "src": "/blog/active-steadyshot-cat-bao-nhieu-khung-hinh-d1.svg",
-        "alt": "Sơ đồ: khung giữ lại nằm trong vùng ảnh đầy đủ, góc quay hẹp hơn khi chọn Active",
-        "width": 720,
-        "height": 480
+        "alt": "Cô gái chạy cùng chó trong công viên: khi Off thấy đủ nhà, cây và cột đèn, khi Active chỉ còn phần trong khung cam",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -8652,9 +8652,9 @@
         "t": "figure",
         "caption": "Bốn mức SteadyShot trên A7C II. Chỉ Active và Dynamic active được Sony ghi là làm hẹp góc quay.",
         "src": "/blog/active-steadyshot-cat-bao-nhieu-khung-hinh-d2.svg",
-        "alt": "Bốn mức SteadyShot trên A7C II: Dynamic active hẹp nhất, Active hẹp hơn, Standard và Off không có thu hẹp góc",
-        "width": 720,
-        "height": 480
+        "alt": "Đường ven biển có người đi xe tay ga với ba khung lồng nhau: Off và Standard ngoài cùng, Active ở giữa, Dynamic active nhỏ nhất",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -10853,9 +10853,9 @@
         "t": "figure",
         "caption": "Minh họa theo lý thuyết: màn trập 1/50 s khớp hai chu kỳ đèn 100 Hz, còn 1/125 s lệch nhịp và tạo dải sáng tối.",
         "src": "/blog/den-led-nhap-nhay-khi-quay-video-d1.svg",
-        "alt": "Sơ đồ thời gian: đèn 100 Hz, màn trập 1/50 s khớp nhịp, 1/125 s lệch nhịp",
-        "width": 720,
-        "height": 480
+        "alt": "Cô gái dưới đèn LED: màn trập 1/50 s ôm trọn hai nhịp đèn thì hình sạch, 1/125 s ngắn hơn một nhịp thì hình có dải ngang tối",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -10933,9 +10933,9 @@
         "t": "figure",
         "caption": "So sánh hai lựa chọn trên A7C II: chỉ Var. Shutter dùng được cho video.",
         "src": "/blog/den-led-nhap-nhay-khi-quay-video-d2.svg",
-        "alt": "So sánh Anti-flicker Shoot chỉ dùng cho ảnh tĩnh với Var. Shutter dùng cho ảnh và video trên A7C II",
-        "width": 720,
-        "height": 480
+        "alt": "Hai máy A7C II quay ca sĩ trên sân khấu: Anti-flicker Shoot. chỉ có biểu tượng ảnh tĩnh, Var. Shutter có cả ảnh tĩnh và quay phim",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -11129,9 +11129,9 @@
         "t": "figure",
         "caption": "Hình đi từ máy ảnh qua cáp USB tới máy tính, rồi tới ứng dụng họp.",
         "src": "/blog/dung-may-sony-lam-webcam-qua-usb-d1.svg",
-        "alt": "Sơ đồ hình đi từ máy ảnh Sony qua cáp USB tới máy tính và ứng dụng họp trực tuyến",
-        "width": 720,
-        "height": 480
+        "alt": "Máy ảnh Sony trên chân nhỏ nối cáp USB màu cam sang máy tính đang mở ứng dụng họp có hình cô gái",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -11146,9 +11146,9 @@
         "t": "figure",
         "caption": "Ba trạng thái của USB Streaming trên ZV-E10, từ lúc cắm cáp tới lúc hình đi.",
         "src": "/blog/dung-may-sony-lam-webcam-qua-usb-d2.svg",
-        "alt": "Sơ đồ ba trạng thái USB Streaming trên ZV-E10: Not Connect, Standby và Output",
-        "width": 720,
-        "height": 480
+        "alt": "Ba trạng thái USB Streaming trên ZV-E10: Not Connect khi cáp chưa cắm, Standby khi đã cắm, Output khi hình hiện trên máy tính",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -11186,9 +11186,9 @@
         "t": "figure",
         "caption": "Trên A7C II, cổng USB của máy tính quyết định mức hình tối đa.",
         "src": "/blog/dung-may-sony-lam-webcam-qua-usb-d3.svg",
-        "alt": "Sơ đồ A7C II: cổng USB 2.0 chỉ cho HD 720p, cổng USB 3.2 cho 4K hoặc HD 1080p",
-        "width": 720,
-        "height": 480
+        "alt": "Hai máy tính nhận hình từ A7C II: cổng USB 2.0 chỉ cho HD(720p) nên hình mềm hơn, cổng USB 3.2 cho 4K(2160p) hoặc HD(1080p)",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -11381,9 +11381,9 @@
         "t": "figure",
         "caption": "Một lần quay ghi hai file: file gốc để xem lại trên máy, file proxy để gửi đi.",
         "src": "/blog/proxy-recording-tren-sony-d1.svg",
-        "alt": "Sơ đồ một lần quay tạo file gốc xem lại trên máy và file proxy gửi sang điện thoại hoặc web",
-        "width": 720,
-        "height": 480
+        "alt": "Máy ZV-E10 quay chú chó, tạo ra cuộn phim lớn là file gốc xem lại trên máy và cuộn nhỏ là file proxy gửi sang điện thoại hoặc web",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -11467,9 +11467,9 @@
         "t": "figure",
         "caption": "Hai định dạng proxy của A7C II khác nhau về độ phân giải, bit rate và kiểu nén.",
         "src": "/blog/proxy-recording-tren-sony-d2.svg",
-        "alt": "So sánh XAVC HS HD 1920×1080 với XAVC S HD 1280×720 trên A7C II, kèm bit rate và kiểu nén",
-        "width": 720,
-        "height": 480
+        "alt": "Hai khung cùng cảnh vẽ đúng tỉ lệ: XAVC HS HD 1920×1080 lớn hơn, XAVC S HD 1280×720 nhỏ hơn, kèm bit rate và kiểu nén",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -11660,11 +11660,11 @@
       },
       {
         "t": "figure",
-        "caption": "Ba ví dụ tốc độ phát, tính bằng cách lấy Record Setting chia cho Frame Rate.",
+        "caption": "Ba ví dụ tốc độ phát, tính bằng cách lấy Record Setting chia cho Frame Rate. Hai ví dụ đầu trên ZV-E10, ví dụ cuối là Rec Frame Rate 100p trên A7C II.",
         "src": "/blog/quay-cham-tua-nhanh-bang-s-and-q-d1.svg",
-        "alt": "Sơ đồ ba dòng: 100fps phát ở 25p chậm 4 lần, 25fps phát ở 50p nhanh 2 lần, Rec Frame Rate 100p trên A7C II bình thường",
-        "width": 720,
-        "height": 480
+        "alt": "Chó nhảy qua rào chậm 4 lần khi 100fps phát 25p, xe tay ga nhanh 2 lần khi 25fps phát 50p, cô gái chạy bình thường khi 100fps phát 100p",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -11719,9 +11719,9 @@
         "t": "figure",
         "caption": "Cùng 100 khung hình: quay trong 1 giây ở 100fps, phát trong 4 giây ở 25p.",
         "src": "/blog/quay-cham-tua-nhanh-bang-s-and-q-d2.svg",
-        "alt": "Thanh ngắn là 1 giây quay ở 100fps, thanh dài gấp bốn là 4 giây khi phát ở 25p, cùng 100 khung hình.",
-        "width": 720,
-        "height": 480
+        "alt": "Hai dải phim cùng hình cô gái nhảy lên rồi đáp xuống: dải ngắn là 1 giây quay ở 100fps, dải dài gấp bốn là 4 giây phát ở 25p",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",

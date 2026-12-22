@@ -3,7 +3,7 @@ import { svg, T, B, K, INK, draw, move, rot, box, frame } from "../kit.mjs";
 import * as P from "../props.mjs";
 
 export default function () {
-  const w = 1140, h = 500, { C } = P, q = { pitch: 10, contrast: 0.5 }, X = (m) => 96 + 252 * m;
+  const w = 1140, h = 500, { C } = P, q = { pitch: 10, contrast: 0.5 }, X = (m) => 92 + 243 * m;
   const L = [["1/16", 1, "1 m", "#d59a5b"], ["1/8", 1.4, "1,4 m", "#8d8a86"], ["1/4", 2, "2 m", "#e4d3b8"], ["1/2", 2.8, "2,8 m", "#6f5a4c"], ["1/1", 4, "4 m", "#d59a5b"]];
   const room = `<rect width="${w}" height="${h}" fill="#5d6078"/><rect y="330" width="${w}" height="180" fill="#8b7466"/><rect y="322" width="${w}" height="10" fill="#75798f"/>`;
   const beam = `<path d="M150 206L${X(4) + 70} 40V414L150 236Z" fill="#fff0bf" opacity="0.34"/>`;
