@@ -1493,7 +1493,7 @@ export const colorBank = {
   ppForm: { save: "Lưu", cancel: "Hủy" },
 };
 
-// Danh sách / Lưới: kiểu hiển thị của Blog và Product Wiki. Mỗi app một núm trong menu cài đặt; mặc định là lưới.
+// Danh sách / Lưới: kiểu hiển thị của Product Wiki, núm trong menu cài đặt; mặc định là lưới. Blog luôn 2 cột.
 export const indexView = {
   label: "Kiểu hiển thị",
   list: "Danh sách",
@@ -1562,6 +1562,7 @@ export const blog = {
     learned: "Đã học",
     markShort: "Đánh dấu đã học",
     mark: (title: string) => `Đánh dấu đã học: ${title}`,
+    toggle: (title: string) => `Mở hoặc đóng chặng ${title}`,
     tip: {
       term: "Giáo trình",
       lines: [

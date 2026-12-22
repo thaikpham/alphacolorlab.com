@@ -13,7 +13,7 @@ const subscribeScroll = (cb: () => void) => {
 const useScrolled = () => useSyncExternalStore(subscribeScroll, () => window.scrollY > 0, () => false);
 
 /** Thanh trên cùng dưới lg; landing ("/") không có. Từ lg tìm kiếm và avatar nằm trong thanh dọc AppSidebar,
- * trừ Blog và Wiki ở Lưới và /admin (`wide`): thanh này hiện cả từ lg (`site-nav-wide`, CSS trong globals.css). */
+ * trừ Wiki ở Lưới và /admin (`wide`): thanh này hiện cả từ lg (`site-nav-wide`, CSS trong globals.css). */
 export function SiteHeader() {
   const pathname = usePathname();
   const wide = useWideBrowse(pathname);

@@ -3,8 +3,8 @@
 import { useSyncExternalStore } from "react";
 
 export type IndexView = "list" | "grid";
-/** Mỗi app có núm Danh sách / Lưới riêng trong menu avatar. */
-export type IndexApp = "blog" | "wiki";
+/** App có núm Danh sách / Lưới trong menu cài đặt. Blog luôn 2 cột (chủ dự án 2026-12-22), không có núm. */
+export type IndexApp = "wiki";
 
 /** Khóa chung cũ của mọi app; chỉ còn là dự phòng khi app chưa có khóa riêng. */
 const LEGACY_KEY = "index-view";
@@ -46,24 +46,20 @@ export function useIndexView(app: IndexApp): IndexView {
   return useSyncExternalStore(subscribe, () => getSnapshot(app), () => "grid");
 }
 
-/** App có núm Danh sách / Lưới theo đường dẫn: `/blog`, `/wiki` và trang con của chúng; còn lại là null. */
+/** App có núm Danh sách / Lưới theo đường dẫn: `/wiki` và trang con; còn lại là null. */
 export function browseAppOf(pathname: string): IndexApp | null {
-  if (pathname === "/blog" || pathname.startsWith("/blog/")) return "blog";
   if (pathname === "/wiki" || pathname.startsWith("/wiki/")) return "wiki";
   return null;
 }
 
-/** Không có thanh dọc (AppSidebar), chỉ thanh trên cùng: /admin và các trang con (/admin/decode) luôn vậy; /console luôn vậy; Blog hoặc Wiki đang ở Lưới cũng vậy. */
-export function wideBrowseOf(pathname: string, blog: IndexView, wiki: IndexView): boolean {
+/** Không có thanh dọc (AppSidebar), chỉ thanh trên cùng: /admin và các trang con (/admin/decode) luôn vậy; /console luôn vậy; Wiki đang ở Lưới cũng vậy. Blog luôn có thanh dọc. */
+export function wideBrowseOf(pathname: string, wiki: IndexView): boolean {
   if (pathname === "/admin" || pathname.startsWith("/admin/")) return true;
   if (pathname === "/console") return true;
-  const app = browseAppOf(pathname);
-  return (app === "blog" && blog === "grid") || (app === "wiki" && wiki === "grid");
+  return browseAppOf(pathname) === "wiki" && wiki === "grid";
 }
 
 export function useWideBrowse(pathname: string): boolean {
-  // Gọi cả hai app để đúng thứ tự hook; đường dẫn hiện tại quyết định qua wideBrowseOf
-  const blog = useIndexView("blog");
   const wiki = useIndexView("wiki");
-  return wideBrowseOf(pathname, blog, wiki);
+  return wideBrowseOf(pathname, wiki);
 }

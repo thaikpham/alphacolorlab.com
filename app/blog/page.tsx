@@ -1,4 +1,6 @@
 import { blog, seo } from "@/app/content";
+import { CourseOverview } from "@/app/components/CourseIndex";
+import { course } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata = {
@@ -9,7 +11,7 @@ export const metadata = {
   },
 };
 
-// Chưa chọn gì: cột phải để trống (h1 chỉ cho trình đọc màn hình). Lưới: layout hiện header + index (thẻ) và ẩn nội dung này. Danh sách: điện thoại thấy header + index, md+ thấy cột phải trống.
+// Chưa chọn bài: md+ thấy cây giáo trình bên trái và trang tổng quan bên phải; điện thoại chỉ thấy header và cây (SplitLayout ẩn cột phải).
 export default function BlogPage() {
-  return <h1 className="sr-only">{blog.list.title}</h1>;
+  return <CourseOverview chapters={course()} />;
 }

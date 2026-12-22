@@ -21,7 +21,7 @@ function graphTarget(pathname: string): { app: AppId; href: string } | null {
   return { app, href: `/do-thi/${app}${last ? `?n=${encodeURIComponent(last)}` : ""}` };
 }
 
-/** Nút cài đặt (bánh răng) trên thanh điều hướng, mở menu: hướng dẫn, hồ sơ và túi đồ, xem đồ thị, Danh sách/Lưới của Blog và Product Wiki (IndexViewSwitch, lưu trên máy), "Của tôi / Tất cả" khi túi đồ có món (PersonalMenuRow).
+/** Nút cài đặt (bánh răng) trên thanh điều hướng, mở menu: hướng dẫn, hồ sơ và túi đồ, xem đồ thị, Danh sách/Lưới của Product Wiki (IndexViewSwitch, lưu trên máy), "Của tôi / Tất cả" khi túi đồ có món (PersonalMenuRow).
  * Không có tài khoản: mọi thứ lưu trên máy này. Bấm núm Danh sách/Lưới không đóng menu. */
 /** previewPersonal (trang chủ): hàng "Nội dung" đọc trạng thái xem trước như đồ thị ở trang chủ (mặc định "Của tôi" khi túi có món). */
 export function SettingsButton({ previewPersonal = false }: { previewPersonal?: boolean } = {}) {
@@ -86,7 +86,6 @@ export function SettingsButton({ previewPersonal = false }: { previewPersonal?: 
           )}
           <li>
             <div className="mt-2 border-t border-separator pt-2 pb-2">
-              <IndexViewSwitch app="blog" label={appName("/blog")} />
               <IndexViewSwitch app="wiki" label={appName("/wiki")} />
               <PersonalMenuRow preview={previewPersonal} />
             </div>
