@@ -2903,9 +2903,9 @@
         "t": "figure",
         "caption": "Rear Sync: flash nổ ở cuối phơi sáng, sau khi nền đã ghi vệt.",
         "src": "/blog/dong-bo-man-sau-voi-flash-d1.svg",
-        "alt": "Sơ đồ thời gian: màn trập mở, nền ghi vệt, flash nổ gần cuối khi màn trập đóng",
-        "width": 720,
-        "height": 480
+        "alt": "Ba thời điểm trên sàn nhảy: màn trập mở, cô gái chạy sang phải để lại vệt mờ, flash nổ ở cuối làm cô gái rõ nét với vệt nằm phía sau",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -3003,9 +3003,9 @@
         "t": "figure",
         "caption": "Ba bước trước khi chụp: chọn Rear Sync, đo nền và bù flash, rồi giữ máy đến khi flash nổ.",
         "src": "/blog/dong-bo-man-sau-voi-flash-d3.svg",
-        "alt": "Sơ đồ ba ô theo thứ tự: chọn Rear Sync, đo nền và bù flash, giữ máy đến khi flash nổ",
-        "width": 720,
-        "height": 480
+        "alt": "Ba bước: chọn Rear Sync trong Flash Mode, đo nền rồi bù flash trên hai thang, giữ máy đến khi đèn flash nổ",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -3033,9 +3033,9 @@
         "t": "figure",
         "caption": "Chủ thể đóng băng ở cuối phơi sáng, vệt nền nằm phía sau chủ thể theo chiều chuyển động.",
         "src": "/blog/dong-bo-man-sau-voi-flash-d2.svg",
-        "alt": "Sơ đồ mũi tên chỉ hướng chuyển động, vệt nền nằm sau khối chủ thể đặt ở cuối",
-        "width": 720,
-        "height": 480
+        "alt": "Phố đêm: xe tay ga chạy sang phải và rõ nét, vệt đèn đỏ và vàng kéo dài phía sau xe",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "checklist",
@@ -4864,9 +4864,9 @@
         "t": "figure",
         "caption": "Bốn mức tốc chậm dần: nấc càng chậm, vệt nền càng dài. Điểm xuất phát cho xe máy là 1/125 s.",
         "src": "/blog/panning-tren-sony-d2.svg",
-        "alt": "Bốn thanh tốc màn trập từ 1/250 s đến 1/30 s, thanh dài hơn là vệt nền dài hơn khi panning",
-        "width": 720,
-        "height": 480
+        "alt": "Bốn tấm cùng xe tay ga chạy ngang phố ở 1/250, 1/125, 1/60 và 1/30 s: xe luôn rõ, vệt nền dài dần khi tốc chậm lại",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -4911,11 +4911,11 @@
       },
       {
         "t": "figure",
-        "caption": "Nhìn từ trên xuống: người chụp xoay máy từ hông theo cung tròn, chủ thể đi qua trước mặt trên một đường thẳng.",
+        "caption": "Nhìn từ trên cao: người chụp xoay máy từ hông theo cung tròn, chủ thể đi qua trước mặt trên một đường thẳng.",
         "src": "/blog/panning-tren-sony-d1.svg",
-        "alt": "Sơ đồ nhìn từ trên xuống, người chụp xoay máy theo cung tròn để bám chủ thể chạy ngang",
-        "width": 720,
-        "height": 480
+        "alt": "Nhìn chếch từ trên cao: người chụp đứng yên bên đường, xoay máy theo cung tròn màu cam để bám xe tay ga chạy ngang",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -4968,11 +4968,11 @@
       },
       {
         "t": "figure",
-        "caption": "Bên trái: nền thành vệt và chủ thể rõ. Bên phải: nền nét và chủ thể nhòe, tức tốc quá nhanh và lia chưa khớp.",
+        "caption": "Bên trái: nền thành vệt và chủ thể rõ. Bên phải: nền nét và chủ thể nhòe, máy chưa lia theo kịp chủ thể.",
         "src": "/blog/panning-tren-sony-d3.svg",
-        "alt": "Hai khung panning: bên đúng nền thành vệt và chủ thể rõ, bên sai nền nét và chủ thể nhòe",
-        "width": 720,
-        "height": 480
+        "alt": "Hai tấm chó chạy trong rừng thông: tấm đúng có cây thành vệt và chó rõ nét, tấm sai có cây sắc nét và chó nhòe",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -5212,9 +5212,9 @@
         "t": "figure",
         "caption": "Ở BULB, màn trập mở từ lúc nhấn nút chụp đến lúc thả ra.",
         "src": "/blog/phoi-sang-dai-tren-sony-d3.svg",
-        "alt": "Sơ đồ BULB: giữ nút chụp thì màn trập mở, thả nút thì màn trập đóng",
-        "width": 720,
-        "height": 480
+        "alt": "Hai máy dưới trời sao: ngón tay giữ nút chụp thì màn trập mở và ống kính sáng, nhấc tay lên thì màn trập đóng",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -5239,9 +5239,9 @@
         "t": "figure",
         "caption": "Khung phơi hai phút với giảm nhiễu bật: máy mất thêm hai phút trừ nhiễu trước khi chụp tiếp.",
         "src": "/blog/phoi-sang-dai-tren-sony-d2.svg",
-        "alt": "Sơ đồ giảm nhiễu phơi sáng dài: phơi hai phút rồi trừ nhiễu hai phút, khung tiếp sau bốn phút",
-        "width": 720,
-        "height": 480
+        "alt": "Ảnh thác nước phơi hai phút còn lấm tấm nhiễu, khung tối phơi thêm hai phút để trừ nhiễu, khung tiếp theo chụp được sau bốn phút",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -5260,9 +5260,9 @@
         "t": "figure",
         "caption": "Mỗi kính ND nhân thời gian phơi: từ 1/60 s lên khoảng 17 giây với ND1000.",
         "src": "/blog/phoi-sang-dai-tren-sony-d1.svg",
-        "alt": "Thang kính lọc ND: không ND 1/60 s, ND8 1/8 s, ND64 1 giây, ND1000 17 giây",
-        "width": 720,
-        "height": 480
+        "alt": "Bốn tấm cùng bãi đá ven biển: không ND ở 1/60 s sóng sắc cạnh, ND8 ở 1/8 s, ND64 ở 1 giây, ND1000 ở khoảng 17 giây thì mặt nước mịn",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -7079,9 +7079,9 @@
         "t": "figure",
         "caption": "Mặc định, nửa cò vừa lấy nét vừa là một phần của cú bấm. Sau khi tách, phím AF On lo lấy nét và nút chụp chỉ chụp.",
         "src": "/blog/back-button-af-d1.svg",
-        "alt": "Hai hàng so sánh: nút chụp mặc định làm cả lấy nét lẫn chụp, sau khi tách thì phím AF On lấy nét và nút chụp chỉ chụp",
-        "width": 720,
-        "height": 480
+        "alt": "Hai máy A7C II nhìn từ sau: mặc định ngón trỏ trên nút chụp vừa lấy nét vừa chụp, sau khi tách thì ngón cái giữ AF On để lấy nét",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -7164,9 +7164,9 @@
         "t": "figure",
         "caption": "Tracking On chỉ đổi Chế độ lấy nét và Focus Area trong lúc giữ phím.",
         "src": "/blog/back-button-af-d2.svg",
-        "alt": "Ba trạng thái theo thứ tự: chưa giữ phím với cài đặt cũ, đang giữ phím với AF liên tục và Tracking, rồi nhả phím trở về cài đặt cũ",
-        "width": 720,
-        "height": 480
+        "alt": "Chó chạy qua khung: chưa giữ phím thì vùng nét rộng, đang giữ phím thì khung cam bám theo chó, nhả phím thì về vùng nét cũ",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -7436,11 +7436,11 @@
       },
       {
         "t": "figure",
-        "caption": "Ambient&flash đổi cả nền lẫn flash khi chỉnh Body EV. Ambient only chỉ đổi nền, còn flash giữ nguyên.",
+        "caption": "Khi giảm Body EV, Ambient&flash đổi cả nền lẫn flash. Ambient only chỉ đổi nền, còn flash giữ nguyên.",
         "src": "/blog/body-ev-vs-flash-ev-sony-flash-ttl-d2.svg",
-        "alt": "Hai cột so sánh: cột Ambient&flash đổi cả nền và flash, cột Ambient only chỉ đổi nền",
-        "width": 720,
-        "height": 480
+        "alt": "Chân dung trong tiệc vườn khi giảm bù sáng: Ambient&flash làm cả nền và người tối đi, Ambient only chỉ làm nền tối đi",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "callout",
@@ -7481,9 +7481,9 @@
         "t": "figure",
         "caption": "Khi cài Ambient only, Body EV chỉ đổi phần nền và Flash EV đổi phần chủ thể.",
         "src": "/blog/body-ev-vs-flash-ev-sony-flash-ttl-d1.svg",
-        "alt": "Hai thanh trượt: thanh Body EV chỉnh phần nền, thanh Flash EV chỉnh phần chủ thể",
-        "width": 720,
-        "height": 480
+        "alt": "Cô gái trước phố đèn lồng, mỗi ảnh chia đôi: Body EV làm nền tối rồi sáng còn cô gái giữ nguyên, Flash EV chỉ đổi cô gái",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "table",
@@ -7543,11 +7543,11 @@
       },
       {
         "t": "figure",
-        "caption": "Thang tốc độ màn trập, điểm 1/160 s là tốc độ đồng bộ flash với đèn do Sony sản xuất.",
+        "caption": "Bậc 1/160 s là tốc độ đồng bộ flash với đèn do Sony sản xuất. Dùng flash thì ở bậc này hoặc chậm hơn.",
         "src": "/blog/body-ev-vs-flash-ev-sony-flash-ttl-d3.svg",
-        "alt": "Thang tốc độ màn trập từ 1/500 đến 1/60, điểm 1/160 được đánh dấu là tốc độ đồng bộ flash",
-        "width": 720,
-        "height": 480
+        "alt": "Bốn bậc thang 1/60, 1/160, 1/250 và 1/500: máy gắn đèn flash đứng ở bậc 1/160 màu cam, rào chắn đặt trước bậc 1/250",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -8008,9 +8008,9 @@
         "t": "figure",
         "caption": "Khuôn nền sáng với người tối, cộng họa tiết sáng trên nền tối: hoa chỉ lộ trong phần tối của người.",
         "src": "/blog/chong-anh-d1.svg",
-        "alt": "Sơ đồ: khuôn nền sáng có người tối, cộng họa tiết sáng trên nền tối, cho ảnh chồng",
-        "width": 720,
-        "height": 480
+        "alt": "Bóng tối của cô gái trên nền trắng cộng chùm hoa sáng trên nền tối, cho ảnh chồng có hoa chỉ hiện bên trong bóng cô gái",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -8101,9 +8101,9 @@
         "t": "figure",
         "caption": "Lớp trên đặt Screen, lớp mặt nạ giữ lại đôi mắt, lớp dưới là khuôn.",
         "src": "/blog/chong-anh-d3.svg",
-        "alt": "Sơ đồ ba lớp khi ghép: họa tiết ở trên dùng Screen, mặt nạ giữ mắt, khuôn ở dưới",
-        "width": 720,
-        "height": 480
+        "alt": "Ba lớp dựng nghiêng cạnh nhau: hoa sáng đặt Screen ở trên, mặt nạ chỉ giữ đôi mắt, khuôn người tối ở dưới",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -8113,9 +8113,9 @@
         "t": "figure",
         "caption": "Screen làm họa tiết lộ trong vùng tối; Multiply làm họa tiết lộ trong vùng sáng.",
         "src": "/blog/chong-anh-d2.svg",
-        "alt": "So sánh Screen và Multiply: Screen lộ hoa trong vùng tối, Multiply lộ hoa trong vùng sáng",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng một người tối trên nền trắng ghép với rừng thông: Screen cho cây hiện trong bóng người, Multiply cho cây hiện trên nền trắng",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
