@@ -1,0 +1,5 @@
+# Mọi file chữ dùng LF, kể cả trên Windows: test/console-app-sync.test.ts (coreHash), test/decode-observed.test.ts
+# và public/console-app so từng byte với bản LF. File của máy ảnh không bao giờ được đổi.
+* text=auto eol=lf
+*.dat binary
+*.DAT binary

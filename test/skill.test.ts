@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import { strict as assert } from "node:assert";
-import { execSync } from "child_process";
+import { execSync, spawnSync } from "child_process";
 import { existsSync, readFileSync, readdirSync, statSync } from "fs";
 import { join, posix } from "path";
 import { alphaskillRoot } from "../scripts/knowledge-vault.ts";
@@ -29,7 +29,20 @@ function filesUnder(root: string): string[] {
   return out.sort();
 }
 
-test("alphaskill: sync-alphaskill creates necessary files", () => {
+test("alphaskill: sync-alphaskill leaves alphaskill/ alone when the source is missing", () => {
+  const before = filesUnder(alphaskillDir);
+  assert.ok(before.length > 0);
+  const run = spawnSync(process.execPath, ["--experimental-strip-types", "scripts/sync-alphaskill.ts"], {
+    cwd: projectRoot,
+    env: { ...process.env, ALPHASKILL_DIR: join(projectRoot, "no-such-alphaskill") },
+    encoding: "utf-8",
+  });
+  assert.equal(run.status, 1);
+  assert.match(run.stderr, /Source not found/);
+  assert.deepStrictEqual(filesUnder(alphaskillDir), before);
+});
+
+test("alphaskill: sync-alphaskill creates necessary files", { skip: siblingSkip }, () => {
   // Run sync script
   execSync("node --experimental-strip-types scripts/sync-alphaskill.ts", {
     cwd: projectRoot,
