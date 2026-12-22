@@ -119,9 +119,9 @@
         "t": "figure",
         "caption": "Ba bước bám chủ thể: đặt khung lên người, giữ nửa cò để máy bám, rồi đặt lại khung khi máy bám sai.",
         "src": "/blog/af-c-tracking-eye-af-d1.svg",
-        "alt": "Sơ đồ ba bước Tracking: đặt khung lên người, giữ nửa cò, đặt lại khung khi bám sai",
-        "width": 720,
-        "height": 480
+        "alt": "Ba khung trên phố đông: khung lấy nét đặt lên cô áo cam, khung chạy theo khi cô chạy, khung nhầm sang người áo xanh thì đặt lại lên cô",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -140,9 +140,9 @@
         "t": "figure",
         "caption": "Bên trái: Face/Eye AF Set., máy ưu tiên mặt và mắt trong vùng nét. Bên phải: nút Eye AF tìm mắt trên cả khung.",
         "src": "/blog/af-c-tracking-eye-af-d2.svg",
-        "alt": "So sánh hai cách Eye AF: vùng nét với Face/Eye AF Set., và cả khung với nút Eye AF.",
-        "width": 720,
-        "height": 480
+        "alt": "Cùng một căn phòng: bên trái máy tìm mắt quanh vùng lấy nét ôm khuôn mặt, bên phải máy tìm mắt trên cả khung",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -338,11 +338,11 @@
       },
       {
         "t": "figure",
-        "caption": "Ba kiểu lấy nét: AF một lần giữ khung cố định, AF tự động đổi theo chuyển động, AF liên tục bám theo chủ thể đang chạy.",
+        "caption": "Ba kiểu lấy nét: AF một lần khóa nét vào chủ thể đứng yên, AF tự động đổi theo chuyển động, AF liên tục bám theo chủ thể đang chạy.",
         "src": "/blog/af-s-af-c-dmf-chon-mot-d1.svg",
-        "alt": "Sơ đồ ba kiểu lấy nét: khung cố định cho chủ thể đứng yên, khung nét đứt cho kiểu tự đổi, khung màu cam bám chủ thể chuyển động",
-        "width": 720,
-        "height": 480
+        "alt": "Ba khung: mèo ngồi yên bên cửa sổ, chim đậu trên cành rồi bay lên, chó chạy đuổi bóng; khung lấy nét màu cam đặt trên từng con vật",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",
@@ -441,9 +441,9 @@
         "t": "figure",
         "caption": "Khi quay phim trên ZV-E10, chỉ AF liên tục và lấy nét tay được dùng. Các chế độ còn lại không chọn được.",
         "src": "/blog/af-s-af-c-dmf-chon-mot-d2.svg",
-        "alt": "Sơ đồ quay phim: AF liên tục và lấy nét tay được dùng, AF một lần, AF tự động và DMF không dùng được",
-        "width": 720,
-        "height": 480
+        "alt": "Máy ZV-E10 đang quay phim; bên cạnh, AF liên tục và lấy nét tay tô cam là chọn được, AF một lần, AF tự động và DMF tô xám là không chọn được",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "h",
@@ -458,9 +458,9 @@
         "t": "figure",
         "caption": "DMF: bấm nửa cò để máy lấy nét, giữ nguyên nửa cò, rồi xoay vòng lấy nét để chỉnh tinh.",
         "src": "/blog/af-s-af-c-dmf-chon-mot-d3.svg",
-        "alt": "Ba bước DMF: bấm nửa cò để máy lấy nét, giữ nguyên nửa cò, xoay vòng lấy nét để chỉnh tinh",
-        "width": 720,
-        "height": 480
+        "alt": "Bọ rùa trên hoa: bấm nửa cò thì còn hơi mềm, giữ nửa cò và xoay vòng nét trên ống kính thì rõ nét",
+        "width": 1200,
+        "height": 800
       },
       {
         "t": "p",

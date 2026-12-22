@@ -2,6 +2,7 @@
 // Chạy: npm run illustrations [tên...]
 //   poly.mjs    dựng khối 3D ít mặt, tô phẳng theo hướng sáng, xuất đa giác
 //   models.mjs  người, chim, cây, núi, máy A7 và A7C, điện thoại, laptop, thẻ nhớ
+//   props.mjs   chó, mèo, nhà, cây, hoa, ngón tay, máy ZV-E10, khung lấy nét
 //   kit.mjs     khung SVG, chữ, mũi tên, phong cảnh và tấm ảnh mẫu
 // Canvas 1200×800. Chữ từ MIN_TEXT trở lên: khoảng 12,5px trên điện thoại 390px.
 import { draw, plane, move } from "./poly.mjs";

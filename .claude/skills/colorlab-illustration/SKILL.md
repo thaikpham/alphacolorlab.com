@@ -57,7 +57,7 @@ Dáng phải đúng, vì người đọc cầm máy thật để đối chiếu:
 | Joystick | Có, dưới AF-ON | Không |
 | Tay cầm | Sâu, cao | Nông, thấp |
 
-Cả hai có tay cầm và bánh xe bên phải khi nhìn từ lưng, màn hình lệch trái, nút chụp trên đỉnh tay cầm. Đối chiếu trang "Names of parts" trong Help Guide của Sony khi sửa. Máy khác (ZV-E10, A6400) chưa có mẫu: dựng mẫu mới, không mượn A7 rồi ghi tên khác.
+Cả hai có tay cầm và bánh xe bên phải khi nhìn từ lưng, màn hình lệch trái, nút chụp trên đỉnh tay cầm. Đối chiếu trang "Names of parts" trong Help Guide của Sony khi sửa. ZV-E10 là `zve10({ focusRing })` trong `props.mjs`: nóc phẳng, không kính ngắm, bản lề màn hình bên trái, ống kit ngắn; đặt nội dung lên màn hình bằng `onPlane(ZV_SCREEN, 300, 200, …, v)`, ngón tay bấm nút chụp ở `ZV_SHUTTER`. A6400 chưa có mẫu: dựng mẫu mới, không mượn máy khác rồi ghi tên A6400.
 
 ## Dụng cụ
 
@@ -73,7 +73,9 @@ Cả hai có tay cầm và bánh xe bên phải khi nhìn từ lưng, màn hình
 | `onPlane(mặt, rộng, cao, nội dung, v)` | Dán hình phẳng lên màn hình, thẻ nhớ, tấm ảnh; `v` giống hệt `draw()` |
 | `arrow(điểm, màu)` | Mũi tên nét thẳng |
 
-Vật dựng sẵn trong `models.mjs`: `bird`, `pine`, `peak`, `ground`, `slab` (đảo cỏ), `phone`, `laptop`, `sdCard`, `print`. Màu ở `K`. Vật dùng từ hai hình trở lên thì đưa vào `models.mjs`.
+Vật dựng sẵn trong `models.mjs`: `bird`, `pine`, `peak`, `ground`, `slab` (đảo cỏ), `phone`, `laptop`, `sdCard`, `print`. Màu ở `K`.
+
+Đạo cụ và bối cảnh trong `props.mjs` (`import * as P from "../props.mjs"`, màu ở `P.C`): `dog`, `cat`, `perched` (chim đậu), `tree`, `bench`, `house`, `pot`, `lawn`, `flower`, `ladybug`, `finger`, `af` (khung lấy nét bốn góc). Mỗi hình chọn bối cảnh riêng theo ví dụ trong bài (phố, công viên, trong nhà, cận cảnh), không lặp lại cô bé trước núi. Vật dùng từ hai hình trở lên thì đưa vào `props.mjs`.
 
 Dùng `rng(seed)` thay cho `Math.random()`: dựng lại phải ra đúng file cũ.
 
