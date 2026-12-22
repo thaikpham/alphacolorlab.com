@@ -77,6 +77,8 @@ Vật dựng sẵn trong `models.mjs`: `bird`, `pine`, `peak`, `ground`, `slab` 
 
 Đạo cụ và bối cảnh trong `props.mjs` (`import * as P from "../props.mjs"`, màu ở `P.C`): `dog`, `cat`, `perched` (chim đậu), `tree`, `bench`, `house`, `pot`, `lawn`, `flower`, `ladybug`, `finger`, `af` (khung lấy nét bốn góc). Mỗi hình chọn bối cảnh riêng theo ví dụ trong bài (phố, công viên, trong nhà, cận cảnh), không lặp lại cô bé trước núi. Vật dùng từ hai hình trở lên thì đưa vào `props.mjs`.
 
+Cảnh dựng sẵn nằm ở `scenes.mjs` (`import * as S from "../scenes.mjs"`), mỗi hàm ghi cỡ khung trong chú thích: phố neon, phố đêm, phố đèn lồng, cắm trại, hải đăng, hồ có tháp, công viên, đường ven biển, thác nước, sân khấu, sàn nhảy, bàn làm việc, cửa sổ họp, người đi xe tay ga (`rider`), máy gắn flash (`flashCam`), tia flash (`burst`). Đọc danh sách này trước khi dựng cảnh mới, và đừng dùng một cảnh cho hai hình trong cùng một bài khi không so sánh.
+
 Dùng `rng(seed)` thay cho `Math.random()`: dựng lại phải ra đúng file cũ.
 
 ## Lỗi hay gặp
