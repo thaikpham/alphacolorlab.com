@@ -64,10 +64,6 @@
     "more": [
       {
         "kind": "knowledge",
-        "slug": "bo-nho-cai-dat-va-memory-recall"
-      },
-      {
-        "kind": "knowledge",
         "slug": "pin-may-anh-sony"
       }
     ]
@@ -248,6 +244,11 @@
         "kind": "knowledge",
         "slug": "picture-profile",
         "reason": "Chỉnh màu ngay trong máy bằng Picture Profile."
+      },
+      {
+        "kind": "knowledge",
+        "slug": "bo-nho-cai-dat-va-memory-recall",
+        "reason": "Lưu cả bộ màu và cài đặt vào M1 đến M4 để gọi lại nhanh."
       },
       {
         "kind": "blog",

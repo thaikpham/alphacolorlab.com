@@ -4,13 +4,15 @@ import { BackLink } from "@/app/components/BackLink";
 import { LinkRow } from "@/app/components/LinkRow";
 import { Markdown } from "@/app/components/Markdown";
 import { list as listArticles, type Place } from "@/lib/blog";
+import { LessonQuiz } from "@/app/components/LessonQuiz";
+import { quizOf } from "@/lib/quizzes";
 import { CourseNav } from "@/app/components/CourseNav";
 import { ShareSection } from "@/app/components/ShareBar";
 import { JsonLdScript } from "@/app/components/JsonLdScript";
 import { breadcrumbLd } from "@/lib/jsonld";
 
 /** Trang một ghi chú kiến thức; dùng chung cho /blog/kien-thuc và ghi chú sản phẩm ở /wiki/san-pham. */
-/** course: ghi chú nằm trong giáo trình Blog thì hiện thẻ "Giáo trình" (đánh dấu đã học, bài tiếp) trước thanh chia sẻ. */
+/** course: ghi chú nằm trong giáo trình Blog thì hiện quiz (bài chính) và thẻ "Giáo trình" (đã học, bài tiếp) trước thanh chia sẻ. */
 export function NotePage({ note, back, course }: { note: Knowledge; back: { href: string; label: string }; course?: { href: string; place?: Place } }) {
   const noteBacklinks = backlinks(note.slug);
   const articles = listArticles();
@@ -39,6 +41,7 @@ export function NotePage({ note, back, course }: { note: Knowledge; back: { href
 
         {course?.place && (
           <div className="mb-12 max-w-article">
+            {course.place.n && <LessonQuiz href={course.href} questions={quizOf(course.href)} />}
             <CourseNav href={course.href} place={course.place} />
           </div>
         )}

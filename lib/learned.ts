@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 
-/** Bài đã học trong giáo trình Blog (các chặng /blog/lo-trinh/[slug], thẻ Giáo trình cuối bài): đường dẫn bài, chỉ lưu trên máy này. */
+/** Bài đã học trong giáo trình Blog: đường dẫn bài, chỉ lưu trên máy này. Bài chính được tính khi đạt quiz (lib/quiz.ts recordPass); Đọc thêm và Thuật ngữ thì người đọc tự đánh dấu. */
 export const MAX_LEARNED = 300;
 const KEY = "learned";
 const EVENT = "learned";
@@ -47,6 +47,11 @@ function subscribe(callback: () => void) {
 export function markLearned(href: string) {
   localStorage.setItem(KEY, JSON.stringify(toggleLearned(snapshot(), href)));
   window.dispatchEvent(new Event(EVENT));
+}
+
+/** Tính một bài là đã học (đạt quiz của bài). Đã có dấu thì giữ nguyên. */
+export function addLearned(href: string) {
+  if (!snapshot().includes(href)) markLearned(href);
 }
 
 export function useLearned(): string[] {

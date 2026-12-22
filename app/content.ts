@@ -799,7 +799,7 @@ export const help = {
         {
           q: "Người mới nên đọc Blog từ đâu?",
           link: { href: "/blog", label: "Mở Blog" },
-          a: "Blog là một giáo trình 9 chặng, đi từ ngày đầu cầm máy tới phơi sáng, lấy nét, bố cục, màu sắc, ánh sáng khó, thông số máy, quay phim và kỹ thuật nâng cao. Bấm Bắt đầu ở đầu trang Blog để mở bài đầu tiên. Bài nào cần kiến thức khác thì ghi ở ô Cần biết trước đầu bài. Danh sách kiểm trong bài tick được khi bạn làm theo. Học xong thì bấm Đánh dấu đã học ở cuối bài, rồi mở Bài tiếp. Nút Học tiếp luôn đưa bạn tới bài chính đầu tiên chưa học. Dấu đã học và dấu tick chỉ lưu trên trình duyệt này.",
+          a: "Blog là một giáo trình 9 chặng, đi từ ngày đầu cầm máy tới phơi sáng, lấy nét, bố cục, màu sắc, ánh sáng khó, thông số máy, quay phim và kỹ thuật nâng cao. Bấm Bắt đầu ở đầu trang Blog để mở bài đầu tiên. Bài nào cần kiến thức khác thì ghi ở ô Cần biết trước đầu bài. Danh sách kiểm trong bài tick được khi bạn làm theo. Cuối mỗi bài chính có vài câu hỏi, trả lời đúng hết thì bài được tính là đã học. Câu từng trả lời sai hiện lại ở phần Ôn tập sau 1, 3 và 7 ngày. Cuối mỗi chặng có bài kiểm tối đa 10 câu. Nút Học tiếp luôn đưa bạn tới bài chính đầu tiên chưa học. Tiến độ và dấu tick chỉ lưu trên trình duyệt này.",
         },
         {
           q: "Có cần đăng nhập Google không?",
@@ -1569,14 +1569,62 @@ export const blog = {
     learned: "Đã học",
     markShort: "Đánh dấu đã học",
     mark: (title: string) => `Đánh dấu đã học: ${title}`,
+    takeQuiz: "Đạt quiz để tính là đã học",
+    confirm: "Làm quiz để xác nhận đã học",
     toggle: (title: string) => `Mở hoặc đóng chặng ${title}`,
     tip: {
       term: "Giáo trình",
       lines: [
         { t: "Blog là một giáo trình 9 chặng, đi từ dễ tới khó. Mỗi chặng có các bài học chính theo thứ tự, rồi phần Đọc thêm và Thuật ngữ." },
-        { t: "Bấm vòng tròn khi học xong một bài, hoặc bấm Đánh dấu đã học ở cuối bài. Dấu này chỉ lưu trên trình duyệt này." },
+        { t: "Bài chính được tính là đã học khi bạn trả lời đúng hết quiz cuối bài. Đọc thêm và Thuật ngữ thì bạn tự đánh dấu. Tiến độ chỉ lưu trên trình duyệt này." },
       ],
     },
+  },
+  // Quiz cuối bài, bài kiểm cuối chặng và trang ôn tập /blog/on-tap. Câu hỏi ở data/quizzes.json
+  quiz: {
+    title: "Kiểm tra bài học",
+    tip: {
+      term: "Kiểm tra bài học",
+      lines: [
+        { t: "Trả lời đúng hết thì bài được tính là đã học. Câu sai thì đọc lại phần được dẫn tới rồi sửa." },
+        { t: "Câu từng trả lời sai sẽ hiện lại ở phần ôn tập sau 1, 3 và 7 ngày." },
+      ],
+    },
+    grade: "Chấm bài",
+    right: "Đúng.",
+    wrong: "Chưa đúng.",
+    reread: "Đọc lại phần này",
+    score: (n: number, total: number) => `Đúng ${n}/${total} câu. Sửa các câu chưa đúng rồi chấm lại.`,
+    passed: "Bạn đã đạt bài này",
+    redo: "Làm lại",
+    retry: "Thử lại",
+    at: (n: number, total: number) => `Câu ${n}/${total}`,
+    answer: "Trả lời",
+    next: "Câu tiếp",
+    finish: "Xem kết quả",
+    source: (title: string) => `Đọc lại: ${title}`,
+    loading: "Đang tải câu hỏi",
+    loadFailed: "Chưa tải được câu hỏi. Kiểm tra mạng rồi thử lại.",
+    testTitle: "Bài kiểm cuối chặng",
+    testTip: {
+      term: "Bài kiểm cuối chặng",
+      lines: [
+        { t: "Tối đa 10 câu lấy từ các bài học của chặng, trả lời đúng từ 8 trên 10 câu là đạt." },
+        { t: "Không đạt vẫn học tiếp được. Câu sai sẽ hiện lại ở phần ôn tập." },
+      ],
+    },
+    testReady: "Làm sau khi học xong các bài ở trên.",
+    testDone: "Bạn đã đạt bài kiểm của chặng này.",
+    testStart: "Làm bài kiểm",
+    testPassed: (n: number, total: number) => `Đạt, đúng ${n}/${total} câu.`,
+    testFailed: (n: number, total: number) => `Chưa đạt, đúng ${n}/${total} câu. Đọc lại các bài có câu sai rồi làm lại.`,
+    due: (n: number) => `Ôn tập ${n} câu`,
+    reviewTitle: "Ôn tập",
+    reviewLead: "Các câu bạn từng trả lời sai trong giáo trình, lặp lại sau 1, 3 và 7 ngày.",
+    reviewNone: "Hôm nay không có câu nào cần ôn.",
+    reviewNext: (days: number) => `Lần ôn tới sau ${days} ngày.`,
+    reviewDone: (n: number, total: number) => `Đã ôn xong, đúng ${n}/${total} câu.`,
+    toCourse: "Về giáo trình",
   },
 };
 

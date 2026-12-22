@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { blog } from "@/app/content";
 import type { Chapter, Lesson } from "@/lib/blog";
 import { useLearned } from "@/lib/learned";
+import { useDueCount } from "@/lib/quiz";
 import { InfoTip } from "./InfoTip";
 import { LearnedCircle } from "./PathSteps";
 
@@ -126,6 +127,7 @@ function Resume({ chapters, learned, compact = false }: { chapters: Chapter[]; l
   const all = chapters.flatMap((c) => c.lessons);
   const done = all.filter((l) => learned.includes(l.href)).length;
   const next = all.find((l) => !learned.includes(l.href));
+  const due = useDueCount();
   return (
     <div className={`rounded-card bg-card shadow-card p-4 ${compact ? "space-y-4" : "flex flex-col gap-4 sm:p-5 lg:flex-row lg:items-center lg:gap-6"}`}>
       <div className="min-w-0 flex-1">
@@ -144,15 +146,27 @@ function Resume({ chapters, learned, compact = false }: { chapters: Chapter[]; l
         </div>
         {!next && <p className="mt-3 text-subhead text-label">{C.finished}</p>}
       </div>
-      {next && (
-        <Link
-          href={next.href}
-          className={`press inline-flex h-11 min-w-0 items-center justify-center rounded-control px-4 text-subhead font-semibold transition-colors duration-micro ease-ios ${
-            compact ? "w-full bg-accent text-on-accent md:bg-fill md:text-label md:hover:bg-fill-strong" : "bg-accent text-on-accent lg:max-w-sm"
-          }`}
-        >
-          <span className="truncate">{done ? C.resume(next.title) : C.start(next.title)}</span>
-        </Link>
+      {(next || due > 0) && (
+        <div className={`flex min-w-0 flex-col gap-2 ${compact ? "" : "lg:max-w-sm"}`}>
+          {next && (
+            <Link
+              href={next.href}
+              className={`press inline-flex h-11 min-w-0 items-center justify-center rounded-control px-4 text-subhead font-semibold transition-colors duration-micro ease-ios ${
+                compact ? "w-full bg-accent text-on-accent md:bg-fill md:text-label md:hover:bg-fill-strong" : "bg-accent text-on-accent"
+              }`}
+            >
+              <span className="truncate">{done ? C.resume(next.title) : C.start(next.title)}</span>
+            </Link>
+          )}
+          {due > 0 && (
+            <Link
+              href="/blog/on-tap"
+              className="press inline-flex h-11 items-center justify-center rounded-control bg-fill px-4 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong"
+            >
+              {blog.quiz.due(due)}
+            </Link>
+          )}
+        </div>
       )}
     </div>
   );

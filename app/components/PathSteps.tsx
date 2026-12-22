@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { blog } from "@/app/content";
 import { markLearned, useLearned } from "@/lib/learned";
+import { useQuiz } from "@/lib/quiz";
 import { ChevronIcon } from "./ChevronIcon";
 import { InfoTip } from "./InfoTip";
 
@@ -27,10 +28,12 @@ export function LearnedCircle({ on, n }: { on: boolean; n?: number }) {
   );
 }
 
-/** Các mục của một chặng: một thẻ, mỗi hàng có nút đánh dấu đã học và liên kết tới bài.
- * numbered (bài học chính): đánh số, có hàng chấm tiến độ ở trên. Không đánh số: Đọc thêm, Thuật ngữ. */
+/** Các mục của một chặng: một thẻ, mỗi hàng dẫn tới bài.
+ * numbered (bài học chính): đánh số, có hàng chấm tiến độ ở trên, dấu đã học chỉ đến từ quiz của bài (bài đánh dấu từ trước khi có quiz thì nhắc làm quiz).
+ * Không đánh số (Đọc thêm, Thuật ngữ): vòng tròn là nút tự đánh dấu. */
 export function PathSteps({ steps, numbered = true }: { steps: { href: string; title: string; reason?: string }[]; numbered?: boolean }) {
   const learned = useLearned();
+  const { passed } = useQuiz();
   const done = steps.filter((s) => learned.includes(s.href)).length;
   return (
     <div>
@@ -48,21 +51,34 @@ export function PathSteps({ steps, numbered = true }: { steps: { href: string; t
       <ol className="divide-y divide-separator overflow-hidden rounded-card bg-card shadow-card">
         {steps.map((s, i) => {
           const on = learned.includes(s.href);
+          const unconfirmed = numbered && on && !passed.includes(s.href);
           return (
             <li key={s.href} className="flex items-center">
-              <button
-                type="button"
-                aria-pressed={on}
-                aria-label={C.mark(s.title)}
-                onClick={() => markLearned(s.href)}
-                className="group grid min-h-11 w-14 flex-shrink-0 place-items-center self-stretch"
+              {!numbered && (
+                <button
+                  type="button"
+                  aria-pressed={on}
+                  aria-label={C.mark(s.title)}
+                  onClick={() => markLearned(s.href)}
+                  className="group grid min-h-11 w-14 flex-shrink-0 place-items-center self-stretch"
+                >
+                  <LearnedCircle on={on} />
+                </button>
+              )}
+              <Link
+                href={unconfirmed ? `${s.href}#quiz` : s.href}
+                className={`group flex min-w-0 flex-1 items-center gap-3 py-3 pr-4 transition-colors duration-micro ease-ios hover:text-accent-text ${numbered ? "pl-3.5" : ""}`}
               >
-                <LearnedCircle on={on} n={numbered ? i + 1 : undefined} />
-              </button>
-              <Link href={s.href} className="flex min-w-0 flex-1 items-center gap-3 py-3 pr-4 transition-colors duration-micro ease-ios hover:text-accent-text">
+                {numbered && (
+                  <>
+                    <LearnedCircle on={on} n={i + 1} />
+                    {on && <span className="sr-only">{C.learned}</span>}
+                  </>
+                )}
                 <span className="min-w-0 flex-1">
                   <span className="block text-subhead font-semibold text-pretty">{s.title}</span>
                   {s.reason && <span className="mt-1 block text-footnote text-secondary text-pretty">{s.reason}</span>}
+                  {unconfirmed && <span className="mt-1 block text-footnote font-semibold text-accent-text">{C.confirm}</span>}
                 </span>
                 <span className="flex-shrink-0 text-tertiary">
                   <ChevronIcon />

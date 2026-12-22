@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { course } from "@/lib/blog";
 import { BackLink } from "@/app/components/BackLink";
 import { LinkRow } from "@/app/components/LinkRow";
+import { ChapterTest } from "@/app/components/ChapterTest";
 import { PathSteps } from "@/app/components/PathSteps";
 import { ShareSection } from "@/app/components/ShareBar";
 import { blog, seo } from "@/app/content";
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 // Blocking route: notFound() runs before the response starts, so a missing chapter keeps its 404 status.
 export const instant = false;
 
-/** Trang một chặng: ba điều làm được sau chặng, bài học chính (đánh số, tiến độ), Đọc thêm, Thuật ngữ, rồi chặng trước và chặng tiếp. */
+/** Trang một chặng: ba điều làm được sau chặng, bài học chính (đánh số, tiến độ), bài kiểm cuối chặng, Đọc thêm, Thuật ngữ, rồi chặng trước và chặng tiếp. */
 export default async function ChapterPage({ params }: { params: Promise<{ slug: string }> }) {
   const slug = (await params).slug;
   const chapters = course();
@@ -60,6 +61,7 @@ export default async function ChapterPage({ params }: { params: Promise<{ slug: 
             <h2 className="mb-3 text-title3 font-medium">{C.lessons}</h2>
             <PathSteps steps={c.lessons} />
           </section>
+          <ChapterTest key={c.href} href={c.href} lessons={c.lessons.map((l) => l.href)} />
           {c.more.length > 0 && (
             <section>
               <h2 className="mb-3 text-title3 font-medium">{C.more}</h2>

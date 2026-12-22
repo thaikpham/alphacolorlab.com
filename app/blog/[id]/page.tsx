@@ -1,5 +1,7 @@
 import { notFound } from "next/navigation";
 import { list, byId, posts, blocksOf, placeOf, prerequisitesOf, type Block } from "@/lib/blog";
+import { LessonQuiz } from "@/app/components/LessonQuiz";
+import { quizOf } from "@/lib/quizzes";
 import { CourseNav } from "@/app/components/CourseNav";
 import { Prerequisites } from "@/app/components/Prerequisites";
 import { blog, seo } from "@/app/content";
@@ -87,7 +89,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
     (knowledgeData as Array<{ slug: string; title: string }>).map((k) => [k.slug, k])
   );
 
-  // Vị trí trong giáo trình: thẻ "Giáo trình" (đánh dấu đã học, bài tiếp) đứng ngay sau thân bài
+  // Vị trí trong giáo trình: quiz của bài chính, rồi thẻ "Giáo trình" (đã học, bài tiếp) đứng ngay sau thân bài
   const place = placeOf(`/blog/${article.id}`);
 
   // Ô "Cần biết trước" mở đầu cột đọc, thẳng mép với thân bài
@@ -97,6 +99,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
   // Phần sau thân bài, dùng chung cho mọi bản
   const after = (
     <>
+      {place?.n && <LessonQuiz href={`/blog/${article.id}`} questions={quizOf(`/blog/${article.id}`)} />}
       {place && <CourseNav href={`/blog/${article.id}`} place={place} />}
 
       {/* Related knowledge */}

@@ -1,0 +1,1832 @@
+{
+  "/blog/kien-thuc/he-menu-legacy-va-new-gen": [
+    {
+      "q": "Bạn mở menu và thấy tab Cài đặt máy ảnh1, Cài đặt máy ảnh2. Máy dùng hệ menu nào?",
+      "options": [
+        "New-gen Menu",
+        "Legacy Menu",
+        "Chưa biết được, phải xem năm ra mắt"
+      ],
+      "answer": 1,
+      "why": "Tab Cài đặt máy ảnh1 và 2 là dấu hiệu của Legacy Menu, như ZV-E10 và A6400."
+    },
+    {
+      "q": "Bạn tìm Chế độ đo sáng trên A7C II. Mục này nằm ở tab nào?",
+      "options": [
+        "Cài đặt máy ảnh1",
+        "Chụp",
+        "Lấy nét",
+        "Phơi sáng/màu"
+      ],
+      "answer": 3,
+      "why": "Menu mới chia theo việc cần làm: đo sáng thuộc Phơi sáng/màu. Cài đặt máy ảnh1 là tab của Legacy Menu."
+    }
+  ],
+  "/blog/menu-may-anh-toi-uu-nguoi-moi": [
+    {
+      "q": "Sau khi cài menu, màn hình không dừng lại ở ảnh vừa chụp nữa. Cài đặt nào làm việc đó?",
+      "options": [
+        "Hiển thị Live View: Bật hiệu ứng cài đặt",
+        "Tự động xem lại: Tắt",
+        "Pre-AF: Bật"
+      ],
+      "answer": 1,
+      "why": "Tắt Tự động xem lại thì bạn bám được chủ thể liên tục và đỡ tốn pin.",
+      "section": "Phơi sáng"
+    },
+    {
+      "q": "Bạn muốn chọn vùng lấy nét Theo dõi nhưng mục này không chọn được. Cần kiểm tra gì trước?",
+      "options": [
+        "Chế độ chụp đã đặt M chưa",
+        "SteadyShot đã bật chưa",
+        "Pre-AF đã đặt Bật chưa",
+        "Chế độ lấy nét đã đặt AF-C chưa"
+      ],
+      "answer": 3,
+      "why": "Các mục Theo dõi chỉ chọn được khi Chế độ lấy nét là AF-C.",
+      "section": "Lấy nét"
+    },
+    {
+      "q": "Bạn đặt Độ sáng màn hình ở Thời tiết nắng rồi vào trong nhà chụp. Nên làm gì?",
+      "options": [
+        "Trả về Thủ công để đánh giá sáng cho đúng",
+        "Giữ nguyên vì ảnh chụp ra sẽ sáng hơn",
+        "Tắt Hiển thị Live View để xem cho đúng"
+      ],
+      "answer": 0,
+      "why": "Mức Thời tiết nắng chỉ làm màn hình sáng hơn, không làm ảnh sáng hơn. Trong nhà nó dễ khiến bạn đánh giá sai và tốn pin.",
+      "section": "Màn hình"
+    }
+  ],
+  "/blog/kien-thuc/tam-giac-phoi-sang": [
+    {
+      "q": "Ảnh đang đúng sáng. Bạn mở khẩu thêm 1 stop. Làm gì để độ sáng giữ nguyên?",
+      "options": [
+        "Tăng ISO 1 stop",
+        "Tăng tốc độ màn trập 1 stop",
+        "Giảm tốc độ màn trập 1 stop"
+      ],
+      "answer": 1,
+      "why": "Mở khẩu 1 stop cho gấp đôi ánh sáng, nên cần tăng tốc 1 stop để giảm lại một nửa."
+    },
+    {
+      "q": "Bạn muốn làm nhòe dòng nước chảy. Nên quyết định yếu tố nào trước?",
+      "options": [
+        "ISO",
+        "Khẩu độ",
+        "Tốc độ màn trập"
+      ],
+      "answer": 2,
+      "why": "Tốc độ màn trập quyết định chuyển động dính hay nhòe. Khẩu độ quyết định vùng nét, còn ISO chỉ lo độ sáng và nhiễu."
+    }
+  ],
+  "/blog/kien-thuc/khau-do": [
+    {
+      "q": "Ở cùng một cảnh, số f nào cho ảnh sáng hơn và nền mờ hơn?",
+      "options": [
+        "F2.8",
+        "F8",
+        "F5.6",
+        "F16"
+      ],
+      "answer": 0,
+      "why": "Số f càng nhỏ thì lỗ sáng càng to, ảnh sáng hơn và nền mờ hơn."
+    },
+    {
+      "q": "Bạn chụp nhóm sáu người đứng hai hàng. Khẩu độ nào là điểm bắt đầu hợp lý?",
+      "options": [
+        "F1.8",
+        "F22",
+        "F4 đến F5.6"
+      ],
+      "answer": 2,
+      "why": "F1.8 cho vùng nét rất mỏng, dễ trượt nét hàng sau. F22 thì ảnh có thể mềm đi vì nhiễu xạ."
+    }
+  ],
+  "/blog/che-do-a-cho-ngay-dau": [
+    {
+      "q": "Ở chế độ A, bạn xoay từ f/4 lên f/8. Máy tự đổi thông số nào để ảnh vẫn đủ sáng?",
+      "options": [
+        "Tốc độ màn trập, nhanh hơn",
+        "Khẩu độ, mở lại về f/4",
+        "Tốc độ màn trập, chậm lại"
+      ],
+      "answer": 2,
+      "why": "Khép khẩu làm ít ánh sáng vào hơn, nên máy để màn trập mở lâu hơn. Vì vậy cần liếc tốc độ trước khi bấm.",
+      "section": "Chế độ A làm gì"
+    },
+    {
+      "q": "Đang chụp ở chế độ A thì tốc độ trên màn hình nhấp nháy. Việc cần làm là gì?",
+      "options": [
+        "Đổi số f rồi xem lại tốc độ",
+        "Cứ chụp, máy sẽ tự sửa",
+        "Tắt máy rồi bật lại"
+      ],
+      "answer": 0,
+      "why": "Tốc độ nhấp nháy nghĩa là số f đang đặt chưa hợp với độ sáng của cảnh.",
+      "section": "Đọc tốc độ"
+    },
+    {
+      "q": "Bạn cầm ZV-E10 và tìm bánh chế độ để xoay về A. Cách nào đúng?",
+      "options": [
+        "Vào MENU, chọn Shoot Mode rồi Aperture Priority",
+        "Xoay bánh chế độ trên nóc máy về chữ A",
+        "Giữ nút Still/Movie/S&Q cho tới khi hiện chữ A"
+      ],
+      "answer": 0,
+      "why": "ZV-E10 không có bánh chế độ, nên chế độ A nằm trong menu. A6400 và A7C II mới xoay bánh.",
+      "section": "Vào chế độ A"
+    }
+  ],
+  "/blog/kien-thuc/toc-do-man-trap": [
+    {
+      "q": "Bạn chụp cầm tay ống 50mm trên máy APS-C. Theo mốc an toàn, tốc độ chậm nhất nên dùng là khoảng bao nhiêu?",
+      "options": [
+        "1/80 giây",
+        "1/50 giây",
+        "1/15 giây"
+      ],
+      "answer": 0,
+      "why": "Máy APS-C nhân tiêu cự với 1,5: 50 thành 75, nên cần khoảng 1/80 giây."
+    },
+    {
+      "q": "Trong ảnh, nền và ghế đều sắc, chỉ em bé đang chạy bị nhòe. Sửa thế nào?",
+      "options": [
+        "Tăng tốc độ màn trập",
+        "Bật SteadyShot",
+        "Giảm ISO"
+      ],
+      "answer": 0,
+      "why": "Chỉ chủ thể nhòe là do chủ thể di chuyển. SteadyShot chỉ chống rung tay, không giữ được người đang chạy."
+    }
+  ],
+  "/blog/anh-mo-vi-rung-tay": [
+    {
+      "q": "Phóng to ảnh, bạn thấy nền phía sau rất sắc nhưng mặt người đứng yên lại mềm. Nguyên nhân là gì?",
+      "options": [
+        "Máy lấy nét nhầm chỗ",
+        "Rung tay lúc bấm nút",
+        "Người mẫu di chuyển"
+      ],
+      "answer": 0,
+      "why": "Nền sắc mà mặt mềm là hụt nét. Rung tay làm cả khung nhòe theo cùng một hướng.",
+      "section": "Rung tay hay hụt nét"
+    },
+    {
+      "q": "Trời tối, bạn phải chọn giữa ISO cao và tốc độ chậm để chụp trẻ em đang chơi. Chọn cách nào?",
+      "options": [
+        "Giữ ISO thấp, để tốc độ chậm",
+        "Giữ tốc độ đủ nhanh rồi tăng ISO",
+        "Giữ ISO thấp, chụp nhiều khung ở 1/15 giây"
+      ],
+      "answer": 1,
+      "why": "Ảnh nhòe không khôi phục được, còn nhiễu ISO vẫn xử lý được phần nào.",
+      "section": "Tăng ISO hay giữ tốc độ"
+    },
+    {
+      "q": "Bạn đặt máy lên chân máy, ống có OSS. SteadyShot nên để thế nào?",
+      "options": [
+        "Bật",
+        "Bật mức Active",
+        "Tắt"
+      ],
+      "answer": 2,
+      "why": "Trên chân máy nên tắt SteadyShot. Khi cầm tay với ống có OSS thì bật.",
+      "section": "SteadyShot"
+    }
+  ],
+  "/blog/kien-thuc/raw-jpeg-va-heif": [
+    {
+      "q": "Bạn chụp tiệc sinh nhật và muốn đăng ảnh ngay trong tối. Định dạng nào là đủ?",
+      "options": [
+        "RAW",
+        "JPEG",
+        "DNG"
+      ],
+      "answer": 1,
+      "why": "JPEG đã được máy xử lý, mở được ở mọi nơi. RAW cần phần mềm mới thành ảnh để đăng."
+    },
+    {
+      "q": "Vì sao RAW hợp với cảnh ngược sáng hơn JPEG?",
+      "options": [
+        "RAW tự làm sáng khuôn mặt",
+        "File RAW nhỏ hơn nên máy chụp nhanh hơn",
+        "RAW giữ nhiều dữ liệu hơn để kéo lại vùng tối"
+      ],
+      "answer": 2,
+      "why": "RAW có 12 đến 14 bit và chưa bị xử lý, nên kéo sáng tối thoải mái hơn. File RAW lớn hơn JPEG."
+    }
+  ],
+  "/blog/raw-hay-jpeg-cho-nguoi-moi": [
+    {
+      "q": "Bạn mới học, chưa chắc về sáng và màu. Đặt File Format thế nào là hợp lý?",
+      "options": [
+        "Chỉ RAW",
+        "RAW & JPEG",
+        "JPEG mức Standard"
+      ],
+      "answer": 1,
+      "why": "JPEG để xem ngay, RAW để cứu khung sai sáng hoặc sai cân bằng trắng.",
+      "section": "Chọn theo thói quen"
+    },
+    {
+      "q": "Bạn có file RAW của một khung bị hụt nét. Phần mềm làm được gì?",
+      "options": [
+        "Không lấy lại được chi tiết đã mất nét",
+        "Làm nét lại hoàn toàn như chụp đúng",
+        "Đổi điểm lấy nét sang mắt"
+      ],
+      "answer": 0,
+      "why": "RAW cho chỉnh cân bằng trắng, màu và tương phản. Nét vẫn phải đúng ngay lúc chụp.",
+      "section": "Khi RAW cứu được ảnh"
+    },
+    {
+      "q": "Bạn đổi JPEG Quality từ Standard sang Extra fine. Điều gì xảy ra?",
+      "options": [
+        "File lớn hơn, nén ít hơn",
+        "File RAW rõ hơn",
+        "Thẻ nhớ chứa được nhiều ảnh hơn"
+      ],
+      "answer": 0,
+      "why": "Extra fine nén ít nhất nên file lớn nhất. Mục này không áp dụng cho file RAW.",
+      "section": "Khi JPEG là đủ"
+    }
+  ],
+  "/blog/chuyen-anh-tu-may-sony-sang-dien-thoai": [
+    {
+      "q": "Bạn dùng ZV-E10 và muốn gửi ảnh sang điện thoại. Hai máy ghép nối bằng cách nào?",
+      "options": [
+        "Cắm thẻ nhớ vào điện thoại",
+        "Quét mã QR trên màn hình máy ảnh",
+        "Đăng nhập Creators' App trên máy ảnh"
+      ],
+      "answer": 1,
+      "why": "ZV-E10 hiện mã QR để điện thoại quét trong Imaging Edge Mobile. Creators' App là ứng dụng dùng với A7C II.",
+      "section": "Gửi từ ZV-E10"
+    },
+    {
+      "q": "Điện thoại không tìm thấy máy ảnh dù đã mở đúng ứng dụng. Mục nào trên máy cần kiểm tra?",
+      "options": [
+        "JPEG Quality đang Standard",
+        "SteadyShot đang Off",
+        "Airplane Mode đang On"
+      ],
+      "answer": 2,
+      "why": "Khi Airplane Mode bật, máy không kết nối được với điện thoại. Đặt Off trước khi ghép nối.",
+      "section": "Khi không ghép nối được"
+    },
+    {
+      "q": "Trên A6400, bạn muốn xem cả thẻ nhớ trên điện thoại rồi tự chọn ảnh. Chọn mục nào?",
+      "options": [
+        "Select on Smartphone",
+        "Select on This Device",
+        "This Image"
+      ],
+      "answer": 0,
+      "why": "Select on Smartphone hiện toàn bộ ảnh trong thẻ trên điện thoại. Select on This Device là chọn ngay trên máy ảnh.",
+      "section": "Gửi từ A6400"
+    }
+  ],
+  "/blog/kien-thuc/iso": [
+    {
+      "q": "Trong phòng tối, khẩu đã mở hết và tốc độ không thể chậm hơn. Làm gì để ảnh đủ sáng?",
+      "options": [
+        "Tăng ISO",
+        "Khép khẩu",
+        "Giảm ISO"
+      ],
+      "answer": 0,
+      "why": "ISO là cách thứ ba, dùng khi khẩu độ và tốc độ đã chạm giới hạn."
+    },
+    {
+      "q": "Đổi ISO từ 400 lên 1600 thì ảnh sáng hơn bao nhiêu stop?",
+      "options": [
+        "1 stop",
+        "2 stop",
+        "4 stop"
+      ],
+      "answer": 1,
+      "why": "Gấp đôi ISO là 1 stop: 400 lên 800 là 1 stop, 800 lên 1600 là stop thứ hai."
+    }
+  ],
+  "/blog/kien-thuc/stop-va-ev": [
+    {
+      "q": "Cặp nào cho cùng độ sáng với F5.6 và 1/500 giây, ISO giữ nguyên?",
+      "options": [
+        "F8 và 1/1000 giây",
+        "F4 và 1/250 giây",
+        "F8 và 1/250 giây"
+      ],
+      "answer": 2,
+      "why": "Khép từ F5.6 xuống F8 mất 1 stop, nên để màn trập mở lâu gấp đôi: 1/250 giây."
+    },
+    {
+      "q": "Bạn đặt bù sáng +1 EV. Ảnh thay đổi thế nào so với mức máy đo?",
+      "options": [
+        "Sáng gấp đôi",
+        "Sáng hơn 1%",
+        "Tối đi một nửa"
+      ],
+      "answer": 0,
+      "why": "Khi bù sáng, 1 EV là 1 stop. Cộng 1 stop là gấp đôi ánh sáng."
+    }
+  ],
+  "/blog/xoay-1-3-stop-tren-sony": [
+    {
+      "q": "Exposure step đặt 0.3EV. Từ f/4 xoay tới f/5.6 cần mấy nấc?",
+      "options": [
+        "1 nấc",
+        "2 nấc",
+        "3 nấc",
+        "5 nấc"
+      ],
+      "answer": 2,
+      "why": "f/4 tới f/5.6 là 1 stop, mỗi nấc khoảng 1/3 stop: f/4.5, f/5, f/5.6.",
+      "section": "Nấc 1/3 stop"
+    },
+    {
+      "q": "Đang đúng sáng ở f/2.8, 1/500 giây, ISO 100. Bạn khép về f/5.6 và giữ nguyên tốc độ. ISO cần đặt bao nhiêu?",
+      "options": [
+        "400",
+        "200",
+        "800"
+      ],
+      "answer": 0,
+      "why": "f/2.8 tới f/5.6 là khép 2 stop, nên tăng ISO 2 stop: 100 lên 400.",
+      "section": "Đổi chéo trong M"
+    },
+    {
+      "q": "Hai tốc độ nào cách nhau đúng 1 stop?",
+      "options": [
+        "1/60 và 1/125",
+        "1/60 và 1/80",
+        "1/60 và 1/250"
+      ],
+      "answer": 0,
+      "why": "1/60 tới 1/80 là một nấc 1/3 stop. 1/60 tới 1/250 là 2 stop.",
+      "section": "Ba dãy mốc"
+    }
+  ],
+  "/blog/kien-thuc/bu-sang": [
+    {
+      "q": "Bạn chụp áo cưới trắng trên nền trắng, ảnh ra xám. Bù sáng thế nào?",
+      "options": [
+        "Bù dương, ví dụ +1",
+        "Bù âm, ví dụ −1",
+        "Để 0 và giảm ISO"
+      ],
+      "answer": 0,
+      "why": "Máy kéo cảnh trắng về mức xám nên ảnh tối. Bù dương trả lại màu trắng."
+    },
+    {
+      "q": "Bạn đang ở chế độ M với ISO cố định và chỉnh bù sáng, ảnh không đổi. Vì sao?",
+      "options": [
+        "Bù sáng chỉ dùng được khi chụp JPEG",
+        "Bù sáng chỉ có tác dụng sau khi bấm chụp",
+        "Ở M, bù sáng chỉ có tác dụng khi ISO AUTO"
+      ],
+      "answer": 2,
+      "why": "Ở M với ISO cố định, cả ba thông số đều do bạn khóa, máy không còn gì để đổi."
+    }
+  ],
+  "/blog/anh-toi-anh-chay-bu-sang": [
+    {
+      "q": "Histogram dồn sát mép phải và có cột đứng ở mép. Nên làm gì?",
+      "options": [
+        "Bù âm rồi chụp lại",
+        "Bù dương rồi chụp lại",
+        "Giữ nguyên, ảnh đang đủ sáng"
+      ],
+      "answer": 0,
+      "why": "Cột đứng ở mép phải là vùng sáng đã cháy, cần giảm sáng để giữ chi tiết.",
+      "section": "Đọc histogram"
+    },
+    {
+      "q": "Ca sĩ đứng dưới đèn spot, sân khấu phía sau đen kịt, mặt bị cháy trắng. Điểm xuất phát hợp lý là gì?",
+      "options": [
+        "Bù +1 đến +2 EV",
+        "Để 0 và mở khẩu lớn hơn",
+        "Bù −1 đến −2 EV"
+      ],
+      "answer": 2,
+      "why": "Máy cố làm sáng nền đen nên phần được đèn rọi bị cháy. Bù âm kéo mức sáng xuống.",
+      "section": "Vì sao ảnh tối, cháy"
+    },
+    {
+      "q": "Hôm nay mọi ảnh đều sáng quá mức dù cảnh bình thường. Kiểm tra điều gì đầu tiên?",
+      "options": [
+        "Chất lượng JPEG có đang là Extra fine không",
+        "Bù sáng còn để ở mức của buổi trước không",
+        "Chế độ lấy nét có đang là AF-C không"
+      ],
+      "answer": 1,
+      "why": "Quên đưa bù sáng về 0 sau buổi chụp là lỗi hay gặp nhất.",
+      "section": "Lỗi hay gặp"
+    }
+  ],
+  "/blog/kien-thuc/do-sang": [
+    {
+      "q": "Bạn chuyển sang đo sáng Điểm và chĩa vào tường trắng. Ảnh tường ra màu gì nếu không bù sáng?",
+      "options": [
+        "Trắng đúng như mắt thấy",
+        "Xám",
+        "Đen"
+      ],
+      "answer": 1,
+      "why": "Mọi chế độ đo đều nhắm tới mức xám trung tính, chỉ khác vùng được đo."
+    },
+    {
+      "q": "Cảnh thường ngày, có người trong khung. Cách đo nào nên để mặc định?",
+      "options": [
+        "Đa điểm, bật Ưu tiên mặt",
+        "Điểm",
+        "Vùng sáng"
+      ],
+      "answer": 0,
+      "why": "Đa điểm cân bằng cả khung. Bật Ưu tiên mặt thì máy lấy khuôn mặt làm chuẩn."
+    }
+  ],
+  "/blog/chon-metering-mode": [
+    {
+      "q": "Ca sĩ đứng dưới đèn rọi, nền tối chiếm gần hết khung. Chế độ đo nào giúp mặt ít bị cháy nhất?",
+      "options": [
+        "Đa điểm",
+        "Vùng sáng",
+        "Trung bình toàn màn hình"
+      ],
+      "answer": 1,
+      "why": "Vùng sáng ưu tiên phần sáng nhất để không cháy. Đa điểm có thể đẩy sáng lên vì nền tối.",
+      "section": "Vùng sáng"
+    },
+    {
+      "q": "Trên ZV-E10, bạn đo Điểm cho một người ngược sáng đứng lệch khung. Làm theo thứ tự nào?",
+      "options": [
+        "Đưa mặt vào giữa khung, khóa phơi sáng, rồi bố cục lại",
+        "Bố cục xong, chạm vào mặt để dời vòng đo rồi bấm",
+        "Đưa mặt vào giữa khung, bố cục lại rồi mới khóa phơi sáng"
+      ],
+      "answer": 0,
+      "why": "Trên ZV-E10, Điểm chỉ đo vùng giữa màn hình, nên phải khóa phơi sáng trước khi bố cục lại.",
+      "section": "Đo sáng Điểm"
+    },
+    {
+      "q": "Bạn đổi bố cục liên tục và muốn độ sáng ít nhảy giữa các khung. Chọn chế độ đo nào?",
+      "options": [
+        "Trung bình toàn màn hình",
+        "Điểm",
+        "Vùng sáng"
+      ],
+      "answer": 0,
+      "why": "Chế độ này lấy trung bình đều cả khung nên ổn định khi bố cục hoặc chủ thể thay đổi.",
+      "section": "Năm chế độ đo sáng"
+    }
+  ],
+  "/blog/kien-thuc/che-do-chup-p-a-s-m": [
+    {
+      "q": "Bạn chụp chó chạy trong công viên và muốn đóng băng chuyển động. Chế độ nào cho bạn chọn thẳng tốc độ mà máy vẫn lo khẩu?",
+      "options": [
+        "A",
+        "P",
+        "S",
+        "M"
+      ],
+      "answer": 2,
+      "why": "S là ưu tiên tốc độ: bạn chọn tốc độ, máy chọn khẩu. Ở M bạn phải chọn cả hai."
+    },
+    {
+      "q": "Chụp trong studio, đèn cố định, cần mọi tấm sáng như nhau. Chế độ nào hợp nhất?",
+      "options": [
+        "P",
+        "M",
+        "A",
+        "Tự động thông minh"
+      ],
+      "answer": 1,
+      "why": "Ở M, thông số không tự đổi nên độ sáng nhất quán giữa các tấm."
+    }
+  ],
+  "/blog/che-do-m-ba-buoc": [
+    {
+      "q": "Theo bài, thứ tự chọn thông số ở chế độ M là gì?",
+      "options": [
+        "ISO, khẩu, rồi tốc",
+        "Khẩu, tốc, rồi ISO",
+        "Tốc, ISO, rồi khẩu"
+      ],
+      "answer": 1,
+      "why": "Khẩu lo vùng nét, tốc lo chuyển động. ISO chỉ lo độ sáng nên chọn cuối.",
+      "section": "Ba bước"
+    },
+    {
+      "q": "Thước M.M. chỉ −2. Ảnh sẽ thế nào, và bước cuối cần làm gì?",
+      "options": [
+        "Ảnh sáng quá, giảm ISO",
+        "Ảnh tối, tăng ISO cho thước về gần 0",
+        "Ảnh đúng sáng, không cần chỉnh"
+      ],
+      "answer": 1,
+      "why": "Số âm là ảnh tối hơn mức máy đo. ISO là thông số chỉnh sau cùng.",
+      "section": "Cài trên máy"
+    },
+    {
+      "q": "Bạn đi phố, ra vào bóng râm liên tục và không kịp chỉnh tay. Chọn cách nào?",
+      "options": [
+        "Chế độ M với ISO cố định",
+        "Chế độ M với BULB",
+        "Chế độ A với ISO AUTO"
+      ],
+      "answer": 2,
+      "why": "M với ISO cố định hợp khi ánh sáng ổn định. Ánh sáng đổi liên tục thì để máy tự chọn tốc độ.",
+      "section": "Khi nào dùng M"
+    }
+  ],
+  "/blog/kien-thuc/lay-net": [
+    {
+      "q": "Chụp chân dung, điểm nét nên rơi vào đâu?",
+      "options": [
+        "Mắt",
+        "Tai",
+        "Vai",
+        "Nền phía sau"
+      ],
+      "answer": 0,
+      "why": "Mắt thường là phần quan trọng nhất. Nét vào tai thay vì mắt làm ảnh mất cảm xúc."
+    },
+    {
+      "q": "Bạn chụp mèo đang đi trong nhà. Chế độ lấy nét nào hợp nhất?",
+      "options": [
+        "AF-S",
+        "AF-C",
+        "MF"
+      ],
+      "answer": 1,
+      "why": "AF-C bám nét suốt khi giữ nửa nút chụp. AF-S khóa nét một lần, hợp chủ thể đứng yên."
+    }
+  ],
+  "/blog/af-s-af-c-dmf-chon-mot": [
+    {
+      "q": "Bạn chụp cận một bông hoa đứng yên và muốn tự chỉnh nét vào nhụy sau khi máy lấy nét. Chọn chế độ nào?",
+      "options": [
+        "DMF",
+        "AF-C",
+        "AF tự động"
+      ],
+      "answer": 0,
+      "why": "DMF để máy lấy nét trước, rồi bạn giữ nửa cò và xoay vòng lấy nét để chỉnh tinh.",
+      "section": "DMF"
+    },
+    {
+      "q": "Đang dùng AF-C, bạn không nghe tiếng bíp khi lấy nét. Điều đó nghĩa là gì?",
+      "options": [
+        "Bình thường, xem chỉ báo nét trên màn hình",
+        "Máy chưa lấy được nét, cần nhấn nửa cò lại",
+        "AF-C chưa bật, máy đang ở lấy nét tay"
+      ],
+      "answer": 0,
+      "why": "Ở AF liên tục máy không kêu bíp. Chỉ báo nét trên màn hình cho biết máy đang lấy nét.",
+      "section": "AF liên tục"
+    },
+    {
+      "q": "Bạn chụp qua cửa kính và AF cứ bắt vào mặt kính. Cách xử lý nào hợp lý?",
+      "options": [
+        "Chuyển sang lấy nét tay",
+        "Chuyển sang AF-C và Tracking",
+        "Mở khẩu lớn hơn"
+      ],
+      "answer": 0,
+      "why": "Chủ thể nhìn qua kính là một trong các trường hợp khó với AF, nên lấy nét tay.",
+      "section": "Khi nào lấy nét tay"
+    }
+  ],
+  "/blog/af-c-tracking-eye-af": [
+    {
+      "q": "Khung Tracking đang bám nhầm sang người phía sau. Làm gì?",
+      "options": [
+        "Nhả nửa cò, đặt khung lên đúng người rồi giữ nửa cò lại",
+        "Giữ nguyên nửa cò và chờ máy tự đổi người",
+        "Bấm hết cò rồi lia máy về phía đúng người"
+      ],
+      "answer": 0,
+      "why": "Máy bắt đầu bám từ khung lúc bạn giữ nửa cò, nên cần bắt đầu lại từ đúng người.",
+      "section": "Tracking bám chủ thể"
+    },
+    {
+      "q": "Trên ZV-E10 bạn muốn máy nhận mắt thú cưng. Đổi mục nào?",
+      "options": [
+        "Subject Detection sang Animal",
+        "Focus Mode sang MF",
+        "Vùng lấy nét sang Wide"
+      ],
+      "answer": 0,
+      "why": "Subject Detection chọn Human để nhận mắt người, Animal để nhận mắt động vật.",
+      "section": "Cài trên từng máy"
+    },
+    {
+      "q": "Người mẫu đứng xa, mặt rất nhỏ trong khung, máy không bắt được mắt. Nên thử gì trước?",
+      "options": [
+        "Bước lại gần hoặc zoom cho mặt lớn hơn",
+        "Mở khẩu lớn nhất cho nền mờ hẳn đi",
+        "Tắt Face/Eye Priority in AF rồi bật lại"
+      ],
+      "answer": 0,
+      "why": "Khi mặt chiếm ít khung, máy có thể lấy nét vào thứ khác. Mặt lớn hơn thì dễ nhận mắt hơn.",
+      "section": "Khi không thấy mắt"
+    }
+  ],
+  "/blog/chu-the-chinh": [
+    {
+      "q": "Trước khi bấm máy ở một góc chợ đông, câu nào giúp bạn chọn chủ thể?",
+      "options": [
+        "Nếu người xem chỉ nhìn được một thứ, đó là thứ gì",
+        "Trong khung có đủ người và hàng hóa chưa",
+        "Mọi thứ trong khung đã nét đều chưa"
+      ],
+      "answer": 0,
+      "why": "Không trả lời được câu đó trong một câu ngắn thì người xem cũng không biết nhìn vào đâu.",
+      "section": "Chọn bằng một câu hỏi"
+    },
+    {
+      "q": "Một tấm biển đỏ lọt vào mép khung và giành mắt người xem. Cách xử lý nhanh nhất là gì?",
+      "options": [
+        "Mở khẩu lớn cho tấm biển mờ đi",
+        "Bước một bước hoặc đổi góc để loại nó ra",
+        "Để nguyên, về nhà cắt ảnh sau"
+      ],
+      "answer": 1,
+      "why": "Phần lớn thứ thừa nằm ở mép khung. Bước một bước nhanh hơn cắt ảnh sau.",
+      "section": "Dọn vai phụ, hậu cảnh"
+    },
+    {
+      "q": "Hai chiếc xe máy đậu cạnh nhau, chiếc nào cũng nổi bật như nhau. Làm sao để ảnh có hướng?",
+      "options": [
+        "Cho một chiếc nét và lớn, chiếc kia nhỏ ở xa",
+        "Đặt cả hai cùng cỡ, cân nhau ở giữa khung",
+        "Lùi ra xa để cả hai cùng nhỏ trong khung"
+      ],
+      "answer": 0,
+      "why": "Hai chủ thể ngang sức mà không có quan hệ sẽ chia đôi ảnh. Chọn một làm chính.",
+      "section": "Hai chủ thể ngang sức"
+    }
+  ],
+  "/blog/kien-thuc/do-sau-truong-anh-va-xoa-phong": [
+    {
+      "q": "Giữ nguyên ống và số f. Cách nào làm nền mờ hơn?",
+      "options": [
+        "Đưa người sát vào tường",
+        "Lùi máy ra xa người",
+        "Đưa người ra xa bức tường phía sau"
+      ],
+      "answer": 2,
+      "why": "Nền càng xa chủ thể và máy càng gần chủ thể thì nền càng mờ."
+    },
+    {
+      "q": "Bạn chụp phong cảnh và muốn rõ từ gần tới xa. Cần độ sâu trường ảnh thế nào?",
+      "options": [
+        "Nông, dùng số f nhỏ",
+        "Nông, zoom hết cỡ",
+        "Sâu, dùng số f lớn"
+      ],
+      "answer": 2,
+      "why": "Vùng nét sâu giữ rõ cả bối cảnh. Số f nhỏ và tiêu cự dài đều làm vùng nét mỏng đi."
+    }
+  ],
+  "/blog/bat-luoi-1-3-va-bon-bo-cuc": [
+    {
+      "q": "Hoàng hôn có mây rất đẹp, mặt đất không có gì đáng chú ý. Đặt đường chân trời ở đâu?",
+      "options": [
+        "Đường ngang dưới của lưới",
+        "Đường ngang trên của lưới",
+        "Chính giữa khung"
+      ],
+      "answer": 0,
+      "why": "Chân trời thấp để trời chiếm hai phần ba khung.",
+      "section": "Chủ thể và chân trời"
+    },
+    {
+      "q": "Bạn đứng trước cổng chùa đối xứng hai bên. Bố cục nào hợp nhất?",
+      "options": [
+        "Đặt cổng lệch vào một phần ba",
+        "Đặt cổng ở giữa khung",
+        "Nghiêng máy để tạo đường chéo"
+      ],
+      "answer": 1,
+      "why": "Cảnh đối xứng hợp với khung giữa, cho cảm giác tĩnh và trang trọng.",
+      "section": "Bố cục trung tâm"
+    },
+    {
+      "q": "Khi chụp chân dung, nên tránh cắt khung ở đâu?",
+      "options": [
+        "Ngay đầu gối",
+        "Giữa đùi",
+        "Giữa thân"
+      ],
+      "answer": 0,
+      "why": "Cắt đúng khớp như cổ tay, đầu gối, cổ chân làm người xem khó chịu.",
+      "section": "Cắt khung chân dung"
+    }
+  ],
+  "/blog/mot-chu-the-ba-goc-may": [
+    {
+      "q": "Bạn đứng chụp một em bé ba tuổi. Muốn chụp ngang tầm mắt thì làm gì?",
+      "options": [
+        "Đứng thẳng, giữ máy ngang mắt bạn",
+        "Ngồi xuống cho máy ngang mắt bé",
+        "Giơ máy qua đầu rồi chúc xuống"
+      ],
+      "answer": 1,
+      "why": "Ngang tầm mắt là theo mắt chủ thể, không phải mắt người chụp.",
+      "section": "Ngang tầm mắt"
+    },
+    {
+      "q": "Bạn muốn người trong ảnh trông cao lớn, nền phía sau gọn. Chọn góc nào?",
+      "options": [
+        "Góc cao",
+        "Góc thấp",
+        "Ngang tầm mắt"
+      ],
+      "answer": 1,
+      "why": "Nhìn từ dưới lên, chủ thể lớn hơn và nền thường là bầu trời ít chi tiết.",
+      "section": "Góc thấp"
+    },
+    {
+      "q": "Bàn ăn có nhiều đĩa, bạn muốn khoe cách bày. Góc nào hợp?",
+      "options": [
+        "Góc thấp, sát mặt bàn",
+        "Góc cao, nhìn thẳng xuống",
+        "Ngang tầm mắt người ngồi"
+      ],
+      "answer": 1,
+      "why": "Góc cao làm lộ quan hệ giữa các đĩa trên mặt phẳng.",
+      "section": "Góc cao"
+    }
+  ],
+  "/blog/xoa-phong-voi-ong-kit": [
+    {
+      "q": "Bạn đã để số f nhỏ nhất mà nền gạch vẫn rõ. Lỗi thường gặp là gì?",
+      "options": [
+        "ISO quá thấp",
+        "Người đứng sát tường",
+        "Tốc độ quá nhanh"
+      ],
+      "answer": 1,
+      "why": "Nền nhòe còn phụ thuộc khoảng cách từ người tới nền. Đưa người ra xa tường.",
+      "section": "Lỗi hay gặp"
+    },
+    {
+      "q": "Với ống kit, cách nào làm nền nhòe mà mặt không bị méo?",
+      "options": [
+        "Lùi lại và zoom về tiêu cự dài",
+        "Đứng sát mặt ở tiêu cự ngắn",
+        "Đứng xa ở tiêu cự ngắn"
+      ],
+      "answer": 0,
+      "why": "Đứng sát ở tiêu cự ngắn dễ làm mặt méo và nền vẫn rõ.",
+      "section": "Tiêu cự dài"
+    },
+    {
+      "q": "Mắt mềm nhưng tai lại sắc trong ảnh xóa phông. Nên sửa gì?",
+      "options": [
+        "Mở khẩu lớn hơn để mắt nổi lên",
+        "Lùi ra xa rồi giữ vùng nét rộng",
+        "Thu nhỏ vùng lấy nét và đặt vào mắt"
+      ],
+      "answer": 2,
+      "why": "Khẩu mở lớn thì vùng nét mỏng, điểm nét lệch một chút là mắt mềm.",
+      "section": "Nút Background Defocus"
+    }
+  ],
+  "/blog/chup-silhouette-tren-sony": [
+    {
+      "q": "Bạn chụp bóng đen lúc hoàng hôn mà trời ra trắng bệch. Sửa thế nào?",
+      "options": [
+        "Bù dương thêm để trời có màu",
+        "Bù âm thêm hoặc đo vào vùng trời sáng",
+        "Đo Điểm vào mặt người rồi chụp lại"
+      ],
+      "answer": 1,
+      "why": "Trời trắng nghĩa là máy đang phơi theo chủ thể. Silhouette cần phơi theo trời.",
+      "section": "Sửa lỗi"
+    },
+    {
+      "q": "Dáng nào dễ nhận ra nhất khi thành bóng đen?",
+      "options": [
+        "Mặt nghiêng, tay rời thân",
+        "Nhìn thẳng vào máy, tay ép sát",
+        "Hai người đứng chồng lên nhau"
+      ],
+      "answer": 0,
+      "why": "Người xem đọc silhouette qua đường viền, nên cần khoảng hở giữa tay, chân và thân.",
+      "section": "Dáng rõ viền"
+    },
+    {
+      "q": "Trời hoàng hôn cam đậm mà ảnh ra nhạt màu. Nguyên nhân hay gặp là gì?",
+      "options": [
+        "Ống kính không có OSS",
+        "AWB kéo bớt màu cam",
+        "Tốc độ quá nhanh"
+      ],
+      "answer": 1,
+      "why": "Đặt cân bằng trắng cố định ở Daylight hoặc Cloudy để giữ màu hoàng hôn.",
+      "section": "Cân bằng trắng"
+    }
+  ],
+  "/blog/san-mau-va-lop-canh-30-phut": [
+    {
+      "q": "Khi săn màu đỏ, vì sao nên cố định cân bằng trắng thay vì dùng AWB?",
+      "options": [
+        "AWB làm tốc độ chậm lại",
+        "AWB không dùng được ở chế độ A",
+        "AWB dễ kéo màu chủ đạo về trung tính"
+      ],
+      "answer": 2,
+      "why": "AWB đoán nguồn sáng từ chính khung hình, nên khung đầy màu đỏ dễ bị kéo lệch.",
+      "section": "Bài 1: săn một màu"
+    },
+    {
+      "q": "Cặp nào là màu bổ túc, cho cảm giác mạnh?",
+      "options": [
+        "Cam và xanh dương",
+        "Vàng và cam",
+        "Đỏ và cam"
+      ],
+      "answer": 0,
+      "why": "Màu bổ túc nằm đối diện trên bánh xe màu. Vàng, cam, đỏ nằm cạnh nhau nên là tương đồng.",
+      "section": "Bài 2: phối màu"
+    },
+    {
+      "q": "Bạn muốn tiền cảnh, trung cảnh và hậu cảnh cùng đọc được. Chọn gì?",
+      "options": [
+        "f/2.8 ở 50mm",
+        "f/5.6 đến f/8 ở tiêu cự ngắn",
+        "Mở hết khẩu ở tiêu cự dài"
+      ],
+      "answer": 1,
+      "why": "Khép khẩu và dùng tiêu cự ngắn cho vùng nét sâu, đủ cho cả ba lớp.",
+      "section": "Bài 3: ba lớp cảnh"
+    }
+  ],
+  "/blog/kien-thuc/can-bang-trang-va-nhiet-do-mau": [
+    {
+      "q": "Trời nắng, bạn đổi cân bằng trắng sang Bóng râm. Ảnh thay đổi thế nào?",
+      "options": [
+        "Ấm hơn, ngả vàng",
+        "Lạnh hơn, ngả xanh",
+        "Tối hơn"
+      ],
+      "answer": 0,
+      "why": "Bóng râm báo cho máy nguồn sáng có K cao, máy bù ngược nên ảnh vàng ấm hơn."
+    },
+    {
+      "q": "Nguồn sáng nào có nhiệt độ màu thấp nhất?",
+      "options": [
+        "Nến",
+        "Nắng ban ngày",
+        "Trời nhiều mây"
+      ],
+      "answer": 0,
+      "why": "Nến khoảng 1.800 đến 2.000K, nắng khoảng 5.300 đến 5.800K, trời mây còn cao hơn."
+    }
+  ],
+  "/blog/khi-nao-roi-awb": [
+    {
+      "q": "Quán ăn tối đèn vàng, bạn muốn giữ không khí ấm mà vẫn dùng AWB. Chọn mục nào?",
+      "options": [
+        "Ưu tiên trong AWB: Ambience",
+        "Ưu tiên trong AWB: White",
+        "Cân bằng trắng: Đèn sợi đốt"
+      ],
+      "answer": 0,
+      "why": "Ambience ưu tiên tông màu của nguồn sáng. White thì kéo vật trắng về trắng.",
+      "section": "Ưu tiên trong AWB"
+    },
+    {
+      "q": "Người ngồi dưới đèn vàng, cửa sổ phía sau ánh lạnh. Lấy nguồn nào làm chuẩn?",
+      "options": [
+        "Nguồn chiếm nhiều khung hơn",
+        "Nguồn ở phía sau",
+        "Nguồn chiếu lên mặt người"
+      ],
+      "answer": 2,
+      "why": "Đo theo ánh sáng trên mặt thì da gần trung tính, nguồn còn lại thành màu không khí.",
+      "section": "Ánh sáng hỗn hợp"
+    },
+    {
+      "q": "Bạn chụp một chuỗi ảnh cần đồng màu dưới cùng một nguồn sáng. Cách nào ổn định nhất?",
+      "options": [
+        "Đặt Nhiệt độ màu cố định",
+        "Để AWB, Standard",
+        "Đổi Ưu tiên trong AWB giữa các khung"
+      ],
+      "answer": 0,
+      "why": "AWB đoán lại theo từng khung nên màu có thể nhảy. Một số K cố định giữ cả bộ cùng màu.",
+      "section": "Nhiệt độ màu"
+    }
+  ],
+  "/blog/kien-thuc/picture-profile": [
+    {
+      "q": "Bạn muốn màu đậm hơn ngay trong máy, không chỉnh trên máy tính. Vào đâu?",
+      "options": [
+        "Một ô Picture Profile, chỉnh Độ bão hòa",
+        "JPEG Quality, chọn mức Extra fine",
+        "Chế độ đo sáng, chọn mức Vùng sáng"
+      ],
+      "answer": 0,
+      "why": "Picture Profile chỉnh tông, màu và độ nét ngay trong máy, gồm cả Độ bão hòa và Độ sâu màu."
+    },
+    {
+      "q": "Trong Picture Profile, mục nào quyết định đường cong tông của ảnh?",
+      "options": [
+        "Chi tiết",
+        "Pha màu",
+        "Gamma"
+      ],
+      "answer": 2,
+      "why": "Gamma là đường cong tông. Chi tiết chỉnh mức nét, Pha màu chỉnh sắc màu."
+    }
+  ],
+  "/blog/kien-thuc/bo-nho-cai-dat-va-memory-recall": [
+    {
+      "q": "Trên ZV-E10, bạn muốn gọi lại bộ M1 đã lưu trên thẻ. Chọn mục nào?",
+      "options": [
+        "MR Memory",
+        "Setting Reset",
+        "MR trong Chế độ chụp"
+      ],
+      "answer": 2,
+      "why": "MR Memory là mục để lưu. Chọn nhầm sẽ ghi đè lên bộ đang có."
+    },
+    {
+      "q": "Bạn gọi bộ có khẩu F2.8 nhưng máy vẫn chụp F8. Ống có vòng khẩu. Kiểm tra gì?",
+      "options": [
+        "Thẻ nhớ còn trống không",
+        "Vòng khẩu đã để ở A chưa",
+        "SteadyShot đã tắt chưa"
+      ],
+      "answer": 1,
+      "why": "Vòng khẩu đặt ở số F nào thì máy giữ số đó, khẩu độ trong bộ không có tác dụng."
+    }
+  ],
+  "/blog/loc-anh-sau-buoi-chup": [
+    {
+      "q": "Ở vòng một, việc cần làm là gì?",
+      "options": [
+        "Chỉ loại ảnh không dùng được",
+        "Chọn ảnh đẹp nhất của mỗi khoảnh khắc",
+        "Chỉnh màu từng ảnh"
+      ],
+      "answer": 0,
+      "why": "Vòng một loại ảnh nhắm mắt, hụt nét, rung tay. So ảnh giống nhau để dành cho vòng hai.",
+      "section": "Lọc hai vòng"
+    },
+    {
+      "q": "Tên thư mục nào tự xếp đúng theo thời gian?",
+      "options": [
+        "Đà Lạt ngày 8 tháng 11",
+        "DaLat - 08112026",
+        "20261108 - DaLat - Day 1"
+      ],
+      "answer": 2,
+      "why": "Ngày viết liền, năm đứng đầu, đặt ở đầu tên thì các thư mục tự xếp theo thời gian.",
+      "section": "Đặt tên thư mục"
+    },
+    {
+      "q": "Vì sao không nên xóa ảnh hụt nét ngay trên máy ảnh?",
+      "options": [
+        "Màn hình nhỏ dễ đánh lừa",
+        "Máy sẽ bị chậm",
+        "Xóa ảnh làm hỏng thẻ nhớ"
+      ],
+      "answer": 0,
+      "why": "Ảnh trông hụt nét trên màn hình nhỏ có thể vẫn ổn. Trên máy chỉ nên đánh sao.",
+      "section": "Đánh sao trên máy"
+    }
+  ],
+  "/blog/chan-dung-nang-gat-12-gio-trua": [
+    {
+      "q": "12 giờ trưa, nắng đứng bóng. Việc đơn giản nhất để mặt không có bóng gắt là gì?",
+      "options": [
+        "Đưa người vào bóng râm mở",
+        "Cho người ngửa mặt lên nắng",
+        "Tăng ISO"
+      ],
+      "answer": 0,
+      "why": "Trong bóng râm mở, bầu trời thành nguồn sáng chính, mềm hơn nắng trực tiếp.",
+      "section": "Bóng râm mở"
+    },
+    {
+      "q": "Trong bóng râm mái hiên, nên đặt người ở đâu?",
+      "options": [
+        "Ngay mép bóng, sát vệt nắng",
+        "Sâu trong bóng, xa mép nắng",
+        "Nửa người trong nắng, nửa trong bóng"
+      ],
+      "answer": 1,
+      "why": "Đứng gần mép thì nắng hắt từ mặt đất dễ lọt vào mặt.",
+      "section": "Bóng râm mở"
+    },
+    {
+      "q": "Bạn không có bóng râm và mặt có bóng sâu dưới mắt. Công cụ nào lấp bóng trực tiếp?",
+      "options": [
+        "SteadyShot",
+        "Fill-flash",
+        "Đo sáng Vùng sáng"
+      ],
+      "answer": 1,
+      "why": "Fill-flash làm flash nổ mỗi lần bấm, chiếu vào vùng bóng dưới mắt và cằm.",
+      "section": "Fill-flash"
+    }
+  ],
+  "/blog/can-bang-trang-quan-ca-phe-hai-nguon-sang": [
+    {
+      "q": "Bạn đăng ký Custom WB bằng tờ giấy trắng để chụp theo đèn quán. Cần nhớ gì?",
+      "options": [
+        "Bật flash cho giấy sáng hơn",
+        "Chụp giấy ở ngoài trời",
+        "Tắt flash khi chụp tờ giấy"
+      ],
+      "answer": 2,
+      "why": "Có flash thì máy đăng ký theo ánh flash, không theo đèn của quán.",
+      "section": "Custom WB"
+    },
+    {
+      "q": "Bạn chọn Ambience trong Priority Set in AWB nhưng màu không đổi. Kiểm tra gì?",
+      "options": [
+        "File Format có phải RAW không",
+        "White Balance có đang là Auto không",
+        "Máy có gắn ống OSS không"
+      ],
+      "answer": 1,
+      "why": "Mục này chỉ có tác dụng khi White Balance là Auto.",
+      "section": "Priority Set in AWB"
+    },
+    {
+      "q": "Bạn hay đổi giữa bàn cạnh cửa sổ và bàn dưới đèn. Cách nào nhanh mà đúng màu?",
+      "options": [
+        "Đo một ô Custom ở giữa hai bàn, dùng chung",
+        "Lưu hai ô Custom và đổi ô khi đổi bàn",
+        "Để AWB rồi chụp nhiều tấm chờ máy đoán"
+      ],
+      "answer": 1,
+      "why": "Mỗi bàn có nguồn sáng khác nhau. Máy cho đăng ký ba ô Custom.",
+      "section": "Custom WB"
+    }
+  ],
+  "/blog/chup-pho-dem-den-neon-bien-led": [
+    {
+      "q": "Bạn muốn giữ viền của biển neon không cháy trắng. Chế độ đo sáng nào hợp?",
+      "options": [
+        "Multi",
+        "Highlight",
+        "Center"
+      ],
+      "answer": 1,
+      "why": "Highlight ưu tiên phần sáng nhất. Đo theo cả khung thì nền tối kéo sáng lên, biển bị cháy.",
+      "section": "Chế độ đo sáng"
+    },
+    {
+      "q": "Ở −1.0 EV, viền biển vẫn còn cháy. Bước tiếp theo?",
+      "options": [
+        "Tăng bù sáng lên 0",
+        "Mở khẩu lớn hơn",
+        "Giảm bù sáng thêm"
+      ],
+      "answer": 2,
+      "why": "Chụp thử, phóng to ảnh rồi giảm tiếp cho tới khi viền biển còn màu.",
+      "section": "Bù sáng bao nhiêu EV"
+    },
+    {
+      "q": "ZV-E10 không cho đổi chế độ đo sáng. Nguyên nhân có thể là gì?",
+      "options": [
+        "Máy đang ở Intelligent Auto",
+        "Máy đang ở Aperture Priority",
+        "Máy đang dùng Custom WB"
+      ],
+      "answer": 0,
+      "why": "Ở các chế độ tự động và chọn cảnh, đo sáng bị khóa ở Multi. Chuyển sang P, A, S hoặc M.",
+      "section": "Chế độ đo sáng"
+    }
+  ],
+  "/blog/chup-im-lang-va-soc-ngang-duoi-den": [
+    {
+      "q": "Ảnh trong hội trường có sọc ngang và bạn đang bật chụp im lặng. Thử gì trước?",
+      "options": [
+        "Tăng tốc độ màn trập thật nhanh",
+        "Đổi sang chụp RAW rồi chụp lại",
+        "Tắt chụp im lặng rồi chụp lại cùng cảnh"
+      ],
+      "answer": 2,
+      "why": "Sọc chỉ xuất hiện khi bật chụp im lặng thì chụp im lặng có liên quan.",
+      "section": "Khi nào có sọc ngang"
+    },
+    {
+      "q": "Bật Silent Shooting rồi thì flash không nổ. Vì sao?",
+      "options": [
+        "Flash không dùng được khi Silent Shooting bật",
+        "Flash cần đặt Rear Sync khi chụp im lặng",
+        "Flash chỉ nổ khi chụp im lặng ở chế độ M"
+      ],
+      "answer": 0,
+      "why": "Khi Silent Shooting là On, flash và Auto HDR đều không dùng được.",
+      "section": "Silent Shooting"
+    },
+    {
+      "q": "Trên A7C II, bạn muốn dùng Anti-flicker Shoot nhưng không được. Tắt mục nào?",
+      "options": [
+        "SteadyShot",
+        "Picture Profile",
+        "Silent Mode"
+      ],
+      "answer": 2,
+      "why": "Silent Mode khóa màn trập điện tử, còn Anti-flicker Shoot chỉ chạy bằng màn trập cơ.",
+      "section": "Chống nhấp nháy A7C II"
+    }
+  ],
+  "/blog/bright-monitoring-chup-sao-va-canh-dem": [
+    {
+      "q": "Bright Monitoring giúp bạn việc gì?",
+      "options": [
+        "Làm ảnh chụp ra sáng hơn 2 stop",
+        "Giảm nhiễu khi phơi sáng dài",
+        "Thấy rõ khung hình khi canh ở chỗ tối"
+      ],
+      "answer": 2,
+      "why": "Chức năng này làm sáng màn hình để canh khung, không phải để thay phơi sáng đúng.",
+      "section": "Dùng để làm gì"
+    },
+    {
+      "q": "Bạn bấm phím đã gán mà Bright Monitoring không giữ được. Kiểm tra gì?",
+      "options": [
+        "ISO đã đặt ở mức cao nhất chưa",
+        "Độ sáng màn hình đã để +2 chưa",
+        "Lấy nét đã ở Manual Focus chưa"
+      ],
+      "answer": 2,
+      "why": "Chức năng tự tắt khi lấy nét không ở Manual Focus.",
+      "section": "Khi nào tự tắt"
+    },
+    {
+      "q": "Khi Bright Monitoring bật, bạn chỉnh bù sáng nhưng màn hình không đổi. Vì sao?",
+      "options": [
+        "Bù sáng chỉ hoạt động ở chế độ A",
+        "Màn hình đang ở mức Sunny Weather",
+        "Live View tự chuyển sang Setting Effect OFF"
+      ],
+      "answer": 2,
+      "why": "Lúc đó màn hình không hiện hiệu ứng bù sáng, nên cần chụp thử để kiểm tra.",
+      "section": "Ảnh hưởng tới phơi sáng"
+    }
+  ],
+  "/blog/kien-thuc/cam-bien-hinh-anh": [
+    {
+      "q": "Gắn ống 50mm lên ZV-E10 thì góc nhìn giống ống nào trên máy full-frame?",
+      "options": [
+        "Khoảng 75mm",
+        "50mm",
+        "Khoảng 35mm"
+      ],
+      "answer": 0,
+      "why": "ZV-E10 là APS-C, nhân tiêu cự với 1,5: 50 thành 75."
+    },
+    {
+      "q": "Bạn gắn ống E dành cho APS-C lên A7C II. Điều gì xảy ra?",
+      "options": [
+        "Máy vẫn chụp đủ khổ full-frame như thường",
+        "Máy chuyển sang chụp khổ APS-C, ảnh nhỏ đi",
+        "Máy không nhận ống, phải lấy nét tay"
+      ],
+      "answer": 1,
+      "why": "Ống E chỉ phủ khổ APS-C, nên máy full-frame tự cắt về khổ đó."
+    }
+  ],
+  "/blog/kien-thuc/tieu-cu": [
+    {
+      "q": "Bạn đứng yên và muốn lấy trọn một căn phòng nhỏ. Chọn tiêu cự nào?",
+      "options": [
+        "16mm",
+        "50mm",
+        "135mm"
+      ],
+      "answer": 0,
+      "why": "Số mm càng nhỏ thì góc nhìn càng rộng."
+    },
+    {
+      "q": "Bạn đổi từ 24mm sang 200mm, cầm tay. Cần chú ý gì hơn?",
+      "options": [
+        "Nền rõ hơn, cần mở khẩu lớn hơn",
+        "Rung tay lộ rõ hơn, cần tốc độ nhanh hơn",
+        "Góc nhìn rộng hơn, cần lùi lại gần tường"
+      ],
+      "answer": 1,
+      "why": "Tiêu cự càng dài thì rung tay càng lộ. Tăng tốc độ hoặc dùng ống có OSS."
+    }
+  ],
+  "/blog/kien-thuc/ong-kinh-zoom-va-ong-kinh-fix": [
+    {
+      "q": "Bạn hay chụp trong nhà buổi tối và thích nền mờ. Nên thêm ống nào?",
+      "options": [
+        "Ống fix khẩu lớn như F1.8",
+        "Ống zoom F3.5-5.6",
+        "Ống zoom F4"
+      ],
+      "answer": 0,
+      "why": "Ống fix thường có khẩu lớn, thu nhiều sáng hơn và xóa phông mạnh hơn."
+    },
+    {
+      "q": "Ống ghi F3.5-5.6. Khi zoom hết cỡ, khẩu lớn nhất còn bao nhiêu?",
+      "options": [
+        "F5.6",
+        "F3.5",
+        "F4"
+      ],
+      "answer": 0,
+      "why": "Số đầu là khẩu lớn nhất ở góc rộng, số sau là ở đầu tele."
+    }
+  ],
+  "/blog/clear-image-zoom-ong-fix-thanh-hai-tieu-cu": [
+    {
+      "q": "Bạn muốn phóng thêm mà ảnh ít giảm chất lượng. Chọn mục nào?",
+      "options": [
+        "Digital Zoom",
+        "Không có mục nào phù hợp",
+        "ClearImage Zoom"
+      ],
+      "answer": 2,
+      "why": "Clear Image Zoom giảm chất lượng ít hơn. Digital Zoom phóng xa hơn nhưng ảnh kém đi rõ hơn.",
+      "section": "Khác zoom số ở đâu"
+    },
+    {
+      "q": "Clear Image Zoom đã bật mà máy vẫn chỉ zoom quang học. Nguyên nhân hay gặp là gì?",
+      "options": [
+        "Máy đang ở chế độ A hoặc chế độ S",
+        "Ống kính đang gắn là ống fix có OSS",
+        "File Format đang là RAW hoặc RAW & JPEG"
+      ],
+      "answer": 2,
+      "why": "Các kiểu zoom ngoài quang học đều tắt khi File Format có RAW.",
+      "section": "Giới hạn"
+    },
+    {
+      "q": "Trên ZV-E10, khi đang dùng Clear Image Zoom thì lấy nét thay đổi thế nào?",
+      "options": [
+        "Máy tự chuyển sang lấy nét bằng tay",
+        "Focus Area bị vô hiệu, máy ưu tiên vùng giữa",
+        "Tracking bám chủ thể trên toàn khung"
+      ],
+      "answer": 1,
+      "why": "Khung lấy nét hiện nét đứt và AF ưu tiên vùng giữa, nên đặt chủ thể vào giữa khung.",
+      "section": "Điểm lấy nét khi zoom"
+    }
+  ],
+  "/blog/so-f-tren-ong-kit": [
+    {
+      "q": "Vì sao zoom ống kit từ 16mm lên 50mm trong phòng tối thì ảnh dễ nhòe?",
+      "options": [
+        "ISO bị giảm để giữ ảnh ít nhiễu",
+        "OSS tự tắt khi zoom hết cỡ",
+        "Khẩu nhỏ lại nên tốc độ chậm đi"
+      ],
+      "answer": 2,
+      "why": "Khẩu từ f/3.5 xuống f/5.6 mất khoảng 1,4 stop. Ở chế độ A, máy có thể bù bằng tốc độ chậm hơn.",
+      "section": "Khi zoom vào"
+    },
+    {
+      "q": "Chụp phong cảnh ban ngày với ống kit, khẩu nào thường cho ảnh sắc nhất?",
+      "options": [
+        "f/8",
+        "f/3.5",
+        "f/22"
+      ],
+      "answer": 0,
+      "why": "Ống kit sắc nhất quanh f/5.6 đến f/8. Khép quá sâu thì ảnh mềm đi vì nhiễu xạ.",
+      "section": "Số f sắc nhất"
+    },
+    {
+      "q": "f/8 cho lượng sáng thế nào so với f/5.6?",
+      "options": [
+        "Gấp đôi",
+        "Bằng một phần tư",
+        "Bằng một nửa"
+      ],
+      "answer": 2,
+      "why": "f/5.6 và f/8 là hai mốc liền nhau, cách nhau 1 stop.",
+      "section": "Dãy số f chuẩn"
+    }
+  ],
+  "/blog/kien-thuc/chong-rung-ibis": [
+    {
+      "q": "Bạn gắn ống fix không có OSS lên A7C II. Chụp ảnh có chống rung không?",
+      "options": [
+        "Có, nhờ IBIS trên thân máy",
+        "Không, vì ống không có OSS",
+        "Chỉ có khi quay phim"
+      ],
+      "answer": 0,
+      "why": "IBIS dịch cảm biến để bù rung nên chạy với mọi ống."
+    },
+    {
+      "q": "Máy nào không có IBIS?",
+      "options": [
+        "ZV-E10",
+        "A7C II",
+        "A6700"
+      ],
+      "answer": 0,
+      "why": "ZV-E10 chỉ có chống rung điện tử khi quay. Khi chụp ảnh, máy dựa vào OSS của ống."
+    }
+  ],
+  "/blog/kien-thuc/oss": [
+    {
+      "q": "Bạn dùng A6400 và muốn chống rung khi chụp ảnh. Cần gì?",
+      "options": [
+        "Bật mức Active trong SteadyShot",
+        "Ống kính có chữ OSS trong tên",
+        "Ống kính bất kỳ, vì thân máy có IBIS"
+      ],
+      "answer": 1,
+      "why": "A6400 không có IBIS, nên OSS của ống là cách duy nhất để chống rung khi chụp ảnh."
+    },
+    {
+      "q": "Bạn lia máy theo xe chạy với ống tele có công tắc MODE. Chọn mức nào?",
+      "options": [
+        "MODE 1",
+        "Tắt ống kính",
+        "MODE 2"
+      ],
+      "answer": 2,
+      "why": "MODE 2 dành cho lúc lia máy theo chủ thể. MODE 1 là chống rung thông thường."
+    }
+  ],
+  "/blog/kien-thuc/dong-ong-kinh-g-va-g-master": [
+    {
+      "q": "Mã ống kết thúc bằng GM cho biết điều gì?",
+      "options": [
+        "Ống thuộc dòng G Master",
+        "Ống chỉ dùng cho APS-C",
+        "Ống có chống rung"
+      ],
+      "answer": 0,
+      "why": "GM là G Master, dòng cao nhất. Chống rung được ghi bằng chữ OSS."
+    },
+    {
+      "q": "Trong tên FE 20-70mm F4 G, chữ FE nghĩa là gì?",
+      "options": [
+        "Ống làm cho full-frame",
+        "Ống làm cho APS-C",
+        "Ống có khẩu cố định"
+      ],
+      "answer": 0,
+      "why": "FE là ống cho full-frame, E là ống cho APS-C."
+    }
+  ],
+  "/blog/kien-thuc/do-phan-giai-va-toc-do-khung-hinh-video": [
+    {
+      "q": "Bạn quay 25p. Tốc độ màn trập nào hợp với quy tắc dễ nhớ?",
+      "options": [
+        "1/25 giây",
+        "1/200 giây",
+        "1/50 giây"
+      ],
+      "answer": 2,
+      "why": "Tốc độ màn trập khoảng 1/(2 × tốc độ khung hình): 2 × 25 = 50."
+    },
+    {
+      "q": "Máy mua ở Việt Nam không thấy mục 24p. Làm gì?",
+      "options": [
+        "Đổi NTSC/PAL Selector sang NTSC",
+        "Đổi File Format sang XAVC S 4K",
+        "Đổi sang thẻ nhớ tốc độ cao hơn"
+      ],
+      "answer": 0,
+      "why": "Máy bán ở Việt Nam mặc định PAL nên có 25p, 50p, 100p. 24p và 30p nằm ở NTSC."
+    }
+  ],
+  "/blog/den-led-nhap-nhay-khi-quay-video": [
+    {
+      "q": "Bạn quay 25p ở quán cà phê, hình có sọc. Đặt tốc độ nào trước?",
+      "options": [
+        "1/50 giây",
+        "1/125 giây",
+        "1/250 giây"
+      ],
+      "answer": 0,
+      "why": "1/50 giây dài đúng hai chu kỳ của đèn 100 Hz, nên độ sáng được trung bình hóa.",
+      "section": "Tốc độ tránh sọc"
+    },
+    {
+      "q": "Trên ZV-E10, chế độ nào cho bạn chọn thẳng tốc độ màn trập khi quay?",
+      "options": [
+        "Aperture Priority",
+        "Program Auto",
+        "Shutter Priority"
+      ],
+      "answer": 2,
+      "why": "ZV-E10 không có mục chống nhấp nháy, nên cách chắc nhất là tự đặt tốc độ.",
+      "section": "Trên ZV-E10 và A6400"
+    },
+    {
+      "q": "Trên A7C II, bạn cần giảm sọc khi quay video. Bật mục nào?",
+      "options": [
+        "Anti-flicker Shoot",
+        "Silent Mode",
+        "Var. Shutter"
+      ],
+      "answer": 2,
+      "why": "Anti-flicker Shoot chỉ áp dụng cho ảnh tĩnh. Var. Shutter dùng cho cả ảnh lẫn video.",
+      "section": "Trên A7C II"
+    }
+  ],
+  "/blog/kien-thuc/chong-rung-dien-tu": [
+    {
+      "q": "Bạn đi bộ quay vlog bằng ZV-E10. Mức SteadyShot nào hợp nhất?",
+      "options": [
+        "Tiêu chuẩn",
+        "Chủ động (Active)",
+        "Tắt"
+      ],
+      "answer": 1,
+      "why": "Mức Chủ động thêm chống rung điện tử, bù tốt khi vừa đi vừa quay."
+    },
+    {
+      "q": "Bật mức Chủ động thì phải chấp nhận điều gì?",
+      "options": [
+        "Góc nhìn hẹp đi vì khung bị cắt",
+        "Màn trập bị khóa ở 1/50 giây",
+        "Phải lấy nét tay khi đang quay"
+      ],
+      "answer": 0,
+      "why": "Máy cắt bớt viền khung để dịch vùng ảnh, nên dùng ống góc rộng khi quay vlog."
+    }
+  ],
+  "/blog/active-steadyshot-cat-bao-nhieu-khung-hinh": [
+    {
+      "q": "Bạn đặt ZV-E10 trên chân máy để quay. SteadyShot nên để mức nào?",
+      "options": [
+        "Off",
+        "Active",
+        "Standard"
+      ],
+      "answer": 0,
+      "why": "Sony khuyên tắt SteadyShot khi dùng chân máy. Tắt đi cũng giữ trọn góc quay.",
+      "section": "Đường đi tới SteadyShot"
+    },
+    {
+      "q": "Trên A7C II, mức nào làm góc quay hẹp nhất?",
+      "options": [
+        "Active",
+        "Standard",
+        "Dynamic active"
+      ],
+      "answer": 2,
+      "why": "Dynamic active cắt và phóng pixel, nên góc quay hẹp hơn cả Active.",
+      "section": "Dynamic active"
+    },
+    {
+      "q": "Mức Active không chọn được dù máy có tính năng này. Kiểm tra gì?",
+      "options": [
+        "Cân bằng trắng có đang là Auto không",
+        "Ống kính có đang ở tiêu cự ngắn nhất không",
+        "Tốc độ khung hình có đang là 100p hoặc 120p không"
+      ],
+      "answer": 2,
+      "why": "Active và Dynamic active không chọn được ở 120p hoặc 100p.",
+      "section": "Khi không chọn được Active"
+    }
+  ],
+  "/blog/quay-cham-tua-nhanh-bang-s-and-q": [
+    {
+      "q": "Trên ZV-E10, bạn đặt Frame Rate 100fps và Record Setting 25p. Hình phát thế nào?",
+      "options": [
+        "Nhanh 4 lần",
+        "Chậm 2 lần",
+        "Chậm 4 lần"
+      ],
+      "answer": 2,
+      "why": "Tốc độ phát bằng Record Setting chia Frame Rate: 25 chia 100 là một phần tư.",
+      "section": "Bảng tốc độ phát"
+    },
+    {
+      "q": "Bạn quay chậm 100fps và thấy hình tối. Vì sao?",
+      "options": [
+        "Màn trập phải nhanh hơn khi quay nhiều khung",
+        "S&Q tự khép khẩu để giữ vùng nét",
+        "File 25p luôn tối hơn file 50p"
+      ],
+      "answer": 0,
+      "why": "Sony khuyên mở khẩu rộng hơn hoặc đặt ISO cao hơn khi quay chậm.",
+      "section": "Giới hạn 120fps, 100fps"
+    },
+    {
+      "q": "Bạn muốn tua nhanh cảnh mây trôi. Đặt Frame Rate thế nào so với Record Setting?",
+      "options": [
+        "Cao hơn",
+        "Thấp hơn",
+        "Bằng nhau"
+      ],
+      "answer": 1,
+      "why": "Quay ít khung hơn số khung phát thì hình tua nhanh, ví dụ 1fps với 25p là nhanh 25 lần.",
+      "section": "Chọn chế độ S&Q"
+    }
+  ],
+  "/blog/proxy-recording-tren-sony": [
+    {
+      "q": "Vì sao nên bật Proxy Recording trước khi quay 4K để gửi sang điện thoại?",
+      "options": [
+        "File proxy có màu đẹp hơn file gốc",
+        "File proxy thay cho file gốc nên đỡ tốn thẻ",
+        "File proxy nhẹ, dễ chuyển sang điện thoại"
+      ],
+      "answer": 2,
+      "why": "Proxy là bản nhẹ ghi song song. Trên A6400, clip 4K chỉ gửi được bản proxy.",
+      "section": "Gửi sang điện thoại"
+    },
+    {
+      "q": "ZV-E10 đang quay XAVC S HD ở 100p. Proxy có được ghi không?",
+      "options": [
+        "Không",
+        "Có, ở 1280×720",
+        "Có, ở 4K"
+      ],
+      "answer": 0,
+      "why": "Tổ hợp XAVC S HD với 120p hoặc 100p không ghi proxy.",
+      "section": "Khi không ghi proxy"
+    },
+    {
+      "q": "Bạn xóa một clip có dấu (Proxy) trên máy. Điều gì xảy ra?",
+      "options": [
+        "Cả file gốc lẫn proxy đều bị xóa",
+        "Chỉ proxy bị xóa, file gốc còn lại",
+        "Chỉ file gốc bị xóa, proxy còn lại"
+      ],
+      "answer": 0,
+      "why": "Máy xử lý cả hai file cùng lúc, không tách riêng được.",
+      "section": "Xóa và bảo vệ clip"
+    }
+  ],
+  "/blog/dung-may-sony-lam-webcam-qua-usb": [
+    {
+      "q": "Bạn cắm cáp USB rồi mới bật nguồn ZV-E10, USB Streaming không chạy. Sửa thế nào?",
+      "options": [
+        "Giữ cáp, chuyển máy sang chụp ảnh tĩnh",
+        "Rút cáp, chạy USB Streaming trong menu rồi cắm lại",
+        "Giữ cáp, tắt rồi bật lại ứng dụng họp"
+      ],
+      "answer": 1,
+      "why": "ZV-E10 không chạy được USB Streaming nếu bật nguồn khi cáp đang cắm.",
+      "section": "Bật trên ZV-E10"
+    },
+    {
+      "q": "A7C II chỉ xuất được 720p vào máy tính. Nguyên nhân có thể là gì?",
+      "options": [
+        "Picture Profile đang bật",
+        "Máy tính cắm ở cổng USB 2.0",
+        "Movie Rec During Streaming đang bật"
+      ],
+      "answer": 1,
+      "why": "Muốn 4K hoặc 1080p thì cần cổng USB 3.2 (5 Gbps).",
+      "section": "Độ phân giải"
+    },
+    {
+      "q": "Trên ZV-E10, khi nào cần chỉnh nét và phơi sáng cho buổi họp?",
+      "options": [
+        "Trong menu, lúc đang stream",
+        "Trước khi chạy USB Streaming",
+        "Sau khi buổi họp bắt đầu"
+      ],
+      "answer": 1,
+      "why": "Khi đang stream, ZV-E10 không mở được menu.",
+      "section": "Kiểm trước khi họp"
+    }
+  ],
+  "/blog/back-button-af": [
+    {
+      "q": "Đã gán AF On nhưng nửa cò vẫn lấy nét. Quên bước nào?",
+      "options": [
+        "Bật SteadyShot",
+        "Tắt AF w/ shutter",
+        "Chuyển sang lấy nét tay"
+      ],
+      "answer": 1,
+      "why": "AF w/ shutter còn bật thì nút chụp vẫn gánh cả hai việc.",
+      "section": "Cài trên A6400"
+    },
+    {
+      "q": "Lấy nét bằng ngón cái có ích nhất khi nào?",
+      "options": [
+        "Khi quay phim và cần Tracking bám người",
+        "Khi đặt máy trên chân máy và hẹn giờ",
+        "Khi lấy nét trước, bố cục lại rồi mới bấm"
+      ],
+      "answer": 2,
+      "why": "Nút chụp không còn làm nét đổi khi bạn chạm nhẹ để giữ bố cục.",
+      "section": "Khi nào nên dùng"
+    },
+    {
+      "q": "Phím Tracking On hoạt động thế nào?",
+      "options": [
+        "Giữ thì máy bám chủ thể, nhả thì về cài đặt cũ",
+        "Bấm một lần để bám, bấm lần nữa để tắt",
+        "Bấm thì đổi hẳn Chế độ lấy nét sang AF-C"
+      ],
+      "answer": 0,
+      "why": "Khi giữ phím, máy tạm chuyển sang AF liên tục và Tracking. Nhả ra thì trở về như trước.",
+      "section": "Phím Tracking On"
+    }
+  ],
+  "/blog/panning-tren-sony": [
+    {
+      "q": "Ảnh lia có chủ thể nét nhưng nền gần như không nhòe. Chỉnh gì?",
+      "options": [
+        "Hạ tốc độ một nấc",
+        "Tăng tốc độ một nấc",
+        "Bù sáng dương"
+      ],
+      "answer": 0,
+      "why": "Tốc độ quá nhanh thì nền không kịp thành vệt.",
+      "section": "Lỗi hay gặp"
+    },
+    {
+      "q": "Tốc độ khởi điểm nào hợp để lia theo xe máy trong phố?",
+      "options": [
+        "1/1000 giây",
+        "1/4 giây",
+        "1/125 giây"
+      ],
+      "answer": 2,
+      "why": "Bắt đầu ở 1/125 giây rồi hạ dần tới 1/60 giây để vệt nền dài hơn.",
+      "section": "Tốc độ khởi điểm"
+    },
+    {
+      "q": "Động tác lia nào giúp chủ thể ít bị nhòe theo chiều dọc?",
+      "options": [
+        "Đứng yên thân người, xoay nhanh cổ tay",
+        "Xoay thân từ hông, khuỷu tay ép sát",
+        "Duỗi thẳng tay, dừng lại ngay khi bấm"
+      ],
+      "answer": 1,
+      "why": "Cổ tay dễ làm máy lệch lên xuống. Sau khi bấm vẫn phải lia tiếp.",
+      "section": "Động tác lia máy"
+    }
+  ],
+  "/blog/phoi-sang-dai-tren-sony": [
+    {
+      "q": "Cảnh cần 1/60 giây. Gắn ND8 (giảm 3 stop) thì phơi khoảng bao lâu?",
+      "options": [
+        "1/20 giây",
+        "1/8 giây",
+        "1 giây"
+      ],
+      "answer": 1,
+      "why": "Mỗi stop nhân đôi thời gian: 1/60 thành 1/30, 1/15, rồi khoảng 1/8 giây.",
+      "section": "Kính lọc ND"
+    },
+    {
+      "q": "Bạn lấy nét xong trên chân máy, sắp phơi 15 giây. Bước nào giữ nét không trôi?",
+      "options": [
+        "Chuyển sang MF",
+        "Để AF-C",
+        "Bật SteadyShot"
+      ],
+      "answer": 0,
+      "why": "Để AF bật thì máy có thể tìm nét lại giữa các khung. SteadyShot nên tắt trên chân máy.",
+      "section": "Lấy nét"
+    },
+    {
+      "q": "Chụp xong khung 20 giây, máy không cho chụp tiếp thêm 20 giây nữa. Vì sao?",
+      "options": [
+        "Máy đang phơi khung tối để giảm nhiễu",
+        "Máy đang ghi file RAW lớn vào thẻ",
+        "BULB cần nghỉ giữa hai lần chụp"
+      ],
+      "answer": 0,
+      "why": "Giảm nhiễu phơi sáng dài tốn thêm đúng thời gian phơi. Tắt khi thử bố cục.",
+      "section": "Giảm nhiễu phơi sáng dài"
+    }
+  ],
+  "/blog/chong-anh": [
+    {
+      "q": "Khung khuôn là người trên nền trắng. Muốn họa tiết hiện trong phần tối của người, chọn chế độ nào?",
+      "options": [
+        "Multiply",
+        "Normal",
+        "Screen"
+      ],
+      "answer": 2,
+      "why": "Screen làm sáng vùng tối, nên họa tiết sáng lộ ra ở đó còn nền trắng giữ nguyên.",
+      "section": "Ghép hai lớp"
+    },
+    {
+      "q": "Vì sao hai khung đều sáng thì ghép ra ảnh nhạt?",
+      "options": [
+        "Không có mảng tối cho khung kia lộ vào",
+        "Hai khung chụp ở hai tiêu cự khác nhau",
+        "Hai khung đều chụp RAW nên màu nhạt"
+      ],
+      "answer": 0,
+      "why": "Ảnh chồng dựa vào độ sáng, một khung cần mảng tối lớn.",
+      "section": "Cách hoạt động"
+    },
+    {
+      "q": "Cài đặt nào giữ hai khung cùng tông màu để dễ ghép?",
+      "options": [
+        "Cân bằng trắng tự động",
+        "Cân bằng trắng cố định",
+        "Đo sáng Trung bình toàn màn hình"
+      ],
+      "answer": 1,
+      "why": "AWB có thể cho hai khung hai tông màu khác nhau.",
+      "section": "Khung 2: họa tiết"
+    }
+  ],
+  "/blog/body-ev-vs-flash-ev-sony-flash-ttl": [
+    {
+      "q": "Bạn muốn nền tối đi mà lượng flash trên mặt không đổi. Đặt Exp.comp.set thế nào rồi bù âm?",
+      "options": [
+        "Ambient only",
+        "Ambient&flash",
+        "Không cần đặt, chỉnh Flash Comp."
+      ],
+      "answer": 0,
+      "why": "Ambient only chỉ áp bù sáng cho ánh sáng môi trường.",
+      "section": "Bù sáng: Exp.comp.set"
+    },
+    {
+      "q": "Mặt người bị flash làm chói, nền đang đẹp. Chỉnh gì?",
+      "options": [
+        "Bù sáng thân máy âm",
+        "Tăng ISO",
+        "Giảm Flash Comp."
+      ],
+      "answer": 2,
+      "why": "Flash Comp. chỉ đổi lượng sáng flash, không đổi nền.",
+      "section": "Bù flash"
+    },
+    {
+      "q": "Dùng flash Sony trên ZV-E10, tốc độ nào còn đồng bộ được?",
+      "options": [
+        "1/250 giây",
+        "1/125 giây",
+        "1/500 giây"
+      ],
+      "answer": 1,
+      "why": "Tốc độ đồng bộ là 1/160 giây, cần giữ ở mức đó hoặc chậm hơn.",
+      "section": "Đồng bộ 1/160 s"
+    }
+  ],
+  "/blog/kien-thuc/dong-bo-man-sau": [
+    {
+      "q": "Ảnh flash tốc chậm có vệt nằm phía trước, người trông như đi lùi. Đổi gì?",
+      "options": [
+        "Chế độ flash sang Đồng bộ sau",
+        "Chế độ flash sang Fill-flash",
+        "Tốc độ màn trập xuống chậm hơn nữa"
+      ],
+      "answer": 0,
+      "why": "Đồng bộ sau cho flash nổ ở cuối, nên vệt nằm phía sau chủ thể."
+    },
+    {
+      "q": "Khi nào đồng bộ màn trước và màn sau cho ảnh gần như giống nhau?",
+      "options": [
+        "Khi tốc độ nhanh",
+        "Khi tốc độ chậm và người chuyển động",
+        "Khi dùng đèn nền màu"
+      ],
+      "answer": 0,
+      "why": "Khác biệt chỉ lộ ra khi tốc độ chậm và chủ thể chuyển động."
+    }
+  ],
+  "/blog/dong-bo-man-sau-voi-flash": [
+    {
+      "q": "Điểm xuất phát nào hợp để có vệt chuyển động với Rear Sync?",
+      "options": [
+        "1/160 giây, f/2.8, ISO 100",
+        "1/8 giây, f/5.6, ISO 400",
+        "1/500 giây, f/8, ISO 800"
+      ],
+      "answer": 1,
+      "why": "Vệt cần tốc độ chậm, khoảng 1/15 đến 1/4 giây.",
+      "section": "Tốc độ, khẩu, ISO"
+    },
+    {
+      "q": "Chủ thể sáng chói, nền tối, ảnh trông giả. Làm theo thứ tự nào?",
+      "options": [
+        "Tăng flash trước, rồi đo nền",
+        "Đo nền trước, rồi chỉnh mức flash",
+        "Tắt flash và tăng tốc độ"
+      ],
+      "answer": 1,
+      "why": "Nền đúng mức trước, sau đó chỉnh flash để chủ thể nổi lên mà không chói.",
+      "section": "Cân flash với nền"
+    },
+    {
+      "q": "Bạn kéo máy theo người đang nhảy. Khi nào mới được hạ máy?",
+      "options": [
+        "Ngay khi bấm nút",
+        "Sau khi flash nổ xong",
+        "Trước khi màn trập đóng"
+      ],
+      "answer": 1,
+      "why": "Với Rear Sync, flash nổ ở cuối. Hạ máy sớm thì chủ thể không đóng băng đúng chỗ.",
+      "section": "Giữ máy tới khi flash nổ"
+    }
+  ]
+}
