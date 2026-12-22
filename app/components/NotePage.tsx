@@ -3,6 +3,8 @@ import { wiki } from "@/app/content";
 import { BackLink } from "@/app/components/BackLink";
 import { Markdown } from "@/app/components/Markdown";
 import type { Place } from "@/lib/blog";
+import { PhotoSim } from "@/app/components/PhotoSim";
+import { SIMS } from "@/lib/sim";
 import { LessonQuiz } from "@/app/components/LessonQuiz";
 import { quizOf } from "@/lib/quizzes";
 import { CourseNav } from "@/app/components/CourseNav";
@@ -36,6 +38,7 @@ export function NotePage({ note, back, course }: { note: Knowledge; back: { href
 
         {course?.place && (
           <div className="mb-12 max-w-article">
+            {SIMS[course.href] && <PhotoSim kind={SIMS[course.href]} />}
             {course.place.n && <LessonQuiz href={course.href} questions={quizOf(course.href)} />}
             <CourseNav href={course.href} place={course.place} />
           </div>

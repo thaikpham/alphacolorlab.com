@@ -9,6 +9,16 @@ const articles = JSON.parse(readFileSync(new URL('../data/articles.json', import
 const figures = articles.flatMap(allBlocks).filter((b: { t: string }) => b.t === 'figure')
 const lf = (s: string) => s.replace(/\r\n/g, '\n')
 
+test('lớp tranh mô phỏng: khớp lần dựng lại, không chữ, không gradient', async () => {
+  const layers = (await import(new URL('../sim.mjs', DIR).href)).default as Record<string, () => string>
+  assert.deepEqual(readdirSync(new URL('../public/sim/', import.meta.url)).sort(), Object.keys(layers).map((n) => `${n}.svg`).sort())
+  for (const [name, make] of Object.entries(layers)) {
+    const svg = lf(make())
+    assert.ok(lf(readFileSync(new URL(`../public/sim/${name}.svg`, import.meta.url), 'utf8')) === svg, `${name}: npm run illustrations`)
+    assert.doesNotMatch(svg, /NaN|undefined|Gradient|<text|<script/)
+  }
+})
+
 test('hình minh họa: SVG khớp lần dựng lại và đúng luật vẽ', async (t) => {
   assert.ok(names.length > 0)
   for (const name of names) {

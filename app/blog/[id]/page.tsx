@@ -1,5 +1,10 @@
 import { notFound } from "next/navigation";
 import { list, byId, posts, blocksOf, placeOf, prerequisitesOf, type Block } from "@/lib/blog";
+import { PhotoSim } from "@/app/components/PhotoSim";
+import { SIMS } from "@/lib/sim";
+import { PhotoCheck } from "@/app/components/PhotoCheck";
+import practiceData from "@/data/practice.json" with { type: "json" };
+import type { Practice } from "@/lib/practice";
 import { LessonQuiz } from "@/app/components/LessonQuiz";
 import { quizOf } from "@/lib/quizzes";
 import { CourseNav } from "@/app/components/CourseNav";
@@ -92,6 +97,9 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
   // Vị trí trong giáo trình: quiz của bài chính, rồi thẻ "Giáo trình" (đã học, bài tiếp) đứng ngay sau thân bài
   const place = placeOf(`/blog/${article.id}`);
 
+  const sim = SIMS[`/blog/${article.id}`];
+  const practice = (practiceData as Record<string, Practice>)[article.id];
+
   // Ô "Cần biết trước" mở đầu cột đọc, thẳng mép với thân bài
   const needs = prerequisitesOf(article);
   const before = needs.length > 0 && <Prerequisites items={needs} />;
@@ -99,6 +107,8 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ id:
   // Phần sau thân bài, dùng chung cho mọi bản
   const after = (
     <>
+      {sim && <PhotoSim kind={sim} />}
+      {practice && <PhotoCheck practice={practice} />}
       {place?.n && <LessonQuiz href={`/blog/${article.id}`} questions={quizOf(`/blog/${article.id}`)} />}
       {place && <CourseNav href={`/blog/${article.id}`} place={place} />}
 

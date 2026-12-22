@@ -1,0 +1,105 @@
+{
+  "che-do-a-cho-ngay-dau": {
+    "task": "Chụp một chủ thể đứng yên ở chế độ A, cầm máy trên tay. Chọn ảnh đẹp nhất để kiểm.",
+    "checks": [
+      { "t": "program", "is": [3], "label": "Chụp ở chế độ A", "fix": "Đưa máy về Aperture Priority rồi chụp lại." },
+      { "t": "handheld", "label": "Tốc độ đủ nhanh để cầm tay", "fix": "Mở khẩu lớn hơn hoặc tăng ISO để máy chọn tốc độ nhanh hơn." }
+    ]
+  },
+  "anh-mo-vi-rung-tay": {
+    "task": "Chụp chân dung một người đang ngồi, cầm máy trên tay.",
+    "checks": [
+      { "t": "handheld", "label": "Tốc độ đủ nhanh so với tiêu cự", "fix": "Dùng tốc độ nhanh hơn 1 chia tiêu cự tương đương." },
+      { "t": "shutter", "max": 0.008, "label": "Tốc độ từ 1/125 giây trở lên", "fix": "Người ngồi vẫn cử động nhẹ. Tăng ISO để giữ 1/125 giây." }
+    ]
+  },
+  "anh-toi-anh-chay-bu-sang": {
+    "task": "Chụp một cảnh máy hay đo sai, như đồ trắng trên nền trắng hoặc đồ đen trên nền đen, rồi bù sáng cho đúng.",
+    "checks": [
+      { "t": "bias", "is": "any", "label": "Có dùng bù sáng", "fix": "Bù dương với cảnh trắng, bù âm với cảnh đen, bắt đầu từ 0,7 EV." },
+      { "t": "bright", "max": 0.02, "label": "Vùng cháy trắng dưới 2% khung", "fix": "Giảm bù sáng rồi chụp lại." },
+      { "t": "dark", "max": 0.1, "label": "Vùng đen kịt dưới 10% khung", "fix": "Tăng bù sáng một chút nếu cảnh không vốn đen." }
+    ]
+  },
+  "chon-metering-mode": {
+    "task": "Chụp một người đứng ngược sáng bằng đo sáng Điểm, vòng đo nằm trên mặt.",
+    "checks": [
+      { "t": "metering", "is": [3], "label": "Đo sáng Điểm", "fix": "Đổi Chế độ đo sáng sang Điểm. ZV-E10 chỉ đo ở giữa khung, nên khóa phơi sáng trước khi bố cục lại." }
+    ]
+  },
+  "che-do-m-ba-buoc": {
+    "task": "Chụp một cảnh tĩnh trong nhà ở chế độ M, chọn khẩu, tốc rồi ISO.",
+    "checks": [
+      { "t": "program", "is": [1], "label": "Chụp ở chế độ M", "fix": "Đưa máy về Manual Exposure rồi chụp lại." },
+      { "t": "bright", "max": 0.03, "label": "Không cháy trắng mảng lớn", "fix": "Giảm ISO cho thước M.M. về gần 0." },
+      { "t": "dark", "max": 0.25, "label": "Không tối đen mảng lớn", "fix": "Tăng ISO cho thước M.M. về gần 0." }
+    ]
+  },
+  "xoa-phong-voi-ong-kit": {
+    "task": "Chụp một người đứng xa nền, đứng gần người và zoom về tiêu cự dài.",
+    "checks": [
+      { "t": "focal", "min": 60, "label": "Tiêu cự dài, tương đương từ 60mm", "fix": "Lùi lại rồi zoom về đầu dài nhất của ống." },
+      { "t": "aperture", "max": 5.6, "label": "Khẩu mở lớn, f/5.6 trở xuống", "fix": "Ở chế độ A, xoay để số f nhỏ nhất." },
+      { "t": "handheld", "label": "Tốc độ đủ nhanh để cầm tay", "fix": "Tăng ISO, vì tiêu cự dài làm rung tay lộ rõ hơn." }
+    ]
+  },
+  "chup-silhouette-tren-sony": {
+    "task": "Chụp một người trước trời hoàng hôn hoặc cửa sổ sáng, để người thành bóng đen.",
+    "checks": [
+      { "t": "dark", "min": 0.03, "label": "Có mảng đen của chủ thể", "fix": "Bù âm thêm, và đặt chủ thể giữa bạn và nguồn sáng." },
+      { "t": "bright", "max": 0.05, "label": "Trời còn màu, ít cháy trắng", "fix": "Bù âm thêm, hoặc đo sáng Điểm vào vùng trời cạnh mặt trời." },
+      { "t": "wb", "label": "Cân bằng trắng cố định", "fix": "Chọn Daylight hoặc Cloudy thay cho AWB." }
+    ]
+  },
+  "san-mau-va-lop-canh-30-phut": {
+    "task": "Chọn một ảnh trong bài săn màu, có một màu chiếm phần lớn khung.",
+    "checks": [
+      { "t": "wb", "label": "Cân bằng trắng cố định", "fix": "Chọn Ánh sáng ban ngày thay cho AWB để màu không bị kéo về trung tính." },
+      { "t": "handheld", "label": "Tốc độ đủ nhanh để cầm tay", "fix": "Mở khẩu lớn hơn hoặc tăng ISO." }
+    ]
+  },
+  "khi-nao-roi-awb": {
+    "task": "Chụp trong phòng có đèn vàng, dùng Nhiệt độ màu hoặc Custom.",
+    "checks": [
+      { "t": "wb", "label": "Đã rời AWB", "fix": "Trong Cân bằng trắng, chọn C.Temp./Filter hoặc Custom 1 đến 3." }
+    ]
+  },
+  "chup-pho-dem-den-neon-bien-led": {
+    "task": "Chụp một biển neon hoặc biển LED trên phố lúc trời tối.",
+    "checks": [
+      { "t": "bias", "is": "minus", "label": "Có bù sáng âm", "fix": "Bắt đầu từ −1.0 EV rồi chụp thử." },
+      { "t": "bright", "max": 0.03, "label": "Biển ít cháy trắng", "fix": "Giảm bù sáng thêm, hoặc đổi đo sáng sang Highlight." },
+      { "t": "handheld", "label": "Tốc độ đủ nhanh để cầm tay", "fix": "Tăng ISO hoặc mở khẩu lớn hơn." }
+    ]
+  },
+  "so-f-tren-ong-kit": {
+    "task": "Chụp phong cảnh ban ngày ở số f sắc nhất của ống kit.",
+    "checks": [
+      { "t": "aperture", "min": 5.6, "max": 8, "label": "Khẩu từ f/5.6 đến f/8", "fix": "Ở chế độ A, chọn f/8 khi chụp phong cảnh ban ngày." },
+      { "t": "handheld", "label": "Tốc độ đủ nhanh để cầm tay", "fix": "Tăng ISO nếu khép khẩu làm tốc độ chậm lại." }
+    ]
+  },
+  "panning-tren-sony": {
+    "task": "Lia máy theo một xe đạp hoặc xe máy, rồi chọn khung chủ thể rõ nhất.",
+    "checks": [
+      { "t": "program", "is": [4, 1], "label": "Chụp ở chế độ S hoặc M", "fix": "Chọn Shutter Priority để tự đặt tốc độ." },
+      { "t": "shutter", "min": 0.004, "max": 0.0667, "label": "Tốc độ từ 1/250 đến 1/15 giây", "fix": "Xe máy bắt đầu ở 1/125 giây, xe đạp ở 1/60 giây." }
+    ]
+  },
+  "phoi-sang-dai-tren-sony": {
+    "task": "Đặt máy trên chân máy, chụp vệt đèn xe hoặc mặt nước.",
+    "checks": [
+      { "t": "program", "is": [1], "label": "Chụp ở chế độ M", "fix": "Đưa máy về Manual Exposure." },
+      { "t": "shutter", "min": 0.5, "label": "Phơi từ 1/2 giây trở lên", "fix": "Vệt đèn xe cần 5 đến 15 giây, thác nước cần 1/2 đến 2 giây." },
+      { "t": "iso", "max": 200, "label": "ISO thấp, 200 trở xuống", "fix": "Đặt ISO 100 để ít nhiễu và phơi được lâu hơn." },
+      { "t": "aperture", "min": 8, "max": 11, "label": "Khẩu từ f/8 đến f/11", "fix": "Khép về f/8 đến f/11 để vùng nét sâu." }
+    ]
+  },
+  "dong-bo-man-sau-voi-flash": {
+    "task": "Chụp một người chuyển động bằng flash với Rear Sync.",
+    "checks": [
+      { "t": "flash", "label": "Flash có nổ", "fix": "Gắn flash, chờ sạc đầy, rồi chọn Rear Sync trong Flash Mode." },
+      { "t": "shutter", "min": 0.0667, "max": 0.25, "label": "Tốc độ từ 1/15 đến 1/4 giây", "fix": "Tốc độ nhanh hơn thì không đủ thời gian để có vệt." }
+    ]
+  }
+}

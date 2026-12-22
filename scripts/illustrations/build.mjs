@@ -30,5 +30,13 @@ for (const f of files) {
     failed++;
   }
 }
+const simDir = join(root, "public", "sim");
+mkdirSync(simDir, { recursive: true });
+for (const [name, make] of Object.entries((await import("./sim.mjs")).default)) {
+  if (filters.length && !filters.some((x) => `sim/${name}`.includes(x))) continue;
+  writeFileSync(join(simDir, `${name}.svg`), make());
+  console.log(`ok   sim/${name}.svg`);
+  built++;
+}
 console.log(`${built} hình${failed ? `, ${failed} lỗi` : ""}`);
 if (failed) process.exit(1);
