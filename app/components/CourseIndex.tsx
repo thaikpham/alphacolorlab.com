@@ -87,6 +87,15 @@ export function CourseTree({ chapters }: { chapters: Chapter[] }) {
           );
         })}
       </ol>
+      {learned.length > 0 && (
+        <Link
+          href="/blog/tien-do"
+          aria-current={pathname === "/blog/tien-do" ? "page" : undefined}
+          className={`mt-4 flex min-h-11 items-center rounded-control px-3 py-2 text-subhead text-label transition-colors duration-micro ease-ios hover:bg-fill ${pathname === "/blog/tien-do" ? "bg-fill font-semibold" : ""}`}
+        >
+          {blog.transfer.title}
+        </Link>
+      )}
     </nav>
   );
 }

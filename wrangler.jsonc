@@ -24,6 +24,11 @@
   "images": {
     "binding": "IMAGES"
   },
+  // Thống kê ẩn danh của giáo trình (lib/stats.ts, app/stats/route.ts). Đang tắt: deploy lỗi nếu tài khoản chưa bật Analytics Engine.
+  // Bật: vào Workers & Pages › Analytics Engine trên dash.cloudflare.com, bỏ chú thích khối dưới và đổi STATS_ON thành true, rồi deploy.
+  // "analytics_engine_datasets": [
+  //   { "binding": "COURSE_STATS", "dataset": "alphacolorlab_course" }
+  // ],
   "observability": {
     "enabled": true
   }

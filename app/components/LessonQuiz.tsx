@@ -1,8 +1,9 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { blog } from "@/app/content";
 import { questionId, recordAnswer, recordPass, useQuiz, type Question } from "@/lib/quiz";
+import { track } from "@/lib/stats";
 import { Button } from "./Button";
 import { InfoTip } from "./InfoTip";
 import { LearnedCircle } from "./PathSteps";
@@ -23,6 +24,8 @@ export function LessonQuiz({ href, questions }: { href: string; questions: Quest
   const finished = rights === questions.length;
   const folded = passed && !open && !graded;
 
+  useEffect(() => track({ e: "open", h: href }), [href]);
+
   const grade = () => {
     const next: Record<number, Verdict> = {};
     questions.forEach((q, i) => {
@@ -30,9 +33,13 @@ export function LessonQuiz({ href, questions }: { href: string; questions: Quest
       const right = picks[i] === q.options[q.answer];
       next[i] = right ? "right" : "wrong";
       recordAnswer(questionId(href, q.q), right);
+      if (!right) track({ e: "miss", h: href, q: i });
     });
     setVerdicts(next);
-    if (questions.every((_, i) => next[i] === "right")) recordPass(href);
+    if (questions.every((_, i) => next[i] === "right")) {
+      recordPass(href);
+      track({ e: "pass", h: href });
+    }
   };
 
   return (

@@ -16,6 +16,7 @@
     "check:sources": "node --experimental-strip-types scripts/check-sources.ts",
     "illustrations": "node scripts/illustrations/build.mjs",
     "decode:scan": "node --experimental-strip-types scripts/decode-scan.ts",
+    "stats": "node --experimental-strip-types scripts/stats.ts",
     "lighthouse": "node scripts/lighthouse.mjs",
     "qr": "node --experimental-strip-types scripts/gen-qr.mts",
     "cf:build": "opennextjs-cloudflare build",

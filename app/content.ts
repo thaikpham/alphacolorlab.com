@@ -802,6 +802,19 @@ export const help = {
           a: "Blog là một giáo trình 9 chặng, đi từ ngày đầu cầm máy tới phơi sáng, lấy nét, bố cục, màu sắc, ánh sáng khó, thông số máy, quay phim và kỹ thuật nâng cao. Bấm Bắt đầu ở đầu trang Blog để mở bài đầu tiên. Bài nào cần kiến thức khác thì ghi ở ô Cần biết trước đầu bài. Danh sách kiểm trong bài tick được khi bạn làm theo. Cuối mỗi bài chính có vài câu hỏi, trả lời đúng hết thì bài được tính là đã học. Câu từng trả lời sai hiện lại ở phần Ôn tập sau 1, 3 và 7 ngày. Cuối mỗi chặng có bài kiểm tối đa 10 câu. Nút Học tiếp luôn đưa bạn tới bài chính đầu tiên chưa học. Tiến độ và dấu tick chỉ lưu trên trình duyệt này.",
         },
         {
+          q: "Phần Thử ngay và Thực hành trong bài dùng thế nào?",
+          a: "Thử ngay là tranh mô phỏng: kéo khẩu độ, tốc độ, ISO hoặc nhiệt độ màu để thấy ảnh đổi, kèm một nhiệm vụ nhỏ. Thực hành là phần chấm ảnh bạn chụp: chọn file JPEG gốc hoặc ARW, trang đọc thông số và vùng sáng tối rồi báo tiêu chí nào đạt. Ảnh chỉ được đọc trên máy của bạn, không gửi đi và không lưu. Hai phần này không bắt buộc để được tính là đã học.",
+        },
+        {
+          q: "Học trên điện thoại rồi học tiếp trên máy tính được không?",
+          link: { href: "/blog/tien-do", label: "Mang tiến độ sang máy khác" },
+          a: "Được. Mở trang Mang tiến độ sang máy khác, bấm Chép link tiến độ rồi mở link đó trên máy kia và bấm Gộp vào máy này. Bài đã học, câu cần ôn và dấu tick được gộp thêm, không xóa gì đang có. Hai máy không tự đồng bộ.",
+        },
+        {
+          q: "Trang có theo dõi việc học của tôi không?",
+          a: "Trang không biết ai đang học. Thống kê của giáo trình, khi được bật, chỉ đếm số lần mở một bài, số lần sai một câu và số lần đạt quiz, không kèm tài khoản, cookie, địa chỉ IP hay mã nhận dạng nào. Trình duyệt bật Do Not Track hoặc Global Privacy Control thì không được đếm. Ảnh trong phần Thực hành không bao giờ rời máy bạn.",
+        },
+        {
           q: "Có cần đăng nhập Google không?",
           a: "Không. Mọi trang, kể cả Color Bank, Product Wiki, Blog, đồ thị và Alpha Console, mở tự do, không cần tài khoản. Túi đồ, giỏ M1–M4, danh sách so sánh, hồ sơ và máy đang chọn lưu trên trình duyệt của máy này. Cài đặt nằm ở nút bánh răng góc trên phải.",
         },
@@ -1579,6 +1592,29 @@ export const blog = {
         { t: "Bài chính được tính là đã học khi bạn trả lời đúng hết quiz cuối bài. Đọc thêm và Thuật ngữ thì bạn tự đánh dấu. Tiến độ chỉ lưu trên trình duyệt này." },
       ],
     },
+  },
+  // Mang tiến độ sang máy khác: /blog/tien-do (ProgressTransfer, lib/progress.ts)
+  transfer: {
+    title: "Mang tiến độ sang máy khác",
+    description: "Tạo link chứa tiến độ học Blog trên máy này, mở link đó trên điện thoại hoặc máy tính khác để học tiếp.",
+    tip: {
+      term: "Mang tiến độ sang máy khác",
+      lines: [
+        { t: "Chép link ở máy đang học rồi mở link đó ở máy kia. Máy kia gộp thêm bài đã học, câu cần ôn và dấu tick, không xóa gì đang có." },
+        { t: "Tiến độ nằm ngay trong link, trang không lưu bản nào. Hai máy không tự đồng bộ: học thêm thì chép link mới." },
+      ],
+    },
+    here: "Tiến độ trên máy này",
+    incoming: "Tiến độ trong link",
+    learned: "bài đã học",
+    review: "câu đang ôn",
+    checks: "dấu tick",
+    copy: "Chép link tiến độ",
+    copied: "Đã chép. Mở link này trên máy kia.",
+    failed: "Trình duyệt không cho chép. Hãy thử lại trên Chrome, Edge hoặc Safari.",
+    merge: "Gộp vào máy này",
+    merged: "Đã gộp. Bài học tiếp theo ở đầu trang Blog.",
+    bad: "Link này không có tiến độ đọc được. Hãy chép lại link ở máy kia, nhớ lấy đủ cả phần cuối.",
   },
   // Trên máy của bạn: cách làm theo máy, công thức màu, Tạo bộ M1–M4 (OnYourCamera). Nội dung từng bài ở data/apply.json
   onCamera: {
