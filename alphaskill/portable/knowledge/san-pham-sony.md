@@ -4,22 +4,6 @@ Thông số máy ảnh và ống kính Sony, lấy từ bảng thông số chín
 
 ## Máy ảnh
 
-### A6100
-**Mã:** ILCE-6100
-24,2 MP · 4K 30p
-
-- **Mã sản phẩm:** ILCE-6100
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** APS-C · Exmor CMOS
-- **Độ phân giải ảnh:** 24,2 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FW50
-- **Thời lượng pin:** Khoảng 420 ảnh · 75 phút quay (CIPA)
-- **Chống rung:** Không có, dùng OSS của ống kính
-- **Trọng lượng:** 352 g thân máy · 396 g kèm pin và thẻ
-- **Kích thước:** 120 × 66,9 × 59,4 mm
-
 ### A6400
 **Mã:** ILCE-6400
 24,2 MP · 4K 30p
@@ -35,22 +19,6 @@ Thông số máy ảnh và ống kính Sony, lấy từ bảng thông số chín
 - **Chống rung:** Không có, dùng OSS của ống kính
 - **Trọng lượng:** 359 g thân máy · 403 g kèm pin và thẻ
 - **Kích thước:** 120 × 66,9 × 59,7 mm
-
-### A6600
-**Mã:** ILCE-6600
-24,2 MP · 4K 30p
-
-- **Mã sản phẩm:** ILCE-6600
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** APS-C · Exmor CMOS
-- **Độ phân giải ảnh:** 24,2 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FZ100
-- **Thời lượng pin:** Khoảng 810 ảnh · 150 phút quay (CIPA)
-- **Chống rung:** Trong thân máy (IBIS)
-- **Trọng lượng:** 418 g thân máy · 503 g kèm pin và thẻ
-- **Kích thước:** 120 × 66,9 × 69,3 mm
 
 ### A6700
 **Mã:** ILCE-6700
@@ -162,68 +130,12 @@ Full-frame · 10,3 MP
 - **Trọng lượng:** 890 g thân máy
 - **Kích thước:** 114 × 116 × 153 mm
 
-### FX9
-**Mã:** PXW-FX9
-Full-frame
-
-- **Mã sản phẩm:** PXW-FX9
-- **Ngàm:** Ngàm E
-- **Cảm biến:** Full-frame · CMOS
-
 ### VENICE 2
 **Mã:** VENICE_2
 Full-frame
 
 - **Mã sản phẩm:** VENICE_2
 - **Cảm biến:** Full-frame
-
-### HX99
-**Mã:** DSC-HX99
-18,2 MP · 4K 30p
-
-- **Mã sản phẩm:** DSC-HX99
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** 1/2.3 inch · Exmor R CMOS
-- **Độ phân giải ảnh:** 18,2 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-BX1
-- **Thời lượng pin:** Khoảng 370 ảnh · 55 phút quay (CIPA)
-- **Chống rung:** Quang học trong ống kính
-- **Trọng lượng:** 216 g thân máy · 242 g kèm pin và thẻ
-- **Kích thước:** 102 × 58,1 × 35,5 mm
-
-### RX0 II
-**Mã:** DSC-RX0M2
-15,3 MP · 4K 30p
-
-- **Mã sản phẩm:** DSC-RX0M2
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** 1.0 inch · Exmor RS CMOS
-- **Độ phân giải ảnh:** 15,3 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-BJ1
-- **Thời lượng pin:** Khoảng 240 ảnh · 35 phút quay (CIPA)
-- **Chống rung:** Điện tử
-- **Trọng lượng:** 117 g thân máy · 132 g kèm pin và thẻ
-- **Kích thước:** 59 × 40,5 × 35 mm
-
-### RX10 IV
-**Mã:** DSC-RX10M4
-20,1 MP · 4K 30p
-
-- **Mã sản phẩm:** DSC-RX10M4
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** 1.0 inch · Exmor RS CMOS
-- **Độ phân giải ảnh:** 20,1 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FW50
-- **Thời lượng pin:** Khoảng 400 ảnh · 75 phút quay (CIPA)
-- **Chống rung:** Quang học trong ống kính
-- **Trọng lượng:** 1050 g thân máy · 1095 g kèm pin và thẻ
-- **Kích thước:** 132,5 × 94 × 145 mm
 
 ### RX10 V
 **Mã:** DSC-RX10M5
@@ -241,38 +153,6 @@ Full-frame
 - **Trọng lượng:** 1026 g thân máy · 1111 g kèm pin và thẻ
 - **Kích thước:** 136,4 × 94,5 × 151,3 mm
 
-### RX100 VA
-**Mã:** DSC-RX100M5A
-20,1 MP · 4K 30p
-
-- **Mã sản phẩm:** DSC-RX100M5A
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** 1.0 inch · Exmor RS CMOS
-- **Độ phân giải ảnh:** 20,1 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-BX1
-- **Thời lượng pin:** Khoảng 220 ảnh · 35 phút quay (CIPA)
-- **Chống rung:** Quang học trong ống kính
-- **Trọng lượng:** 272 g thân máy · 299 g kèm pin và thẻ
-- **Kích thước:** 101,6 × 58,1 × 41 mm
-
-### RX100 VI
-**Mã:** DSC-RX100M6
-20,1 MP · 4K 30p
-
-- **Mã sản phẩm:** DSC-RX100M6
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** 1.0 inch · Exmor RS CMOS
-- **Độ phân giải ảnh:** 20,1 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-BX1
-- **Thời lượng pin:** Khoảng 240 ảnh · 40 phút quay (CIPA)
-- **Chống rung:** Quang học trong ống kính
-- **Trọng lượng:** 274 g thân máy · 301 g kèm pin và thẻ
-- **Kích thước:** 101,6 × 58,1 × 42,8 mm
-
 ### RX100 VII
 **Mã:** DSC-RX100M7
 20,1 MP · 4K 30p
@@ -289,22 +169,6 @@ Full-frame
 - **Trọng lượng:** 275 g thân máy · 302 g kèm pin và thẻ
 - **Kích thước:** 101,6 × 58,1 × 42,8 mm
 
-### RX1R II
-**Mã:** DSC-RX1RM2
-42,4 MP · Full HD 60p
-
-- **Mã sản phẩm:** DSC-RX1RM2
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** Full-frame · Exmor R CMOS
-- **Độ phân giải ảnh:** 42,4 MP
-- **Video 4K:** Không có
-- **Video Full HD:** 60p · 30p · 24p
-- **Pin:** NP-BX1
-- **Thời lượng pin:** Khoảng 220 ảnh · 30 phút quay (CIPA)
-- **Chống rung:** Điện tử
-- **Trọng lượng:** 480 g thân máy · 507 g kèm pin và thẻ
-- **Kích thước:** 113,3 × 65,4 × 72 mm
-
 ### RX1R III
 **Mã:** DSC-RX1RM3
 61 MP · 4K 30p
@@ -320,21 +184,6 @@ Full-frame
 - **Chống rung:** Điện tử
 - **Trọng lượng:** 454 g thân máy · 498 g kèm pin và thẻ
 - **Kích thước:** 113,3 × 67,9 × 87,5 mm
-
-### W830
-**Mã:** DSC-W830
-20,1 MP
-
-- **Mã sản phẩm:** DSC-W830
-- **Cảm biến:** 1/2.3 inch · CCD
-- **Độ phân giải ảnh:** 20,1 MP
-- **Video 4K:** Không có
-- **Video Full HD:** Không có
-- **Pin:** NP-BN
-- **Thời lượng pin:** Khoảng 210 ảnh · 40 phút quay (CIPA)
-- **Chống rung:** Quang học trong ống kính
-- **Trọng lượng:** 104 g thân máy · 120 g kèm pin và thẻ
-- **Kích thước:** 93,1 × 52,5 × 22,5 mm
 
 ### ZV-1 II
 **Mã:** ZV-1M2
@@ -368,22 +217,6 @@ Full-frame
 - **Trọng lượng:** 229 g thân máy · 256 g kèm pin và thẻ
 - **Kích thước:** 105,5 × 60 × 46,4 mm
 
-### A1
-**Mã:** ILCE-1
-50,1 MP · 4K 120p
-
-- **Mã sản phẩm:** ILCE-1
-- **Bộ xử lý:** BIONZ XR
-- **Cảm biến:** Full-frame · Exmor RS CMOS
-- **Độ phân giải ảnh:** 50,1 MP
-- **Video 4K:** 120p · 60p · 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FZ100
-- **Thời lượng pin:** Khoảng 530 ảnh · 95 phút quay (CIPA)
-- **Chống rung:** Trong thân máy (IBIS)
-- **Trọng lượng:** 652 g thân máy · 737 g kèm pin và thẻ
-- **Kích thước:** 128,9 × 96,9 × 80,8 mm
-
 ### A1 II
 **Mã:** ILCE-1M2
 50,1 MP · 4K 120p
@@ -399,22 +232,6 @@ Full-frame
 - **Chống rung:** Trong thân máy (IBIS)
 - **Trọng lượng:** 658 g thân máy · 743 g kèm pin và thẻ
 - **Kích thước:** 136,1 × 96,9 × 82,9 mm
-
-### A7 III
-**Mã:** ILCE-7M3
-24,2 MP · 4K 30p
-
-- **Mã sản phẩm:** ILCE-7M3
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** Full-frame · Exmor R CMOS
-- **Độ phân giải ảnh:** 24,2 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FZ100
-- **Thời lượng pin:** Khoảng 710 ảnh · 125 phút quay (CIPA)
-- **Chống rung:** Trong thân máy (IBIS)
-- **Trọng lượng:** 565 g thân máy · 650 g kèm pin và thẻ
-- **Kích thước:** 126,9 × 95,6 × 73,7 mm
 
 ### A7 IV
 **Mã:** ILCE-7M4
@@ -496,38 +313,6 @@ Full-frame
 - **Trọng lượng:** 430 g thân máy · 515 g kèm pin và thẻ
 - **Kích thước:** 124 × 71,1 × 63,4 mm
 
-### A7R IIIA
-**Mã:** ILCE-7RM3A
-42,4 MP · 4K 30p
-
-- **Mã sản phẩm:** ILCE-7RM3A
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** Full-frame · Exmor R CMOS
-- **Độ phân giải ảnh:** 42,4 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FZ100
-- **Thời lượng pin:** Khoảng 640 ảnh · 115 phút quay (CIPA)
-- **Chống rung:** Trong thân máy (IBIS)
-- **Trọng lượng:** 572 g thân máy · 657 g kèm pin và thẻ
-- **Kích thước:** 126,9 × 95,6 × 73,7 mm
-
-### A7R IVA
-**Mã:** ILCE-7RM4A
-61 MP · 4K 30p
-
-- **Mã sản phẩm:** ILCE-7RM4A
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** Full-frame · Exmor R CMOS
-- **Độ phân giải ảnh:** 61 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FZ100
-- **Thời lượng pin:** Khoảng 660 ảnh · 105 phút quay (CIPA)
-- **Chống rung:** Trong thân máy (IBIS)
-- **Trọng lượng:** 580 g thân máy · 665 g kèm pin và thẻ
-- **Kích thước:** 128,9 × 96,4 × 77,5 mm
-
 ### A7R V
 **Mã:** ILCE-7RM5
 61 MP · 4K 60p
@@ -560,22 +345,6 @@ Full-frame
 - **Trọng lượng:** 622 g thân máy · 713 g kèm pin và thẻ
 - **Kích thước:** 132,7 × 96,9 × 82,9 mm
 
-### A7S
-**Mã:** ILCE-7S
-12,2 MP · Full HD 60p
-
-- **Mã sản phẩm:** ILCE-7S
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** Full-frame · CMOS
-- **Độ phân giải ảnh:** 12,2 MP
-- **Video 4K:** Không có
-- **Video Full HD:** 60p · 30p · 24p
-- **Pin:** NP-FW50
-- **Thời lượng pin:** Khoảng 380 ảnh · 60 phút quay (CIPA)
-- **Chống rung:** Không có, dùng OSS của ống kính
-- **Trọng lượng:** 446 g thân máy · 489 g kèm pin và thẻ
-- **Kích thước:** 126,9 × 94,4 × 54,8 mm
-
 ### A7S III
 **Mã:** ILCE-7SM3
 12,1 MP · 4K 120p
@@ -591,38 +360,6 @@ Full-frame
 - **Chống rung:** Trong thân máy (IBIS)
 - **Trọng lượng:** 614 g thân máy · 699 g kèm pin và thẻ
 - **Kích thước:** 128,9 × 96,9 × 80,8 mm
-
-### A9
-**Mã:** ILCE-9
-24,2 MP · 4K 30p
-
-- **Mã sản phẩm:** ILCE-9
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** Full-frame · Exmor RS CMOS
-- **Độ phân giải ảnh:** 24,2 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FZ100
-- **Thời lượng pin:** Khoảng 650 ảnh · 120 phút quay (CIPA)
-- **Chống rung:** Trong thân máy (IBIS)
-- **Trọng lượng:** 588 g thân máy · 673 g kèm pin và thẻ
-- **Kích thước:** 126,9 × 95,6 × 73,7 mm
-
-### A9 II
-**Mã:** ILCE-9M2
-24,2 MP · 4K 30p
-
-- **Mã sản phẩm:** ILCE-9M2
-- **Bộ xử lý:** BIONZ X
-- **Cảm biến:** Full-frame · Exmor RS CMOS
-- **Độ phân giải ảnh:** 24,2 MP
-- **Video 4K:** 30p · 24p
-- **Video Full HD:** 120p · 60p · 30p · 24p
-- **Pin:** NP-FZ100
-- **Thời lượng pin:** Khoảng 690 ảnh · 120 phút quay (CIPA)
-- **Chống rung:** Trong thân máy (IBIS)
-- **Trọng lượng:** 593 g thân máy · 678 g kèm pin và thẻ
-- **Kích thước:** 128,9 × 96,4 × 77,5 mm
 
 ### A9 III
 **Mã:** ILCE-9M3

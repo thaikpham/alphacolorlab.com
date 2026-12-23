@@ -9,6 +9,8 @@ import fs from 'fs'
 import path from 'path'
 // First-mention [[links]] added on 2026-11-10; applied after KNOWLEDGE_EDITS, same exact-replacement format
 import LINK_EDITS from './knowledge-link-edits.json' with { type: 'json' }
+// Máy không còn kinh doanh (chủ dự án chọn 2026-12-23): bỏ tên khỏi ghi chú, áp dụng sau LINK_EDITS
+import DISCONTINUED_EDITS from './knowledge-discontinued-edits.json' with { type: 'json' }
 import { alphaskillRoot, hashNotes, notesDir } from './knowledge-vault.ts'
 
 const PROJECT_ROOT = path.resolve(import.meta.dirname, '..')
@@ -213,7 +215,7 @@ function extractBody(content: string): string {
 }
 
 function applyEdits(body: string, slug: string): string {
-  const edits = [...(KNOWLEDGE_EDITS[slug] ?? []), ...((LINK_EDITS as typeof KNOWLEDGE_EDITS)[slug] ?? [])]
+  const edits = [...(KNOWLEDGE_EDITS[slug] ?? []), ...((LINK_EDITS as typeof KNOWLEDGE_EDITS)[slug] ?? []), ...((DISCONTINUED_EDITS as typeof KNOWLEDGE_EDITS)[slug] ?? [])]
   if (!edits.length) return body
   let edited = body
   for (const edit of edits) {

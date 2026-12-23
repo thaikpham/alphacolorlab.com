@@ -44,7 +44,6 @@ test("compare: card chips are short and never empty for cameras and lenses", () 
   for (const p of products) {
     const chips = productChips(p);
     if (p.kind === "accessory") assert.deepEqual(chips, []);
-    // DSC-W830 has no Full HD or 4K video, so a camera may show only its megapixels.
     else assert.ok(chips.length >= (p.kind === "lens" ? 2 : 1) && chips.length <= 3 && chips.every((c) => c.length <= 24), `${p.code}: ${chips}`);
   }
 });

@@ -57,7 +57,7 @@ test("gear: toggleGear removes item", () => {
 });
 
 test("gear: toggleGear adds past six items", () => {
-  const initial = { ...EMPTY_BAG, body: ["zv-e10", "a6400", "a6100", "a6700", "a5100", "a5000"] };
+  const initial = { ...EMPTY_BAG, body: ["zv-e10", "a6400", "a7c", "a6700", "a5100", "a5000"] };
   assert.equal(toggleGear(initial, "body", "a3000").body.length, 7);
 });
 
@@ -68,9 +68,9 @@ test("gear: toggleGear maintains immutability", () => {
   assert.deepEqual(initial.body, ["zv-e10"]);
 });
 
-test("gear: catalog has 36 bodies", () => {
+test("gear: catalog has 20 bodies", () => {
   const cat = gearCatalog();
-  assert.equal(cat.body.length, 36);
+  assert.equal(cat.body.length, 20);
 });
 
 test("gear: catalog has 82 lenses", () => {
@@ -159,9 +159,9 @@ test("gear: findGear matches name or code loosely, unknown products return null"
 });
 
 test("nearGear: typo trims until it finds close matches", () => {
-  const hits = nearGear("A7 IIII");
+  const hits = nearGear("A7 IVV");
   assert.ok(hits.length > 0 && hits.length <= 3);
-  assert.ok(hits.some((h) => /A7 III/i.test(h.item.name)), hits.map((h) => h.item.name).join(", "));
+  assert.ok(hits.some((h) => /A7 IV/i.test(h.item.name)), hits.map((h) => h.item.name).join(", "));
   assert.deepEqual(nearGear("zz"), []);
 });
 

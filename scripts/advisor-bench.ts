@@ -30,23 +30,23 @@ const NONE = { body: [], lens: [], acc: [] };
 const PROFILES: { name: string; look: string; req: AdvisorRequest }[] = [
   {
     name: "Bố mẹ chụp con nhỏ, chưa có máy", look: "Bắt nét khi bé chạy, đủ sáng trong nhà, không quá nặng.",
-    req: { answers: { start: ["new"], use: ["family", "travel"], medium: ["both"], place: ["indoor"], motion: ["fast"], look: ["bokeh"], tone: ["warm"], carry: ["day"], pace: ["grow"] }, owned: NONE },
+    req: { answers: { start: ["phone"], use: ["kids"], medium: ["both"], miss: ["blur"], look: ["bokeh"], spend: ["40"], worry: ["hard"], dream: ["portrait"], tone: ["warm"], pace: ["grow"] }, owned: NONE },
   },
   {
-    name: "Đi du lịch, muốn máy bỏ túi", look: "Phải nhẹ thật (dưới 500 g cả ống), không ép mua máy lớn.",
-    req: { answers: { start: ["new"], use: ["travel"], medium: ["photo"], place: ["sun", "night"], motion: ["still"], look: ["scene"], tone: ["film"], carry: ["pocket"], pace: ["once"] }, owned: NONE },
+    name: "Đi du lịch, muốn máy bỏ túi", look: "Phải nhẹ thật (dưới 800 g cả ống), không ép mua máy lớn.",
+    req: { answers: { start: ["phone"], use: ["travel"], medium: ["photo"], miss: ["shake"], look: ["scene"], spend: ["70"], worry: ["bulky"], dream: ["wide"], tone: ["film"], pace: ["once"] }, owned: NONE },
   },
   {
     name: "Làm kênh video nói trước máy", look: "Có tính tới tiếng nói và góc rộng khi tự quay.",
-    req: { answers: { start: ["new"], use: ["content"], medium: ["video"], place: ["indoor", "sun"], motion: ["walk"], look: ["bokeh"], tone: ["airy"], carry: ["day"], pace: ["try"] }, owned: NONE },
+    req: { answers: { start: ["phone"], use: ["content"], scene: ["talk"], vmiss: ["sound"], spend: ["25"], worry: ["hard"], dream: ["film"], tone: ["airy"], pace: ["try"] }, owned: NONE },
   },
   {
     name: "Có A6400 và ống kit, ảnh hay mờ, màu chưa ưng", look: "Nên khuyên sửa cài đặt trước khi mua; không xúi đổi máy vô cớ.",
-    req: { answers: { start: ["own"], pain: ["blur", "color"], medium: ["photo"], place: ["sun"], motion: ["walk"], look: ["story"], tone: ["natural"], carry: ["day"], pace: ["grow"] }, owned: { body: ["a6400"], lens: ["e-pz-16-50mm-f3-5-5-6-oss"], acc: [] } },
+    req: { answers: { start: ["own"], pain: ["blur", "color"], medium: ["photo"], look: ["story"], add: ["10"], worry: ["wrong"], dream: ["portrait"], tone: ["natural"], pace: ["grow"] }, owned: { body: ["a6400"], lens: ["e-pz-16-50mm-f3-5-5-6-oss"], acc: [] } },
   },
   {
     name: "Có ZV-E10, nhận chụp tiệc cưới, tối bị nhiễu", look: "Ống khẩu lớn hoặc đèn trước, full-frame ở mức cao; có thẻ, pin dự phòng.",
-    req: { answers: { start: ["own"], pain: ["noise", "bokeh"], medium: ["both"], place: ["stage"], motion: ["walk"], look: ["bokeh"], tone: ["warm"], carry: ["bag"], pace: ["once"] }, owned: { body: ["zv-e10"], lens: ["e-pz-16-50mm-f3-5-5-6-oss"], acc: [] } },
+    req: { answers: { start: ["own"], pain: ["noise", "bokeh"], medium: ["both"], look: ["bokeh"], add: ["50"], worry: ["none"], dream: ["flash"], tone: ["warm"], pace: ["work"] }, owned: { body: ["zv-e10"], lens: ["e-pz-16-50mm-f3-5-5-6-oss"], acc: [] } },
   },
 ];
 
@@ -112,7 +112,7 @@ function adviceText(a: Advice): string {
     const t = a.tiers[l];
     return [`**${R.tiers[l]}${l === a.pick ? ` (${R.pick})` : ""}**: ${t.summary} Dùng với ${name(t.body)}.`, ...t.items.map((i) => `- ${name(i.slug)}: ${i.does} ${i.fits}`), `- ${R.gain[l]}: ${t.gain}`, `- ${R.stop} ${t.stopIf}`].join("\n");
   };
-  return [a.need, a.wait && `**${R.wait}**: ${a.wait}`, ...LEVELS.map(tier), `${R.why}: ${a.pickWhy}`, `${R.next}: ${name(a.next.slug)}. ${a.next.why}`, `Màu: ${a.recipe ? recipeName(a.recipe) : "không"}. Bài học: ${a.lessons.map((l) => lessonTitle(l)).join("; ") || "không"}`].filter(Boolean).join("\n\n");
+  return [a.need, a.wait && `**${R.wait}**: ${a.wait}`, ...LEVELS.map(tier), `${R.why}: ${a.pickWhy}`, `${R.steps.next}: ${name(a.next.slug)}. ${a.next.why}`, `Màu: ${a.recipe ? recipeName(a.recipe) : "không"}. Bài học: ${a.lessons.map((l) => lessonTitle(l)).join("; ") || "không"}`].filter(Boolean).join("\n\n");
 }
 
 const blind = PROFILES.map((p, i) => {

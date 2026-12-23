@@ -8,18 +8,14 @@ const CAMERAS: Record<string, string> = {
   "sony-dsc-rx100m7-e32": "rx100-vii",
   "sony-dsc-rx10m5bcap2": "rx10-v",
   "sony-dsc-rx1rm3-ap2": "rx1r-iii",
-  "sony-ilce-1-bq-ap2": "a1",
   "sony-ilce-1m2-bq-ap2": "a1-ii",
   "sony-ilce-6400-b-ap2": "a6400",
   "sony-ilce-6700-bqap2": "a6700",
   "sony-ilce-7c-sq-ap2": "a7c",
   "sony-ilce-7cm2-sqap2": "a7c-ii",
   "sony-ilce-7cr-bq-ap2": "a7cr",
-  "sony-ilce-7m3-bq-ap2": "a7-iii",
   "sony-ilce-7m4-bq-ap2": "a7-iv",
   "sony-ilce-7m5-bq-fs1": "a7-v",
-  "sony-ilce-7rm3a-cap2": "a7r-iiia",
-  "sony-ilce-7rm4a-qap2": "a7r-iva",
   "sony-ilce-7rm5-bqap2": "a7r-v",
   "sony-ilce-7rm6-bqfs1": "a7r-vi",
   "sony-ilce-7sm3-bqap2": "a7s-iii",
@@ -148,6 +144,12 @@ const RECIPE_IDS: Record<string, string> = {
 /** Blog articles removed in the move (Creative Look is not used anywhere on this site). */
 const REMOVED_ARTICLES = ["chup-dem-cam-tay-iso-cao", "creative-look-cho-ngay-dau"];
 
+/** Bodies no longer sold, and accessories that only fit them, removed from the whole site (owner, 2026-12-23): their product pages go to the Product Wiki. */
+export const DISCONTINUED = [
+  "a6100", "a6600", "a7-iii", "a7r-iiia", "a7r-iva", "a7s", "a9", "a9-ii", "a1", "rx100-va", "rx100-vi", "rx10-iv", "rx1r-ii", "rx0-ii", "hx99", "w830", "fx9",
+  "np-bj1", "np-bn", "lcs-ebf", "lcs-elcc", "pck-lm16", "pck-lm17", "gp-x1em", "vg-c3em",
+];
+
 type Redirect = { source: string; destination: string; permanent: boolean; has?: { type: "query"; key: string; value: string }[] };
 
 /** The same rule without a locale and under /vi or /en. */
@@ -161,6 +163,7 @@ export function legacyRedirects(): Redirect[] {
     ...Object.entries(CAMERAS).flatMap(([id, slug]) => anyLocale(`/cameras/${id}`, `/wiki/san-pham/${slug}`)),
     ...Object.entries(NOTES).flatMap(([id, path]) => anyLocale(`/learn/${id}`, path)),
     ...Object.entries(RECIPE_IDS).map(([id, slug]): Redirect => ({ source: "/", has: [{ type: "query", key: "id", value: id }], destination: `/colors/${slug}`, permanent: true })),
+    ...DISCONTINUED.flatMap((slug) => anyLocale(`/wiki/san-pham/${slug}`, "/wiki", false)),
     // Same ids, new place
     ...anyLocale("/recipe/:slug(pp-\\d+)", "/colors/:slug"),
     ...anyLocale("/cameras/compare", "/wiki/san-pham/so-sanh"),

@@ -1,42 +1,5 @@
 [
   {
-    "code": "ILCE-6100",
-    "slug": "a6100",
-    "name": "A6100",
-    "kind": "camera",
-    "group": "aps-c",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "aps-c",
-      "sensorType": "Exmor CMOS",
-      "sensorSize": "23.5 x 15.6",
-      "megapixels": 24.2,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FW50",
-      "shots": 420,
-      "videoMin": 75,
-      "stabilization": "none",
-      "weightG": 352,
-      "weightWithBatteryG": 396,
-      "dimensionsMm": [
-        120,
-        66.9,
-        59.4
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-6100.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-6100/spec.html"
-  },
-  {
     "code": "ILCE-6400",
     "slug": "a6400",
     "name": "A6400",
@@ -72,43 +35,6 @@
     },
     "image": "https://www.sony.jp/products/picture/ILCE-6400X.jpg",
     "source": "https://www.sony.jp/ichigan/products/ILCE-6400/spec.html"
-  },
-  {
-    "code": "ILCE-6600",
-    "slug": "a6600",
-    "name": "A6600",
-    "kind": "camera",
-    "group": "aps-c",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "aps-c",
-      "sensorType": "Exmor CMOS",
-      "sensorSize": "23.5 x 15.6",
-      "megapixels": 24.2,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FZ100",
-      "shots": 810,
-      "videoMin": 150,
-      "stabilization": "ibis",
-      "weightG": 418,
-      "weightWithBatteryG": 503,
-      "dimensionsMm": [
-        120,
-        66.9,
-        69.3
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-6600.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-6600/spec.html"
   },
   {
     "code": "ILCE-6700",
@@ -343,20 +269,6 @@
     "source": "https://www.sony.jp/pro-cam/products/ILME-FX6V/specification.html"
   },
   {
-    "code": "PXW-FX9",
-    "slug": "fx9",
-    "name": "FX9",
-    "kind": "camera",
-    "group": "cinema",
-    "specs": {
-      "sensorFormat": "full-frame",
-      "sensorType": "CMOS",
-      "mount": "e-mount"
-    },
-    "image": "https://www.sony.jp/products/picture/PXW-FX9.jpg",
-    "source": "https://www.sony.jp/ls-camera/products/PXW-FX9/spec.html"
-  },
-  {
     "code": "VENICE_2",
     "slug": "venice-2",
     "name": "VENICE 2",
@@ -367,117 +279,6 @@
     },
     "image": "https://www.sony.jp/products/picture/VENICE2.jpg",
     "source": "https://www.sony.jp/ls-camera/products/VENICE_2/spec.html"
-  },
-  {
-    "code": "DSC-HX99",
-    "slug": "hx99",
-    "name": "HX99",
-    "kind": "camera",
-    "group": "compact",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "1/2.3 inch",
-      "sensorType": "Exmor R CMOS",
-      "sensorSize": null,
-      "megapixels": 18.2,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-BX1",
-      "shots": 370,
-      "videoMin": 55,
-      "stabilization": "optical",
-      "weightG": 216,
-      "weightWithBatteryG": 242,
-      "dimensionsMm": [
-        102,
-        58.1,
-        35.5
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/DSC-HX99.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/DSC-HX99/spec.html"
-  },
-  {
-    "code": "DSC-RX0M2",
-    "slug": "rx0-ii",
-    "name": "RX0 II",
-    "kind": "camera",
-    "group": "compact",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "1.0 inch",
-      "sensorType": "Exmor RS CMOS",
-      "sensorSize": null,
-      "megapixels": 15.3,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-BJ1",
-      "shots": 240,
-      "videoMin": 35,
-      "stabilization": "electronic",
-      "weightG": 117,
-      "weightWithBatteryG": 132,
-      "dimensionsMm": [
-        59,
-        40.5,
-        35
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/DSC-RX0M2.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/DSC-RX0M2/spec.html"
-  },
-  {
-    "code": "DSC-RX10M4",
-    "slug": "rx10-iv",
-    "name": "RX10 IV",
-    "kind": "camera",
-    "group": "compact",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "1.0 inch",
-      "sensorType": "Exmor RS CMOS",
-      "sensorSize": null,
-      "megapixels": 20.1,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FW50",
-      "shots": 400,
-      "videoMin": 75,
-      "stabilization": "optical",
-      "weightG": 1050,
-      "weightWithBatteryG": 1095,
-      "dimensionsMm": [
-        132.5,
-        94,
-        145
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/DSC-RX10M4.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/DSC-RX10M4/spec.html"
   },
   {
     "code": "DSC-RX10M5",
@@ -519,80 +320,6 @@
     "source": "https://www.sony.jp/cyber-shot/products/DSC-RX10M5/spec.html"
   },
   {
-    "code": "DSC-RX100M5A",
-    "slug": "rx100-va",
-    "name": "RX100 VA",
-    "kind": "camera",
-    "group": "compact",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "1.0 inch",
-      "sensorType": "Exmor RS CMOS",
-      "sensorSize": null,
-      "megapixels": 20.1,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-BX1",
-      "shots": 220,
-      "videoMin": 35,
-      "stabilization": "optical",
-      "weightG": 272,
-      "weightWithBatteryG": 299,
-      "dimensionsMm": [
-        101.6,
-        58.1,
-        41
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/DSC-RX100M5A.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/DSC-RX100M5A/spec.html"
-  },
-  {
-    "code": "DSC-RX100M6",
-    "slug": "rx100-vi",
-    "name": "RX100 VI",
-    "kind": "camera",
-    "group": "compact",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "1.0 inch",
-      "sensorType": "Exmor RS CMOS",
-      "sensorSize": null,
-      "megapixels": 20.1,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-BX1",
-      "shots": 240,
-      "videoMin": 40,
-      "stabilization": "optical",
-      "weightG": 274,
-      "weightWithBatteryG": 301,
-      "dimensionsMm": [
-        101.6,
-        58.1,
-        42.8
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/DSC-RX100M6.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/DSC-RX100M6/spec.html"
-  },
-  {
     "code": "DSC-RX100M7",
     "slug": "rx100-vii",
     "name": "RX100 VII",
@@ -630,39 +357,6 @@
     "source": "https://www.sony.jp/cyber-shot/products/DSC-RX100M7/spec.html"
   },
   {
-    "code": "DSC-RX1RM2",
-    "slug": "rx1r-ii",
-    "name": "RX1R II",
-    "kind": "camera",
-    "group": "compact",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "full-frame",
-      "sensorType": "Exmor R CMOS",
-      "sensorSize": "35.9 x 24.0",
-      "megapixels": 42.4,
-      "video4k": [],
-      "video1080": [
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-BX1",
-      "shots": 220,
-      "videoMin": 30,
-      "stabilization": "electronic",
-      "weightG": 480,
-      "weightWithBatteryG": 507,
-      "dimensionsMm": [
-        113.3,
-        65.4,
-        72
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/DSC-RX1RM2.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/DSC-RX1RM2/spec.html"
-  },
-  {
     "code": "DSC-RX1RM3",
     "slug": "rx1r-iii",
     "name": "RX1R III",
@@ -698,35 +392,6 @@
     },
     "image": "https://www.sony.jp/content/dam/sony/contents/regional=FSMC/jp/category_32/product/DSC-RX1RM3_product_01.jpg",
     "source": "https://www.sony.jp/cyber-shot/products/DSC-RX1RM3/spec.html"
-  },
-  {
-    "code": "DSC-W830",
-    "slug": "w830",
-    "name": "W830",
-    "kind": "camera",
-    "group": "compact",
-    "specs": {
-      "processor": null,
-      "sensorFormat": "1/2.3 inch",
-      "sensorType": "CCD",
-      "sensorSize": null,
-      "megapixels": 20.1,
-      "video4k": [],
-      "video1080": [],
-      "battery": "NP-BN",
-      "shots": 210,
-      "videoMin": 40,
-      "stabilization": "optical",
-      "weightG": 104,
-      "weightWithBatteryG": 120,
-      "dimensionsMm": [
-        93.1,
-        52.5,
-        22.5
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/W830_front_s.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/DSC-W830/spec.html"
   },
   {
     "code": "ZV-1M2",
@@ -803,45 +468,6 @@
     "source": "https://www.sony.jp/vlogcam/products/ZV-1F/spec.html"
   },
   {
-    "code": "ILCE-1",
-    "slug": "a1",
-    "name": "A1",
-    "kind": "camera",
-    "group": "full-frame",
-    "specs": {
-      "processor": "BIONZ XR",
-      "sensorFormat": "full-frame",
-      "sensorType": "Exmor RS CMOS",
-      "sensorSize": "35.9 x 24.0",
-      "megapixels": 50.1,
-      "video4k": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FZ100",
-      "shots": 530,
-      "videoMin": 95,
-      "stabilization": "ibis",
-      "weightG": 652,
-      "weightWithBatteryG": 737,
-      "dimensionsMm": [
-        128.9,
-        96.9,
-        80.8
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-1.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-1/spec.html"
-  },
-  {
     "code": "ILCE-1M2",
     "slug": "a1-ii",
     "name": "A1 II",
@@ -879,43 +505,6 @@
     },
     "image": "https://www.sony.jp/products/picture/ILCE-1M2.jpg",
     "source": "https://www.sony.jp/ichigan/products/ILCE-1M2/spec.html"
-  },
-  {
-    "code": "ILCE-7M3",
-    "slug": "a7-iii",
-    "name": "A7 III",
-    "kind": "camera",
-    "group": "full-frame",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "full-frame",
-      "sensorType": "Exmor R CMOS",
-      "sensorSize": "35.6 x 23.8",
-      "megapixels": 24.2,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FZ100",
-      "shots": 710,
-      "videoMin": 125,
-      "stabilization": "ibis",
-      "weightG": 565,
-      "weightWithBatteryG": 650,
-      "dimensionsMm": [
-        126.9,
-        95.6,
-        73.7
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-7M3.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-7M3/spec.html"
   },
   {
     "code": "ILCE-7M4",
@@ -1108,80 +697,6 @@
     "source": "https://www.sony.jp/ichigan/products/ILCE-7CR/spec.html"
   },
   {
-    "code": "ILCE-7RM3A",
-    "slug": "a7r-iiia",
-    "name": "A7R IIIA",
-    "kind": "camera",
-    "group": "full-frame",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "full-frame",
-      "sensorType": "Exmor R CMOS",
-      "sensorSize": "35.9 x 24.0",
-      "megapixels": 42.4,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FZ100",
-      "shots": 640,
-      "videoMin": 115,
-      "stabilization": "ibis",
-      "weightG": 572,
-      "weightWithBatteryG": 657,
-      "dimensionsMm": [
-        126.9,
-        95.6,
-        73.7
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-7RM3A.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-7RM3A/spec.html"
-  },
-  {
-    "code": "ILCE-7RM4A",
-    "slug": "a7r-iva",
-    "name": "A7R IVA",
-    "kind": "camera",
-    "group": "full-frame",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "full-frame",
-      "sensorType": "Exmor R CMOS",
-      "sensorSize": "35.7 x 23.8",
-      "megapixels": 61,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FZ100",
-      "shots": 660,
-      "videoMin": 105,
-      "stabilization": "ibis",
-      "weightG": 580,
-      "weightWithBatteryG": 665,
-      "dimensionsMm": [
-        128.9,
-        96.4,
-        77.5
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-7RM4A.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-7RM4A/spec.html"
-  },
-  {
     "code": "ILCE-7RM5",
     "slug": "a7r-v",
     "name": "A7R V",
@@ -1259,39 +774,6 @@
     "source": "https://www.sony.jp/ichigan/products/ILCE-7RM6/spec.html"
   },
   {
-    "code": "ILCE-7S",
-    "slug": "a7s",
-    "name": "A7S",
-    "kind": "camera",
-    "group": "full-frame",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "full-frame",
-      "sensorType": "CMOS",
-      "sensorSize": "35.6 x 23.8",
-      "megapixels": 12.2,
-      "video4k": [],
-      "video1080": [
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FW50",
-      "shots": 380,
-      "videoMin": 60,
-      "stabilization": "none",
-      "weightG": 446,
-      "weightWithBatteryG": 489,
-      "dimensionsMm": [
-        126.9,
-        94.4,
-        54.8
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-7S.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-7S/spec.html"
-  },
-  {
     "code": "ILCE-7SM3",
     "slug": "a7s-iii",
     "name": "A7S III",
@@ -1329,80 +811,6 @@
     },
     "image": "https://www.sony.jp/products/picture/ILCE-7SM3.jpg",
     "source": "https://www.sony.jp/ichigan/products/ILCE-7SM3/spec.html"
-  },
-  {
-    "code": "ILCE-9",
-    "slug": "a9",
-    "name": "A9",
-    "kind": "camera",
-    "group": "full-frame",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "full-frame",
-      "sensorType": "Exmor RS CMOS",
-      "sensorSize": "35.6 x 23.8",
-      "megapixels": 24.2,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FZ100",
-      "shots": 650,
-      "videoMin": 120,
-      "stabilization": "ibis",
-      "weightG": 588,
-      "weightWithBatteryG": 673,
-      "dimensionsMm": [
-        126.9,
-        95.6,
-        73.7
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-9.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-9/spec.html"
-  },
-  {
-    "code": "ILCE-9M2",
-    "slug": "a9-ii",
-    "name": "A9 II",
-    "kind": "camera",
-    "group": "full-frame",
-    "specs": {
-      "processor": "BIONZ X",
-      "sensorFormat": "full-frame",
-      "sensorType": "Exmor RS CMOS",
-      "sensorSize": "35.6 x 23.8",
-      "megapixels": 24.2,
-      "video4k": [
-        30,
-        24
-      ],
-      "video1080": [
-        120,
-        60,
-        30,
-        24
-      ],
-      "battery": "NP-FZ100",
-      "shots": 690,
-      "videoMin": 120,
-      "stabilization": "ibis",
-      "weightG": 593,
-      "weightWithBatteryG": 678,
-      "dimensionsMm": [
-        128.9,
-        96.4,
-        77.5
-      ]
-    },
-    "image": "https://www.sony.jp/products/picture/ILCE-9M2.jpg",
-    "source": "https://www.sony.jp/ichigan/products/ILCE-9M2/spec.html"
   },
   {
     "code": "ILCE-9M3",
@@ -3563,30 +2971,6 @@
     "source": "https://www.sony.jp/ichigan/products/LA-EA5/spec.html"
   },
   {
-    "code": "NP-BJ1",
-    "slug": "np-bj1",
-    "name": "NP-BJ1",
-    "kind": "accessory",
-    "group": "battery",
-    "specs": {},
-    "image": "https://www.sony.jp/products/picture/NP-BJ1_front.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/NP-BJ1/"
-  },
-  {
-    "code": "NP-BN",
-    "slug": "np-bn",
-    "name": "NP-BN",
-    "kind": "accessory",
-    "group": "battery",
-    "specs": {
-      "capacityMah": 600,
-      "voltageV": 3.6,
-      "weightG": 15
-    },
-    "image": "https://www.sony.jp/products/picture/NP-BN.jpg",
-    "source": "https://www.sony.jp/cyber-shot/products/NP-BN/"
-  },
-  {
     "code": "NP-BX1",
     "slug": "np-bx1",
     "name": "NP-BX1",
@@ -3899,30 +3283,6 @@
     "source": "https://www.sony.jp/ichigan/products/LCS-EBE/"
   },
   {
-    "code": "LCS-EBF",
-    "slug": "lcs-ebf",
-    "name": "LCS-EBF",
-    "kind": "accessory",
-    "group": "case",
-    "specs": {
-      "weightG": 60
-    },
-    "image": "https://www.sony.jp/products/picture/LCS-EBF.jpg",
-    "source": "https://www.sony.jp/ichigan/products/LCS-EBF/"
-  },
-  {
-    "code": "LCS-ELCC",
-    "slug": "lcs-elcc",
-    "name": "LCS-ELCC",
-    "kind": "accessory",
-    "group": "case",
-    "specs": {
-      "weightG": 230
-    },
-    "image": "https://www.sony.jp/products/picture/LCS-ELCC.jpg",
-    "source": "https://www.sony.jp/ichigan/products/LCS-ELCC/"
-  },
-  {
     "code": "LCS-EMJ",
     "slug": "lcs-emj",
     "name": "LCS-EMJ",
@@ -4071,30 +3431,6 @@
     },
     "image": "https://www.sony.jp/products/picture/PCK-LM14.jpg",
     "source": "https://www.sony.jp/ichigan/products/PCK-LM14/"
-  },
-  {
-    "code": "PCK-LM16",
-    "slug": "pck-lm16",
-    "name": "PCK-LM16",
-    "kind": "accessory",
-    "group": "case",
-    "specs": {
-      "weightG": 4
-    },
-    "image": "https://www.sony.jp/products/picture/PCK-LM16.jpg",
-    "source": "https://www.sony.jp/ichigan/products/PCK-LM16/"
-  },
-  {
-    "code": "PCK-LM17",
-    "slug": "pck-lm17",
-    "name": "PCK-LM17",
-    "kind": "accessory",
-    "group": "case",
-    "specs": {
-      "weightG": 3
-    },
-    "image": "https://www.sony.jp/products/picture/PCK-LM17.jpg",
-    "source": "https://www.sony.jp/ichigan/products/PCK-LM17/"
   },
   {
     "code": "PCK-LS1EM",
@@ -4492,24 +3828,6 @@
     "source": "https://www.sony.jp/ichigan/products/GP-VPT3/"
   },
   {
-    "code": "GP-X1EM",
-    "slug": "gp-x1em",
-    "name": "GP-X1EM",
-    "kind": "accessory",
-    "group": "grip",
-    "specs": {
-      "weightG": 73,
-      "dimensionsMm": [
-        95,
-        21,
-        56
-      ],
-      "compatibleBodies": "α9 / α7R III / α7R II / α7 III / α7 II / α7S II"
-    },
-    "image": "https://www.sony.jp/products/picture/GP-X1EM.jpg",
-    "source": "https://www.sony.jp/ichigan/products/GP-X1EM/"
-  },
-  {
     "code": "GP-X2",
     "slug": "gp-x2",
     "name": "GP-X2",
@@ -4521,16 +3839,6 @@
     },
     "image": "https://www.sony.jp/products/picture/GP-X2.jpg",
     "source": "https://www.sony.jp/ichigan/products/GP-X2/"
-  },
-  {
-    "code": "VG-C3EM",
-    "slug": "vg-c3em",
-    "name": "VG-C3EM",
-    "kind": "accessory",
-    "group": "grip",
-    "specs": {},
-    "image": "https://www.sony.jp/products/picture/VG-C3EM.jpg",
-    "source": "https://www.sony.jp/ichigan/products/VG-C3EM/"
   },
   {
     "code": "VG-C4EM",

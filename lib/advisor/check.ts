@@ -2,14 +2,15 @@
  * Trả danh sách lỗi bằng chữ để gửi lại cho AI sửa. Rỗng là dùng được. */
 import { productBySlug, type Product } from "../wiki.ts";
 import { LEVELS, type Advice, type Level, type Tier } from "./advice.ts";
-import { batteryOf, catalogItem, lessonTitle, NO_PICTURE_PROFILE, recipeName, specsOf, takesLenses } from "./catalog.ts";
-import type { AdvisorRequest } from "./questions.ts";
+import { batteryOf, catalogItem, lessonTitle, recipeName, specsOf, takesLenses } from "./catalog.ts";
+import type { AdvisorRequest, Answers } from "./questions.ts";
 
 const MAX_ITEMS = 6;
 const MAX_LESSONS = 3;
 const MAX_CHARS = 420;
-/** Câu "Máy nặng tới đâu thì bạn sẽ để ở nhà?": tổng gam của máy và ống nhẹ nhất dùng được. */
-export const CARRY_LIMIT: Record<string, number> = { pocket: 500, day: 800, bag: 1500, any: Infinity };
+/** Khách ngại cồng kềnh thì máy mới cộng ống nhẹ nhất dùng được không quá 800 g. Người khác thì không giới hạn. */
+export const LIGHT_LIMIT = 800;
+export const weightLimit = (a: Answers) => (a.worry?.[0] === "bulky" ? LIGHT_LIMIT : Infinity);
 // (?!\p{L}) thay cho \b: \b của JS không hiểu chữ có dấu, "10 trên" sẽ bị tính là "10 tr"
 export const MONEY = /\d[\d.,]*\s*(?:(?:triệu|tr|nghìn|ngàn|đồng|đ|vnđ|vnd|usd|đô)(?!\p{L})|[₫$])|[$₫]\s*\d/iu;
 
@@ -55,9 +56,9 @@ function checkTier(level: Level, t: Tier, req: AdvisorRequest): string[] {
   const usable = [...lenses, ...owned.lens.map(productBySlug)].filter((l): l is Product => !!l && l.kind === "lens" && covers(l, body));
   if (takesLenses(body) && !usable.length) out.push(`${at}: ${body.slug} chưa có ống kính nào dùng được`);
   const weight = grams(body) + (usable.length ? Math.min(...usable.map(grams)) : 0);
-  const limit = CARRY_LIMIT[req.answers.carry[0]];
+  const limit = weightLimit(req.answers);
   // Máy khách đang dùng thì không tính: họ đã mang nó rồi, nhưng máy mới phải vừa
-  if (!mine && weight > limit) out.push(`${at}: máy và ống nhẹ nhất nặng ${weight} g, khách chỉ chịu mang ${limit} g`);
+  if (!mine && weight > limit) out.push(`${at}: máy và ống nhẹ nhất nặng ${weight} g, khách ngại cồng kềnh, tối đa ${limit} g`);
   return out;
 }
 
@@ -78,7 +79,6 @@ export function checkAdvice(a: Advice, req: AdvisorRequest): string[] {
 
   if (a.recipe !== null) {
     if (!recipeName(a.recipe)) out.push(`recipe: không có công thức "${a.recipe}"`);
-    else if (NO_PICTURE_PROFILE.has(picked.body)) out.push(`recipe: ${picked.body} không có Picture Profile, để null`);
   }
   if (a.lessons.length > MAX_LESSONS) out.push(`lessons: tối đa ${MAX_LESSONS} bài`);
   for (const l of a.lessons) if (!lessonTitle(l)) out.push(`lessons: không có bài "${l}"`);

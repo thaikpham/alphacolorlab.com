@@ -34,8 +34,8 @@ test("products: every image is the sony.jp photo named after its code", () => {
   for (const p of products) assert.ok(p.image.startsWith("https://www.sony.jp/") && (OWN_PAGE_PHOTO.has(p.code) || squash(p.image).includes(squash(p.code.replace(/^DSC-/, "")))), p.code);
 });
 
-// sony.jp has no <code>.jpg for these five (404 on 2026-11-09), so they keep the page's og:image
-const NO_EXACT_PHOTO = new Set(["ILCE-6400", "DSC-RX10M5", "DSC-RX1RM3", "DSC-W830", "ILCE-7C"]);
+// sony.jp has no <code>.jpg for these four (404 on 2026-11-09), so they keep the page's og:image
+const NO_EXACT_PHOTO = new Set(["ILCE-6400", "DSC-RX10M5", "DSC-RX1RM3", "ILCE-7C"]);
 // Cinema Line pages name the photo with a variant suffix (ILME-FR7K, ILME-FX3A_01, ILME-FX5B) or without the dash (VENICE2)
 const VARIANT_PHOTO = new Set(["ILME-FR7", "ILME-FX3A", "ILME-FX5", "VENICE_2"]);
 test("products: camera photos are the file named exactly after the code where sony.jp has one", () => {
@@ -86,4 +86,11 @@ test("products: accessory summaries name their group, not the lens accessory wor
   const { productSummary } = await import("../lib/productSpecs.ts");
   for (const p of products.filter((p) => p.kind === "accessory" && p.group !== "lens-converter"))
     assert.ok(!productSummary(p).includes("phụ kiện ống kính"), p.code);
+});
+
+test("products: bodies no longer sold, and accessories made only for them, stay off the site", async () => {
+  const { DISCONTINUED } = await import("../lib/legacyRedirects.ts");
+  assert.equal(DISCONTINUED.length, 25);
+  for (const slug of DISCONTINUED) assert.ok(!products.some((p) => p.slug === slug), slug);
+  assert.equal(products.filter((p) => p.kind === "camera").length, 27);
 });

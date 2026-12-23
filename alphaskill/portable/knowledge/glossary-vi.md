@@ -81,10 +81,12 @@ Nguyên tắc: giữ tiếng Anh khi bản dịch tiếng Việt **không giúp 
 |---|---|---|---|---|
 | Zoom | ズーム | Zoom 🔒 | zoom | Range of Zoom Assist = Dải hỗ trợ Zoom; Digital Zoom = Zoom số; Clear Image Zoom = Zoom rõ nét |
 | Time Code / timecode | タイムコード | Time Code 🔒 | timecode | Time Code Make = Tạo mã Time Code; Time Code Run = Chạy Time Code |
-| Preset | プリセット | Preset 🔒 | preset | Preset = Preset; Preset Name = Tên Preset |
+| Preset | プリセット | Preset 🔒 | preset | Preset = Preset; Preset Name = Tên Preset; Preset Focus/Zoom 6 = Preset lấy nét/Zoom 6 |
 | Free Run | フリーラン | Chạy tự do | chạy tự do | (dịch được, rõ nghĩa) |
 
-Cấm: "thu phóng" (khi EN là Zoom), "mã thời gian", "đặt trước".
+Cấm: "thu phóng" (khi EN là Zoom), "mã thời gian"; khi EN là Preset: "đặt trước", "đặt sẵn", "cài sẵn", "sẵn".
+
+Preset **luôn** giữ tiếng Anh, kể cả trong cụm và khi khung hẹp: chỉ dịch hoặc rút gọn các từ còn lại (duyệt 23/12/2026).
 
 ## 7. Giữ nguyên (mọi chế độ)
 Sony, Alpha, α, Firmware, tên model (A7 IV, A7R V, ZV-E1, FX3…), BIONZ XR, ISO, RAW, JPEG, HEIF, S-Log2/3, S-Gamut3(.Cine), S-Cinetone, HLG, XAVC (S/HS/S-I), CFexpress, SDXC, UHS-I/II, Wi-Fi, Bluetooth, HDMI, USB, FTP, Creators' App, Imaging Edge Mobile, Monitor & Control, Transfer & Tagging. Danh sách đầy đủ cho menu: `get_guidelines("exceptions")`.

@@ -4,7 +4,9 @@ import { wiki } from "@/app/content";
 import { Advisor } from "@/app/components/Advisor";
 import { BackLink } from "@/app/components/BackLink";
 import { InfoTip } from "@/app/components/InfoTip";
+import { cameraPool, wikiCounts } from "@/lib/advisor/cameras";
 import { linkTitles } from "@/lib/advisor/catalog";
+import { PRICE_DATE } from "@/lib/advisor/prices";
 import { ADVISOR_AI, ADVISOR_OPEN } from "@/lib/advisor/open";
 import { SITE_URL } from "@/lib/site";
 
@@ -23,7 +25,7 @@ export default function AdvisorPage() {
           <h1 className="text-display font-light">{t.title}</h1>
           <InfoTip entry={ADVISOR_AI ? t.tipAi : t.tip} />
         </div>
-        <Advisor titles={linkTitles()} />
+        <Advisor titles={linkTitles()} pool={cameraPool()} lenses={wikiCounts().lens} priceDate={PRICE_DATE} />
       </div>
     </div>
   );

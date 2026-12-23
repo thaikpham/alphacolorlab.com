@@ -1,0 +1,50 @@
+{
+  "votes": {
+    "use": {"kids": {"moment": 4}, "people": {"portrait": 4}, "daily": {"daily": 5}, "travel": {"allround": 3}, "content": {}, "client": {"event": 6, "stage": 4}, "stage": {"stage": 6}, "wild": {"reach": 6}, "product": {"detail": 6}},
+    "scene": {"talk": {"talk": 6}, "live": {"talk": 6}, "walk": {"vlog": 6}, "show": {"detail": 6}, "film": {"film": 6}},
+    "medium": {"photo": {}, "video": {"film": 4}, "both": {}},
+    "look": {"bokeh": {"portrait": 2}, "scene": {"wide": 2}, "story": {"allround": 1}, "detail": {"detail": 2}},
+    "pain": {"blur": {"moment": 4}, "noise": {"fast": 4}, "bokeh": {"portrait": 3}, "reach": {"zoom": 5, "stage": 3}, "wide": {"wide": 3}, "shake": {"film": 2}, "sound": {}, "heavy": {}, "color": {}}
+  },
+  "budgets": {
+    "first": { "try": [20, 32, 55], "grow": [25, 42, 65], "once": [35, 58, 90], "work": [65, 95, 135], "wildWork": [80, 130, 220] },
+    "again": { "try": [25, 45, 70], "grow": [38, 62, 90], "once": [45, 75, 110], "work": [75, 110, 150], "wildWork": [85, 140, 220] }
+  },
+  "shopLenses": [
+    "e-pz-18-105mm-f4-g-oss", "e-pz-16-50mm-f3-5-5-6-oss-ii", "e-35mm-f1-8-oss", "fe-24-70mm-f2-8-gm-ii", "fe-24-50mm-f2-8-g", "fe-16-35mm-f2-8-gm-ii", "fe-70-200mm-f2-8-gm-oss-ii",
+    "fe-35mm-f1-8", "fe-50mm-f1-8", "fe-85mm-f1-8", "fe-50mm-f1-2-gm"
+  ],
+  "olderLenses": [
+    "distagon-t-fe-35mm-f1-4-za",
+    "planar-t-fe-50mm-f1-4-za",
+    "vario-tessar-t-fe-16-35mm-f4-za-oss",
+    "vario-tessar-t-fe-24-70mm-f4-za-oss",
+    "vario-tessar-t-e-16-70mm-f4-za-oss",
+    "e-pz-16-50mm-f3-5-5-6-oss",
+    "e-10-18mm-f4-oss",
+    "e-pz-18-200mm-f3-5-6-3-oss",
+    "fe-70-200mm-f2-8-gm-oss",
+    "fe-70-200mm-f4-g-oss",
+    "fe-24-70mm-f2-8-gm",
+    "fe-16-35mm-f2-8-gm",
+    "fe-85mm-f1-4-gm",
+    "fe-28-70mm-f3-5-5-6-oss",
+    "e-16mm-f2-8"
+  ],
+  "body": {
+    "daily": {"sensor": 3, "light": 2.5, "af": 2, "stab": 1, "mp": 0.5},
+    "portrait": {"sensor": 4, "af": 2, "stab": 0.5, "mp": 1, "light": 0.5},
+    "moment": {"af": 5, "sensor": 3, "burst": 1.5, "stab": 0.5},
+    "allround": {"sensor": 3, "light": 2, "af": 1.5, "stab": 1, "mp": 0.5},
+    "zoom": {"sensor": 2.5, "light": 1, "af": 1.5, "stab": 1},
+    "wide": {"sensor": 3, "stab": 1, "light": 1.5, "mp": 1},
+    "fast": {"sensor": 5, "stab": 1.5, "af": 1.5, "light": 0.5},
+    "detail": {"sensor": 2, "mp": 3, "stab": 1, "light": 0.5, "af": 0.5},
+    "reach": {"af": 5, "burst": 3, "sensor": 1.5, "mp": 1.5, "stab": 0.5},
+    "stage": {"sensor": 3, "af": 4, "burst": 1.5, "stab": 1},
+    "event": {"sensor": 3, "af": 3, "slots": 2.5, "stab": 1, "burst": 0.5},
+    "vlog": {"video": 2, "sensor": 1.5, "af": 2, "stab": 2, "light": 2},
+    "talk": {"video": 1.5, "sensor": 3, "af": 2, "light": 0.5},
+    "film": {"video": 4, "sensor": 2.5, "af": 1.5, "stab": 1.5}
+  }
+}

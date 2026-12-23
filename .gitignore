@@ -46,6 +46,7 @@ next-env.d.ts
 
 # kết quả chấm model tư vấn combo (scripts/advisor-bench.ts)
 /.advisor-bench/
+/.advisor-photos/
 
 # cloudflare (OpenNext, wrangler)
 /.open-next/

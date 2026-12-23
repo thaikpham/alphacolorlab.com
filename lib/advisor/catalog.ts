@@ -1,20 +1,19 @@
 /** Danh mục gửi cho AI: máy, ống kính và phụ kiện còn nên mua, công thức màu, bài học. Chỉ server (đọc cả danh mục và bài giới thiệu). */
+import prices from "../../data/prices.json" with { type: "json" };
 import { products, type Product } from "../wiki.ts";
 import { productIntro } from "../productIntros.ts";
 import { course } from "../blog.ts";
 import { recipeScenes } from "../recipeScenes.ts";
 import presets from "../zve10/presets.ts";
 
-// Máy quay chuyên nghiệp cho đoàn phim: không tư vấn cho người dùng cá nhân
-const PRO_CINEMA = new Set(["fr7", "fx5", "fx6", "fx9", "venice-2"]);
+// Máy quá chuyên nghiệp, khách tầm này tự biết mình cần gì nên không tư vấn (chủ dự án quyết 2026-12-23). Trần tư vấn: A7R VI, FX5, A1 II, A9 III
+const PRO_CINEMA = new Set(["fr7", "fx6", "venice-2"]);
 // Phụ kiện hợp để tư vấn. Tay cầm pin VG-* chỉ vừa một số thân máy mà danh mục chưa ghi máy nào, nên không gợi ý.
 const ACCESSORY_GROUPS = new Set(["mic", "grip", "memory-card", "battery", "flash", "tripod", "xlr"]);
 // Micro cho phòng thu, máy tính hoặc cần bộ chuyển riêng, phụ kiện rời của đèn, thẻ cho máy không có trong danh mục tư vấn
 const SKIP = new Set(["c-100", "c-80", "ecm-100n", "ecm-100u", "ecm-pcv80u", "ecm-tl3", "fa-eba1", "fa-rg1", "fa-wrc1m", "fa-wrr1", "vmc-mm1", "ceb-g", "np-fm500h"]);
 // Trang thông số của Sony ghi pin này; data/products.json chưa có dòng pin cho Cinema Line
 const CINEMA_BATTERY: Record<string, string> = { fx3: "NP-FZ100", fx30: "NP-FZ100" };
-/** Máy không có Picture Profile: không gợi ý công thức Color Bank. */
-export const NO_PICTURE_PROFILE = new Set(["a6100", "w830"]);
 
 type Specs = Record<string, unknown>;
 export const specsOf = (p: Product) => p.specs as Specs;
@@ -56,13 +55,15 @@ function line(p: Product): string {
     .filter(([k, v]) => v != null && v !== false && !DROP.has(k) && !(Array.isArray(v) && !v.length))
     .map(([k, v]) => `${k}=${Array.isArray(v) ? v.join("/") : v}`);
   const i = productIntro(p.slug);
-  return [p.slug, p.name, p.group, specs.join(" "), i && `${i.segment} ${i.audience} ${i.best}`].filter(Boolean).join(" | ");
+  const vnd = (prices.items as Record<string, number>)[p.slug];
+  return [p.slug, p.name, p.group, vnd && `${Math.round(vnd / 1e5) / 10} triệu`, specs.join(" "), i && `${i.segment} ${i.audience} ${i.best}`].filter(Boolean).join(" | ");
 }
 
 /** Chữ danh mục, giống nhau ở mọi lượt để dùng lại bộ nhớ đệm của API. */
 export function catalogText(): string {
   const of = (kind: string) => items.filter((p) => p.kind === kind).map(line).join("\n");
   return [
+    `<kits>\n${prices.kits.map(([body, lens, vnd]) => `${body} + ${lens} | ${Math.round(Number(vnd) / 1e5) / 10} triệu cả bộ`).join("\n")}\n</kits>`,
     `<cameras>\n${of("camera")}\n</cameras>`,
     `<lenses>\n${of("lens")}\n</lenses>`,
     `<accessories>\n${of("accessory")}\n</accessories>`,

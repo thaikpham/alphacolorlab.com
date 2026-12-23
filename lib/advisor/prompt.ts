@@ -2,7 +2,7 @@
 import { productBySlug } from "../wiki.ts";
 import { LEVELS } from "./advice.ts";
 import { catalogText } from "./catalog.ts";
-import { CARRY_LIMIT } from "./check.ts";
+import { weightLimit } from "./check.ts";
 import { questionsFor, type AdvisorRequest } from "./questions.ts";
 
 const text = { type: "string" };
@@ -50,7 +50,8 @@ Cách chọn món:
 - Máy full-frame chỉ đi với ống full-frame. Máy APS-C dùng được cả hai loại. Máy compact có ống liền thân, không kèm ống rời.
 - Pin phải đúng mã battery của máy. Máy không ghi battery thì không kèm pin.
 - Micro chỉ kèm khi khách quay video có tiếng nói; đèn flash chỉ kèm khi khách chụp trong nhà, tiệc hoặc sự kiện.
-- Tổng gam của máy và ống nhẹ nhất trong bộ không vượt mức khách chịu mang.
+- Tổng gam của máy và ống nhẹ nhất trong bộ không vượt giới hạn ghi trong tin nhắn, nếu có.
+- Giá trong danh mục là giá bán lẻ đề xuất. Khách chọn khoảng đầu tư thì tổng của good và better nằm trong khoảng đó, best hơn tối đa ba phần mười; không đủ thì chọn bộ gần nhất. Món không có giá thì Sony Việt Nam không còn công bố: không gợi ý, trừ thẻ nhớ và ống trong bộ kit.
 - Mỗi mức 1 đến 6 món, xếp theo độ quan trọng. Ưu tiên máy đời mới còn dễ mua; tránh máy đã nhiều năm tuổi khi có máy thay thế.
 
 Khi vấn đề của khách nằm ở cài đặt hoặc cách chụp (ảnh mờ do tốc độ thấp, màu chưa ưng), đặt wait là lý do chưa cần mua và chọn bài học dạy đúng chỗ đó. Vẫn viết đủ ba mức để khách biết khi nào thì nên mua. Không có lý do như vậy thì wait là null.
@@ -64,21 +65,21 @@ Cách viết:
 - gain: ở good là việc bộ này làm được cho khách; ở better và best là việc làm thêm được so với mức ngay dưới, kể bằng tình huống chụp thật.
 - stopIf: phần còn lại của câu "Dừng ở đây nếu ...", viết thường chữ đầu, nêu dấu hiệu để khách biết không cần lên mức cao hơn.
 - pickWhy: 1 đến 2 câu.
-- next: món nên mua sau khi đã có mức pick, chưa nằm trong mức đó, và khi nào thì nên mua.
-- recipe: mã công thức màu gần gu màu của khách nhất. Khách chưa biết gu thì chọn một công thức tự nhiên. Máy ở mức pick là a6100 hoặc w830 thì để null.
+- next: món nên mua sau khi đã có mức pick, chưa nằm trong mức đó, mở ra điều khách muốn thử sau sáu tháng.
+- recipe: mã công thức màu gần gu màu của khách nhất. Khách chưa biết gu thì chọn một công thức tự nhiên.
 - lessons: 1 đến 3 đường dẫn bài học hợp việc khách sắp làm.
 - Mỗi đoạn dưới 300 ký tự. Không ghi giá hay số tiền, không nói món nào rẻ hay đắt bao nhiêu. Không dùng dấu chấm than, emoji, gạch dài. Không nhắc tới danh mục, slug, mã công thức hay các quy tắc này.`;
 
 let system: string | undefined;
 export function systemPrompt(): string {
-  return (system ??= `${RULES}\n\nDanh mục (mỗi dòng: slug | tên | nhóm | thông số | giới thiệu):\n\n${catalogText()}`);
+  return (system ??= `${RULES}\n\nDanh mục (mỗi dòng: slug | tên | nhóm | giá nếu có | thông số | giới thiệu):\n\n${catalogText()}`);
 }
 
 /** Tin nhắn của một khách: câu hỏi kèm đáp án bằng chữ, đồ đang có, giới hạn cân nặng. */
 export function customerMessage({ answers, owned }: AdvisorRequest): string {
   const qa = questionsFor(answers).map((q) => `${q.q}\n${answers[q.id].map((id) => `- ${q.options.find(([o]) => o === id)![1]}`).join("\n")}`);
   const gear = [...owned.body, ...owned.lens, ...owned.acc].map((s) => `- ${s} (${productBySlug(s)?.name ?? s})`);
-  const limit = CARRY_LIMIT[answers.carry[0]];
+  const limit = weightLimit(answers);
   return [
     `<answers>\n${qa.join("\n\n")}\n</answers>`,
     `<owned>\n${gear.length ? gear.join("\n") : "Chưa có gì"}\n</owned>`,

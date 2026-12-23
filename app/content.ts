@@ -7,30 +7,12 @@ export const cameraModels = [
   { id: "a7c2" as const, name: "A7C II", menu: "new" as const, helpGuide: "https://helpguide.sony.net/ilc/2360/v1/en/index.html" },
 ] as const;
 
-// Mọi máy Sony ngàm E chụp ảnh (Alpha ILCE và ZV-E), nhóm theo hệ menu. id: máy có hướng dẫn (chọn được).
+// Máy Sony ngàm E chụp ảnh đang kinh doanh (Alpha ILCE và ZV-E), nhóm theo hệ menu. id: máy có hướng dẫn (chọn được).
 // decoded: trang tạo được file Memory Recall M1–M4 cho máy này.
 export const sonyBodies: { name: string; code: string; menu: "legacy" | "new"; id?: ModelId; decoded?: true }[] = [
   { name: "ZV-E10", code: "ZV-E10", menu: "legacy", id: "zve10", decoded: true },
   { name: "A6400", code: "ILCE-6400", menu: "legacy", id: "a6400" },
-  { name: "A5000", code: "ILCE-5000", menu: "legacy" },
-  { name: "A5100", code: "ILCE-5100", menu: "legacy" },
-  { name: "A6000", code: "ILCE-6000", menu: "legacy" },
-  { name: "A6100", code: "ILCE-6100", menu: "legacy" },
-  { name: "A6300", code: "ILCE-6300", menu: "legacy" },
-  { name: "A6500", code: "ILCE-6500", menu: "legacy" },
-  { name: "A6600", code: "ILCE-6600", menu: "legacy" },
-  { name: "A7", code: "ILCE-7", menu: "legacy" },
-  { name: "A7 II", code: "ILCE-7M2", menu: "legacy" },
-  { name: "A7 III", code: "ILCE-7M3", menu: "legacy" },
   { name: "A7C", code: "ILCE-7C", menu: "legacy" },
-  { name: "A7R", code: "ILCE-7R", menu: "legacy" },
-  { name: "A7R II", code: "ILCE-7RM2", menu: "legacy" },
-  { name: "A7R III, A7R IIIA", code: "ILCE-7RM3, ILCE-7RM3A", menu: "legacy" },
-  { name: "A7R IV, A7R IVA", code: "ILCE-7RM4, ILCE-7RM4A", menu: "legacy" },
-  { name: "A7S", code: "ILCE-7S", menu: "legacy" },
-  { name: "A7S II", code: "ILCE-7SM2", menu: "legacy" },
-  { name: "A9", code: "ILCE-9", menu: "legacy" },
-  { name: "A9 II", code: "ILCE-9M2", menu: "legacy" },
   { name: "A7C II", code: "ILCE-7CM2", menu: "new", id: "a7c2" },
   { name: "ZV-E10 II", code: "ZV-E10M2", menu: "new" },
   { name: "ZV-E1", code: "ZV-E1", menu: "new" },
@@ -42,7 +24,6 @@ export const sonyBodies: { name: string; code: string; menu: "legacy" | "new"; i
   { name: "A7R VI", code: "ILCE-7RM6", menu: "new" },
   { name: "A7S III", code: "ILCE-7SM3", menu: "new" },
   { name: "A9 III", code: "ILCE-9M3", menu: "new" },
-  { name: "A1", code: "ILCE-1", menu: "new" },
   { name: "A1 II", code: "ILCE-1M2", menu: "new" },
 ];
 
@@ -1986,17 +1967,19 @@ export const wiki = {
     },
   },
   // Tư vấn combo (/wiki/tu-van). Câu hỏi và mã đáp án ở đây; lib/advisor đọc để kiểm câu trả lời và chọn combo.
-  // only: câu chỉ hỏi khi chưa có máy ("new") hoặc đã có máy ("own"). max: số đáp án được chọn (mặc định 1).
+  // if: chỉ hỏi khi câu kia có một trong các đáp án này; unless: thì bỏ qua. max: số đáp án được chọn (mặc định 1).
+  // Phần tử thứ ba của đáp án là ảnh dùng chung với câu khác; không có thì ảnh là <mã câu>-<mã đáp án>.
   advisor: {
     title: "Tìm combo hợp với bạn",
-    description: "Trả lời vài câu về cách bạn chụp để nhận ba mức máy và ống kính Sony, kèm công năng từng món và lợi ích khi nâng cấp.",
+    description: "Trả lời vài câu bằng hình về cách bạn chụp để nhận ba mức máy và ống kính Sony, công năng từng món và đường nâng cấp về sau.",
     open: "Tìm combo hợp với bạn",
     tip: {
       term: "Combo được chọn thế nào",
       lines: [
-        { t: "Trang này chọn theo quy tắc có sẵn: câu trả lời của bạn được so với danh mục Sony trong Product Wiki. Cùng câu trả lời thì luôn ra cùng kết quả." },
-        { t: "Lợi ích khi lên mức tính từ thông số từng món. Mở trang từng món để xem thông số trước khi mua. Chưa có giá ở bản này." },
+        { t: "Trang này chọn theo quy tắc có sẵn: câu trả lời của bạn được so với mọi máy ảnh và ống kính Sony trong Product Wiki, trừ máy quay dành cho đoàn phim. Cùng câu trả lời thì luôn ra cùng kết quả." },
+        { t: "Lợi ích khi lên mức tính từ thông số từng món. Giá để so ba mức là giá bán lẻ đề xuất của Sony Việt Nam. Mở trang từng món để xem thông số trước khi mua." },
         { t: "Câu trả lời không được lưu trên máy chủ và không gửi cho bên thứ ba. Kết quả lưu trên trình duyệt này." },
+        { t: "Ảnh ở các đáp án lấy từ Wikimedia Commons, giấy phép CC0. Ảnh nhòe, nhiễu, rung và ảnh so màu đã được chỉnh từ ảnh gốc. Máy trong ảnh chỉ để minh họa, không phải máy được gợi ý." },
       ],
     },
     // Chỉ dùng khi ADVISOR_AI bật (lib/advisor/open.ts)
@@ -2004,34 +1987,93 @@ export const wiki = {
       term: "AI chọn thế nào",
       lines: [
         { t: "Claude đọc câu trả lời và danh mục Sony trong Product Wiki rồi chọn ba mức mua. Máy chủ kiểm lại từng món có thật, ống hợp máy, pin đúng loại." },
-        { t: "AI vẫn có thể nhầm. Mở trang từng món để xem thông số trước khi mua. Chưa có giá ở bản này." },
+        { t: "AI vẫn có thể nhầm. Mở trang từng món để xem thông số trước khi mua. Giá là giá bán lẻ đề xuất của Sony Việt Nam." },
         { t: "Chỉ câu trả lời và tên món bạn đang có được gửi tới Anthropic, nơi chạy Claude, và được giữ 30 ngày. Kết quả lưu trên trình duyệt này." },
+        { t: "Ảnh ở các đáp án lấy từ Wikimedia Commons, giấy phép CC0. Ảnh nhòe, nhiễu, rung và ảnh so màu đã được chỉnh từ ảnh gốc. Máy trong ảnh chỉ để minh họa, không phải máy được gợi ý." },
       ],
     },
     questions: [
-      { id: "start", q: "Bạn đã có máy ảnh Sony chưa?", options: [["new", "Chưa có, mua bộ đầu tiên"], ["own", "Có rồi, muốn nâng cấp"]] },
+      { id: "start", q: "Hôm nay bạn đang chụp bằng gì?", options: [["phone", "Điện thoại"], ["other", "Máy hãng khác, hoặc máy đã cũ"], ["own", "Máy ảnh Sony"]] },
       {
-        id: "use", only: "new", max: 2, q: "Tuần tới bạn cầm máy đi đâu, chụp ai?",
+        id: "use", unless: { start: ["own"] }, q: "Nghĩ tới tấm hình bạn muốn có nhất. Trong đó là ai?",
         options: [
-          ["family", "Ở nhà, chụp con, người thân, thú cưng"], ["travel", "Đi chơi, du lịch, cà phê với bạn bè"], ["content", "Quay video cho kênh của mình"],
-          ["client", "Chụp cưới, sự kiện, chân dung cho khách"], ["action", "Thể thao, biểu diễn, chim thú"], ["product", "Sản phẩm, món ăn để bán hàng"],
+          ["daily", "Cuộc sống mỗi ngày của mình"], ["people", "Người yêu, bạn bè, gia đình"], ["kids", "Con hoặc thú cưng, không chịu đứng yên"], ["travel", "Một chuyến đi: phố, cảnh, đồ ăn"], ["content", "Chính mình, trong video cho kênh riêng"],
+          ["client", "Cô dâu, sự kiện, khách trả tiền"], ["stage", "Người trên sân khấu, concert"], ["wild", "Chim thú, trận đấu ngoài trời"], ["product", "Món ăn, sản phẩm để bán hàng"],
         ],
       },
+      { id: "scene", if: { use: ["content"] }, q: "Video của bạn quay kiểu nào nhiều nhất?", options: [["talk", "Ngồi nói trước máy"], ["walk", "Vừa đi vừa quay mình"], ["show", "Quay cận món ăn, sản phẩm"], ["film", "Quay người khác, kể chuyện"], ["live", "Livestream, bán hàng trực tiếp"]] },
       {
-        id: "pain", only: "own", max: 2, q: "Điều gì ở ảnh hoặc video hiện tại làm bạn khó chịu nhất?",
+        id: "pain", if: { start: ["own"] }, max: 2, q: "Với máy đang có, điều gì làm bạn bực nhất?",
         options: [
           ["blur", "Ảnh hay mờ, nhòe, trượt nét"], ["noise", "Chụp tối bị nhiễu hạt"], ["bokeh", "Hậu cảnh không mờ như ý"], ["reach", "Chủ thể ở xa, chụp ra bé xíu"],
           ["wide", "Lùi hết cỡ vẫn không lấy đủ cảnh"], ["shake", "Video cầm tay bị rung"], ["sound", "Tiếng trong video nhỏ hoặc ồn"], ["heavy", "Bộ máy nặng, ngại mang theo"], ["color", "Màu không giống ảnh mình thích"],
         ],
       },
-      { id: "medium", q: "Bạn chụp ảnh hay quay video nhiều hơn?", options: [["photo", "Gần như chỉ chụp ảnh"], ["video", "Gần như chỉ quay video"], ["both", "Cả hai ngang nhau"]] },
-      { id: "place", max: 2, q: "Bạn hay chụp ở đâu?", options: [["sun", "Ngoài trời ban ngày"], ["indoor", "Trong nhà, quán cà phê"], ["stage", "Sân khấu, tiệc, sảnh cưới"], ["night", "Ngoài đường buổi tối"]] },
-      { id: "motion", q: "Chủ thể của bạn thường thế nào?", options: [["still", "Đứng yên hoặc tạo dáng"], ["walk", "Đi lại, nói chuyện"], ["fast", "Chạy nhảy, khó đoán"]] },
-      { id: "look", q: "Lướt mạng, bạn hay dừng lại ở ảnh nào?", options: [["bokeh", "Người nổi bật, phía sau mờ mịn"], ["scene", "Người nhỏ trong khung cảnh rộng"], ["story", "Khoảnh khắc đời thường, rõ cả xung quanh"], ["detail", "Cận cảnh chi tiết: mắt, món ăn, đồ vật"]] },
-      { id: "tone", q: "Màu nào giống gu của bạn nhất?", options: [["natural", "Tự nhiên, giống mắt nhìn"], ["warm", "Ấm, vàng nhẹ như nắng chiều"], ["airy", "Sáng, trong, nhạt màu"], ["film", "Trầm, đậm như phim điện ảnh"], ["unsure", "Chưa biết"]] },
-      { id: "carry", q: "Máy nặng tới đâu thì bạn sẽ để ở nhà?", options: [["pocket", "Quá 500 g là ngại"], ["day", "Quá 800 g là ngại"], ["bag", "Khoảng 1,5 kg vẫn ổn"], ["any", "Nặng cũng mang"]] },
-      { id: "pace", q: "Bạn định mua thế nào?", options: [["once", "Mua một lần, dùng vài năm"], ["grow", "Mua dần từng món"], ["try", "Thử trước xem có hợp không"]] },
-    ] as { id: string; only?: "new" | "own"; max?: number; q: string; options: [string, string][] }[],
+      { id: "medium", unless: { use: ["content"] }, q: "Khoảnh khắc đến, tay bạn bấm gì trước?", options: [["photo", "Bấm chụp"], ["video", "Bấm quay"], ["both", "Chụp vài tấm rồi quay tiếp"]] },
+      {
+        id: "miss", unless: { start: ["own"], use: ["content"] }, q: "Tấm hình làm bạn tiếc nhất gần đây bị sao?",
+        options: [
+          ["blur", "Nhòe, vì mọi thứ chạy quá nhanh", "pain-blur"], ["noise", "Chụp tối, ảnh bệt và nhiễu hạt", "pain-noise"], ["bokeh", "Nền rối, người không nổi bật", "pain-bokeh"],
+          ["reach", "Đứng xa quá, chủ thể bé xíu", "pain-reach"], ["wide", "Hết chỗ lùi, thiếu mất một góc", "pain-wide"], ["shake", "Video rung, xem chóng mặt", "pain-shake"],
+        ],
+      },
+      {
+        id: "vmiss", if: { use: ["content"] }, q: "Xem lại video cũ, bạn muốn sửa điều gì nhất?",
+        options: [
+          ["sound", "Tiếng nhỏ hoặc lẫn tiếng ồn", "pain-sound"], ["noise", "Thiếu sáng, hình nhiễu hạt", "pain-noise"], ["bokeh", "Nền rối, không nổi mặt", "pain-bokeh"],
+          ["wide", "Khung chật, không thấy xung quanh", "pain-wide"], ["shake", "Hình rung khi cầm tay", "pain-shake"],
+        ],
+      },
+      { id: "look", unless: { use: ["content", "client", "stage", "wild", "product"] }, q: "Chỉ được đăng một tấm, bạn chọn tấm nào?", options: [["bokeh", "Người nổi bật, phía sau mờ mịn"], ["scene", "Người nhỏ trong khung cảnh rộng"], ["story", "Khoảnh khắc đời thường, rõ cả xung quanh"], ["detail", "Cận cảnh chi tiết: mắt, món ăn, đồ vật"]] },
+      { id: "spend", unless: { start: ["own"] }, q: "Bạn định đầu tư khoảng bao nhiêu cho cả máy và ống?", options: [["25", "Dưới 25 triệu"], ["40", "25 đến 40 triệu"], ["70", "40 đến 70 triệu"], ["120", "70 đến 120 triệu"], ["max", "Trên 120 triệu"], ["unsure", "Chưa chắc, gợi ý giúp tôi"]] },
+      { id: "add", if: { start: ["own"] }, q: "Lần này bạn định chi thêm khoảng bao nhiêu?", options: [["10", "Dưới 10 triệu", "spend-25"], ["25", "10 đến 25 triệu", "spend-40"], ["50", "25 đến 50 triệu", "spend-70"], ["100", "50 đến 100 triệu", "spend-120"], ["max", "Trên 100 triệu", "spend-max"], ["unsure", "Chưa chắc, gợi ý giúp tôi", "spend-unsure"]] },
+      {
+        id: "worry", q: "Điều gì khiến bạn còn chần chừ?",
+        options: [["hard", "Sợ khó dùng"], ["dust", "Sợ mua về rồi để đó"], ["wrong", "Sợ mua nhầm, phải mua lại"], ["bulky", "Ngại mang máy cồng kềnh"], ["old", "Sợ vài năm là lỗi thời"], ["none", "Không ngại gì, chỉ cần biết mua gì"]],
+      },
+      {
+        id: "dream", q: "Sáu tháng nữa, khi đã quen máy, bạn muốn thử gì?",
+        options: [["portrait", "Chân dung cận, nền mờ hẳn"], ["wide", "Cảnh rộng, kiến trúc, trời sao"], ["reach", "Kéo chủ thể ở rất xa lại gần"], ["detail", "Thế giới nhỏ: hoa, côn trùng, trang sức"], ["film", "Quay phim ngắn có tiếng rõ"], ["flash", "Tự tạo ánh sáng bằng đèn"]],
+      },
+      { id: "tone", q: "Cùng một tấm hình, bạn giữ màu nào?", options: [["natural", "Tự nhiên, giống mắt nhìn"], ["warm", "Ấm, vàng nhẹ như nắng chiều"], ["airy", "Sáng, trong, nhạt màu"], ["film", "Trầm, đậm như phim điện ảnh"], ["unsure", "Chưa biết, gợi ý giúp tôi"]] },
+      { id: "pace", q: "Bạn coi lần mua này là gì?", options: [["try", "Thử xem mình có mê không"], ["grow", "Khởi đầu chắc tay, sắm thêm dần"], ["once", "Mua một lần, dùng nhiều năm"], ["work", "Công cụ để kiếm tiền"]] },
+    ] as { id: string; if?: Record<string, string[]>; unless?: Record<string, string[]>; max?: number; q: string; options: [id: string, label: string, photo?: string][] }[],
+    // Câu trả lời nói gì về máy cần tìm: hiện dần trong lúc hỏi. miss và vmiss dùng chung dòng của pain.
+    notes: {
+      use: {
+        daily: "Gọn và dễ dùng để mang theo mỗi ngày", kids: "Giữ nét theo mắt khi chủ thể chạy", people: "Tách người khỏi hậu cảnh", travel: "Một bộ lo được cả ngày đi", content: "Tự giữ nét trên mặt bạn",
+        client: "Chắc tay cả buổi, ít lỡ khoảnh khắc", stage: "Chịu được chỗ tối, đèn đổi liên tục", wild: "Với tới chủ thể ở xa", product: "Lấy nét được thật gần",
+      },
+      scene: { talk: "Góc vừa cho người ngồi trước máy", walk: "Góc rộng để quay mình khi đi", show: "Rõ chi tiết khi đưa sát máy", film: "Quay người khác, nền gọn", live: "Giữ nét trên mặt suốt buổi live" },
+      medium: { photo: "Có kính ngắm thì càng tốt khi chụp giữa nắng", video: "Ưu tiên khả năng quay video", both: "Làm tốt cả ảnh lẫn video" },
+      pain: {
+        blur: "Bắt nét nhanh, chụp được tốc độ cao", noise: "Ống mở lớn để gom thêm sáng", bokeh: "Khẩu độ lớn cho nền mờ", reach: "Ống kéo được xa", wide: "Góc đủ rộng cho phòng hẹp",
+        shake: "Hình êm hơn khi cầm tay", sound: "Có micro riêng", heavy: "Bộ máy nhẹ hơn", color: "Chỉnh màu trước, mua sau",
+      },
+      look: { bokeh: "Gu ảnh nổi người, nền mịn", scene: "Gu ảnh cảnh rộng", story: "Gu ảnh đời thường", detail: "Gu ảnh cận chi tiết" },
+      spend: { "25": "Cả máy và ống dưới 25 triệu", "40": "Cả máy và ống khoảng 25 đến 40 triệu", "70": "Cả máy và ống khoảng 40 đến 70 triệu", "120": "Cả máy và ống khoảng 70 đến 120 triệu", max: "Cả máy và ống trên 120 triệu" },
+      add: { "10": "Chi thêm dưới 10 triệu", "25": "Chi thêm khoảng 10 đến 25 triệu", "50": "Chi thêm khoảng 25 đến 50 triệu", "100": "Chi thêm khoảng 50 đến 100 triệu", max: "Chi thêm trên 100 triệu" },
+      worry: { hard: "Dùng được ngay từ ngày đầu", dust: "Bắt đầu gọn, dùng đều", wrong: "Ống kính dùng tiếp khi đổi máy", bulky: "Máy và ống trong 800 g", old: "Ưu tiên món dùng được lâu" },
+      dream: { portrait: "Lên tiếp được chân dung", wide: "Lên tiếp được cảnh rộng", reach: "Lên tiếp được ống tele", detail: "Lên tiếp được macro", film: "Lên tiếp được phim ngắn", flash: "Lên tiếp được đèn flash" },
+      tone: { natural: "Màu tự nhiên", warm: "Màu ấm", airy: "Màu sáng, trong", film: "Màu trầm như phim" },
+      pace: { try: "Bậc gọn nhất trước", grow: "Thân máy tốt trước, ống thêm sau", once: "Đủ dùng nhiều năm", work: "Chịu được lịch chụp dày" },
+    } as Record<string, Record<string, string>>,
+    // out: vì sao một máy không hợp, theo mã ở lib/advisor/fit.ts
+    lineup: {
+      title: (n: number) => `Còn ${n} máy hợp với bạn`,
+      needs: "Máy của bạn cần",
+      from: (n: string) => `từ ${n} triệu`,
+      // Giá máy kèm ống rẻ nhất lắp được
+      fromTip: (date: string) => [{ t: `Giá máy kèm ống rẻ nhất dùng được, theo giá bán lẻ đề xuất của Sony Việt Nam, đã gồm VAT, xem ngày ${date}.` }, { t: "Giá ở cửa hàng có thể thấp hơn khi có khuyến mãi." }],
+      gone: (n: number) => `${n} máy chưa hợp, vì sao`,
+      wiki: (camera: number, lens: number) => `Đang so ${camera} máy và ${lens} ống kính Sony`,
+      out: {
+        simple: "Máy chụp tự động cơ bản", basic: "Không quay được 4K trong máy", short: "Ống liền thân kéo chưa đủ xa", narrow: "Ống liền thân không đủ rộng", fixed: "Không đổi được ống kính",
+        small: "Cảm biến nhỏ: chụp tối dễ nhiễu, nền khó mờ", af: "Bám nét chậm hơn các máy đời sau", evf: "Không có kính ngắm", flip: "Màn hình không xoay về phía bạn", mic: "Không cắm được micro ngoài",
+        photo: "Làm cho chụp ảnh là chính", video: "Làm cho quay phim là chính", shake: "Không có chống rung trong máy", heavy: "Nặng hơn mức bạn muốn mang", newer: "Đã có đời mới hơn",
+        pro: "Dành cho người chụp chuyên nghiệp", entry: "Máy nhập môn, dễ phải đổi sớm", much: "Nhiều hơn mức bạn cần lúc này", over: "Cả máy và ống vượt khoảng bạn chọn",
+      },
+    },
     upTo: (n: number) => `Chọn tối đa ${n}`,
     gear: {
       q: "Bạn đang dùng máy và ống nào?",
@@ -2066,6 +2108,19 @@ export const wiki = {
       title: "Combo hợp với bạn",
       wait: "Bạn chưa cần mua ngay",
       tiersLabel: "Ba mức mua",
+      // Số tiền đã đổi ra triệu đồng (lib/advisor/budget.ts), giá lấy từ data/prices.json
+      price: {
+        term: "Giá lấy từ đâu", about: (n: string) => `${n} triệu`, total: (n: string) => `Khoảng ${n} triệu`, from: (n: string) => `Từ ${n} triệu`,
+        within: "Trong khoảng bạn chọn", over: (n: string) => `Hơn khoảng bạn chọn ${n} triệu`, kit: "Đã tính trong bộ kèm máy", none: "Chưa có giá công bố, chưa cộng vào tổng",
+        starts: (n: string) => `Với việc bạn cần, bộ hợp nhất bắt đầu từ khoảng ${n} triệu, hơn khoảng bạn chọn. Bạn có thể để dành thêm, hoặc đổi thử câu trả lời ở cuối trang.`,
+        startsOwn: (n: string) => `Với việc bạn cần, món hợp nhất bắt đầu từ khoảng ${n} triệu, hơn khoảng bạn chọn. Bạn có thể để dành thêm, hoặc đổi thử câu trả lời ở cuối trang.`,
+        tip: (date: string) => [
+          { t: `Giá bán lẻ đề xuất của Sony Việt Nam, đã gồm VAT, xem ngày ${date} trên sony.com.vn.` },
+          { t: "Giá ở cửa hàng có thể thấp hơn khi có khuyến mãi. Hỏi lại giá đúng ngày bạn mua." },
+          { t: "Món Sony Việt Nam không công bố giá thì không cộng vào tổng." },
+        ],
+        listTotal: (n: string, date: string) => `Tổng khoảng ${n} triệu (giá bán lẻ đề xuất của Sony Việt Nam, ${date})`,
+      },
       tiers: { good: "Đủ dùng", better: "Tốt hơn", best: "Tốt nhất" },
       pick: "Nên mua",
       body: "Dùng với",
@@ -2073,7 +2128,49 @@ export const wiki = {
       gain: { good: "Bạn làm được", better: "Lên mức này, bạn làm thêm được", best: "Lên mức này, bạn làm thêm được" },
       stop: "Dừng ở đây nếu",
       why: "Vì sao chọn mức này",
-      next: "Món nên mua tiếp theo",
+      need: "Bạn cần gì",
+      copy: "Chép danh sách món",
+      copied: "Đã chép",
+      share: "Gửi link kết quả",
+      listTitle: (tier: string) => `Combo Sony, mức ${tier}`,
+      path: "Đường nâng cấp",
+      steps: { now: "Bây giờ", next: "Khi đã quen máy", later: "Khi muốn lên mức trên" },
+      versus: { title: "Tấm hình bị hụt, lần sau có thể khác", tip: "Hai ảnh minh họa cùng một cảnh, được chỉnh sửa để cho thấy khác biệt. Đây không phải ảnh chụp bằng máy trong combo.", before: "Lúc trước", after: "Khi đúng máy, đúng cách", slide: "Kéo để so sánh" },
+      // Khách hay tới cửa hàng với một mẫu đã nhắm sẵn: cho xem mẫu đó hợp tới đâu
+      other: {
+        title: "Bạn đang nhắm mẫu khác?", choose: "Chọn một máy Sony", fit: "Máy này cũng hợp với câu trả lời của bạn.", same: "Máy này đang có trong combo của bạn.",
+        out: (why: string) => `Chưa hợp lắm. ${why}.`, open: (name: string) => `Xem ${name}`, compare: (name: string) => `So với ${name}`, also: "Các máy khác cũng hợp",
+      },
+      shop: {
+        title: "Mang theo ra cửa hàng",
+        try: "Thử ngay tại chỗ",
+        ask: "Hỏi trước khi trả tiền",
+        hold: "Cầm máy đã gắn ống vài phút, xem tay có mỏi và nút có vừa ngón không.",
+        tries: {
+          daily: ["Chụp một góc bàn ở khẩu độ lớn nhất, xem nền mờ đã đúng ý chưa.", "Chuyển ảnh vừa chụp sang điện thoại của bạn."], portrait: ["Chụp một người đứng cách nền vài mét, phóng to xem mắt có nét không.", "Chụp lại ở khẩu độ nhỏ hơn để thấy nền thay đổi thế nào."],
+          moment: ["Nhờ một người đi nhanh về phía bạn, chụp liên tiếp rồi đếm số ảnh nét.", "Chụp trong góc tối nhất của cửa hàng, xem ảnh có nhòe không."], allround: ["Chụp cùng một chỗ ở đầu rộng và đầu xa của ống.", "Bỏ thử cả bộ vào túi bạn hay mang."],
+          zoom: ["Đứng cuối cửa hàng, kéo hết cỡ và chụp một bảng chữ nhỏ.", "Chụp lại ở đầu rộng, xem lấy được bao nhiêu cảnh."], wide: ["Đứng sát tường, xem khung hình lấy được bao nhiêu căn phòng.", "Chụp cạnh cửa hoặc kệ thẳng ở mép ảnh, xem có bị méo không."],
+          fast: ["Chụp trong góc tối nhất của cửa hàng, phóng to xem nhiễu hạt.", "Chụp cùng góc đó bằng ống kit để so."], detail: ["Chụp một đồng xu hoặc hàng chữ nhỏ ở khoảng cách gần nhất còn lấy được nét.", "Tắt lấy nét tự động, thử xoay vòng lấy nét bằng tay."],
+          reach: ["Ra cửa, kéo hết cỡ và chụp một biển hiệu ở xa.", "Thử theo một chiếc xe đang chạy và chụp liên tiếp."], stage: ["Chụp người đứng cuối cửa hàng ở góc thiếu sáng.", "Nâng ISO lên cao, phóng to xem nhiễu ở mức bạn chịu được không."],
+          event: ["Chụp hai người đang nói chuyện, xem máy có giữ nét khi họ quay đầu không.", "Đổi khẩu độ, tốc độ và ISO mà không rời mắt khỏi khung hình."], vlog: ["Cầm máy tự quay một đoạn vừa đi vừa nói, xem lại độ rung và góc rộng.", "Quay gần cửa ra vào, nghe lại xem tiếng ồn có lấn giọng không."],
+          talk: ["Đặt máy lên bàn, tự quay một phút, đưa một món đồ ra trước mặt xem nét có theo không.", "Nghe lại tiếng thu bằng micro trong máy, rồi thử với micro ngoài."], film: ["Quay một người đi ngang rồi tiến lại gần, xem nét chuyển có mượt không.", "Quay cầm tay mười giây, xem lại độ rung trên màn hình lớn."],
+        } as Record<string, string[]>,
+        asks: ["Khuyến mãi nào đang áp dụng cho đúng máy và ống này.", "Bảo hành bao lâu, mang tới đâu khi cần sửa.", "Trong hộp có gì, còn thiếu thẻ nhớ hay pin dự phòng không."],
+      },
+      retry: "Đổi thử một câu, xem combo đổi thế nào",
+      change: "Đổi",
+      personas: {
+        daily: "Người giữ lại những ngày bình thường", portrait: "Người kể chuyện bằng gương mặt", moment: "Người giữ những giây không lặp lại", allround: "Người gom trọn chuyến đi", zoom: "Người đứng xa mà vẫn thấy rõ", wide: "Người mê khung cảnh rộng",
+        fast: "Người đi tìm ánh đèn", detail: "Người nhìn thấy điều nhỏ", reach: "Người kiên nhẫn chờ khoảnh khắc", stage: "Người ở hàng ghế gần nhất", event: "Người được giao giữ kỷ niệm",
+        vlog: "Người vừa đi vừa kể", talk: "Người trò chuyện với ống kính", film: "Người kể chuyện bằng chuyển động",
+      } as Record<string, string>,
+      worries: {
+        hard: { title: "Bạn sợ khó dùng", text: "Bắt đầu ở chế độ A: bạn chỉ chọn nền mờ hay rõ, máy lo phần sáng còn lại. Blog có bài học xếp theo thứ tự, mỗi bài một việc.", href: "/blog/che-do-a-cho-ngay-dau", link: "Đọc bài đầu tiên" },
+        dust: { title: "Bạn sợ mua về rồi để đó", text: "Chọn sẵn một dịp trong tuần tới để mang máy theo, và chỉ đặt một mục tiêu: một tấm ưng ý. Mỗi bài học trên Blog có một việc nhỏ để làm ngay với máy.", href: "/blog", link: "Xem giáo trình" },
+        wrong: { title: "Bạn sợ mua nhầm", text: "Ống kính trong ba bộ này lắp được trên mọi máy Sony ngàm E, nên đổi thân máy vẫn dùng tiếp. Riêng ống APS-C lắp lên máy full-frame thì ảnh bị cắt khung." },
+        bulky: { title: "Bạn ngại cồng kềnh", text: "Thân máy mới và ống đi kèm được giữ trong 800 g. Bộ bạn chịu mang theo mỗi ngày sẽ cho nhiều ảnh hơn bộ nằm ở nhà." },
+        old: { title: "Bạn sợ lỗi thời", text: "Ảnh không xấu đi khi có máy mới ra. Các đời máy khác nhau chủ yếu ở lấy nét và quay video, còn ống kính dùng tiếp được qua nhiều đời máy." },
+      } as Record<string, { title: string; text: string; href?: string; link?: string }>,
       more: "Màu và bài học đi kèm",
       recipe: "Color Bank",
       lesson: "Blog",

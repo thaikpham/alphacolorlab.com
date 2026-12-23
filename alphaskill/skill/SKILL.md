@@ -42,7 +42,7 @@ Yêu cầu ngắn (dưới ~20 chuỗi menu, một đoạn văn) mà ngữ cản
 ## Nguyên tắc dịch
 1. Tự nhiên, ngắn gọn, đúng ngữ cảnh UI. Không dịch từng chữ.
 2. **Luôn tra glossary**; chế độ A tra thêm MCP (`prepare_batch`) — bộ nhớ đã duyệt và thuật ngữ `locked` thắng glossary trong file này.
-3. Giữ nguyên: Sony, Alpha, tên model, Zoom, Time Code, Preset (keep_english — chỉ dịch khi tiếng Việt giúp hiểu hơn), Firmware (thuật ngữ khóa, không thuộc keep_english), ISO, S-Log3, S-Cinetone, XAVC S/HS/S-I, APS-C, RAW, HEIF, CFexpress, tên ứng dụng (danh sách đầy đủ ở glossary mục "Giữ nguyên").
+3. Giữ nguyên: Sony, Alpha, tên model, Zoom, Time Code (keep_english — chỉ dịch khi tiếng Việt giúp hiểu hơn), Preset (keep_english — **luôn giữ tiếng Anh**, kể cả trong cụm: Preset Focus/Zoom = Preset lấy nét/Zoom), Firmware (thuật ngữ khóa, không thuộc keep_english), ISO, S-Log3, S-Cinetone, XAVC S/HS/S-I, APS-C, RAW, HEIF, CFexpress, tên ứng dụng (danh sách đầy đủ ở glossary mục "Giữ nguyên").
 4. Menu: bản gốc ngắn → bản dịch 2–4 từ; giữ biến `${v1}`, icon `<cE660>`, số dòng.
 5. Không chắc → đưa 2–3 phương án, ghi rõ phương án khuyến nghị và lý do; người dùng chốt thì ghi nhớ (chế độ A: `record_term`).
    Trước khi đề xuất, tra **tài liệu tiếng Việt chính thức của Sony** bằng `search_docs("<cụm tiếng Việt>")`. Nêu bằng chứng dạng "Sony dùng X ở ILCE-7M5 tr.1". Tài liệu đời mới (2022 trở đi) có trọng số cao hơn đời cũ. Nếu Sony mâu thuẫn với thuật ngữ đã khóa, báo người dùng, không tự đổi.

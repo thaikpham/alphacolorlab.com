@@ -6,6 +6,7 @@ import { askAdvisor, costUsd, UnusableAdvice } from "@/lib/advisor/ask";
 import { checkAdvice } from "@/lib/advisor/check";
 import { ADVISOR_AI, ADVISOR_OPEN } from "@/lib/advisor/open";
 import { pickAdvice } from "@/lib/advisor/pick";
+import { withPrices } from "@/lib/advisor/prices";
 import { parseRequest, type AdvisorRequest } from "@/lib/advisor/questions";
 import { productBySlug } from "@/lib/wiki";
 
@@ -62,7 +63,7 @@ export async function POST(req: Request) {
       try {
         const { advice, usage } = await askAdvisor(new Anthropic(), request, { onPhase: (phase) => send({ phase }), signal: stop.signal });
         console.info(`[tu-van] ${JSON.stringify(usage)} ~${costUsd(usage).toFixed(3)} USD`);
-        send({ advice });
+        send({ advice: withPrices(advice, request) });
       } catch (e) {
         if (e instanceof UnusableAdvice) console.info(`[tu-van] không dùng được ${JSON.stringify(e.usage)} ~${costUsd(e.usage).toFixed(3)} USD`);
         if (!stop.signal.aborted) console.error("[tu-van]", e instanceof Error ? `${e.name}: ${e.message}` : e);

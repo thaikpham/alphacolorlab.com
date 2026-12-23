@@ -11,7 +11,7 @@ const UA = "Mozilla/5.0 (compatible; sony-vn-catalog-research)";
 const ACTIVE = 9999999999999; // retirementDateTime sentinel for products still on sale
 const LENSES = "SEL1224GM SEL1224G SEL1625G SEL1635GM2 SEL1635GM SEL1635Z SELP1635G SEL2070G SEL2450G SEL2470GM2 SEL2470GM SEL2470Z SEL24105G SEL24240 SEL2860 SEL2870GM SEL28702 SELP28135G SEL50150GM SEL70200GM2 SEL70200GM SEL70200G2 SEL70200G SEL70300G SEL100400MC SEL100400GM SEL100400 SEL200600G SEL400800G SELP1020G SELP16502 SEL1655G SELP18105G SELP18110G SEL18135 SEL18200LE SELP18200 SEL55210 SEL70350G SEL14F18GM SEL16F18G SEL20F18G SEL24F14GM SEL24F28G SEL28F20 SEL35F14GM SEL35F14Z SEL35F18F SEL35F28Z SEL40F25G SEL50F12GM SEL50F14GM SEL50F14Z SEL50F18F SEL50F25G SEL55F18Z SEL85F14GM2 SEL85F14GM SEL85F18 SEL100F28GM SEL135F18GM SEL300F28GM SEL400F28GM SEL400F45GM SEL600F40GM SEL600F63GM SEL11F18 SEL15F14G SEL16F28 SEL20F28 SEL24F18Z SEL35F18 SEL50F18 SEL100M28GM SEL50M28 SEL90M28G SEL30M35 SEL814G SEL1018 SEL1670Z SELP1650 SEL2870".split(" ");
 // Codes whose og:image is a variant but www.sony.jp/products/picture/<code>.jpg exists (HTTP 200, checked 2026-11-09).
-const EXACT_IMAGE = new Set(["ILCE-6100", "ILCE-6600", "ZV-E10", "ZV-E10M2", "DSC-RX0M2", "ZV-1M2", "ZV-1F", "ILCE-7M3", "ILCE-7CM2", "ILCE-7CR", "ZV-E1"]);
+const EXACT_IMAGE = new Set(["ZV-E10", "ZV-E10M2", "ZV-1M2", "ZV-1F", "ILCE-7CM2", "ILCE-7CR", "ZV-E1"]);
 // Japanese names on sony.jp; these are lens accessories, not lenses
 const CONVERTERS: Record<string, string> = {
   SEL14TC: "1.4x Teleconverter", SEL20TC: "2x Teleconverter",
@@ -19,9 +19,9 @@ const CONVERTERS: Record<string, string> = {
   "VCL-ECF2": "Fisheye Converter VCL-ECF2", "VCL-ECU2": "Ultra Wide Converter VCL-ECU2",
 };
 const BODIES: Record<string, string> = {
-  ichigan: "ILCE-1M2 ILCE-1 ILCE-9M3 ILCE-9M2 ILCE-9 ILCE-7RM3A ILCE-7S ILCE-7RM6 ILCE-7RM5 ILCE-7RM4A ILCE-7SM3 ILCE-7M5 ILCE-7M4 ILCE-7M3 ILCE-7CR ILCE-7CM2 ILCE-7C ILCE-6700 ILCE-6600 ILCE-6400 ILCE-6100 ZV-E1 ZV-E10M2 ZV-E10",
+  ichigan: "ILCE-1M2 ILCE-9M3 ILCE-7RM6 ILCE-7RM5 ILCE-7SM3 ILCE-7M5 ILCE-7M4 ILCE-7CR ILCE-7CM2 ILCE-7C ILCE-6700 ILCE-6400 ZV-E1 ZV-E10M2 ZV-E10",
   vlogcam: "ZV-1M2 ZV-1F",
-  "cyber-shot": "DSC-RX10M5 DSC-RX1RM2 DSC-HX99 DSC-W830 DSC-RX100M7 DSC-RX100M6 DSC-RX100M5A DSC-RX10M4 DSC-RX1RM3 DSC-RX0M2",
+  "cyber-shot": "DSC-RX10M5 DSC-RX100M7 DSC-RX1RM3",
 };
 
 // Candidate sources (new this pass). Feed categories are sony.jp's own labels; the first matching rule wins.
@@ -38,6 +38,9 @@ const CATEGORY_GROUP: [RegExp, string][] = [
 ];
 const MEDIA_NOT_IN_SCOPE = /^(DVM|DMR|DMW|BNE|BNR|5BNR|MDW|MMD)/; // tapes, optical discs and MiniDisc (録音用ミニディスク, MD DATA)
 const CAMERA_CARD = /^(ILCE|ILME|ZV-|DSC-|PXW|VENICE)/; // camera bodies listed as compatibility cards in the accessory feed
+// Máy không còn kinh doanh và phụ kiện chỉ dùng cho các máy đó, bỏ khỏi toàn bộ web (chủ dự án chọn 2026-12-23): không thêm lại vào danh mục
+export const DISCONTINUED = new Set(["ILCE-6100", "ILCE-6600", "PXW-FX9", "DSC-HX99", "DSC-RX0M2", "DSC-RX10M4", "DSC-RX100M5A", "DSC-RX100M6", "DSC-RX1RM2", "DSC-W830", "ILCE-1", "ILCE-7M3", "ILCE-7RM3A", "ILCE-7RM4A", "ILCE-7S", "ILCE-9", "ILCE-9M2",
+  "NP-BJ1", "NP-BN", "LCS-EBF", "LCS-ELCC", "PCK-LM16", "PCK-LM17", "GP-X1EM", "VG-C3EM"]);
 const CAMPAIGN = /スペシャル|コンテンツ|情報を掲/;
 const FAMILY = /シリーズ|\.\.\.|\//; // family pages and multi-model pages, not one product
 const CODE = /^[A-Z0-9][A-Z0-9_\-]*$/;
@@ -156,7 +159,7 @@ function lens(code: string, r: Row[], top: string) {
 function camera(code: string, site: string, r: Row[], title: string, top: string) {
   const find = (re: RegExp, val?: RegExp) => r.find((x) => re.test(x.label) && (!val || val.test(x.value)))?.value ?? null;
   const name = title.split("主な仕様")[0].replace(/^VLOGCAM |^DSC-/g, "").replace(/\(.*\)/, "").replace(/α/g, "A").trim().replace(/^(RX\d+R?)([IVX]+)$/, "$1 $2")
-    + (/M\dA$/.test(code) && !/A$/.test(title.split("主な仕様")[0].replace(/\(.*\)/, "").trim()) ? "A" : ""); // ILCE-7RM4A = A7R IVA
+    + (/M\dA$/.test(code) && !/A$/.test(title.split("主な仕様")[0].replace(/\(.*\)/, "").trim()) ? "A" : ""); // thân máy đời A có thêm chữ A ở cuối tên
   const sensor = find(/撮像素子|イメージセンサー|センサー/, /CMOS|CCD/) ?? "";
   const exmor = sensor.match(/Exmor\s*([A-Z]*)\s*CMOS/);
   const format = /フルサイズ/.test(sensor) ? "full-frame" : /APS-C/.test(sensor) ? "aps-c" : sensor.match(/([\d./]+)型/)?.[1]?.concat(" inch") ?? null;
@@ -296,7 +299,7 @@ function cinemaSpecs(r: Row[]) {
   });
 }
 
-// Cinema pages with no spec table (ILME-FR7, PXW-FX9, VENICE_2): sensor and mount from the feature text.
+// Cinema pages with no spec table (ILME-FR7, VENICE_2): sensor and mount from the feature text.
 // A page that names two mounts ("PLおよびEマウント" on VENICE 2) gets no mount, because the record holds one.
 function cinemaText(text: string) {
   const mountText = text.match(/[^\s]{0,12}マウント/)?.[0];
@@ -453,11 +456,9 @@ async function candidates(): Promise<Cand[]> {
   if (recTop) out.push(...fromCards(recTop, "rec-media", "rec-media"));
   // The accessory feed lists every accessory with its categories; camera bodies in it are compatibility cards.
   out.push(...fromFeed(await listJson(`${SITE}/ichigan/accessories/`, "getProductInfoUrl", "/ichigan/accessories.jpaccessory.json"), "feed"));
-  // Named explicitly and missing from the feed: NP-BX1, NP-BJ1 and NP-BN from the cyber-shot pages; AC-PW20 (ichigan) is 生産完了 and is skipped by the product-page check.
+  // Named explicitly and missing from the feed: NP-BX1 from the cyber-shot pages; AC-PW20 (ichigan) is 生産完了 and is skipped by the product-page check.
   out.push(
     { code: "NP-BX1", name: "NP-BX1", url: `${SITE}/cyber-shot/products/NP-BX1/`, from: "extra", cats: [], retired: false },
-    { code: "NP-BJ1", name: "NP-BJ1", url: `${SITE}/cyber-shot/products/NP-BJ1/`, from: "extra", cats: [], retired: false },
-    { code: "NP-BN", name: "NP-BN", url: `${SITE}/cyber-shot/products/NP-BN/`, from: "extra", cats: [], retired: false },
     { code: "AC-PW20", name: "AC-PW20", url: `${SITE}/ichigan/products/AC-PW20/`, from: "extra", cats: [], retired: false },
   );
   return out;
@@ -518,6 +519,7 @@ function skipReason(c: Cand): string | null {
   if (SERIES.has(c.code)) return null;
   if (curated.has(c.code) && !CURATED_ADDED.has(c.code)) return "already in data/accessories.json";
   if (c.from === "feed" && CAMERA_CARD.test(c.code)) return "camera body listed as a compatibility card";
+  if (DISCONTINUED.has(c.code)) return "discontinued: removed from the site";
   if (c.from === "cinema" && c.code === "VENICE") return "family page: VENICE models are listed under their own codes (VENICE_2)";
   if (MEDIA_NOT_IN_SCOPE.test(c.code)) return "tape or optical disc";
   if (FAMILY.test(c.name)) return "family or multi-model page";

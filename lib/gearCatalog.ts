@@ -111,7 +111,7 @@ export function findGear(query: string): GearHit | null {
 }
 
 /** Gợi ý khi gõ: khớp đầu tên/mã trước, rồi khớp giữa chừng. */
-/** Gợi ý cho tên gõ sai (hộp thoại "chưa được hỗ trợ"): bớt dần ký tự cuối tới khi có kết quả, ví dụ "A7 IIII" → "A7 III" */
+/** Gợi ý cho tên gõ sai (hộp thoại "chưa được hỗ trợ"): bớt dần ký tự cuối tới khi có kết quả, ví dụ "A7 IVV" → "A7 IV" */
 export function nearGear(query: string, limit = 3): GearHit[] {
   for (let q = query.trim(); q.length >= 2; q = q.slice(0, -1).trim()) {
     const hits = suggestGear(q, limit);

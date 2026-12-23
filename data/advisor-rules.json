@@ -1,104 +1,19 @@
 {
   "say": {
     "use": {
-      "family": "chụp con, người thân, thú cưng", "travel": "đi chơi, du lịch", "content": "quay video cho kênh của mình",
-      "client": "chụp cưới, sự kiện, chân dung cho khách", "action": "chụp thể thao, biểu diễn, chim thú", "product": "chụp sản phẩm, món ăn"
+      "kids": "giữ lại khoảnh khắc của con và thú cưng", "people": "chụp người yêu, bạn bè, gia đình", "daily": "ghi lại cuộc sống mỗi ngày", "travel": "gom trọn mỗi chuyến đi", "content": "quay video cho kênh của mình",
+      "client": "chụp cưới, sự kiện cho khách", "stage": "chụp sân khấu, concert", "wild": "chụp chim thú, thể thao ngoài trời", "product": "chụp món ăn, sản phẩm để bán hàng"
     },
     "pain": {
       "blur": "ảnh hay mờ, trượt nét", "noise": "chụp tối bị nhiễu", "bokeh": "hậu cảnh chưa mờ như ý", "reach": "chủ thể ở xa bị bé", "wide": "không lấy đủ cảnh",
       "shake": "video cầm tay bị rung", "sound": "tiếng trong video nhỏ hoặc ồn", "heavy": "bộ máy nặng", "color": "màu chưa đúng ý"
     },
-    "medium": { "photo": "chủ yếu chụp ảnh", "video": "chủ yếu quay video", "both": "dùng cho cả ảnh lẫn video" },
-    "place": { "sun": "ngoài trời ban ngày", "indoor": "trong nhà, quán cà phê", "stage": "sân khấu, tiệc cưới", "night": "ngoài đường buổi tối" },
+    "medium": { "photo": "chụp ảnh là chính", "video": "quay video là chính", "both": "vừa chụp ảnh vừa quay video" },
     "look": { "bokeh": "người nổi bật, phía sau mờ", "scene": "người nhỏ trong cảnh rộng", "story": "khoảnh khắc đời thường", "detail": "cận cảnh chi tiết" },
     "tone": { "natural": "màu tự nhiên", "warm": "màu ấm", "airy": "màu sáng, trong", "film": "màu trầm như phim", "unsure": "" }
   },
-  "kits": {
-    "portrait": {
-      "pocket": [["zv-e10", "e-35mm-f1-8-oss"], ["zv-e10-ii", "e-35mm-f1-8-oss"], ["rx1r-iii"]],
-      "day": [["zv-e10", "e-50mm-f1-8-oss"], ["a6700", "e-50mm-f1-8-oss"], ["a7c-ii", "fe-85mm-f1-8"]],
-      "bag": [["zv-e10", "e-50mm-f1-8-oss"], ["a6700", "e-50mm-f1-8-oss"], ["a7c-ii", "fe-85mm-f1-4-gm-ii"]],
-      "any": [["zv-e10", "e-50mm-f1-8-oss"], ["a7c-ii", "fe-85mm-f1-8"], ["a7-v", "fe-85mm-f1-4-gm-ii"]]
-    },
-    "wide": {
-      "pocket": [["zv-e10", "e-16mm-f2-8"], ["zv-e10-ii", "e-pz-10-20mm-f4-g"], ["zv-e10-ii", "e-11mm-f1-8"]],
-      "day": [["zv-e10", "e-11mm-f1-8"], ["a6700", "e-pz-10-20mm-f4-g"], ["a7c-ii", "fe-pz-16-35mm-f4-g"]],
-      "bag": [["zv-e10", "e-11mm-f1-8"], ["a6700", "e-pz-10-20mm-f4-g"], ["a7c-ii", "fe-16-35mm-f2-8-gm-ii"]],
-      "any": [["zv-e10", "e-11mm-f1-8"], ["a7c-ii", "fe-pz-16-35mm-f4-g"], ["a7-v", "fe-16-35mm-f2-8-gm-ii"]]
-    },
-    "allround": {
-      "pocket": [["rx100-va"], ["rx100-vii"], ["rx1r-iii"]],
-      "day": [["zv-e10", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["a6700", "e-18-135mm-f3-5-5-6-oss"], ["a7c-ii", "fe-35mm-f1-8"]],
-      "bag": [["zv-e10", "e-18-135mm-f3-5-5-6-oss"], ["a6700", "e-16-55mm-f2-8-g"], ["a7c-ii", "fe-24-70mm-f2-8-gm-ii"]],
-      "any": [["zv-e10", "e-18-135mm-f3-5-5-6-oss"], ["a7c-ii", "fe-20-70mm-f4-g"], ["a7-v", "fe-24-70mm-f2-8-gm-ii"]]
-    },
-    "detail": {
-      "pocket": [["zv-e10", "e-30mm-f3-5-macro"], ["zv-e10-ii", "e-30mm-f3-5-macro"], ["rx1r-iii"]],
-      "day": [["zv-e10", "e-30mm-f3-5-macro"], ["a6700", "e-30mm-f3-5-macro"], ["a7c-ii", "fe-50mm-f2-8-macro"]],
-      "bag": [["zv-e10", "e-30mm-f3-5-macro"], ["a6700", "e-30mm-f3-5-macro"], ["a7c-ii", "fe-90mm-f2-8-macro-g-oss"]],
-      "any": [["zv-e10", "e-30mm-f3-5-macro"], ["a7c-ii", "fe-90mm-f2-8-macro-g-oss"], ["a7r-v", "fe-90mm-f2-8-macro-g-oss"]]
-    },
-    "reach": {
-      "pocket": [["hx99"], ["rx100-vi"], ["rx100-vii"]],
-      "day": [["rx100-vii"], ["a6400", "e-55-210mm-f4-5-6-3-oss"], ["a6700", "e-55-210mm-f4-5-6-3-oss"]],
-      "bag": [["a6400", "e-55-210mm-f4-5-6-3-oss"], ["a6700", "e-70-350mm-f4-5-6-3-g-oss"], ["a7-v", "fe-100-400mm-f5-6-8-oss"]],
-      "any": [["a6400", "e-55-210mm-f4-5-6-3-oss"], ["a6700", "e-70-350mm-f4-5-6-3-g-oss"], ["a7-v", "fe-200-600mm-f5-6-6-3-g-oss"]]
-    },
-    "stage": {
-      "pocket": [["rx100-va"], ["rx100-vi"], ["rx100-vii"]],
-      "day": [["a6400", "e-50mm-f1-8-oss"], ["a6700", "fe-85mm-f1-8"], ["a7c-ii", "fe-85mm-f1-8"]],
-      "bag": [["a6400", "fe-85mm-f1-8"], ["a7c-ii", "fe-70-200mm-f4-macro-g-oss-ii"], ["a7c-ii", "fe-70-200mm-f2-8-gm-oss-ii"]],
-      "any": [["a6400", "fe-85mm-f1-8"], ["a7c-ii", "fe-70-200mm-f4-macro-g-oss-ii"], ["a7-v", "fe-70-200mm-f2-8-gm-oss-ii"]]
-    },
-    "vlog": {
-      "pocket": [["zv-1f"], ["zv-e10-ii", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["zv-e10-ii", "e-pz-10-20mm-f4-g"]],
-      "day": [["zv-e10", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["zv-e10-ii", "e-pz-10-20mm-f4-g"], ["zv-e1", "fe-pz-16-35mm-f4-g"]],
-      "bag": [["zv-e10", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["a6700", "e-pz-10-20mm-f4-g"], ["zv-e1", "fe-pz-16-35mm-f4-g"]],
-      "any": [["zv-e10", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["a6700", "e-pz-10-20mm-f4-g"], ["zv-e1", "fe-pz-16-35mm-f4-g"]]
-    },
-    "talk": {
-      "pocket": [["zv-1f"], ["zv-e10-ii", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["zv-e10-ii", "e-11mm-f1-8"]],
-      "day": [["zv-e10", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["zv-e10-ii", "e-15mm-f1-4-g"], ["zv-e1", "fe-20mm-f1-8-g"]],
-      "bag": [["zv-e10", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["zv-e10-ii", "e-15mm-f1-4-g"], ["zv-e1", "fe-20mm-f1-8-g"]],
-      "any": [["zv-e10", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["zv-e10-ii", "e-15mm-f1-4-g"], ["zv-e1", "fe-20mm-f1-8-g"]]
-    },
-    "event": {
-      "pocket": [["zv-e10", "e-35mm-f1-8-oss"], ["zv-e10-ii", "e-35mm-f1-8-oss"], ["rx1r-iii"]],
-      "day": [["a6400", "e-35mm-f1-8-oss"], ["a6700", "e-35mm-f1-8-oss"], ["a7c-ii", "sonnar-t-fe-55mm-f1-8-za"]],
-      "bag": [["a6700", "e-16-55mm-f2-8-g"], ["a7c-ii", "fe-24-70mm-f2-8-gm-ii"], ["a7-v", "fe-24-70mm-f2-8-gm-ii"]],
-      "any": [["a6700", "e-16-55mm-f2-8-g"], ["a7c-ii", "fe-24-70mm-f2-8-gm-ii"], ["a7-v", "fe-28-70mm-f2-gm"]]
-    }
-  },
-  "indoor": {
-    "e-50mm-f1-8-oss": "e-35mm-f1-8-oss",
-    "fe-85mm-f1-8": "sonnar-t-fe-55mm-f1-8-za",
-    "fe-85mm-f1-4-gm-ii": "fe-50mm-f1-4-gm"
-  },
-  "ladders": {
-    "portrait": { "aps-c": ["e-50mm-f1-8-oss", "e-35mm-f1-8-oss", "fe-85mm-f1-8"], "full-frame": ["fe-50mm-f1-8", "fe-85mm-f1-8", "fe-50mm-f1-4-gm", "fe-85mm-f1-4-gm-ii"] },
-    "wide": { "aps-c": ["e-11mm-f1-8", "e-pz-10-20mm-f4-g"], "full-frame": ["fe-pz-16-35mm-f4-g", "fe-16mm-f1-8-g", "fe-16-35mm-f2-8-gm-ii"] },
-    "allround": { "aps-c": ["e-18-135mm-f3-5-5-6-oss", "e-16-55mm-f2-8-g"], "full-frame": ["fe-20-70mm-f4-g", "fe-24-70mm-f2-8-gm-ii", "fe-28-70mm-f2-gm"] },
-    "detail": { "aps-c": ["e-30mm-f3-5-macro", "fe-90mm-f2-8-macro-g-oss"], "full-frame": ["fe-50mm-f2-8-macro", "fe-90mm-f2-8-macro-g-oss", "fe-100mm-f2-8-macro-gm-oss"] },
-    "reach": { "aps-c": ["e-55-210mm-f4-5-6-3-oss", "e-70-350mm-f4-5-6-3-g-oss", "fe-200-600mm-f5-6-6-3-g-oss"], "full-frame": ["fe-100-400mm-f5-6-8-oss", "fe-200-600mm-f5-6-6-3-g-oss", "fe-400-800mm-f6-3-8-g-oss"] },
-    "stage": { "aps-c": ["fe-85mm-f1-8", "fe-70-200mm-f4-macro-g-oss-ii", "fe-70-200mm-f2-8-gm-oss-ii"], "full-frame": ["fe-85mm-f1-8", "fe-70-200mm-f4-macro-g-oss-ii", "fe-70-200mm-f2-8-gm-oss-ii"] },
-    "fast": { "aps-c": ["e-35mm-f1-8-oss", "e-15mm-f1-4-g", "e-16-55mm-f2-8-g"], "full-frame": ["fe-50mm-f1-8", "fe-35mm-f1-8", "fe-35mm-f1-4-gm", "fe-24-70mm-f2-8-gm-ii"] },
-    "light": { "aps-c": ["e-pz-16-50mm-f3-5-5-6-oss-ii", "e-20mm-f2-8"], "full-frame": ["fe-28-60mm-f4-5-6", "fe-40mm-f2-5-g", "fe-24mm-f2-8-g"] },
-    "shake": { "aps-c": ["gp-vpt2bt", "e-pz-10-20mm-f4-g", "e-11mm-f1-8"], "full-frame": ["gp-vpt2bt", "fe-pz-16-35mm-f4-g", "fe-16mm-f1-8-g"] },
-    "sound": { "aps-c": ["ecm-g1", "ecm-m1", "ecm-w3s"], "full-frame": ["ecm-g1", "ecm-m1", "ecm-w3s"] }
-  },
-  "lighter": [["a7c-ii", "fe-40mm-f2-5-g"], ["zv-e10-ii", "e-pz-16-50mm-f3-5-5-6-oss-ii"], ["rx100-vii"]],
-  "rank": {
-    "w830": 0, "hx99": 1, "rx0-ii": 1, "zv-1f": 1, "zv-1-ii": 1, "rx100-va": 1, "rx100-vi": 1, "rx100-vii": 2, "rx10-iv": 2, "rx10-v": 3, "rx1r-ii": 3,
-    "a6100": 2, "zv-e10": 2, "a6400": 3, "a6600": 3, "a7s": 3, "zv-e10-ii": 4, "a6700": 5, "fx30": 5, "a7-iii": 5, "a7c": 5, "a7r-iiia": 5, "a9": 5, "rx1r-iii": 5,
-    "a9-ii": 6, "a7r-iva": 6, "a7-iv": 7, "a7c-ii": 7, "zv-e1": 7, "a7cr": 8, "a7r-v": 8, "a7s-iii": 8, "fx3": 8, "fx2": 8, "a7-v": 9
-  },
-  "ai": ["a6700", "fx2", "fx5", "rx10-v", "rx1r-iii", "a1-ii", "a7-v", "a7c-ii", "a7cr", "a7r-v", "a7r-vi", "a9-iii", "zv-e1"],
-  "tracking": ["rx100-vii"],
-  "burst": ["a7-v", "a9-iii", "a1", "a1-ii"],
-  "noFlash": ["zv-e10-ii", "zv-e1", "fx2", "fx3", "fx30", "fx5", "fx6", "fx9", "fr7", "venice-2"],
-  "compactLens": {
-    "hx99": [24, 720, 3.5], "zv-1f": [20, 20, 2], "zv-1-ii": [18, 50, 1.8], "rx100-va": [24, 70, 1.8], "rx100-vi": [24, 200, 2.8], "rx100-vii": [24, 200, 2.8], "rx1r-iii": [35, 35, 2]
-  },
+  "addOns": { "shake": ["gp-vpt2bt"], "sound": ["ecm-g1", "ecm-m1", "ecm-w3s"] },
+  "noFlash": ["zv-e10-ii", "zv-e1", "fx2", "fx3", "fx30", "fx5", "fx6", "fr7", "venice-2"],
   "accessory": {
     "ecm-g1": { "has": ["mic"], "fits": "Bạn có quay video: micro gắn trên máy cho tiếng rõ hơn micro có sẵn." },
     "ecm-m1": { "has": ["mic", "micModes"], "fits": "Bạn có quay video: đổi được hướng thu khi tự nói hoặc khi quay người trước máy." },
@@ -121,6 +36,8 @@
     "wide": { "short": "lấy được nhiều cảnh hơn", "gain": "Góc rộng tới {mm} mm, lấy được nhiều cảnh hơn khi không còn chỗ lùi.", "stop": "bạn còn chỗ để lùi khi chụp" },
     "macro": { "short": "chụp cận rõ hơn", "gain": "Chụp cận được chi tiết nhỏ mà ống thường không lấy nét tới.", "stop": "bạn ít chụp vật nhỏ" },
     "pixels": { "short": "ảnh nhiều chi tiết hơn", "gain": "Ảnh {mp} MP, cắt khung lại hoặc in lớn vẫn còn nhiều chi tiết.", "stop": "bạn ít in lớn hoặc cắt ảnh" },
+    "slots": { "short": "hai khe thẻ", "gain": "Có hai khe thẻ: ghi ảnh ra hai thẻ cùng lúc, một thẻ hỏng vẫn còn ảnh.", "stop": "bạn chưa chụp những buổi không thể chụp lại" },
+    "evf": { "short": "có kính ngắm", "gain": "Có kính ngắm: chụp giữa nắng gắt vẫn thấy rõ khung hình.", "stop": "bạn quen nhìn màn hình khi chụp" },
     "swap": { "short": "đổi được ống kính", "gain": "Đổi được ống kính, sau này thêm ống chân dung hay ống xa mà giữ nguyên máy.", "stop": "bạn thích một máy gọn, không muốn thay ống" },
     "lighter": { "short": "nhẹ hơn", "gain": "Thân máy nhẹ hơn khoảng {g} g, dễ mang theo hơn.", "stop": "bạn thấy bộ này đã đủ nhẹ" },
     "mic": { "short": "tiếng rõ hơn", "gain": "Tiếng nói trong video rõ hơn nhờ micro ngoài.", "stop": "bạn quay chỗ yên tĩnh và đứng gần máy" },
@@ -135,52 +52,86 @@
   "jobs": {
     "portrait": {
       "goal": "người nổi bật trên hậu cảnh mờ", "lens": "Bạn thích hậu cảnh mờ: khẩu độ lớn của ống này làm được việc đó.", "body": "Thân máy vừa sức cho chân dung, dùng được ống khẩu độ lớn.",
-      "good": "Chụp chân dung với hậu cảnh mờ rõ, kể cả trong phòng không quá sáng.", "nextJob": "allround", "nextWhy": "Khi bạn muốn một ống chụp được cả cảnh lẫn người mà không phải thay ống.",
+      "good": "Chụp chân dung với hậu cảnh mờ rõ, kể cả trong phòng không quá sáng.", "phone": "Điện thoại làm mờ hậu cảnh bằng phần mềm; ống này mờ thật nên viền tóc và vai tự nhiên hơn.",
+      "nextJob": "allround", "nextWhy": "Khi bạn muốn một ống chụp được cả cảnh lẫn người mà không phải thay ống.",
       "order": ["bright", "sensor", "ai", "ibis", "flash", "pixels"], "lessons": ["/blog/xoa-phong-voi-ong-kit", "/blog/che-do-a-cho-ngay-dau", "/blog/af-c-tracking-eye-af"]
+    },
+    "daily": {
+      "goal": "ảnh đời thường mỗi ngày", "lens": "Góc nhìn của ống này gần với mắt, hợp chụp người và đồ vật quanh bạn.", "body": "Máy vừa sức để dùng mỗi ngày.",
+      "good": "Chụp bữa cơm, góc phố, bạn bè với màu và nền mờ theo ý bạn.", "phone": "Cảm biến lớn hơn điện thoại nên ảnh trong nhà và buổi tối sạch hơn.",
+      "nextJob": "portrait", "nextWhy": "Khi bạn muốn chụp riêng một người với hậu cảnh mờ hẳn.",
+      "order": ["sensor", "bright", "ai", "ibis", "evf", "swap", "pixels"], "lessons": ["/blog/che-do-a-cho-ngay-dau", "/blog/bat-luoi-1-3-va-bon-bo-cuc", "/blog/anh-toi-anh-chay-bu-sang"]
     },
     "wide": {
       "goal": "khung hình lấy được nhiều cảnh", "lens": "Bạn cần lấy nhiều cảnh vào khung: đây là ống góc rộng.", "body": "Thân máy gọn, hợp mang đi chụp cảnh.",
-      "good": "Lấy trọn phòng nhỏ, phố hẹp hay cảnh rộng mà không phải lùi xa.", "nextJob": "portrait", "nextWhy": "Khi bạn muốn chụp riêng một người với hậu cảnh mờ, việc mà ống góc rộng khó làm.",
+      "good": "Lấy trọn phòng nhỏ, phố hẹp hay cảnh rộng mà không phải lùi xa.", "phone": "Cảm biến lớn hơn điện thoại nên lúc trời sẩm tối, vùng tối vẫn còn chi tiết.",
+      "nextJob": "portrait", "nextWhy": "Khi bạn muốn chụp riêng một người với hậu cảnh mờ, việc mà ống góc rộng khó làm.",
       "order": ["wide", "sensor", "ibis", "bright", "pixels", "ai"], "lessons": ["/blog/bat-luoi-1-3-va-bon-bo-cuc", "/blog/mot-chu-the-ba-goc-may", "/blog/kien-thuc/tieu-cu"]
     },
     "allround": {
       "goal": "ảnh đẹp trong nhiều tình huống", "lens": "Bạn chụp nhiều thứ trong ngày: một ống này lo được phần lớn.", "body": "Máy hợp mang theo mỗi ngày.",
-      "good": "Chụp được cảnh, người và đời thường bằng một bộ gọn.", "nextJob": "portrait", "nextWhy": "Khi bạn thấy chụp trong nhà còn tối hoặc hậu cảnh chưa mờ như ý.",
+      "good": "Chụp được cảnh, người và đời thường bằng một bộ gọn.", "phone": "Kéo gần bằng ống kính nên ảnh không bị vỡ như khi phóng to trên điện thoại.",
+      "nextJob": "portrait", "nextWhy": "Khi bạn thấy chụp trong nhà còn tối hoặc hậu cảnh chưa mờ như ý.",
       "order": ["sensor", "bright", "tele", "ai", "ibis", "swap", "pixels"], "lessons": ["/blog/che-do-a-cho-ngay-dau", "/blog/anh-toi-anh-chay-bu-sang", "/blog/bat-luoi-1-3-va-bon-bo-cuc"]
     },
     "detail": {
       "goal": "ảnh cận rõ chi tiết", "lens": "Bạn chụp cận: ống macro lấy nét được rất gần.", "body": "Thân máy gọn, dễ đặt lên chân máy để chụp cận.",
-      "good": "Chụp cận món ăn, sản phẩm và chi tiết nhỏ mà vẫn nét.", "nextJob": "portrait", "nextWhy": "Khi bạn muốn chụp người với hậu cảnh mờ, không chỉ đồ vật.",
+      "good": "Chụp cận món ăn, sản phẩm và chi tiết nhỏ mà vẫn nét.", "phone": "Chụp cận bằng ống kính macro nên chi tiết rõ mà không phải cắt ảnh như trên điện thoại.",
+      "nextJob": "portrait", "nextWhy": "Khi bạn muốn chụp người với hậu cảnh mờ, không chỉ đồ vật.",
       "order": ["macro", "sensor", "tele", "pixels", "ibis", "ai"], "lessons": ["/blog/kien-thuc/do-sau-truong-anh-va-xoa-phong", "/blog/che-do-m-ba-buoc", "/blog/khi-nao-roi-awb"]
     },
     "reach": {
       "goal": "ảnh rõ của chủ thể ở xa", "lens": "Chủ thể của bạn ở xa: ống tele kéo lại gần trong khung.", "body": "Máy bám nét được chủ thể di chuyển.",
-      "good": "Chụp được người, thú ở xa mà không phải lại gần.", "nextJob": "allround", "nextWhy": "Khi bạn cần chụp cả cảnh rộng và người đứng gần, ống tele không lùi đủ.",
+      "good": "Chụp được người, thú ở xa mà không phải lại gần.", "phone": "Đứng xa vẫn rõ vì kéo gần bằng ống kính, không phải phóng to ảnh như trên điện thoại.",
+      "nextJob": "allround", "nextWhy": "Khi bạn cần chụp cả cảnh rộng và người đứng gần, ống tele không lùi đủ.",
       "order": ["tele", "ai", "tracking", "burst", "sensor", "ibis", "bright", "swap"], "lessons": ["/blog/af-c-tracking-eye-af", "/blog/af-s-af-c-dmf-chon-mot", "/blog/anh-mo-vi-rung-tay"]
     },
     "stage": {
       "goal": "ảnh sân khấu ít nhòe", "lens": "Sân khấu tối và chủ thể ở xa: ống này cân giữa độ sáng và tầm với.", "body": "Máy bám nét được người biểu diễn.",
-      "good": "Chụp người trên sân khấu ít nhòe hơn khi dùng ống kit.", "nextJob": "allround", "nextWhy": "Khi bạn cần chụp cả toàn cảnh khán phòng, không chỉ người trên sân khấu.",
-      "order": ["tele", "bright", "tracking", "sensor", "ai", "burst", "ibis"], "lessons": ["/blog/af-c-tracking-eye-af", "/blog/che-do-m-ba-buoc", "/blog/chon-metering-mode"]
+      "good": "Chụp người trên sân khấu ít nhòe hơn khi dùng ống kit.", "phone": "Bạn tự chỉnh được tốc độ và độ sáng khi đèn sân khấu đổi liên tục, việc điện thoại thường tự quyết.",
+      "nextJob": "allround", "nextWhy": "Khi bạn cần chụp cả toàn cảnh khán phòng, không chỉ người trên sân khấu.",
+      "order": ["tele", "bright", "tracking", "sensor", "ai", "burst", "ibis", "slots"], "lessons": ["/blog/af-c-tracking-eye-af", "/blog/che-do-m-ba-buoc", "/blog/chon-metering-mode"]
     },
     "vlog": {
       "goal": "video tự quay gọn và rõ", "lens": "Bạn tự quay: góc rộng lấy đủ mặt và cảnh phía sau.", "body": "Máy tự lấy nét mặt, hợp tự quay.",
-      "good": "Tự quay với máy tự giữ nét trên mặt bạn.", "nextJob": "portrait", "nextWhy": "Khi bạn muốn cảnh nói chuyện có hậu cảnh mờ hơn.",
+      "good": "Tự quay với máy tự giữ nét trên mặt bạn.", "phone": "Cảm biến lớn hơn điện thoại nên cảnh tối đỡ nhiễu, và cắm được micro ngoài.",
+      "nextJob": "portrait", "nextWhy": "Khi bạn muốn cảnh nói chuyện có hậu cảnh mờ hơn.",
       "order": ["wide", "ibis", "wireless", "mic", "slow", "sensor", "ai", "grip", "swap"], "lessons": ["/blog/active-steadyshot-cat-bao-nhieu-khung-hinh", "/blog/den-led-nhap-nhay-khi-quay-video", "/blog/kien-thuc/do-phan-giai-va-toc-do-khung-hinh-video"]
     },
     "talk": {
       "goal": "video nói chuyện rõ mặt, rõ tiếng", "lens": "Bạn đặt máy một chỗ khi quay: góc của ống này vừa cho một người ngồi trước máy.", "body": "Máy tự lấy nét mặt, hợp quay nói chuyện trước ống kính.",
-      "good": "Đặt máy lên bàn, tự quay nói chuyện với nét giữ trên mặt.", "nextJob": "wide", "nextWhy": "Khi bạn muốn quay cả căn phòng hoặc vừa đi vừa nói.",
+      "good": "Đặt máy lên bàn, tự quay nói chuyện với nét giữ trên mặt.", "phone": "Hậu cảnh mờ thật chứ không qua phần mềm, và cắm được micro ngoài.",
+      "nextJob": "wide", "nextWhy": "Khi bạn muốn quay cả căn phòng hoặc vừa đi vừa nói.",
       "order": ["bright", "wireless", "mic", "sensor", "slow", "ai", "swap"], "lessons": ["/blog/den-led-nhap-nhay-khi-quay-video", "/blog/khi-nao-roi-awb", "/blog/kien-thuc/do-phan-giai-va-toc-do-khung-hinh-video"]
     },
     "event": {
       "goal": "ảnh sự kiện đủ sáng, bắt kịp khoảnh khắc", "lens": "Sự kiện diễn ra nhanh và thiếu sáng: ống này đủ sáng để bắt kịp.", "body": "Máy bám nét tốt khi khách đi lại.",
-      "good": "Đủ cho buổi chụp nhỏ: chân dung, bàn tiệc, khoảnh khắc trong nhà.", "nextJob": "stage", "nextWhy": "Khi bạn phải đứng xa sân khấu hoặc bàn lễ mà vẫn cần cận mặt.",
-      "order": ["sensor", "bright", "flash", "ai", "burst", "battery", "ibis"], "lessons": ["/blog/che-do-m-ba-buoc", "/blog/af-c-tracking-eye-af", "/blog/body-ev-vs-flash-ev-sony-flash-ttl"]
+      "good": "Đủ cho buổi chụp nhỏ: chân dung, bàn tiệc, khoảnh khắc trong nhà.", "phone": "Bạn tự chỉnh được tốc độ, độ sáng và gắn được đèn, việc điện thoại khó làm giữa buổi tiệc.",
+      "nextJob": "stage", "nextWhy": "Khi bạn phải đứng xa sân khấu hoặc bàn lễ mà vẫn cần cận mặt.",
+      "order": ["sensor", "bright", "flash", "slots", "ai", "burst", "battery", "ibis"], "lessons": ["/blog/che-do-m-ba-buoc", "/blog/af-c-tracking-eye-af", "/blog/body-ev-vs-flash-ev-sony-flash-ttl"]
+    },
+    "moment": {
+      "goal": "ảnh nét của người hay chạy nhảy", "lens": "Trong nhà mà chủ thể không đứng yên: ống mở lớn cho phép chụp nhanh hơn, ít nhòe hơn.", "body": "Máy tự bám mắt, hợp với chủ thể không chịu đứng yên.",
+      "good": "Chụp được bé đang chơi trong nhà mà không phải bảo bé đứng yên.", "phone": "Điện thoại hay trễ một nhịp khi bé chạy; máy này chụp liên tiếp và giữ nét theo mắt.",
+      "nextJob": "allround", "nextWhy": "Khi bạn cần chụp cả nhóm và cảnh rộng mà không phải thay ống.",
+      "order": ["ai", "bright", "sensor", "ibis", "burst", "tracking"], "lessons": ["/blog/af-c-tracking-eye-af", "/blog/anh-mo-vi-rung-tay", "/blog/che-do-a-cho-ngay-dau"]
+    },
+    "zoom": {
+      "goal": "ảnh rõ cả gần lẫn xa bằng một ống", "lens": "Khi không lại gần được: ống này kéo từ góc rộng tới tele mà không phải thay ống.", "body": "Máy bám nét được khi bạn kéo gần.",
+      "good": "Đứng xa vẫn chụp rõ mặt người, quay lại là lấy được cả cảnh.", "phone": "Kéo gần bằng ống kính nên người ở xa không bị vỡ như khi phóng to trên điện thoại.",
+      "nextJob": "portrait", "nextWhy": "Khi bạn thấy chụp trong nhà còn tối hoặc hậu cảnh chưa mờ như ý.",
+      "order": ["tele", "ai", "ibis", "sensor", "tracking", "burst", "swap"], "lessons": ["/blog/kien-thuc/tieu-cu", "/blog/af-c-tracking-eye-af", "/blog/anh-mo-vi-rung-tay"]
+    },
+    "film": {
+      "goal": "video kể chuyện rõ nét", "lens": "Bạn quay người khác: góc nhìn của ống này gần với mắt, nền gọn, mặt không méo.", "body": "Máy tự giữ nét trên người khi bạn quay.",
+      "good": "Quay người thân, bạn bè với nền mờ nhẹ và nét giữ trên mặt.", "phone": "Đổi được ống kính và tự chỉnh phơi sáng, nên các cảnh quay giữ sáng và màu đều nhau.",
+      "nextJob": "wide", "nextWhy": "Khi bạn cần cảnh mở đầu rộng để người xem biết đang ở đâu.",
+      "order": ["ibis", "sensor", "slow", "wireless", "mic", "bright", "ai", "pixels"], "lessons": ["/blog/kien-thuc/do-phan-giai-va-toc-do-khung-hinh-video", "/blog/active-steadyshot-cat-bao-nhieu-khung-hinh", "/blog/khi-nao-roi-awb"]
     },
     "fast": {
       "goal": "ảnh ít nhiễu, ít nhòe khi thiếu sáng", "lens": "Bạn gặp ảnh nhiễu hoặc nhòe: ống sáng hơn cho máy dùng ISO thấp hơn hoặc tốc độ nhanh hơn.", "body": "Máy cho ảnh sạch hơn khi thiếu sáng.",
-      "good": "Chụp trong nhà với ISO thấp hơn ống kit, ảnh ít nhiễu và ít nhòe hơn.", "nextJob": "portrait", "nextWhy": "Khi bạn muốn chụp chân dung cận hơn với hậu cảnh mờ hơn.",
+      "good": "Chụp trong nhà với ISO thấp hơn ống kit, ảnh ít nhiễu và ít nhòe hơn.", "phone": "Ống mở lớn và cảm biến lớn gom nhiều sáng hơn điện thoại, ảnh đêm ít bị bệt.",
+      "nextJob": "portrait", "nextWhy": "Khi bạn muốn chụp chân dung cận hơn với hậu cảnh mờ hơn.",
       "order": ["bright", "sensor", "ibis", "flash", "ai"], "lessons": ["/blog/kien-thuc/iso", "/blog/che-do-m-ba-buoc", "/blog/anh-toi-anh-chay-bu-sang"]
     },
     "light": {
@@ -200,20 +151,32 @@
     }
   },
   "recipes": { "natural": "pp-049", "warm": "pp-066", "airy": "pp-073", "film": "pp-025", "unsure": "pp-048" },
-  "noRecipe": ["a6100", "w830", "hx99"],
   "wait": {
     "blur": { "why": "Ảnh mờ thường do tốc độ màn trập chậm hoặc chọn sai chế độ lấy nét. Hãy thử chỉnh hai thứ này trước, chưa tốn gì.", "lessons": ["/blog/anh-mo-vi-rung-tay", "/blog/af-s-af-c-dmf-chon-mot", "/blog/af-c-tracking-eye-af"] },
     "color": { "why": "Màu chủ yếu nằm ở cân bằng trắng và Picture Profile. Thử chỉnh hai thứ này trên máy đang có trước khi mua gì.", "lessons": ["/blog/khi-nao-roi-awb", "/blog/kien-thuc/picture-profile"] }
   },
   "pickWhy": {
-    "once": "Bạn muốn mua một lần dùng vài năm. Mức này đủ dùng lâu mà chưa phải trả thêm cho thứ bạn ít cần.",
-    "grow": "Bạn mua dần từng món. Bắt đầu ở đây, chụp vài tháng rồi thêm món tiếp theo khi thấy thiếu.",
-    "try": "Bạn muốn thử trước. Bộ này đủ để biết mình có hợp với máy ảnh không, chưa cần mua nhiều.",
-    "tryOwn": "Bạn muốn thử trước. Mua thêm ít món cho máy đang có là đủ để biết thay đổi này có đáng không."
+    "try": "Bạn muốn thử trước. Bộ này đủ để biết mình có mê chụp ảnh không, chưa cần mua nhiều.",
+    "tryOwn": "Bạn muốn thử trước. Mua thêm ít món cho máy đang có là đủ để biết thay đổi này có đáng không.",
+    "grow": "Bạn muốn khởi đầu chắc tay rồi sắm dần. Bắt đầu ở đây, chụp vài tháng rồi thêm món khi thấy thiếu.",
+    "once": "Bạn muốn mua một lần dùng nhiều năm. Mức này đủ dùng lâu mà chưa phải trả thêm cho thứ bạn ít cần.",
+    "work": "Máy là công cụ kiếm tiền của bạn. Mức này bớt được rủi ro lỡ khoảnh khắc mà chưa phải lên bộ cao nhất.",
+    "dust": "Bạn sợ mua về rồi để đó. Bắt đầu ở mức gọn nhất, dùng đều rồi hãy lên mức trên.",
+    "range": "Mức này nằm trong khoảng bạn chọn. Mức trên hơn thật, nhưng vượt khoảng đó nên để dành cho lần nâng cấp sau.",
+    "beyond": "Đây là bộ gần khoảng bạn chọn nhất mà vẫn làm được việc bạn cần. Mức trên còn vượt xa hơn, để dành cho lần nâng cấp sau."
+  },
+  "dream": {
+    "portrait": { "job": "portrait", "why": "Bạn muốn thử chân dung cận với nền mờ hẳn: đây là món mở ra việc đó." },
+    "wide": { "job": "wide", "why": "Bạn muốn thử cảnh rộng, kiến trúc và trời sao: đây là món mở ra việc đó." },
+    "reach": { "job": "reach", "why": "Bạn muốn kéo chủ thể ở rất xa lại gần: đây là món mở ra việc đó." },
+    "detail": { "job": "detail", "why": "Bạn muốn chụp hoa, côn trùng, trang sức thật gần: đây là món mở ra việc đó." },
+    "film": { "job": "sound", "why": "Bạn muốn quay phim ngắn: tiếng rõ là thứ người xem nhận ra trước cả hình đẹp." },
+    "flash": { "job": "flash", "why": "Bạn muốn tự tạo ánh sáng: có đèn gắn máy là bắt đầu được, hắt lên trần cho sáng mềm." }
   },
   "text": {
-    "needNew": "Bạn cần máy để {use}, {medium}, hay ở {place}.",
-    "needOwn": "Bạn đang gặp: {pain}. Máy {medium}, hay ở {place}.",
+    "needNew": "Bạn muốn {use}, {medium}. Điều làm bạn tiếc nhất là {pain}.",
+    "needContent": "Bạn muốn {use}. Điều bạn muốn sửa nhất là {pain}.",
+    "needOwn": "Với máy đang có, bạn gặp: {pain}. Bạn {medium}.",
     "needLook": "Gu của bạn: {look}.",
     "goodNew": "Bộ gọn mà vẫn đủ cho {goal}.",
     "goodOwn": "Giữ {body}, chỉ mua thêm {n} món để có {goal}.",
@@ -222,10 +185,11 @@
     "gainSame": "Thêm lựa chọn khi chụp, không thay đổi nhiều so với mức dưới.",
     "stopBest": "bộ này đã làm đủ việc bạn cần; mua cao hơn sẽ khó thấy khác biệt",
     "stopSame": "bạn thấy ảnh đã đúng ý",
-    "weight": "Máy và ống nặng khoảng {g} g, trong mức bạn chịu mang.",
-    "weightCompact": "Cả máy nặng khoảng {g} g, trong mức bạn chịu mang.",
-    "moving": "Bạn hay chụp chủ thể {motion}: máy tự nhận và bám theo.",
-    "motion": { "walk": "đi lại", "fast": "chạy nhảy" },
+    "weight": "Máy và ống nặng khoảng {g} g, dễ bỏ vào túi xách.",
+    "weightCompact": "Cả máy nặng khoảng {g} g, dễ mang theo cả ngày.",
+    "firstCard": "Máy đầu tiên của bạn: có thẻ nhớ thì mới lưu được ảnh.",
+    "moving": "Chủ thể của bạn không đứng yên: máy tự nhận ra và bám theo.",
+    "nextBody": "Khi bạn thấy ống liền thân không đủ xa, đủ rộng hoặc đủ mờ nền: máy này thay được ống kính.",
     "nextAccessory": { "mic": "Khi bạn quay video nhiều hơn và thấy tiếng chưa rõ.", "flash": "Khi bạn hay chụp trong phòng tối mà ống sáng vẫn chưa đủ.", "battery": "Khi bạn chụp cả ngày và pin cạn giữa buổi.", "card": "Khi thẻ hay đầy trước lúc về nhà.", "grip": "Khi bạn quay cầm tay nhiều và thấy mỏi hoặc rung." }
   }
 }

@@ -1,22 +1,7 @@
 {
   "$comment": "Bài giới thiệu ngắn ở trang sản phẩm (/wiki/san-pham/<slug>): máy ảnh, ống kính và phụ kiện, khóa là slug trong data/products.json. Viết tay; luật câu chữ theo data/article-rules.json, kiểm bằng test/productIntros.test.ts. uses: [nhu cầu, cách dùng].",
-  "a6100": {
-    "segment": "A6100 là máy APS-C ống kính rời nhập môn của Sony, ra mắt năm 2019 cùng thế hệ với A6400 và A6600.",
-    "audience": "Người mới chuyển từ điện thoại lên máy ảnh, cần một thân máy gọn để chụp gia đình, du lịch và tập chụp chân dung.",
-    "best": "Lấy nét theo mắt Real-time Eye AF và bám nét Real-time Tracking giống A6400, trong thân máy nhập môn chỉ 396 g kèm pin.",
-    "points": [
-      "Cảm biến 24,2 MP, đủ chi tiết để in ảnh khổ lớn hoặc cắt cúp lại bố cục.",
-      "Màn hình cảm ứng lật lên 180 độ, tự chụp và tự quay được.",
-      "Quay 4K 30p và Full HD 120p để làm cảnh chậm."
-    ],
-    "uses": [
-      ["Gia đình, du lịch", "Dùng ống kit E PZ 16-50mm, để chế độ Auto hoặc A, máy tự tìm và bám mắt người."],
-      ["Chân dung", "Gắn E 50mm F1.8 OSS, mở F1.8, đứng cách người mẫu 2 đến 3 m để hậu cảnh mờ."],
-      ["Video ngắn", "Quay 4K 24p hoặc 30p. Thân máy không có chống rung, nên dùng ống có OSS hoặc gimbal khi vừa đi vừa quay."]
-    ]
-  },
   "a6400": {
-    "segment": "A6400 là máy APS-C tầm trung ra mắt năm 2019, đứng giữa A6100 và A6600. Máy dùng hệ menu cũ (Legacy Menu) giống ZV-E10.",
+    "segment": "A6400 là máy APS-C tầm trung ra mắt năm 2019. Máy dùng hệ menu cũ (Legacy Menu) giống ZV-E10.",
     "audience": "Người chụp ảnh và quay video ngang nhau, muốn có kính ngắm, thân máy bền và màn hình lật để tự quay.",
     "best": "Hệ lấy nét 425 điểm theo pha với Real-time Tracking và Eye AF, bám chủ thể chắc trong thân máy nhỏ.",
     "points": [
@@ -28,21 +13,6 @@
       ["Đường phố, du lịch", "Ghép E 20mm F2.8 hoặc Sonnar T* E 24mm F1.8 ZA cho bộ máy gọn, để vùng lấy nét Tracking và chụp nhanh."],
       ["Thú cưng, trẻ con", "Bật AF-C, Eye AF cho người hoặc động vật, chụp liên tiếp để bắt khoảnh khắc chạy nhảy."],
       ["Vlog", "Lật màn hình lên, quay 4K 24p. Thân máy không có chống rung, nên dùng ống OSS hoặc gimbal khi cầm tay đi bộ."]
-    ]
-  },
-  "a6600": {
-    "segment": "A6600 là máy APS-C cao nhất của thế hệ 2019. So với A6400, máy thêm chống rung trong thân và dùng pin lớn NP-FZ100.",
-    "audience": "Người chụp du lịch dài ngày, chụp sự kiện hoặc quay video cầm tay, cần pin bền và chống rung mà vẫn giữ cỡ máy APS-C.",
-    "best": "Pin NP-FZ100 chụp khoảng 810 tấm theo chuẩn CIPA, gần gấp đôi các máy APS-C dùng pin NP-FW50.",
-    "points": [
-      "Chống rung 5 trục trong thân, có tác dụng với mọi ống kính, kể cả ống một tiêu cự không có OSS.",
-      "Có cổng micro và cổng tai nghe để nghe tiếng ngay khi quay.",
-      "Báng cầm sâu hơn A6400, cầm chắc khi gắn ống kính lớn."
-    ],
-    "uses": [
-      ["Du lịch", "Ghép E 18-135mm F3.5-5.6 OSS, một ống dùng cả ngày, ít phải thay pin."],
-      ["Sự kiện trong nhà", "Dùng E 16-55mm F2.8 G, chống rung thân giữ ảnh nét ở tốc độ chậm khi thiếu sáng."],
-      ["Video cầm tay", "Quay 4K 24p với S-Log3 hoặc HLG, đeo tai nghe để kiểm tra tiếng thu."]
     ]
   },
   "a6700": {
@@ -180,21 +150,6 @@
       ["Phỏng vấn", "Mở khẩu lớn, dùng ND giữ tốc độ chuẩn để hậu cảnh mờ."]
     ]
   },
-  "fx9": {
-    "segment": "FX9 là máy quay vác vai Cinema Line, cảm biến full-frame 6K, ngàm E.",
-    "audience": "Đài truyền hình, phim tài liệu, sự kiện lớn cần máy vác vai.",
-    "best": "4K lấy mẫu từ 6K toàn khung, ND điện tử biến thiên và hai mức ISO gốc 800 và 4000 trong thân máy vác vai.",
-    "points": [
-      "Lấy nét theo pha có bám mặt, hiếm có trên máy vác vai.",
-      "Ghi XAVC 10-bit trong máy, xuất RAW qua phụ kiện mở rộng.",
-      "Thân vác vai cân bằng, quay lâu không mỏi tay."
-    ],
-    "uses": [
-      ["Phim tài liệu", "Vác vai đi theo nhân vật cả ngày, để ND tự động."],
-      ["Truyền hình", "Quay phóng sự, chương trình có đạo diễn hình."],
-      ["Sự kiện lớn", "Ghép ống zoom FE PZ 28-135mm F4 G OSS."]
-    ]
-  },
   "venice-2": {
     "segment": "VENICE 2 là máy quay điện ảnh cao cấp nhất của Sony, dùng cho phim điện ảnh, phim truyền hình và quảng cáo lớn.",
     "audience": "Đoàn phim chuyên nghiệp có quay phim, trợ lý lấy nét và người chỉnh màu.",
@@ -208,51 +163,6 @@
       ["Phim điện ảnh", "Quay X-OCN, chỉnh màu toàn bộ ở hậu kỳ."],
       ["Quảng cáo", "Dùng ND trong máy để đổi độ sáng nhanh giữa các cảnh."],
       ["Chỗ hẹp, gimbal", "Tách đầu cảm biến, gắn lên gimbal hoặc trong xe."]
-    ]
-  },
-  "hx99": {
-    "segment": "HX99 là máy compact bỏ túi zoom quang 30 lần (24–720 mm), cảm biến 1/2.3 inch, có kính ngắm bật lên.",
-    "audience": "Người đi du lịch muốn chụp xa hơn điện thoại nhiều lần mà không mang ống kính rời.",
-    "best": "Zoom 30 lần tới 720 mm trong thân máy chỉ 242 g kèm pin, bỏ vừa túi áo khoác.",
-    "points": [
-      "Kính ngắm OLED bật lên, vẫn nhìn rõ khung hình khi nắng gắt.",
-      "Chống rung quang học giữ ảnh ổn khi zoom xa.",
-      "Quay 4K 30p, màn hình lật lên 180 độ để tự chụp."
-    ],
-    "uses": [
-      ["Du lịch", "Đứng một chỗ, để 24 mm cho toàn cảnh rồi zoom 720 mm lấy chi tiết kiến trúc, bảng hiệu."],
-      ["Sân khấu, thể thao xa", "Chụp ban ngày hoặc nơi đủ đèn. Cảm biến nhỏ nên thiếu sáng sẽ nhiễu sớm."],
-      ["Ảnh gia đình", "Để chế độ tự động thông minh cho người không quen chỉnh máy."]
-    ]
-  },
-  "rx0-ii": {
-    "segment": "RX0 II là máy siêu nhỏ cảm biến 1 inch, thân chống nước và chống va đập, chỉ 132 g kèm pin.",
-    "audience": "Người quay hành động, góc nhìn thứ nhất, hoặc cần đặt nhiều máy nhỏ quanh một cảnh quay.",
-    "best": "Cảm biến 1 inch trong thân máy cỡ camera hành động, cho hình ít nhiễu hơn camera hành động thường khi thiếu sáng.",
-    "points": [
-      "Chống nước sâu 10 m, chịu rơi từ 2 m, chịu lực đè 200 kg.",
-      "Màn hình lật lên 180 độ để tự quay, ghi 4K 30p ngay trong máy.",
-      "Ống ZEISS Tessar T* 24 mm F4, lấy nét gần tới 20 cm."
-    ],
-    "uses": [
-      ["Hành động", "Gắn lên xe, mũ bảo hiểm hoặc ván lướt, quay 4K hoặc Full HD 120p."],
-      ["Quay nhiều góc", "Đặt vài máy quanh bàn, sân khấu hoặc xe, điều khiển từ xa để có nhiều góc cùng lúc."],
-      ["Vlog gọn", "Lật màn hình, gắn tay cầm nhỏ, quay sát mặt khi đi bộ."]
-    ]
-  },
-  "rx10-iv": {
-    "segment": "RX10 IV là máy cầu nối (bridge) cảm biến 1 inch, ống ZEISS 24–600 mm F2.4–4 gắn liền, ra mắt năm 2017.",
-    "audience": "Người chụp chim, thể thao, du lịch cần tầm zoom siêu xa mà không mua ống kính tele rời.",
-    "best": "Một ống từ 24 mm tới 600 mm, lấy nét theo pha 315 điểm và chụp liên tiếp 24 hình/giây.",
-    "points": [
-      "Chống rung quang học trong ống, giữ khung hình ổn ở 600 mm.",
-      "Thân máy chống bụi và ẩm, báng cầm lớn như máy ảnh ống rời.",
-      "Quay 4K 30p, chế độ HFR quay cảnh siêu chậm."
-    ],
-    "uses": [
-      ["Chim, thú hoang dã", "Zoom 600 mm, bật AF-C với vùng lấy nét Tracking, chụp liên tiếp."],
-      ["Thể thao", "Chụp liên tiếp 24 hình/giây rồi chọn khoảnh khắc đẹp nhất."],
-      ["Du lịch một máy", "Một máy cho cả phong cảnh góc rộng lẫn chi tiết ở xa, không phải thay ống."]
     ]
   },
   "rx10-v": {
@@ -270,36 +180,6 @@
       ["Cảnh chậm", "Quay 4K 120p hoặc S&Q cho cảnh chim cất cánh, nước bắn."]
     ]
   },
-  "rx100-va": {
-    "segment": "RX100 VA là máy compact bỏ túi cảm biến 1 inch, ống ZEISS 24–70 mm F1.8–2.8 sáng.",
-    "audience": "Người cần máy bỏ túi chụp đẹp hơn điện thoại, nhất là trong nhà, quán cà phê và buổi tối.",
-    "best": "Ống kính F1.8–2.8 rất sáng so với máy bỏ túi, chụp thiếu sáng tốt và xóa phông nhẹ.",
-    "points": [
-      "Lấy nét theo pha 315 điểm, chụp liên tiếp 24 hình/giây.",
-      "Kính ngắm OLED bật lên, màn hình lật lên 180 độ.",
-      "Quay 4K 30p, chế độ HFR quay cảnh siêu chậm."
-    ],
-    "uses": [
-      ["Đời thường, cà phê", "Để 24 mm, mở F1.8, chụp trong nhà không cần đèn flash."],
-      ["Du lịch", "Bỏ túi quần, chụp phố, đồ ăn, ảnh nhóm."],
-      ["Cảnh chậm", "Dùng HFR cho cảnh nước bắn hoặc pha thể thao ngắn."]
-    ]
-  },
-  "rx100-vi": {
-    "segment": "RX100 VI là máy compact bỏ túi cảm biến 1 inch, ống ZEISS 24–200 mm F2.8–4.5, ra mắt năm 2018.",
-    "audience": "Người du lịch cần zoom xa hơn RX100 VA trong cùng cỡ thân bỏ túi.",
-    "best": "Zoom 8 lần tới 200 mm trong thân máy bỏ túi, vẫn có kính ngắm bật lên.",
-    "points": [
-      "Lấy nét theo pha 315 điểm, chụp liên tiếp 24 hình/giây.",
-      "Màn hình cảm ứng lật lên 180 độ.",
-      "Quay 4K 30p, có S-Log3 và HLG."
-    ],
-    "uses": [
-      ["Du lịch", "Để 24 mm cho phong cảnh, zoom 200 mm cho chi tiết và người ở xa."],
-      ["Chân dung ngoài trời", "Zoom 200 mm, lùi xa người mẫu để hậu cảnh mờ hơn."],
-      ["Sự kiện gia đình", "Ngồi hàng ghế sau vẫn chụp rõ sân khấu, lễ cưới."]
-    ]
-  },
   "rx100-vii": {
     "segment": "RX100 VII là máy compact cao nhất dòng RX100: cảm biến 1 inch xếp chồng, ống 24–200 mm.",
     "audience": "Người chụp trẻ con, thú cưng, thể thao và quay vlog cần máy bỏ túi lấy nét nhanh.",
@@ -315,21 +195,6 @@
       ["Du lịch", "Một máy bỏ túi từ 24 mm tới 200 mm cho cả ngày."]
     ]
   },
-  "rx1r-ii": {
-    "segment": "RX1R II là máy compact full-frame 42,4 MP, ống ZEISS Sonnar T* 35 mm F2 gắn liền.",
-    "audience": "Người chụp đường phố, du lịch, chân dung đời thường muốn chất ảnh full-frame trong thân máy nhỏ.",
-    "best": "Cảm biến full-frame 42,4 MP ghép ống 35 mm F2 làm riêng cho nó, ảnh rất nét trong thân máy 507 g kèm pin.",
-    "points": [
-      "Bộ lọc low-pass thay đổi được: tắt để ảnh nét nhất, bật để giảm moiré trên vải và lưới.",
-      "Kính ngắm OLED bật lên.",
-      "Màn trập lá trong ống kính, tiếng chụp nhỏ, đồng bộ flash ở tốc độ cao."
-    ],
-    "uses": [
-      ["Đường phố", "Để 35 mm, đứng gần chủ thể, chụp nhanh và kín đáo."],
-      ["Chân dung đời thường", "Mở F2, chụp nửa người, hậu cảnh mờ vừa phải."],
-      ["Video", "Máy chỉ quay Full HD 60p, nên coi đây là máy chụp ảnh."]
-    ]
-  },
   "rx1r-iii": {
     "segment": "RX1R III là đời thứ ba của dòng RX1: compact full-frame 61 MP, ống ZEISS Sonnar T* 35 mm F2 gắn liền, thêm bộ xử lý AI.",
     "audience": "Người chụp đường phố, du lịch và chân dung muốn ảnh full-frame độ phân giải cao trong một máy bỏ túi.",
@@ -343,21 +208,6 @@
       ["Đường phố", "Chụp ở 35 mm, cắt khung lại khi cần góc hẹp hơn."],
       ["Du lịch", "Một máy nhỏ cho phong cảnh, kiến trúc, đồ ăn."],
       ["Chân dung", "Mở F2, dùng nhận diện mắt người để nét đúng mắt."]
-    ]
-  },
-  "w830": {
-    "segment": "W830 là máy compact cơ bản: cảm biến CCD 1/2.3 inch, zoom quang 8 lần (25–200 mm), quay video HD 720p.",
-    "audience": "Người lớn tuổi, trẻ em hoặc ai cần một máy chụp đơn giản, bấm là chụp, không muốn học cài đặt.",
-    "best": "Rất nhẹ, chỉ 120 g kèm pin, mỏng vừa túi áo, dùng được chỉ với vài nút.",
-    "points": [
-      "Chống rung quang học giúp ảnh bớt mờ khi zoom.",
-      "Chế độ tự động tự chọn cài đặt theo cảnh.",
-      "Pin NP-BN nhỏ, chụp khoảng 210 tấm, nên mang thêm pin khi đi xa."
-    ],
-    "uses": [
-      ["Ảnh gia đình", "Để chế độ tự động, chụp ban ngày hoặc trong nhà đủ đèn."],
-      ["Ghi lại công việc", "Chụp hiện trường, hàng hóa, giấy tờ khi không muốn dùng điện thoại."],
-      ["Máy đầu tiên cho trẻ", "Thân nhẹ, nút ít, trẻ tập bố cục và ánh sáng trước khi lên máy lớn."]
     ]
   },
   "zv-1-ii": {
@@ -390,24 +240,9 @@
       ["Chụp đời thường", "Mở F2 khi chụp đồ ăn, góc quán, người thân."]
     ]
   },
-  "a1": {
-    "segment": "A1 là máy full-frame cao nhất của Sony từ năm 2021, gộp độ phân giải 50 MP và tốc độ 30 hình/giây trong một thân máy.",
-    "audience": "Nhiếp ảnh gia thể thao, báo chí, động vật hoang dã và quảng cáo cần cả độ chi tiết lẫn tốc độ.",
-    "best": "Cảm biến xếp chồng 50,1 MP chụp liên tiếp 30 hình/giây không tối kính ngắm, không phải chọn giữa máy nhanh và máy nhiều điểm ảnh.",
-    "points": [
-      "Quay 8K 30p và 4K 120p.",
-      "Kính ngắm 9,44 triệu điểm, làm tươi tới 240 Hz.",
-      "Đồng bộ flash cả khi dùng màn trập điện tử."
-    ],
-    "uses": [
-      ["Thể thao", "Ghép FE 70-200mm F2.8 GM OSS II, chụp 30 hình/giây với AF-C."],
-      ["Chim, thú hoang dã", "Ghép FE 600mm F4 GM OSS, cắt cúp mạnh vẫn đủ chi tiết."],
-      ["Quảng cáo, studio", "Chụp 50 MP với đèn flash, in khổ lớn hoặc cắt nhiều khung từ một ảnh."]
-    ]
-  },
   "a1-ii": {
-    "segment": "A1 II là đời thứ hai của A1, ra mắt cuối năm 2024: giữ cảm biến 50,1 MP và tốc độ 30 hình/giây, thêm bộ xử lý AI.",
-    "audience": "Nhiếp ảnh gia thể thao, động vật hoang dã, báo chí và thương mại cần máy cao nhất, lấy nét chắc hơn A1.",
+    "segment": "A1 II ra mắt cuối năm 2024: cảm biến 50,1 MP, tốc độ 30 hình/giây và bộ xử lý AI riêng.",
+    "audience": "Nhiếp ảnh gia thể thao, động vật hoang dã, báo chí và thương mại cần máy cao nhất, lấy nét chắc.",
     "best": "Chip AI nhận diện tư thế người cùng động vật, chim, côn trùng, xe, máy bay, giữ nét chắc cả khi chủ thể quay lưng hoặc bị che.",
     "points": [
       "Chống rung thân tới 8,5 stop ở tâm khung.",
@@ -418,21 +253,6 @@
       ["Thể thao", "Bật Pre-Capture để không trễ pha bóng, ghép FE 400mm F2.8 GM OSS."],
       ["Chim bay", "Chọn nhận diện Chim, ghép FE 200-600mm F5.6-6.3 G OSS, chụp liên tiếp."],
       ["Thương mại", "Chụp 50 MP cầm tay, chống rung thân giữ ảnh nét ở tốc độ chậm."]
-    ]
-  },
-  "a7-iii": {
-    "segment": "A7 III là máy full-frame phổ thông ra mắt năm 2018, mẫu máy đưa nhiều người lần đầu lên full-frame.",
-    "audience": "Người chụp cưới, sự kiện, chân dung cần máy bền, pin lâu, và người tìm full-frame đời trước để bắt đầu.",
-    "best": "Pin NP-FZ100 khoảng 710 tấm và hai khe thẻ SD, đủ cho một ngày chụp cưới mà không lo hết pin hay mất ảnh.",
-    "points": [
-      "Cảm biến 24,2 MP chiếu sáng sau, chụp thiếu sáng ít nhiễu.",
-      "Lấy nét 693 điểm theo pha, có Eye AF.",
-      "Chống rung 5 trục trong thân, quay 4K 30p."
-    ],
-    "uses": [
-      ["Cưới, sự kiện", "Ghép ống zoom 24-70mm F2.8, ghi song song hai thẻ để có bản sao lưu."],
-      ["Chân dung", "Ghép FE 85mm F1.8, mở F1.8 và dùng Eye AF."],
-      ["Video", "Quay 4K 24p toàn khung cho hình nét, 4K 30p bị cắt khung nhẹ."]
     ]
   },
   "a7-iv": {
@@ -466,7 +286,7 @@
     ]
   },
   "a7c": {
-    "segment": "A7C là máy full-frame gọn ra mắt năm 2020, mang cảm biến 24,2 MP và nhiều tính năng của A7 III vào thân máy kiểu rangefinder.",
+    "segment": "A7C là máy full-frame gọn ra mắt năm 2020, đưa cảm biến 24,2 MP vào thân máy kiểu rangefinder.",
     "audience": "Người đi du lịch, chụp đường phố muốn full-frame nhưng mang nhẹ.",
     "best": "Full-frame có chống rung thân trong máy chỉ 509 g kèm pin.",
     "points": [
@@ -510,36 +330,6 @@
       ["Kiến trúc", "Dùng Pixel Shift khi chủ thể đứng yên để tăng độ chi tiết."]
     ]
   },
-  "a7r-iiia": {
-    "segment": "A7R IIIA là bản cập nhật của A7R III với màn hình nét hơn: máy full-frame độ phân giải cao 42,4 MP.",
-    "audience": "Người chụp phong cảnh, chân dung studio, sản phẩm cần độ phân giải cao trong một thân máy đã ổn định.",
-    "best": "42,4 MP mà vẫn chụp liên tiếp 10 hình/giây, nhanh hơn hẳn các máy độ phân giải cao cùng thời.",
-    "points": [
-      "Pixel Shift Multi Shooting ghép 4 ảnh để có màu đầy đủ ở từng điểm ảnh.",
-      "Hai khe thẻ SD, pin NP-FZ100.",
-      "Chống rung 5 trục trong thân."
-    ],
-    "uses": [
-      ["Phong cảnh", "Đặt chân máy, chụp ISO thấp, mở bóng tối và giữ chi tiết vùng sáng khi xử lý RAW."],
-      ["Chân dung studio", "Chụp với đèn flash, cắt khung thoải mái nhờ 42,4 MP."],
-      ["Sản phẩm", "Dùng Pixel Shift khi món đồ đứng yên trên bàn."]
-    ]
-  },
-  "a7r-iva": {
-    "segment": "A7R IVA là bản cập nhật của A7R IV với màn hình nét hơn: máy full-frame 61 MP.",
-    "audience": "Người chụp phong cảnh, kiến trúc, thương mại cần nhiều điểm ảnh, và người chụp động vật muốn cắt cúp sâu.",
-    "best": "Cảm biến 61 MP và Pixel Shift 16 ảnh cho tệp ghép tới 240 MP.",
-    "points": [
-      "Kính ngắm 5,76 triệu điểm.",
-      "Chụp liên tiếp 10 hình/giây ở 61 MP.",
-      "Báng cầm sâu, thân chống bụi ẩm tốt hơn đời trước."
-    ],
-    "uses": [
-      ["Phong cảnh", "Ghép ống góc rộng G Master, chụp chân máy, ISO thấp."],
-      ["Động vật", "Ghép ống tele, cắt khung APS-C vẫn còn khoảng 26 MP."],
-      ["Tái hiện tranh, tài liệu", "Dùng Pixel Shift 16 ảnh cho chi tiết rất cao."]
-    ]
-  },
   "a7r-v": {
     "segment": "A7R V là máy full-frame 61 MP ra mắt năm 2022, máy đầu tiên của Sony có chip AI riêng cho lấy nét.",
     "audience": "Người chụp phong cảnh, thương mại, chân dung và động vật cần độ chi tiết cao cùng lấy nét thông minh.",
@@ -570,21 +360,6 @@
       ["Thương mại", "Chụp sản phẩm, thời trang cần in khổ lớn và sửa ảnh chi tiết."]
     ]
   },
-  "a7s": {
-    "segment": "A7S là máy full-frame 12,2 MP đời đầu ra mắt năm 2014, mở đầu dòng S chuyên quay thiếu sáng.",
-    "audience": "Người học quay video tìm thân full-frame đời cũ làm máy phụ hoặc để tập quay thiếu sáng.",
-    "best": "Điểm ảnh lớn trên cảm biến 12 MP cho video Full HD ít nhiễu ở ISO cao.",
-    "points": [
-      "Quay Full HD 60p trong máy, 4K chỉ xuất qua HDMI sang máy ghi ngoài.",
-      "Có S-Log2 để giữ chi tiết vùng sáng và tối.",
-      "Không có chống rung thân, pin NP-FW50 dung lượng nhỏ."
-    ],
-    "uses": [
-      ["Quay đêm", "Quay Full HD ở ISO cao trong phòng tối, sự kiện ít đèn."],
-      ["Máy phụ", "Đặt cố định làm góc máy thứ hai cho phỏng vấn, sự kiện."],
-      ["Tập chỉnh màu", "Quay S-Log2 để tập chỉnh màu ở hậu kỳ."]
-    ]
-  },
   "a7s-iii": {
     "segment": "A7S III là máy full-frame 12,1 MP chuyên quay video, ra mắt năm 2020.",
     "audience": "Người làm phim, quay cưới, sự kiện, phim tài liệu cần quay thiếu sáng và 4K 120p.",
@@ -598,36 +373,6 @@
       ["Cưới, sự kiện", "Quay S-Log3 hoặc S-Cinetone trong nhà thờ, tiệc tối ít đèn."],
       ["Cảnh chậm", "Quay 4K 120p toàn khung rồi làm chậm 5 lần khi dựng."],
       ["Phim ngắn, MV", "Quay 10-bit S-Log3 để chỉnh màu sâu ở hậu kỳ."]
-    ]
-  },
-  "a9": {
-    "segment": "A9 là máy full-frame thể thao đầu tiên của Sony, ra mắt năm 2017, cảm biến xếp chồng 24,2 MP.",
-    "audience": "Người chụp thể thao, báo chí, sân khấu cần tốc độ và chụp im lặng.",
-    "best": "Chụp 20 hình/giây không tối kính ngắm, lấy nét và đo sáng tính lại tới 60 lần mỗi giây.",
-    "points": [
-      "Màn trập điện tử im lặng hoàn toàn.",
-      "Hai khe thẻ SD, pin NP-FZ100.",
-      "Có cổng LAN để gửi ảnh qua mạng."
-    ],
-    "uses": [
-      ["Thể thao", "Ghép ống tele 70-200mm hoặc 100-400mm, chụp liên tiếp 20 hình/giây."],
-      ["Sân khấu, hội nghị", "Dùng màn trập điện tử im lặng, không làm phiền khán giả."],
-      ["Báo chí", "Ghi hai thẻ song song, gửi ảnh qua mạng có dây."]
-    ]
-  },
-  "a9-ii": {
-    "segment": "A9 II là bản nâng cấp của A9 cho phóng viên ảnh và thể thao, ra mắt năm 2019.",
-    "audience": "Phóng viên ảnh, nhiếp ảnh thể thao cần gửi ảnh nhanh ngay trong trận.",
-    "best": "Gửi ảnh từ máy qua mạng LAN 1000BASE-T hoặc Wi-Fi, kèm ghi chú giọng nói cho người biên tập.",
-    "points": [
-      "Chụp 20 hình/giây bằng màn trập điện tử, 10 hình/giây bằng màn trập cơ.",
-      "Báng cầm sâu, thân chống bụi ẩm tốt hơn A9.",
-      "Hai khe thẻ SD UHS-II."
-    ],
-    "uses": [
-      ["Thể thao", "Chụp liên tiếp, gửi ảnh chọn lọc về tòa soạn ngay giữa trận."],
-      ["Báo chí", "Ghi chú giọng nói cho từng ảnh để biên tập viên viết chú thích."],
-      ["Sân khấu", "Chụp im lặng bằng màn trập điện tử."]
     ]
   },
   "a9-iii": {
@@ -662,7 +407,7 @@
   },
   "e-10-18mm-f4-oss": {
     "segment": "E 10-18mm F4 OSS là ống zoom góc siêu rộng cho máy APS-C, tương đương 15–27 mm trên full-frame, khẩu F4 không đổi.",
-    "audience": "Người dùng ZV-E10, A6400 hay A6100 cần góc rộng để tự quay vlog, chụp phong cảnh và nội thất.",
+    "audience": "Người dùng ZV-E10 hay A6400 cần góc rộng để tự quay vlog, chụp phong cảnh và nội thất.",
     "best": "Góc siêu rộng có chống rung quang học OSS, rất hợp với các thân APS-C không có chống rung trong thân.",
     "points": [
       "Nhẹ 225 g, cân bằng tốt trên thân máy nhỏ.",
@@ -707,7 +452,7 @@
   },
   "e-16-55mm-f2-8-g": {
     "segment": "E 16-55mm F2.8 G là ống zoom tiêu chuẩn cao cấp nhất cho APS-C, tương đương 24–82,5 mm, khẩu F2.8 không đổi.",
-    "audience": "Người dùng A6700, A6600, FX30 cần một ống zoom chính để chụp sự kiện, cưới, chân dung và quay video.",
+    "audience": "Người dùng A6700, FX30 cần một ống zoom chính để chụp sự kiện, cưới, chân dung và quay video.",
     "best": "Khẩu F2.8 không đổi suốt dải zoom và độ nét gần ống một tiêu cự, thay cho cả ba ống 16, 35 và 50 mm.",
     "points": [
       "Lấy nét nhanh và êm bằng mô-tơ tuyến tính kép.",
@@ -731,7 +476,7 @@
     ],
     "uses": [
       ["Đường phố", "Khép F5.6–F8, chụp nhanh không cần ngắm lâu."],
-      ["Du lịch nhẹ", "Gắn lên A6100 hoặc A6400 cho bộ máy gọn nhất."],
+      ["Du lịch nhẹ", "Gắn lên ZV-E10 hoặc A6400 cho bộ máy gọn nhất."],
       ["Góc mắt cá", "Gắn ống chuyển đổi mắt cá cho ảnh vui, cảnh trượt ván."]
     ]
   },
@@ -812,7 +557,7 @@
   },
   "e-50mm-f1-8-oss": {
     "segment": "E 50mm F1.8 OSS là ống chân dung phổ thông cho APS-C, tương đương 75 mm, khẩu F1.8.",
-    "audience": "Người dùng ZV-E10, A6100, A6400 muốn ống chân dung đầu tiên.",
+    "audience": "Người dùng ZV-E10, A6400 muốn ống chân dung đầu tiên.",
     "best": "Tiêu cự 75 mm tương đương với F1.8 cho hậu cảnh mờ rõ, có OSS, trong ống 202 g.",
     "points": [
       "Chống rung quang học OSS.",
@@ -842,7 +587,7 @@
   },
   "e-70-350mm-f4-5-6-3-g-oss": {
     "segment": "E 70-350mm F4.5-6.3 G OSS là ống siêu tele dòng G cho APS-C, tương đương 105–525 mm.",
-    "audience": "Người dùng A6700, A6600 chụp chim, động vật hoang dã, thể thao.",
+    "audience": "Người dùng A6700 chụp chim, động vật hoang dã, thể thao.",
     "best": "Tầm với 525 mm tương đương trong ống 625 g, cầm tay cả buổi được.",
     "points": [
       "Lấy nét nhanh, bám chủ thể tốt khi chụp liên tiếp.",
@@ -872,7 +617,7 @@
   },
   "e-pz-16-50mm-f3-5-5-6-oss": {
     "segment": "E PZ 16-50mm F3.5-5.6 OSS là ống kit thu gọn đi kèm nhiều máy APS-C, tương đương 24–75 mm.",
-    "audience": "Người mới mua ZV-E10, A6100, A6400 kèm ống kit.",
+    "audience": "Người mới mua ZV-E10, A6400 kèm ống kit.",
     "best": "Thu gọn còn rất mỏng khi tắt máy, chỉ 116 g, có OSS và zoom điện.",
     "points": [
       "Zoom điện mượt khi quay video.",
@@ -1806,7 +1551,7 @@
   },
   "fe-pz-28-135mm-f4-g-oss": {
     "segment": "FE PZ 28-135mm F4 G OSS là ống zoom điện kiểu máy quay chuyên nghiệp cho full-frame.",
-    "audience": "Đội quay dùng FX6, FX9, FR7 cần ống zoom servo cho sự kiện, phim tài liệu.",
+    "audience": "Đội quay dùng FX6, FR7 cần ống zoom servo cho sự kiện, phim tài liệu.",
     "best": "Zoom servo với ba vòng lấy nét, zoom, khẩu riêng như ống máy quay, khẩu F4 không đổi.",
     "points": [
       "Chống rung quang học OSS.",
@@ -1922,34 +1667,8 @@
       ["Chân dung với ống cũ", "Gắn ống chân dung ngàm A, bật Eye AF của thân máy ngàm E."]
     ]
   },
-  "np-bj1": {
-    "segment": "NP-BJ1 là pin sạc mỏng của máy siêu nhỏ RX0 II.",
-    "audience": "Người dùng RX0 II cần pin dự phòng khi quay hành động hoặc quay nhiều máy.",
-    "best": "Pin mỏng, nhẹ, mang theo vài viên không chiếm chỗ.",
-    "points": [
-      "Một lần sạc quay liên tục khoảng 60 phút hoặc chụp khoảng 240 tấm, theo trang Sony.",
-      "Dùng riêng cho dòng RX0."
-    ],
-    "uses": [
-      ["Quay hành động", "Mang thêm 2 đến 3 viên, thay pin giữa các lượt quay."],
-      ["Quay nhiều máy", "Sạc đầy mọi viên trước buổi quay, đánh dấu viên đã dùng."]
-    ]
-  },
-  "np-bn": {
-    "segment": "NP-BN là pin sạc nhỏ 600 mAh của máy compact Cyber-shot dòng W như W830.",
-    "audience": "Người dùng W830 cần pin dự phòng.",
-    "best": "Pin rất nhẹ, chỉ 15 g, bỏ túi áo cũng không thấy.",
-    "points": [
-      "Dung lượng 600 mAh, điện áp 3,6 V.",
-      "W830 chụp khoảng 210 tấm mỗi viên, nên mang thêm một viên khi đi chơi cả ngày."
-    ],
-    "uses": [
-      ["Du lịch", "Mang thêm một viên, thay khi máy báo pin yếu."],
-      ["Ảnh gia đình", "Sạc đầy trước buổi tiệc, sự kiện để không hết pin giữa chừng."]
-    ]
-  },
   "np-bx1": {
-    "segment": "NP-BX1 là pin sạc 1240 mAh của nhiều máy compact Sony: dòng RX100, ZV-1 II, ZV-1F, HX99 và RX1R II.",
+    "segment": "NP-BX1 là pin sạc 1240 mAh của nhiều máy compact Sony: dòng RX100, ZV-1 II và ZV-1F.",
     "audience": "Người dùng máy compact và máy vlog bỏ túi của Sony.",
     "best": "Một loại pin chung cho nhiều máy compact, đổi máy vẫn dùng lại được pin cũ.",
     "points": [
@@ -1975,8 +1694,8 @@
     ]
   },
   "np-fw50": {
-    "segment": "NP-FW50 là pin sạc 1020 mAh của nhiều máy ngàm E đời trước và một số máy compact: A6100, A6400, ZV-E10, A7S, RX10 IV, RX1R III.",
-    "audience": "Người dùng ZV-E10, A6400, A6100 và các máy cùng loại pin.",
+    "segment": "NP-FW50 là pin sạc 1020 mAh của ZV-E10, A6400 và máy compact RX1R III.",
+    "audience": "Người dùng ZV-E10, A6400 và các máy cùng loại pin.",
     "best": "Pin nhỏ nhẹ 42 g, mang 3 đến 4 viên vẫn gọn trong túi máy.",
     "points": [
       "Dung lượng 1020 mAh, điện áp 7,2 V.",
@@ -1989,7 +1708,7 @@
     ]
   },
   "np-fz100": {
-    "segment": "NP-FZ100 là pin sạc 2280 mAh của hầu hết máy ngàm E đời mới: A7 III trở đi, A7C, A7C II, A7R, A9, A1, A6600, A6700, ZV-E10 II, ZV-E1 và RX10 V.",
+    "segment": "NP-FZ100 là pin sạc 2280 mAh của hầu hết máy ngàm E đời mới: A7C, A7C II, A7 IV, A7 V, A9 III, A1 II, A6700, ZV-E10 II, ZV-E1, cùng máy compact RX10 V.",
     "audience": "Người dùng máy Alpha full-frame và APS-C đời mới.",
     "best": "Dung lượng gấp đôi NP-FW50, một viên chụp từ khoảng 520 tới hơn 800 tấm tùy máy.",
     "points": [
@@ -2045,7 +1764,7 @@
   },
   "mrw-g3": {
     "segment": "MRW-G3 là đầu đọc thẻ CFexpress Type A, cổng USB 40Gbps, kèm cáp USB Type-C hai đầu.",
-    "audience": "Người dùng máy có khe CFexpress Type A như dòng α1, α7S III, α7 IV, α9 III, quay video bitrate cao.",
+    "audience": "Người dùng máy có khe CFexpress Type A như α1 II, α7S III, α7 IV, α9 III, quay video bitrate cao.",
     "best": "Cổng USB 40Gbps giúp chép thẻ CFexpress Type A ở tốc độ cao, nhất là với thẻ CEA-G của Sony.",
     "points": [
       "Kèm sẵn cáp USB Type-C hai đầu.",
@@ -2293,32 +2012,6 @@
       ["Đi phố", "Kết hợp với dây đeo, máy trông gọn và cổ điển hơn."]
     ]
   },
-  "lcs-ebf": {
-    "segment": "LCS-EBF là vỏ bọc thân máy bằng da thật cho A7R II, A7S II và A7 II.",
-    "audience": "Người dùng A7 đời II muốn bảo vệ thân máy và thích vẻ cổ điển.",
-    "best": "Da thật, vẫn thao tác được các nút và vẫn gắn được chân máy khi đang bọc vỏ.",
-    "points": [
-      "Gắn vào máy bằng ốc tay vặn.",
-      "Hợp với dây đeo da STP-XH70 cùng chất liệu."
-    ],
-    "uses": [
-      ["Đi phố", "Gắn vỏ và dây da, mang máy cả ngày không lo trầy."],
-      ["Chụp chân máy", "Không cần tháo vỏ khi gắn lên chân máy."]
-    ]
-  },
-  "lcs-elcc": {
-    "segment": "LCS-ELCC là túi da thật ôm khít A7S, A7 và A7R đời đầu.",
-    "audience": "Người dùng A7 đời đầu muốn túi da bảo vệ máy khi mang theo.",
-    "best": "Đựng được máy gắn ống tới cỡ Vario-Tessar T* FE 16-35mm F4 ZA OSS, kể cả khi lắp loa che nắng.",
-    "points": [
-      "Da thật, ôm khít thân máy.",
-      "Nặng khoảng 230 g, chụp nhanh được khi vẫn để máy trong túi."
-    ],
-    "uses": [
-      ["Đi phố", "Mở nắp túi là chụp được ngay."],
-      ["Du lịch", "Đựng máy gắn ống zoom góc rộng, đeo chéo cả ngày."]
-    ]
-  },
   "lcs-emj": {
     "segment": "LCS-EMJ là túi mềm đựng máy gắn sẵn ống, phần chứa ống nới dài ra được.",
     "audience": "Người hay gắn ống zoom tele lên máy và không muốn tháo ống khi cất.",
@@ -2489,32 +2182,6 @@
       ["Bán lại máy", "Giữ màn hình như mới để máy giữ giá."]
     ]
   },
-  "pck-lm16": {
-    "segment": "PCK-LM16 là tấm dán bảo vệ màn hình loại bán cứng cho A7R và A7 đời đầu.",
-    "audience": "Người dùng A7, A7R đời đầu.",
-    "best": "Phủ chống bám vân tay, bẩn thì lau sạch dễ.",
-    "points": [
-      "Tấm bán cứng, chống trầy tốt hơn phim mỏng.",
-      "Chỉ hợp với A7R và A7 đời đầu."
-    ],
-    "uses": [
-      ["Dùng hằng ngày", "Dán khi màn hình còn mới, thay khi tấm đã trầy."],
-      ["Đi chụp ngoài trời", "Màn hình không trầy khi cọ vào đồ trong túi."]
-    ]
-  },
-  "pck-lm17": {
-    "segment": "PCK-LM17 là tấm dán bảo vệ màn hình loại bán cứng cho A6000 và A6300.",
-    "audience": "Người dùng A6000, A6300.",
-    "best": "Tấm dày, dễ dán, phủ chống bám vân tay.",
-    "points": [
-      "Gắn lên máy có màn hình cảm ứng thì cảm ứng có thể không nhận.",
-      "Nặng khoảng 3 g."
-    ],
-    "uses": [
-      ["A6000, A6300", "Dán khi màn hình còn mới để tránh trầy."],
-      ["Máy cảm ứng", "Với A6400, A6500 nên dùng tấm phim PCK-LS1EM để giữ cảm ứng."]
-    ]
-  },
   "pck-ls1em": {
     "segment": "PCK-LS1EM là phim dán bảo vệ màn hình, dùng được với màn hình cảm ứng, cho A5100, A6000, A6300, A6400 và A6500.",
     "audience": "Người dùng A6400 và các máy APS-C cùng cỡ màn hình.",
@@ -2569,15 +2236,15 @@
   },
   "stp-xh70": {
     "segment": "STP-XH70 là dây đeo vai dài bằng da thật, đeo chéo người.",
-    "audience": "Người dùng máy Alpha thích phong cách cổ điển, hay dùng vỏ bọc da của Sony.",
-    "best": "Da thật, chỉnh độ dài dễ, hợp với vỏ bọc da cùng chất liệu của Sony.",
+    "audience": "Người dùng máy Alpha thích phong cách cổ điển, muốn dây da thay cho dây vải.",
+    "best": "Da thật, chỉnh độ dài dễ.",
     "points": [
       "Gắn nhanh, chỉnh dài ngắn dễ dàng.",
       "Nặng khoảng 60 g."
     ],
     "uses": [
       ["Đi phố", "Đeo chéo người, để máy ở hông, lấy ra chụp nhanh."],
-      ["Bộ đồ da", "Kết hợp với vỏ bọc thân LCS-EBF để đồng bộ chất liệu."]
+      ["Du lịch", "Chỉnh dây dài ra để đeo ngoài áo khoác, ngắn lại khi đi chỗ đông."]
     ]
   },
   "bc-qz1": {
@@ -2586,7 +2253,7 @@
     "best": "Sạc pin rời trong khi vẫn dùng máy với pin khác, không phải cắm cả máy vào sạc.",
     "points": [
       "Sạc đầy một viên NP-FZ100 khoảng 150 phút, nguồn 100–240 V dùng được ở nước ngoài.",
-      "Đi kèm sẵn khi mua A9, A7R III và A7R IV."
+      "Chỉ sạc pin NP-FZ100, không dùng cho pin NP-FW50 hay NP-BX1."
     ],
     "uses": [
       ["Chụp cưới, sự kiện", "Sạc pin vừa dùng trong giờ nghỉ, luân phiên 3 viên."],
@@ -2621,7 +2288,7 @@
   },
   "bc-zd1": {
     "segment": "BC-ZD1 là bộ sạc hai pin NP-FZ100 cùng lúc, cấp nguồn qua USB Power Delivery.",
-    "audience": "Người dùng máy dùng pin NP-FZ100 như α7 III, α7 IV, α7C II, có từ hai pin.",
+    "audience": "Người dùng máy dùng pin NP-FZ100 như α7 IV, α7C II, có từ hai pin.",
     "best": "Sạc nhanh hai viên NP-FZ100 cùng lúc trong khoảng 155 phút.",
     "points": [
       "Dùng cục sạc USB PD có sẵn, không cần mang cục sạc riêng.",
@@ -2874,19 +2541,6 @@
       ["Chụp ảnh nhóm", "Mở chân, đặt máy, tháo điều khiển ra rồi vào khung hình bấm chụp."]
     ]
   },
-  "gp-x1em": {
-    "segment": "GP-X1EM là phần nối dài tay cầm, gắn dưới đáy máy để báng cầm cao hơn.",
-    "audience": "Người tay to dùng α9, α7R III, α7R II, α7 III, α7 II hoặc α7S II, ngón út hay bị hẫng.",
-    "best": "Ngón út có chỗ tựa, cầm máy gắn ống lớn chắc tay hơn.",
-    "points": [
-      "Bề mặt cùng chất liệu với tay cầm của máy.",
-      "Thân bằng nhôm, nặng khoảng 73 g."
-    ],
-    "uses": [
-      ["Ống tele nặng", "Gắn phần nối dài khi dùng ống 70-200mm cả ngày."],
-      ["Chụp cưới", "Cầm máy chắc hơn khi chụp liên tục nhiều giờ."]
-    ]
-  },
   "gp-x2": {
     "segment": "GP-X2 là phần nối dài tay cầm cho α7C II và α7CR, đi kèm sẵn khi mua α7CR.",
     "audience": "Người dùng α7C II hay α7CR thấy báng cầm thấp, ngón út bị hẫng.",
@@ -2898,19 +2552,6 @@
     "uses": [
       ["Ống zoom lớn", "Gắn phần nối dài khi dùng ống 24-70mm hay 70-200mm."],
       ["Đi chơi gọn nhẹ", "Tháo ra khi dùng ống nhỏ để máy gọn nhất."]
-    ]
-  },
-  "vg-c3em": {
-    "segment": "VG-C3EM là báng dọc (vertical grip) cho α9, α7R III và α7 III.",
-    "audience": "Người chụp chân dung, cưới, thể thao hay cầm máy dọc.",
-    "best": "Cầm dọc thao tác như cầm ngang, có cần chọn điểm lấy nét riêng.",
-    "points": [
-      "Lắp được hai pin NP-FZ100, chụp lâu khoảng gấp đôi.",
-      "Vỏ hợp kim magie."
-    ],
-    "uses": [
-      ["Chụp chân dung", "Chụp ảnh dọc bằng nút chụp và cần chọn điểm nét trên báng dọc."],
-      ["Chụp cưới cả ngày", "Lắp hai pin để ít phải thay pin giữa lễ."]
     ]
   },
   "vg-c4em": {
