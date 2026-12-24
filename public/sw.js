@@ -1,4 +1,4 @@
-const VERSION = "1.2.2"; // tăng khi đổi danh sách precache hoặc chiến lược cache
+const VERSION = "1.2.3"; // tăng khi đổi danh sách precache hoặc chiến lược cache
 const CACHE_NAME = `zve10-pwa-${VERSION}`;
 
 const PRECACHE_URLS = [
@@ -7,7 +7,6 @@ const PRECACHE_URLS = [
   "/search",
   "/wiki",
   "/blog",
-  "/blog/kien-thuc",
   "/manifest.webmanifest",
   "/dat/zve10-base-pal.dat",
   "/dat/zve10-base-ntsc.dat",
@@ -96,7 +95,8 @@ self.addEventListener("fetch", (event) => {
           const fetched = fetch(request)
             .then((resp) => {
               if (resp.ok) {
-                caches.open(CACHE_NAME).then((c) => c.put(request, resp.clone()));
+                const copy = resp.clone(); // chép trước khi trả về: trang đọc xong thì không chép được nữa
+                caches.open(CACHE_NAME).then((c) => c.put(request, copy));
               }
               return resp;
             })
@@ -112,7 +112,8 @@ self.addEventListener("fetch", (event) => {
     fetch(request)
       .then((resp) => {
         if (resp.ok) {
-          caches.open(CACHE_NAME).then((c) => c.put(request, resp.clone()));
+          const copy = resp.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(request, copy));
         }
         return resp;
       })
