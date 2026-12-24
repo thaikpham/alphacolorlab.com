@@ -13882,5 +13882,2002 @@
     },
     "updatedAt": "2026-11-19",
     "category": "ky-nang"
+  },
+  {
+    "id": "anh-sang-cung-va-mem",
+    "kind": "article",
+    "topic": "exposure",
+    "level": "mid",
+    "archetype": "explainer",
+    "read": "6 phút đọc",
+    "title": "Ánh sáng cứng và ánh sáng mềm: thứ gì quyết định mép bóng",
+    "dek": "Nhìn mép bóng để biết sáng cứng hay mềm, rồi đổi độ mềm bằng cỡ nguồn sáng, khoảng cách, tấm tản và mặt hắt. Có bài thử năm phút với đèn bàn.",
+    "blocks": [
+      {
+        "t": "tldr",
+        "items": [
+          "Mép bóng sắc là ánh sáng cứng. Mép bóng tan dần là ánh sáng mềm.",
+          "Cỡ nguồn sáng nhìn từ chủ thể quyết định độ mềm: nguồn càng lớn và càng gần thì bóng càng mềm.",
+          "Tấm tản và mặt hắt làm mềm sáng vì chúng trở thành một nguồn mới, lớn hơn bóng đèn."
+        ]
+      },
+      {
+        "t": "h",
+        "text": "Nhìn mép bóng, đừng nhìn độ sáng",
+        "toc": "Nhìn mép bóng",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Ánh sáng cứng và ánh sáng mềm khác nhau ở mép bóng. Sáng cứng cho bóng có đường viền rõ, chuyển từ sáng sang tối gần như ngay lập tức. Sáng mềm cho bóng có mép loang, vùng chuyển rộng và khó chỉ ra bóng bắt đầu từ đâu."
+      },
+      {
+        "t": "figure",
+        "caption": "Cùng một góc chụp: ảnh trên dùng softbox, ảnh dưới dùng flash rọi thẳng. Hãy nhìn mép bóng trên mặt vải. Ảnh: Dazzpedian · CC BY-SA 3.0 · Wikimedia Commons",
+        "src": "/blog/anh-sang-cung-va-mem-1.jpg",
+        "alt": "Hai ảnh quả táo và quả mận trên vải xám: ảnh trên bóng loang nhẹ, ảnh dưới bóng đen có viền sắc",
+        "width": 904,
+        "height": 1200
+      },
+      {
+        "t": "p",
+        "text": "Độ sáng là chuyện khác. Một ngọn đèn yếu vẫn cho bóng cứng, còn một bầu trời đầy mây rất sáng vẫn cho bóng mềm. Vì vậy giảm công suất đèn không làm ánh sáng mềm đi."
+      },
+      {
+        "t": "table",
+        "head": [
+          "Dấu hiệu",
+          "Sáng cứng",
+          "Sáng mềm"
+        ],
+        "rows": [
+          [
+            "Mép bóng",
+            "Sắc, có đường viền",
+            "Loang, tan dần"
+          ],
+          [
+            "Bề mặt da, vải",
+            "Nổi rõ vân và nếp nhăn",
+            "Dịu vân và nếp nhăn"
+          ],
+          [
+            "Điểm chói",
+            "Nhỏ, gắt",
+            "Rộng, nhạt hơn"
+          ],
+          [
+            "Ví dụ ngoài trời",
+            "Nắng giữa trưa",
+            "Bóng râm, trời nhiều mây"
+          ]
+        ],
+        "caption": "Bốn dấu hiệu để đọc ánh sáng trong một tấm ảnh."
+      },
+      {
+        "t": "h",
+        "text": "Cỡ nguồn sáng nhìn từ chủ thể",
+        "toc": "Cỡ nguồn sáng",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Hãy đứng ở chỗ chủ thể và nhìn về phía đèn. Nguồn sáng chiếm một góc nhỏ thì tia sáng gần như đến từ một điểm, mũi che là má tối hẳn. Nguồn sáng chiếm một góc lớn thì tia sáng đến từ nhiều phía, phần này của nguồn bị che vẫn còn phần khác chiếu tới. Vùng được chiếu một phần chính là mép bóng mềm."
+      },
+      {
+        "t": "figure",
+        "caption": "Hướng đèn giữ nguyên, chỉ đổi cỡ nguồn sáng. Bóng mũi bên trái có viền rõ, bóng mũi bên phải tan vào má.",
+        "src": "/blog/anh-sang-cung-va-mem-d1.svg",
+        "alt": "Hai chân dung cùng hướng đèn: đèn nhỏ cho bóng mũi mép sắc, softbox lớn cho bóng mũi tan dần",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Mặt trời là ví dụ dễ nhầm. Mặt trời rất lớn nhưng ở rất xa, nên từ mặt đất nó chỉ chiếm khoảng nửa độ trên bầu trời và cho bóng cứng. Khi mây che kín, cả bầu trời thành nguồn sáng, bóng gần như biến mất. Cách xử lý nắng cứng có ở bài [[chan-dung-nang-gat-12-gio-trua|chụp chân dung giữa trưa]]."
+      },
+      {
+        "t": "p",
+        "text": "Cuốn Light Science & Magic, một giáo trình về ánh sáng trong nhiếp ảnh, cũng đặt cỡ nguồn sáng làm lựa chọn đầu tiên khi dựng đèn, rồi mới đến hướng và số lượng đèn."
+      },
+      {
+        "t": "h",
+        "text": "Khoảng cách đổi luôn độ mềm",
+        "toc": "Khoảng cách tới đèn",
+        "icon": "lens"
+      },
+      {
+        "t": "p",
+        "text": "Cùng một softbox, đưa lại gần thì nó chiếm góc rộng hơn trong mắt chủ thể. Một softbox rộng 60 cm đặt cách mặt 60 cm chiếm khoảng 53°. Lùi ra 2,4 m, góc này còn khoảng 14° và bóng cứng lên thấy rõ, dù bạn không đổi phụ kiện nào."
+      },
+      {
+        "t": "figure",
+        "caption": "Cùng một softbox: đặt gần thì góc sáng rộng và bóng mềm, đặt xa thì góc hẹp và bóng cứng hơn.",
+        "src": "/blog/anh-sang-cung-va-mem-d2.svg",
+        "alt": "Hai cảnh cùng một softbox: đặt gần khuôn mặt thì bóng mềm, đặt xa khuôn mặt thì bóng cứng",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Đưa đèn lại gần còn làm chủ thể sáng lên, nên cần giảm công suất hoặc khép [[Khẩu độ|khẩu độ]]. Ánh sáng cũng tắt nhanh hơn theo chiều sâu: má gần đèn sáng hơn má xa đèn nhiều hơn so với khi đèn ở xa. Bài [[huong-sang-va-ti-le-sang|hướng sáng và tỉ lệ sáng]] nói kỹ phần này."
+      },
+      {
+        "t": "h",
+        "text": "Tản sáng và hắt sáng",
+        "toc": "Tản sáng, hắt sáng",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Một bóng đèn nhỏ vẫn cho được sáng mềm nếu bạn bắt nó chiếu lên một thứ lớn hơn. Có hai cách: chiếu xuyên qua vải tản, hoặc hắt vào tường, trần, tấm xốp trắng. Lúc này mảng vải hay mảng tường mới là nguồn sáng của chủ thể."
+      },
+      {
+        "t": "figure",
+        "caption": "Tấm vải và bức tường được chiếu sáng trở thành nguồn sáng mới, lớn hơn bóng đèn nhiều lần.",
+        "src": "/blog/anh-sang-cung-va-mem-d3.svg",
+        "alt": "Bên trái đèn chiếu xuyên tấm vải tản tới người mẫu, bên phải đèn hắt vào tường trắng rồi dội về người mẫu",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Mảng được chiếu phải thật sự rộng. Đặt đèn sát tấm vải thì chỉ một đốm nhỏ ở giữa sáng lên, và nguồn vẫn nhỏ. Lùi đèn ra để vùng sáng phủ gần hết tấm vải thì bóng mới mềm. Chụp nhựa nhỏ gắn trên đầu flash cũng vậy: nó mềm hơn chủ yếu khi có tường và trần gần đó để ánh sáng dội lại."
+      },
+      {
+        "t": "figure",
+        "caption": "Đèn quay vào tấm gỗ dán để hắt sáng: mảng gỗ sáng lên và trở thành nguồn sáng lớn hơn bóng đèn. Ảnh: Brian Finifter · CC BY-SA 2.0 · Wikimedia Commons",
+        "src": "/blog/anh-sang-cung-va-mem-2.jpg",
+        "alt": "Đèn chiếu ngược vào một tấm gỗ dán dựng nghiêng, mảng gỗ sáng rực trong xưởng tối",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "t": "callout",
+        "label": "Lưu ý",
+        "text": "Mặt hắt có màu sẽ nhuộm màu lên da. Hắt vào tường vàng thì mặt ngả vàng, nên hãy ưu tiên tường trắng, trần trắng hoặc tấm xốp trắng."
+      },
+      {
+        "t": "h",
+        "text": "Mềm khác với nhạt bóng",
+        "toc": "Mềm khác nhạt bóng",
+        "icon": "question"
+      },
+      {
+        "t": "p",
+        "text": "Bóng có hai tính chất riêng. Mép bóng cứng hay mềm do cỡ nguồn quyết định. Bóng đậm hay nhạt do lượng sáng phụ rơi vào vùng tối quyết định. Bật thêm một đèn phụ làm bóng nhạt đi, nhưng mép bóng của đèn chính vẫn sắc như cũ."
+      },
+      {
+        "t": "p",
+        "text": "Tách được hai điều này thì bạn biết phải sửa gì. Bóng mũi có viền gắt: tăng cỡ nguồn hoặc đưa đèn lại gần. Bóng quá đen: thêm mặt hắt ở phía tối. Cả hai cùng lúc thì làm lần lượt từng việc, chụp thử sau mỗi việc."
+      },
+      {
+        "t": "h",
+        "text": "Thử trong năm phút với đèn bàn",
+        "toc": "Bài thử năm phút",
+        "icon": "practice"
+      },
+      {
+        "t": "p",
+        "text": "Bạn cần một đèn bàn, một tờ giấy trắng mờ và một quả cam. Đặt máy ở chế độ M để độ sáng ảnh không tự đổi giữa các tấm. Trên [[ZV-E10]], vào MENU → Cài đặt máy ảnh1 → Chế độ chụp → Phơi sáng thủ công. Trên [[A6400]] và [[A7C II]], xoay bánh chế độ về M."
+      },
+      {
+        "t": "steps",
+        "caption": "Bốn tấm ảnh để thấy ánh sáng đổi từ cứng sang mềm",
+        "items": [
+          {
+            "text": "Tắt đèn phòng, đặt đèn bàn cách quả cam khoảng 1 m rồi chụp tấm đầu.",
+            "check": "Bóng trên bàn có viền rõ."
+          },
+          {
+            "text": "Đưa đèn lại cách quả cam khoảng 30 cm, giảm phơi sáng cho vừa rồi chụp.",
+            "check": "Mép bóng loang hơn tấm đầu."
+          },
+          {
+            "text": "Giữ tờ giấy giữa đèn và quả cam, tờ giấy gần quả cam. Đừng để giấy chạm bóng đèn nóng.",
+            "check": "Mép bóng tan dần, điểm chói trên vỏ cam rộng ra."
+          },
+          {
+            "text": "Bỏ tờ giấy, dựng nó ở phía tối của quả cam.",
+            "check": "Bóng nhạt đi nhưng mép bóng vẫn sắc."
+          }
+        ]
+      },
+      {
+        "t": "p",
+        "text": "So bốn tấm cạnh nhau trên máy tính. Tấm hai và tấm ba đổi mép bóng, tấm bốn chỉ đổi độ đậm. Đây là cùng một nguyên tắc với softbox, octabox và ô cửa sổ."
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Softbox lớn có luôn cho ánh sáng mềm không?",
+            "a": "Không. Softbox lớn đặt xa vẫn chiếm một góc nhỏ khi nhìn từ chủ thể, nên bóng vẫn cứng. Độ mềm phụ thuộc cả cỡ lẫn khoảng cách. Một mốc dễ nhớ là đặt đèn cách mặt một khoảng gần bằng đường chéo của softbox, rồi xê dịch và chụp thử để tìm mức vừa ý."
+          },
+          {
+            "q": "Giảm công suất flash có làm bóng mềm hơn không?",
+            "a": "Không. Giảm công suất chỉ làm ảnh tối đi, mép bóng giữ nguyên. Người mới hay nhầm vì ảnh bớt chói thì nhìn dịu hơn. Muốn bóng mềm, bạn cần làm nguồn sáng lớn lên trong mắt chủ thể: đưa đèn lại gần, dùng vải tản rộng, hoặc hắt đèn vào tường trắng."
+          },
+          {
+            "q": "Ánh sáng mềm có phải luôn đẹp hơn không?",
+            "a": "Không. Sáng mềm làm dịu nếp nhăn và lỗ chân lông nên hợp với chân dung cần vẻ nhẹ nhàng. Sáng cứng cho đường nét mạnh, màu và vân nổi, hợp với thời trang, thể thao, kiến trúc. Hãy chọn theo điều bạn muốn người xem chú ý, rồi mới chọn đèn."
+          },
+          {
+            "q": "Cửa sổ là nguồn sáng cứng hay mềm?",
+            "a": "Tùy có nắng chiếu thẳng qua hay không. Cửa sổ không có nắng trực tiếp là một nguồn lớn, đứng gần thì bóng rất mềm, lùi sâu vào phòng thì bóng cứng dần. Khi nắng rọi thẳng qua kính, nguồn sáng lại là mặt trời và bóng sẽ sắc. Kéo rèm trắng mỏng để đổi về sáng mềm."
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "authorName": null,
+      "reviewedAt": "2026-12-24",
+      "section": null,
+      "order": null,
+      "concepts": [],
+      "related": [
+        {
+          "kind": "article",
+          "id": "huong-sang-va-ti-le-sang"
+        },
+        {
+          "kind": "article",
+          "id": "chan-dung-nang-gat-12-gio-trua"
+        },
+        {
+          "kind": "article",
+          "id": "modifier-den-studio"
+        },
+        {
+          "kind": "knowledge",
+          "id": "do-sang"
+        }
+      ],
+      "prerequisites": [],
+      "sources": [
+        {
+          "url": "https://www.routledge.com/Light-Science--Magic-An-Introduction-to-Photographic-Lighting/Hunter-Biver-Fuqua-Reid/p/book/9780367860271",
+          "title": "Light Science & Magic, ấn bản 6 (mục lục và giới thiệu)",
+          "publisher": "Routledge",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001140415.html",
+          "title": "ZV-E10 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002264646.html",
+          "title": "A6400 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/0302C_manual_exposure.html",
+          "title": "ILCE-7CM2 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-24",
+    "category": "ky-thuat"
+  },
+  {
+    "id": "huong-sang-va-ti-le-sang",
+    "kind": "article",
+    "topic": "exposure",
+    "level": "mid",
+    "archetype": "explainer",
+    "read": "7 phút đọc",
+    "title": "Hướng sáng và tỉ lệ sáng khi chụp chân dung",
+    "dek": "Sáu hướng đặt đèn trên cùng một khuôn mặt, tỉ lệ sáng 2:1, 4:1, 8:1 tính theo stop và cách đo chênh lệch hai bên má bằng chính máy ảnh.",
+    "blocks": [
+      {
+        "t": "tldr",
+        "items": [
+          "Hướng sáng quyết định bóng rơi ở đâu. Đèn càng lệch khỏi trục máy ảnh thì khối mặt càng rõ.",
+          "Tỉ lệ sáng là chênh lệch giữa bên sáng và bên tối: 2:1 là một stop, 4:1 là hai stop, 8:1 là ba stop.",
+          "Đèn ra xa gấp đôi thì ánh sáng tới mặt còn một phần tư."
+        ]
+      },
+      {
+        "t": "h",
+        "text": "Sáu hướng sáng trên một khuôn mặt",
+        "toc": "Sáu hướng sáng",
+        "icon": "person"
+      },
+      {
+        "t": "p",
+        "text": "Hãy tưởng tượng người mẫu ngồi giữa một mặt đồng hồ, máy ảnh ở vị trí 6 giờ. Đèn đi vòng quanh mặt đồng hồ đó, lên cao hoặc xuống thấp. Mỗi vị trí để lại một kiểu bóng riêng, và bóng là thứ giúp ảnh phẳng trông có khối."
+      },
+      {
+        "t": "figure",
+        "caption": "Chân dung một đèn chính đặt lệch bên phải hình: cánh mũi và má bên trái chìm xuống nên khuôn mặt có khối. Ảnh: JBouchez · CC BY-SA 4.0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/huong-sang-va-ti-le-sang-1.jpg",
+        "alt": "Chân dung đen trắng một người đàn ông để râu, bên phải khuôn mặt sáng hơn bên trái",
+        "width": 1200,
+        "height": 960
+      },
+      {
+        "t": "figure",
+        "caption": "Cùng một khuôn mặt dưới sáu hướng đèn. Sơ đồ nhỏ nhìn từ trên xuống, chấm cam là đèn.",
+        "src": "/blog/huong-sang-va-ti-le-sang-d1.svg",
+        "alt": "Sáu chân dung với đèn trước mặt, chéo 45 độ, ngang 90 độ, sau lưng, từ trên và từ dưới",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "table",
+        "head": [
+          "Hướng đèn",
+          "Bóng rơi ở đâu",
+          "Dùng khi"
+        ],
+        "rows": [
+          [
+            "Trước mặt",
+            "Gần như không thấy bóng",
+            "Cần da phẳng, rõ màu"
+          ],
+          [
+            "Chéo 45°",
+            "Một bên mũi và một bên má",
+            "Chân dung hằng ngày"
+          ],
+          [
+            "Ngang 90°",
+            "Nửa mặt xa đèn",
+            "Cần kịch tính"
+          ],
+          [
+            "Sau lưng",
+            "Cả mặt, chỉ còn viền sáng",
+            "Tách người khỏi nền"
+          ],
+          [
+            "Từ trên",
+            "Hốc mắt, dưới mũi, dưới cằm",
+            "Hiếm khi dùng một mình"
+          ],
+          [
+            "Từ dưới",
+            "Hắt ngược lên trán",
+            "Tạo cảm giác bất an"
+          ]
+        ],
+        "caption": "Sáu hướng sáng và vị trí của bóng."
+      },
+      {
+        "t": "p",
+        "text": "Đèn từ dưới trông lạ vì hằng ngày ánh sáng đến từ mặt trời, trần nhà, tức là từ trên xuống. Đèn quá cao thì hốc mắt tối, mắt mất đốm sáng. Vì vậy đa số chân dung đặt đèn cao hơn mắt một chút và lệch sang một bên."
+      },
+      {
+        "t": "h",
+        "text": "Sáng xiên làm nổi bề mặt",
+        "toc": "Sáng xiên",
+        "icon": "grid"
+      },
+      {
+        "t": "p",
+        "text": "Đèn đi sát bề mặt thì mỗi chỗ gồ lên đều đổ một bóng nhỏ, nên vân nổi rõ. Đèn chiếu thẳng vuông góc thì các bóng nhỏ đó biến mất. Quy tắc này đúng với tường gạch, vải, bánh mì và cả da mặt."
+      },
+      {
+        "t": "figure",
+        "caption": "Nắng xiên làm nổi từng rãnh cột và lỗ rỗ trên đá. Ảnh: Tomascastelazo · CC BY-SA 3.0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/huong-sang-va-ti-le-sang-2.jpg",
+        "alt": "Chi tiết cột đá màu cam dưới nắng xiên, bóng đổ đậm làm nổi các rãnh dọc và mặt đá rỗ",
+        "width": 1200,
+        "height": 960
+      },
+      {
+        "t": "p",
+        "text": "Với chân dung, sáng ngang 90° làm nổi nếp nhăn và sẹo mụn. Muốn giữ khối mà da dịu hơn, đưa đèn về khoảng 45° và dùng [[anh-sang-cung-va-mem|nguồn sáng mềm]]."
+      },
+      {
+        "t": "h",
+        "text": "Tỉ lệ sáng nghĩa là gì",
+        "toc": "Tỉ lệ sáng",
+        "icon": "levels"
+      },
+      {
+        "t": "p",
+        "text": "Tỉ lệ sáng so độ sáng bên sáng với bên tối của khuôn mặt. Tỉ lệ 1:1 là hai bên bằng nhau. Mỗi lần con số gấp đôi là chênh thêm một [[Stop và EV|stop]]: 2:1 là một stop, 4:1 là hai stop, 8:1 là ba stop."
+      },
+      {
+        "t": "figure",
+        "caption": "Bên sáng giữ nguyên, chỉ giảm ánh sáng ở bên tối. Tỉ lệ càng lớn thì khuôn mặt càng kịch tính.",
+        "src": "/blog/huong-sang-va-ti-le-sang-d2.svg",
+        "alt": "Ba chân dung cùng bên sáng: tỉ lệ 2:1 bóng nhẹ, 4:1 bóng rõ, 8:1 nửa mặt tối hẳn",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "table",
+        "head": [
+          "Tỉ lệ",
+          "Chênh lệch",
+          "Cảm giác"
+        ],
+        "rows": [
+          [
+            "1:1",
+            "0 stop",
+            "Phẳng, đều"
+          ],
+          [
+            "2:1",
+            "1 stop",
+            "Nhẹ, thân thiện"
+          ],
+          [
+            "4:1",
+            "2 stop",
+            "Có khối, rõ nét"
+          ],
+          [
+            "8:1",
+            "3 stop",
+            "Nặng, kịch tính"
+          ]
+        ],
+        "caption": "Tỉ lệ sáng đổi ra stop."
+      },
+      {
+        "t": "callout",
+        "label": "Lưu ý",
+        "text": "Có hai cách ghi tỉ lệ. Cách trong bài so hai bên mặt, vì đó là thứ người xem thấy. Cách còn lại so riêng công suất hai đèn. Đèn chính sáng hơn đèn phụ một stop là 2:1 theo công suất đèn, nhưng là 3:1 trên mặt nếu đèn phụ phủ cả hai bên."
+      },
+      {
+        "t": "h",
+        "text": "Đo tỉ lệ bằng máy ảnh",
+        "toc": "Đo tỉ lệ sáng",
+        "icon": "camera"
+      },
+      {
+        "t": "p",
+        "text": "Với nguồn sáng liên tục như cửa sổ hoặc đèn LED, bạn không cần máy đo sáng rời. Dùng [[Đo sáng|đo sáng]] điểm, đọc tốc độ ở từng bên má rồi đếm số stop chênh nhau. [[Chế độ chụp P-A-S-M|Chế độ A]] tiện nhất, vì khẩu độ giữ nguyên còn máy tự báo tốc độ."
+      },
+      {
+        "t": "steps",
+        "caption": "Đo chênh lệch hai bên má",
+        "items": [
+          {
+            "text": "Chọn chế độ A, khóa ISO ở một mức cố định, tắt ISO Auto.",
+            "check": "Chỉ còn tốc độ màn trập thay đổi."
+          },
+          {
+            "text": "Đổi Chế độ đo sáng sang Điểm. Trên ZV-E10, vòng đo nằm ở giữa khung."
+          },
+          {
+            "text": "Tiến lại gần, đặt vòng đo lên má sáng và ghi tốc độ.",
+            "check": "Ví dụ 1/250 giây."
+          },
+          {
+            "text": "Đặt vòng đo lên má tối và ghi tốc độ.",
+            "check": "Ví dụ 1/60 giây."
+          },
+          {
+            "text": "Đếm số stop giữa hai tốc độ.",
+            "check": "1/250 xuống 1/60 là hai stop, tức tỉ lệ 4:1."
+          }
+        ]
+      },
+      {
+        "t": "p",
+        "text": "Đèn flash chỉ lóe trong khoảnh khắc nên cách này không đọc được. Khi đó hãy bật từng đèn một, chụp thử và ghi khẩu độ cho độ sáng da giống nhau. Đèn chính đúng sáng ở f/8, đèn phụ đúng sáng ở f/5.6 nghĩa là đèn phụ yếu hơn một stop."
+      },
+      {
+        "t": "h",
+        "text": "Khoảng cách đèn đổi độ sáng rất nhanh",
+        "toc": "Khoảng cách đèn",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Ánh sáng từ một nguồn nhỏ loãng dần theo bình phương khoảng cách. Đèn xa gấp đôi thì ánh sáng tới mặt còn một phần tư, tức giảm hai stop. Xa gấp bốn thì còn một phần mười sáu, tức giảm bốn stop."
+      },
+      {
+        "t": "figure",
+        "caption": "Người đứng cách đèn 2 m nhận một phần tư ánh sáng so với người ở 1 m. Người ở 4 m chỉ còn một phần mười sáu.",
+        "src": "/blog/huong-sang-va-ti-le-sang-d3.svg",
+        "alt": "Ba người đứng cách đèn 1, 2 và 4 mét, càng xa càng tối",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Quy tắc này giúp bạn làm hai việc. Muốn nền tối đi, đưa cả đèn lẫn người ra xa nền, để đèn sát người. Muốn cả nhóm sáng đều, lùi đèn ra xa, vì từ 4 m đến 5 m chênh lệch ít hơn nhiều so với từ 1 m đến 2 m."
+      },
+      {
+        "t": "p",
+        "text": "Softbox lớn đặt rất gần thì ánh sáng tắt chậm hơn con số trên một chút, vì nguồn không còn nhỏ nữa. Hãy dùng quy tắc để ước lượng, rồi chụp thử."
+      },
+      {
+        "t": "h",
+        "text": "Chọn tỉ lệ theo mục đích",
+        "toc": "Chọn tỉ lệ",
+        "icon": "practice"
+      },
+      {
+        "t": "p",
+        "text": "Ảnh hồ sơ, ảnh gia đình, trẻ em thường hợp 2:1, vì mặt vẫn có khối mà không nặng. Chân dung nghệ sĩ, thể thao hợp 4:1. Từ 8:1 trở lên, bên tối gần như mất chi tiết, nên hãy dùng khi bạn thật sự muốn giấu nửa khuôn mặt."
+      },
+      {
+        "t": "p",
+        "text": "Muốn hạ tỉ lệ mà không có đèn thứ hai, đặt một tấm xốp trắng sát phía tối. Muốn tăng tỉ lệ, thay bằng tấm vải đen để chặn ánh sáng dội từ tường. Xem tiếp [[kieu-anh-sang-chan-dung|các kiểu ánh sáng chân dung]] để ghép hướng sáng với tỉ lệ."
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Người mới nên bắt đầu từ hướng sáng nào?",
+            "a": "Bắt đầu từ hướng chéo khoảng 45°, đèn cao hơn mắt người mẫu một chút. Vị trí này cho khối rõ mà vẫn dễ kiểm soát. Từ đó xê dịch từng chút, mỗi lần chỉ đổi một thứ: sang ngang, lên cao hoặc lại gần. Chụp một tấm sau mỗi lần để thấy bóng mũi di chuyển."
+          },
+          {
+            "q": "Tỉ lệ 3:1 bằng bao nhiêu stop?",
+            "a": "Khoảng 1,6 stop. Con số này hay gặp vì nó xuất hiện khi đèn chính sáng hơn đèn phụ đúng một stop và đèn phụ phủ cả hai bên mặt. Bên sáng nhận hai phần của đèn chính cộng một phần của đèn phụ, bên tối chỉ nhận một phần của đèn phụ."
+          },
+          {
+            "q": "Có cần máy đo sáng rời để tính tỉ lệ không?",
+            "a": "Không bắt buộc. Với đèn sáng liên tục, đo sáng điểm trên máy ảnh là đủ. Với đèn flash, bật từng đèn và so khẩu độ cho cùng độ sáng da. Máy đo rời nhanh hơn khi phải dựng nhiều đèn hoặc phải lặp lại đúng một bộ sáng vào hôm khác."
+          },
+          {
+            "q": "Vì sao ảnh trên điện thoại thấy bóng đậm hơn lúc chụp?",
+            "a": "Mắt người nhìn được chi tiết trong vùng tối tốt hơn ảnh chụp. Lúc chụp, bạn vẫn thấy rõ bên má tối, còn trong ảnh vùng đó dồn về gần đen. Hãy nhìn ảnh thử trên màn hình máy, đừng tin mắt, và hạ tỉ lệ xuống một chút nếu cần giữ chi tiết."
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "authorName": null,
+      "reviewedAt": "2026-12-24",
+      "section": null,
+      "order": null,
+      "concepts": [],
+      "related": [
+        {
+          "kind": "article",
+          "id": "anh-sang-cung-va-mem"
+        },
+        {
+          "kind": "article",
+          "id": "kieu-anh-sang-chan-dung"
+        },
+        {
+          "kind": "article",
+          "id": "ba-den-key-fill-kicker"
+        },
+        {
+          "kind": "article",
+          "id": "chon-metering-mode"
+        },
+        {
+          "kind": "knowledge",
+          "id": "stop-va-ev"
+        }
+      ],
+      "prerequisites": [
+        "anh-sang-cung-va-mem",
+        "stop-va-ev"
+      ],
+      "sources": [
+        {
+          "url": "https://www.routledge.com/Light-Science--Magic-An-Introduction-to-Photographic-Lighting/Hunter-Biver-Fuqua-Reid/p/book/9780367860271",
+          "title": "Light Science & Magic, ấn bản 6 (mục lục và giới thiệu)",
+          "publisher": "Routledge",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lighting_ratio",
+          "title": "Lighting ratio",
+          "publisher": "Wikipedia",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001116979.html",
+          "title": "ZV-E10 Help Guide: Metering Mode",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002241212.html",
+          "title": "A6400 Help Guide: Metering Mode",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/0406_metering_mode.html",
+          "title": "ILCE-7CM2 Help Guide: Metering Mode",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001140415.html",
+          "title": "ZV-E10 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-24",
+    "category": "ky-thuat"
+  },
+  {
+    "id": "strobe-flash-led",
+    "kind": "article",
+    "topic": "gear",
+    "level": "pro",
+    "archetype": "versus",
+    "read": "6 phút đọc",
+    "title": "Strobe, flash rời và đèn LED: khác nhau chỗ nào, chọn loại nào",
+    "dek": "Strobe và flash rời cùng là đèn chớp, khác ở công suất và nguồn điện. LED sáng liên tục. Bài này so ba loại theo cách máy ảnh nhìn thấy chúng.",
+    "blocks": [
+      {
+        "t": "tldr",
+        "items": [
+          "Strobe và flash rời đều là đèn chớp. Strobe mạnh hơn, hồi nhanh hơn, còn flash rời nhỏ và chạy pin.",
+          "Đèn LED sáng liên tục nên thấy bóng trước khi bấm và dùng được để quay phim.",
+          "Với đèn chớp, tốc độ màn trập chủ yếu đổi độ sáng nền, không đổi độ sáng của đèn."
+        ]
+      },
+      {
+        "t": "h",
+        "text": "Ba loại đèn, hai cách phát sáng",
+        "toc": "Ba loại đèn",
+        "icon": "flash"
+      },
+      {
+        "t": "p",
+        "text": "Trong tiếng Anh, flash là tên chung của đèn chớp. Người chụp studio gọi đèn chớp lớn là strobe hoặc monolight, còn đèn nhỏ gắn được lên máy là speedlight, ở Việt Nam quen gọi là flash rời. Hai loại này cùng nguyên lý: tích điện rồi phóng qua bóng đèn trong một khoảnh khắc."
+      },
+      {
+        "t": "figure",
+        "caption": "Strobe và flash rời chớp một lần mỗi khi bấm máy. Đèn LED sáng suốt từ lúc bật đến lúc tắt.",
+        "src": "/blog/strobe-flash-led-d1.svg",
+        "alt": "Ba loại đèn cạnh nhau: strobe trên chân đèn, flash rời nhỏ gọn và tấm đèn LED",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Đèn LED thì khác hẳn. Nó sáng liên tục như đèn bàn, nên mắt bạn và máy ảnh thấy cùng một thứ. Đổi lại, trong thời gian màn trập mở rất ngắn, LED gom được ít ánh sáng hơn một cú chớp."
+      },
+      {
+        "t": "h",
+        "text": "Strobe: mạnh, hồi nhanh, nặng",
+        "toc": "Strobe",
+        "icon": "flash"
+      },
+      {
+        "t": "p",
+        "text": "Strobe ghi công suất bằng J hoặc Ws, hai đơn vị này bằng nhau. Mẫu trong ảnh dưới ghi 600 J. Công suất lớn cho phép chiếu qua softbox to mà vẫn khép được khẩu độ, hoặc chụp ngoài nắng mà đèn vẫn thắng được nền."
+      },
+      {
+        "t": "figure",
+        "caption": "Đèn strobe studio công suất 600 J, gắn chóa tiêu chuẩn ở đầu. Ảnh: Dmitry Makeev · CC BY-SA 4.0 · Wikimedia Commons",
+        "src": "/blog/strobe-flash-led-1.jpg",
+        "alt": "Thân đèn strobe màu đen hình trụ gắn chóa kim loại, đặt nghiêng trên chân đèn trong studio",
+        "width": 1200,
+        "height": 848
+      },
+      {
+        "t": "p",
+        "text": "Đa số strobe có đèn mồi, một bóng sáng liên tục yếu nằm cạnh bóng chớp để bạn đoán trước hướng bóng. Đầu đèn có ngàm để lắp [[modifier-den-studio|softbox, beauty dish, lưới tổ ong]]. Nhược điểm là nặng, cần chân đèn chắc, và nhiều mẫu phải cắm điện."
+      },
+      {
+        "t": "h",
+        "text": "Flash rời: nhỏ, chạy pin, gắn lên máy",
+        "toc": "Flash rời",
+        "icon": "flash"
+      },
+      {
+        "t": "p",
+        "text": "Flash rời yếu hơn strobe nhiều. Mẫu trong ảnh có công suất khoảng 76 Ws và chân cắm cho máy Sony. Hãng flash thường ghi sức mạnh bằng chỉ số GN: GN chia cho số f ra khoảng cách tối đa tính bằng mét ở ISO 100. Đèn liền thân của [[A6400]] có GN 6, nên ở f/4 chỉ với tới khoảng 1,5 m."
+      },
+      {
+        "t": "figure",
+        "caption": "Flash rời có chân cắm cho máy Sony, mặt sau là màn hình và nút chỉnh. Ảnh: Benlisquare · CC BY-SA 4.0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/strobe-flash-led-2.jpg",
+        "alt": "Mặt sau đèn flash rời màu đen với màn hình và các nút tròn, nằm trên mặt bàn gỗ",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "t": "p",
+        "text": "Bù lại, flash rời bỏ vừa túi, xoay đầu hắt trần được và đo sáng TTL qua chân cắm. Đây là lựa chọn hợp lý cho sự kiện, tiệc cưới, du lịch. Tháo khỏi máy và đặt lên chân đèn, nó trở thành một đèn studio nhỏ."
+      },
+      {
+        "t": "h",
+        "text": "Đèn LED: thấy sao chụp vậy",
+        "toc": "Đèn LED",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "LED cho bạn thấy bóng ngay trên mặt người mẫu, nên dễ học nhất. Nó cũng là loại duy nhất trong ba loại dùng được khi quay phim. Khi chụp ảnh trong phòng, LED thường buộc bạn mở khẩu, tăng [[ISO]] hoặc giảm tốc độ."
+      },
+      {
+        "t": "figure",
+        "caption": "Tấm đèn LED nhỏ trên chân đèn, loại hay dùng để quay video. Ảnh: Sam Wilson · CC BY-SA 4.0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/strobe-flash-led-3.jpg",
+        "alt": "Tấm đèn LED vuông gắn trên chân đèn màu đen, dựng cạnh bức tường xám",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "t": "p",
+        "text": "Hãy để ý hai điểm. Đèn LED kém chất lượng có thể nhấp nháy và gây sọc, cách xử lý ở bài [[den-led-nhap-nhay-khi-quay-video|đèn LED nhấp nháy khi quay video]]. Màu da cũng dễ ngả xanh nếu chỉ số hoàn màu của đèn thấp."
+      },
+      {
+        "t": "h",
+        "text": "Tốc độ màn trập làm gì với từng loại",
+        "toc": "Tốc độ màn trập",
+        "icon": "timer"
+      },
+      {
+        "t": "p",
+        "text": "Đây là khác biệt lớn nhất khi chụp. Cú chớp ngắn hơn thời gian màn trập mở rất nhiều, nên mở lâu hơn không làm đèn sáng hơn. Tốc độ lúc này chỉ đổi lượng ánh sáng nền. Muốn đổi độ sáng của đèn chớp, bạn chỉnh công suất, khoảng cách, khẩu độ hoặc ISO."
+      },
+      {
+        "t": "figure",
+        "caption": "Khung xám là lúc màn trập mở. Đèn chớp lóe rồi tắt nên người chạy đứng nét, đèn LED sáng suốt nên người chạy nhòe.",
+        "src": "/blog/strobe-flash-led-d2.svg",
+        "alt": "Trong lúc màn trập mở, đèn chớp là một vạch rất ngắn và người chạy nét, đèn LED sáng đều và người chạy nhòe",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Đèn chớp còn có giới hạn tốc độ đồng bộ. Với flash do Sony sản xuất, [[ZV-E10]] và A6400 đồng bộ đến 1/160 giây. [[A7C II]] đồng bộ đến 1/160 giây ở khung full-frame và 1/200 giây ở khung APS-C. Nhanh hơn mức này mà không có HSS thì ảnh sẽ có dải đen."
+      },
+      {
+        "t": "p",
+        "text": "HSS là cách đèn chớp liên tiếp nhiều nhịp nhỏ trong lúc khe màn trập chạy qua cảm biến. Nó cho phép dùng tốc độ cao, nhưng mỗi nhịp yếu hơn nhiều nên tầm với của đèn giảm mạnh."
+      },
+      {
+        "t": "h",
+        "text": "Khả năng đóng băng chuyển động",
+        "toc": "Đóng băng chuyển động",
+        "icon": "mode"
+      },
+      {
+        "t": "p",
+        "text": "Trong phòng tối, thứ làm nét chuyển động là độ dài của cú chớp. Hãng đèn ghi hai số: t.5 là thời gian đèn sáng trên nửa mức đỉnh, t.1 là thời gian đèn sáng trên một phần mười mức đỉnh. Hãy so bằng t.1, vì nó sát với độ nhòe thật hơn. Với nhiều đèn không dùng mạch IGBT, t.1 dài khoảng gấp ba t.5."
+      },
+      {
+        "t": "p",
+        "text": "Với LED, không có cú chớp nào để dựa vào. Muốn nét, bạn phải tăng [[Tốc độ màn trập|tốc độ màn trập]] và bù sáng bằng khẩu độ hoặc ISO."
+      },
+      {
+        "t": "h",
+        "text": "Vài điều cần biết khi gắn lên máy Sony",
+        "toc": "Dùng với máy Sony",
+        "icon": "camera"
+      },
+      {
+        "t": "p",
+        "text": "ZV-E10 và A7C II không có đèn liền thân, bạn gắn flash qua chân Multi Interface Shoe. Tắt máy trước khi gắn, đẩy flash vào hết chân rồi khóa lại. Tháo loa che nắng của ống kính, vì nó có thể đổ bóng vào khung. Sony cũng cảnh báo không dùng flash có điện áp chân cắm từ 250 V trở lên."
+      },
+      {
+        "t": "p",
+        "text": "Dùng strobe hoặc flash hãng khác ở chế độ M, màn hình máy có thể tối đen vì máy mô phỏng phơi sáng theo ánh sáng phòng. Trên ZV-E10, vào MENU → (Camera Settings2) → Live View Display → Setting Effect OFF. Trên A7C II, mục này ở tab Chụp, trong Live View Display Set."
+      },
+      {
+        "t": "callout",
+        "label": "Lưu ý",
+        "text": "Bật lại Setting Effect ON khi chụp bằng ánh sáng tự nhiên hoặc LED. Nếu để OFF, màn hình không còn cho thấy ảnh sẽ sáng hay tối."
+      },
+      {
+        "t": "h",
+        "text": "Chọn loại nào",
+        "toc": "Chọn loại nào",
+        "icon": "question"
+      },
+      {
+        "t": "p",
+        "text": "Bắt đầu từ việc bạn chụp gì nhiều nhất, rồi mới xét công suất. Bảng dưới gom các điểm khác nhau đã nói ở từng phần."
+      },
+      {
+        "t": "table",
+        "head": [
+          "Tiêu chí",
+          "Strobe",
+          "Flash rời",
+          "Đèn LED"
+        ],
+        "rows": [
+          [
+            "Cách sáng",
+            "Chớp",
+            "Chớp",
+            "Liên tục"
+          ],
+          [
+            "Độ mạnh",
+            "Cao nhất",
+            "Vừa",
+            "Thấp hơn khi chụp ảnh"
+          ],
+          [
+            "Mang đi",
+            "Nặng",
+            "Nhẹ nhất",
+            "Tùy cỡ tấm"
+          ],
+          [
+            "Xem trước bóng",
+            "Nhờ đèn mồi",
+            "Khó",
+            "Thấy ngay"
+          ],
+          [
+            "Quay phim",
+            "Không",
+            "Không",
+            "Được"
+          ],
+          [
+            "Hợp nhất với",
+            "Studio, nhóm đông",
+            "Sự kiện, du lịch",
+            "Học đèn, vlog, sản phẩm"
+          ]
+        ],
+        "caption": "So ba loại đèn theo nhu cầu."
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Mới học ánh sáng nên mua đèn nào trước?",
+            "a": "Nếu vừa chụp vừa quay, hãy bắt đầu bằng một đèn LED và một softbox. Bạn thấy bóng đổi ngay khi dời đèn nên học nhanh. Nếu chỉ chụp ảnh và hay đi sự kiện, một flash rời xoay được đầu sẽ có ích hơn. Strobe để sau, khi bạn đã có chỗ dựng đèn cố định."
+          },
+          {
+            "q": "Có dùng chung strobe và LED trong một ảnh được không?",
+            "a": "Được, nhưng cần để ý hai điều. Ánh sáng LED tính theo tốc độ màn trập, còn cú chớp thì không, nên đổi tốc độ sẽ đổi tỉ lệ giữa hai đèn. Màu hai đèn cũng có thể lệch nhau, hãy đặt LED về khoảng 5600K cho gần với đèn chớp rồi chụp thử."
+          },
+          {
+            "q": "Vì sao ảnh chụp flash có một dải đen ngang?",
+            "a": "Tốc độ màn trập đã nhanh hơn tốc độ đồng bộ. Ở tốc độ đó, hai màn trập chỉ để hở một khe chạy qua cảm biến, nên cú chớp chỉ rọi được một phần khung. Hãy giảm về 1/160 giây hoặc chậm hơn, hoặc bật HSS nếu cả đèn và bộ kích đều có."
+          },
+          {
+            "q": "A7C II có điều khiển flash không dây được không?",
+            "a": "Có. Vào MENU → (Exposure/Color) → Flash → Wireless Flash → On. Máy hỗ trợ hai kiểu: tín hiệu ánh sáng và tín hiệu radio. Bạn vẫn cần một flash hoặc bộ điều khiển tương thích gắn trên chân đèn để ra lệnh cho đèn đặt ngoài máy. Kiểu radio ít bị vật cản hơn."
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "authorName": null,
+      "reviewedAt": "2026-12-24",
+      "section": null,
+      "order": null,
+      "concepts": [],
+      "related": [
+        {
+          "kind": "article",
+          "id": "modifier-den-studio"
+        },
+        {
+          "kind": "article",
+          "id": "ba-den-key-fill-kicker"
+        },
+        {
+          "kind": "article",
+          "id": "body-ev-vs-flash-ev-sony-flash-ttl"
+        },
+        {
+          "kind": "article",
+          "id": "den-led-nhap-nhay-khi-quay-video"
+        }
+      ],
+      "prerequisites": [
+        "anh-sang-cung-va-mem",
+        "body-ev-vs-flash-ev-sony-flash-ttl"
+      ],
+      "sources": [
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001140422.html",
+          "title": "ZV-E10 Help Guide: Using flash (sold separately)",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002264653.html",
+          "title": "A6400 Help Guide: Using flash",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/0402C_flash.html",
+          "title": "ILCE-7CM2 Help Guide: Using flash (sold separately)",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP1000201578.html",
+          "title": "ZV-E10 Help Guide: Specifications",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002280326.html",
+          "title": "A6400 Help Guide: Specifications",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/231h_specifications_ilc2360.html",
+          "title": "ILCE-7CM2 Help Guide: Specifications",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001117038.html",
+          "title": "ZV-E10 Help Guide: Live View Display",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/0414_live_view_disp_set.html",
+          "title": "ILCE-7CM2 Help Guide: Live View Display Set.",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/0402L_wireless_flash.html",
+          "title": "ILCE-7CM2 Help Guide: Wireless Flash",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Flash_synchronization",
+          "title": "Flash synchronization",
+          "publisher": "Wikipedia",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://paulcbuff.com/Flash-Duration",
+          "title": "Flash Duration",
+          "publisher": "Paul C. Buff",
+          "checkedAt": "2026-12-24"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-24",
+    "category": "ky-thuat"
+  },
+  {
+    "id": "modifier-den-studio",
+    "kind": "article",
+    "topic": "gear",
+    "level": "pro",
+    "archetype": "explainer",
+    "read": "7 phút đọc",
+    "title": "Modifier cho đèn studio: softbox, beauty dish, Magnum, V-flat, flag",
+    "dek": "Mỗi modifier đổi ít nhất một trong ba thứ: cỡ nguồn sáng, độ rộng chùm sáng và phần sáng bị chặn. Bài này xếp tám loại thường gặp theo ba việc đó.",
+    "blocks": [
+      {
+        "t": "tldr",
+        "items": [
+          "Softbox, octabox làm nguồn sáng lớn lên nên bóng mềm. Magnum gom sáng nên bóng sắc. Beauty dish nằm giữa.",
+          "V-flat trắng hắt sáng vào vùng tối, V-flat đen làm vùng tối sâu hơn.",
+          "Lưới tổ ong và flag không làm mềm sáng. Chúng giữ cho sáng không tràn ra chỗ bạn không muốn."
+        ]
+      },
+      {
+        "t": "h",
+        "text": "Modifier làm ba việc",
+        "toc": "Modifier làm ba việc",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Modifier là phụ kiện đặt trước hoặc quanh đèn để đổi hình dạng ánh sáng. Tên gọi rất nhiều, nhưng việc chúng làm chỉ có ba: làm nguồn sáng lớn hơn, gom hoặc mở chùm sáng, và chặn hoặc hắt lại một phần ánh sáng."
+      },
+      {
+        "t": "figure",
+        "caption": "Hai modifier đang bật trong một phòng nhỏ: beauty dish ở trước, octabox lớn phía sau. Ảnh: Christoph Braun · CC0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/modifier-den-studio-1.jpg",
+        "alt": "Beauty dish tròn và octabox tám cạnh đang sáng trên chân đèn trong phòng khách",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "t": "figure",
+        "caption": "Tám modifier thường gặp. Sáu loại đầu lắp vào đèn, V-flat và flag đứng riêng.",
+        "src": "/blog/modifier-den-studio-d1.svg",
+        "alt": "Softbox, octabox, beauty dish, Magnum, chảo parabol, lưới tổ ong, V-flat và flag xếp hai hàng",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Trước khi chọn, hãy nhớ quy tắc ở bài [[anh-sang-cung-va-mem|ánh sáng cứng và mềm]]: cỡ và khoảng cách quyết định độ mềm. Hai phụ kiện khác tên nhưng cùng cỡ, cùng khoảng cách, cùng lớp vải tản sẽ cho bóng rất giống nhau."
+      },
+      {
+        "t": "h",
+        "text": "Softbox và octabox",
+        "toc": "Softbox, octabox",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Softbox là hộp vải đen lót bạc, mặt trước là vải tản. Ánh sáng ra đều, có hướng và ít tràn ra sau. Loại vuông dễ dùng nhất. Loại dài và hẹp, gọi là strip box, hợp làm đèn viền tóc và vai."
+      },
+      {
+        "t": "p",
+        "text": "Octabox là softbox tám cạnh. Khác biệt dễ thấy nhất nằm ở đốm sáng trong mắt: octabox cho đốm gần tròn, softbox cho đốm vuông như cửa sổ. Octabox cỡ 90 đến 150 cm thường được dùng làm [[ba-den-key-fill-kicker|đèn chính]] cho chân dung nửa người."
+      },
+      {
+        "t": "h",
+        "text": "Beauty dish",
+        "toc": "Beauty dish",
+        "icon": "person"
+      },
+      {
+        "t": "p",
+        "text": "Beauty dish là chảo nông, có một đĩa nhỏ che bóng đèn. Ánh sáng đập vào đĩa, dội ra lòng chảo rồi mới tới mặt người mẫu. Kết quả nằm giữa sáng cứng và sáng mềm: bóng có mép rõ hơn softbox, da vẫn có khối và độ bóng."
+      },
+      {
+        "t": "figure",
+        "caption": "Beauty dish có đĩa che ở giữa, vành ngoài gắn thêm lưới tổ ong. Ảnh: svajcr · CC BY-SA 3.0 · Wikimedia Commons",
+        "src": "/blog/modifier-den-studio-2.jpg",
+        "alt": "Beauty dish nhìn từ phía trước, đĩa đen ở giữa và lưới tổ ong phủ vành sáng",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Lòng chảo trắng cho sáng dịu hơn, lòng chảo bạc cho tương phản cao hơn. Đặt gần mặt, cao hơn mắt và chính diện, beauty dish cho kiểu sáng butterfly hay gặp trong ảnh làm đẹp. Đưa ra xa thì nó mất phần mềm và gần giống chóa thường."
+      },
+      {
+        "t": "h",
+        "text": "Magnum và chóa kim loại",
+        "toc": "Magnum",
+        "icon": "flash"
+      },
+      {
+        "t": "p",
+        "text": "Chóa kim loại không làm nguồn sáng lớn lên nhiều. Nó gom ánh sáng về phía trước để đèn chiếu mạnh và xa hơn. Magnum là chóa của Profoto, miệng rộng và lòng sâu. Hãng ghi góc chùm sáng chỉnh được từ 25° đến 50° bằng cách trượt chóa trên đầu đèn ProHead."
+      },
+      {
+        "t": "figure",
+        "caption": "Vị trí đèn giữ nguyên, chỉ đổi modifier. Bóng mũi đi từ viền sắc sang tan dần.",
+        "src": "/blog/modifier-den-studio-d2.svg",
+        "alt": "Ba chân dung: Magnum cho bóng sắc, beauty dish cho bóng vừa, octabox lớn cho bóng tan",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Magnum hợp với ảnh thời trang, thể thao, và cảnh ngoài trời cần đèn thắng nắng. Da người mẫu cần được trang điểm kỹ, vì sáng cứng lộ rõ từng lỗ chân lông. Nhiều hãng khác có chóa sâu tương tự với tên riêng."
+      },
+      {
+        "t": "h",
+        "text": "Parabol và Parabolix",
+        "toc": "Chảo parabol",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Chảo parabol sâu, nhiều múi, lòng bạc. Đầu đèn không quay về phía người mẫu mà nằm trên một cần trục, quay ngược vào lòng chảo. Parabolix là một hãng làm loại này, Broncolor Para là một dòng quen thuộc khác."
+      },
+      {
+        "t": "figure",
+        "caption": "Broncolor Para 222: chảo nhiều múi, đầu đèn nằm trên cần trục ở giữa. Ảnh: Myroha · CC BY-SA 4.0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/modifier-den-studio-3.jpg",
+        "alt": "Chảo parabol lớn màu đen lòng bạc trên chân đèn có bánh xe, nhìn từ bên hông",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "t": "p",
+        "text": "Điểm hay nhất là cần trục. Kéo đèn sát đáy chảo thì chùm sáng gom lại, bóng rõ và tương phản cao. Đẩy đèn ra gần miệng chảo thì ánh sáng tỏa rộng và dịu hơn. Một phụ kiện cho được nhiều kiểu sáng mà không phải tháo lắp."
+      },
+      {
+        "t": "callout",
+        "label": "Lưu ý",
+        "text": "Nhiều softbox sâu được quảng cáo là parabol chỉ vì hình dáng. Nếu đèn quay thẳng về phía trước và có vải tản, nó hoạt động như một octabox sâu."
+      },
+      {
+        "t": "h",
+        "text": "V-flat: tường trắng, tường đen di động",
+        "toc": "V-flat",
+        "icon": "grid"
+      },
+      {
+        "t": "p",
+        "text": "V-flat là hai tấm xốp lớn ghép bản lề thành chữ V, tự đứng được. Một mặt trắng, một mặt đen. Đặt mặt trắng ở phía tối, ánh sáng dội lại làm bóng nhạt đi. Đặt mặt đen, tấm xốp hút ánh sáng dội từ tường nên bóng sâu hơn. Người chụp gọi cách này là negative fill."
+      },
+      {
+        "t": "figure",
+        "caption": "Đèn chính không đổi. Mặt trắng của V-flat nâng vùng bóng, mặt đen làm vùng bóng sâu hơn.",
+        "src": "/blog/modifier-den-studio-d3.svg",
+        "alt": "Hai chân dung cạnh V-flat: mặt trắng làm vùng tối sáng lên, mặt đen làm vùng tối sâu hơn",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Phòng nhỏ tường trắng rất cần mặt đen, vì ánh sáng dội khắp phòng làm mọi kiểu sáng đều nhạt bóng. Nếu chưa có V-flat, hai tấm xốp dán băng keo cũng làm được việc tương tự."
+      },
+      {
+        "t": "h",
+        "text": "Lưới tổ ong và flag",
+        "toc": "Lưới tổ ong, flag",
+        "icon": "focus"
+      },
+      {
+        "t": "p",
+        "text": "Lưới tổ ong gắn trước đèn, chỉ cho tia đi gần thẳng lọt qua. Người mẫu vẫn sáng, còn phông và tường tối đi. Lưới trên softbox giữ gần như trọn độ mềm ở phần được chiếu, nhưng làm yếu đèn, nên bạn cần tăng công suất."
+      },
+      {
+        "t": "figure",
+        "caption": "Lưới bó hẹp cả chùm sáng. Flag chỉ chắn một phần, ở đây là phần sẽ rọi lên phông.",
+        "src": "/blog/modifier-den-studio-d4.svg",
+        "alt": "Bên trái softbox có lưới chiếu chùm hẹp vào người mẫu, bên phải tấm flag đen chắn phần sáng lên phông",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "figure",
+        "caption": "Strip box gắn lưới tổ ong, hay dùng làm đèn viền. Ảnh: Dmitry Makeev · CC BY-SA 4.0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/modifier-den-studio-4.jpg",
+        "alt": "Softbox dài và hẹp dựng đứng, mặt trước phủ lưới tổ ong màu đen",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "t": "p",
+        "text": "Flag là tấm vải hoặc tấm xốp đen kẹp trên chân đèn. Nó che đúng chỗ bạn muốn: phần sáng tràn lên phông, phần sáng rọi thẳng vào ống kính, hoặc phần trán quá chói. Flag càng gần chủ thể thì mép bóng của nó càng rõ."
+      },
+      {
+        "t": "h",
+        "text": "Chọn modifier theo việc cần làm",
+        "toc": "Chọn modifier",
+        "icon": "question"
+      },
+      {
+        "t": "p",
+        "text": "Đừng chọn theo tên, hãy chọn theo điều bạn muốn đổi trong ảnh. Nếu chỉ mua một món, một octabox khoảng 90 cm kèm lưới tổ ong dùng được cho nhiều cảnh nhất."
+      },
+      {
+        "t": "p",
+        "text": "Modifier chỉ phát huy khi đèn rời khỏi máy. Với flash gắn trên [[ZV-E10]], Sony khuyên đứng cách chủ thể ít nhất 1 m, nên một hộp tản nhỏ trên đầu flash vẫn là nguồn sáng nhỏ. Đặt flash lên chân đèn, kích từ xa, rồi mới đưa softbox lại gần mặt được."
+      },
+      {
+        "t": "table",
+        "head": [
+          "Bạn muốn",
+          "Dùng",
+          "Bóng"
+        ],
+        "rows": [
+          [
+            "Da dịu, an toàn",
+            "Softbox, octabox lớn đặt gần",
+            "Mềm"
+          ],
+          [
+            "Da có khối, hơi bóng",
+            "Beauty dish",
+            "Vừa"
+          ],
+          [
+            "Nét mạnh, chiếu xa",
+            "Magnum, chóa kim loại",
+            "Sắc"
+          ],
+          [
+            "Đổi nhanh giữa gom và tỏa",
+            "Chảo parabol có cần trục",
+            "Từ sắc đến vừa"
+          ],
+          [
+            "Nâng vùng tối",
+            "V-flat trắng",
+            "Nhạt đi"
+          ],
+          [
+            "Vùng tối sâu hơn",
+            "V-flat đen",
+            "Đậm lên"
+          ],
+          [
+            "Sáng không tràn",
+            "Lưới tổ ong, flag",
+            "Giữ gần như cũ"
+          ]
+        ],
+        "caption": "Chọn modifier theo kết quả cần có."
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Octabox và softbox vuông khác nhau nhiều không?",
+            "a": "Không nhiều nếu cùng cỡ và cùng khoảng cách. Khác biệt dễ thấy nhất là đốm sáng trong mắt: một bên gần tròn, một bên vuông. Softbox vuông dễ canh song song với người đứng, octabox cho đốm mắt tự nhiên hơn. Hãy chọn theo không gian và cách bạn dựng đèn."
+          },
+          {
+            "q": "Flash rời có lắp được softbox không?",
+            "a": "Được, nhờ ngàm chuyển giữ flash rời và nhận phụ kiện của đèn studio. Hãy chọn softbox cỡ vừa, khoảng 60 đến 90 cm, vì flash rời yếu hơn strobe. Bật tấm tản rộng ở đầu flash nếu có, để ánh sáng phủ gần hết lòng hộp thay vì chỉ sáng ở giữa."
+          },
+          {
+            "q": "Có gì thay thế beauty dish khi chưa mua được?",
+            "a": "Một octabox nhỏ khoảng 60 cm, bỏ lớp vải ngoài và giữ lớp vải trong, đặt gần mặt sẽ cho cảm giác khá gần. Bóng sẽ mềm hơn beauty dish một chút. Nhớ đặt đèn cao hơn mắt và chính diện, vì vị trí đèn ảnh hưởng tới kiểu sáng nhiều hơn phụ kiện."
+          },
+          {
+            "q": "Lưới tổ ong có làm ánh sáng cứng hơn không?",
+            "a": "Với softbox, bóng gần như giữ nguyên độ mềm, vì cỡ nguồn không đổi nhiều. Ảnh trông tương phản hơn là do ít ánh sáng dội từ tường vào vùng tối. Với chóa kim loại nhỏ, lưới bó chùm sáng rất hẹp nên bạn sẽ thấy vòng sáng có mép rõ trên phông."
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "authorName": null,
+      "reviewedAt": "2026-12-24",
+      "section": null,
+      "order": null,
+      "concepts": [],
+      "related": [
+        {
+          "kind": "article",
+          "id": "anh-sang-cung-va-mem"
+        },
+        {
+          "kind": "article",
+          "id": "strobe-flash-led"
+        },
+        {
+          "kind": "article",
+          "id": "kieu-anh-sang-chan-dung"
+        },
+        {
+          "kind": "article",
+          "id": "ba-den-key-fill-kicker"
+        }
+      ],
+      "prerequisites": [
+        "anh-sang-cung-va-mem",
+        "strobe-flash-led"
+      ],
+      "sources": [
+        {
+          "url": "https://www.routledge.com/Light-Science--Magic-An-Introduction-to-Photographic-Lighting/Hunter-Biver-Fuqua-Reid/p/book/9780367860271",
+          "title": "Light Science & Magic, ấn bản 6 (mục lục và giới thiệu)",
+          "publisher": "Routledge",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001140422.html",
+          "title": "ZV-E10 Help Guide: Using flash (sold separately)",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.adorama.com/alc/softbox-shape-how-they-help-you-create/",
+          "title": "Softbox Shape: How They Help You Create",
+          "publisher": "Adorama",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://profoto.com/au/products/light-shaping-tools/magnum-reflector",
+          "title": "Magnum Reflector",
+          "publisher": "Profoto",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://fstoppers.com/commercial/fstoppers-reviews-parabolix-parabolic-reflectors-132676",
+          "title": "Fstoppers Reviews Parabolix Parabolic Reflectors",
+          "publisher": "Fstoppers",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.lensrentals.com/blog/2022/05/why-you-need-to-consider-parabolic-reflectors-in-your-work/",
+          "title": "Why You Need to Consider Parabolic Reflectors in Your Work",
+          "publisher": "Lensrentals",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.adorama.com/alc/how-to-shape-studio-light-using-v-flat-boards/",
+          "title": "How to Shape Studio Light Using V-Flat Boards",
+          "publisher": "Adorama",
+          "checkedAt": "2026-12-24"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-24",
+    "category": "ky-thuat"
+  },
+  {
+    "id": "kieu-anh-sang-chan-dung",
+    "kind": "article",
+    "topic": "exposure",
+    "level": "pro",
+    "archetype": "technique",
+    "read": "7 phút đọc",
+    "title": "Bảy kiểu ánh sáng chân dung: butterfly, loop, Rembrandt, split và hơn nữa",
+    "dek": "Đọc bóng mũi để nhận ra butterfly, loop, Rembrandt, split, rồi phân biệt broad với short và dựng clamshell. Bắt đầu chỉ với một đèn và một mặt hắt.",
+    "blocks": [
+      {
+        "t": "tldr",
+        "items": [
+          "Bóng mũi cho biết kiểu sáng: thẳng xuống là butterfly, chéo ngắn là loop, chạm bóng má là Rembrandt.",
+          "Split là đèn ngang 90°, nửa mặt sáng và nửa mặt tối.",
+          "Broad và short nói về bên má nào được chiếu khi mặt quay chéo. Clamshell là butterfly thêm nguồn sáng bên dưới."
+        ]
+      },
+      {
+        "t": "h",
+        "text": "Bóng mũi là kim chỉ nam",
+        "toc": "Đọc bóng mũi",
+        "icon": "person"
+      },
+      {
+        "t": "p",
+        "text": "Mỗi kiểu sáng chân dung có tên riêng, nhưng bạn không cần nhớ góc đèn. Hãy nhìn bóng mũi. Đèn chính diện và cao thì bóng rơi thẳng xuống môi. Đèn đi dần sang bên thì bóng quét chéo qua má, tới lúc nối liền với bóng của má."
+      },
+      {
+        "t": "figure",
+        "caption": "Kiểu Rembrandt: trên má bên tối còn một tam giác sáng nhỏ ngay dưới mắt. Ảnh: Jacopo188 · CC BY-SA 3.0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/kieu-anh-sang-chan-dung-1.jpg",
+        "alt": "Chân dung người đàn ông tóc bạc trên nền tối, má bên phải hình có vùng sáng hình tam giác dưới mắt",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "t": "figure",
+        "caption": "Bốn kiểu sáng từ một đèn. Hàng dưới là vị trí đèn nhìn từ trên xuống, máy ảnh ở phía dưới.",
+        "src": "/blog/kieu-anh-sang-chan-dung-d1.svg",
+        "alt": "Butterfly bóng dưới mũi, loop bóng chéo ngắn, Rembrandt có tam giác sáng, split nửa mặt tối",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Các góc trong bài là điểm bắt đầu. Mũi cao, hốc mắt sâu hay gò má rộng đều đổi hình bóng, nên hãy dời đèn đến khi thấy đúng bóng, đừng dời đến đúng số độ."
+      },
+      {
+        "t": "h",
+        "text": "Butterfly",
+        "toc": "Butterfly",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Đèn đặt ngay trên máy ảnh, cao hơn mắt khoảng 45° và chúc xuống. Bóng dưới mũi nhỏ, cân hai bên, giống hình con bướm. Gò má nổi, hai bên mặt đều nhau. Kiểu này còn gọi là Paramount, theo tên hãng phim hay dùng nó cho ảnh minh tinh."
+      },
+      {
+        "t": "figure",
+        "caption": "Ảnh quảng bá của Paramount năm 1936: đèn cao, gần chính diện, bóng mũi đổ xuống và gò má nổi khối. Ảnh: Paramount Pictures · Phạm vi công cộng · đã cắt · Wikimedia Commons",
+        "src": "/blog/kieu-anh-sang-chan-dung-2.jpg",
+        "alt": "Chân dung đen trắng Marlene Dietrich năm 1936, đèn cao trước mặt làm nổi gò má",
+        "width": 868,
+        "height": 868
+      },
+      {
+        "t": "p",
+        "text": "Butterfly hợp với gò má rõ và ảnh làm đẹp. Với hốc mắt sâu, hãy hạ đèn xuống một chút để mắt không chìm trong bóng."
+      },
+      {
+        "t": "h",
+        "text": "Loop",
+        "toc": "Loop",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Từ vị trí butterfly, dời đèn sang bên khoảng 30 đến 45°, vẫn cao hơn mắt. Bóng mũi chéo xuống một bên thành vệt ngắn và chưa chạm bóng má. Loop hợp với hầu hết khuôn mặt, có khối vừa phải, nên là lựa chọn an toàn khi chụp nhiều người liên tiếp."
+      },
+      {
+        "t": "h",
+        "text": "Rembrandt",
+        "toc": "Rembrandt",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Dời đèn thêm sang bên và nâng cao thêm cho tới khi bóng mũi nối với bóng má. Phần má bên tối chỉ còn một tam giác sáng dưới mắt. Theo cách hiểu thường gặp, tam giác này không rộng hơn mắt và không dài quá mũi."
+      },
+      {
+        "t": "p",
+        "text": "Cuốn Light Science & Magic gọi vùng sáng này là key triangle và dùng nó để chỉnh đèn. Tam giác quá rộng: đèn còn quá gần máy ảnh. Tam giác quá thấp, không thấy đốm sáng trong mắt: đèn quá cao. Tam giác quá hẹp: đèn đã lệch sang bên quá nhiều."
+      },
+      {
+        "t": "h",
+        "text": "Split: đèn ngang 90°",
+        "toc": "Split, 90°",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Đèn đặt ngang vai, cao gần bằng mặt. Sống mũi chia đôi khuôn mặt, một nửa sáng và một nửa tối. Kiểu này nặng và kịch tính, hợp với nhạc sĩ, vận động viên, nhân vật có cá tính mạnh."
+      },
+      {
+        "t": "p",
+        "text": "Split làm nổi vân da nhiều nhất. Muốn dịu hơn, dùng [[anh-sang-cung-va-mem|nguồn sáng mềm]] hoặc đặt tấm xốp trắng ở nửa tối để hạ [[huong-sang-va-ti-le-sang|tỉ lệ sáng]]."
+      },
+      {
+        "t": "h",
+        "text": "Broad và short",
+        "toc": "Broad và short",
+        "icon": "person"
+      },
+      {
+        "t": "p",
+        "text": "Hai tên này không nói về bóng mũi. Chúng nói về bên má được chiếu khi người mẫu quay mặt chéo so với máy ảnh. Má gần máy trông rộng hơn, đó là bên broad. Má xa máy trông hẹp hơn, đó là bên short."
+      },
+      {
+        "t": "figure",
+        "caption": "Khuôn mặt quay cùng một góc. Broad chiếu má gần máy ảnh, short chiếu má xa máy ảnh.",
+        "src": "/blog/kieu-anh-sang-chan-dung-d2.svg",
+        "alt": "Hai chân dung quay mặt chéo: broad sáng má gần máy, short sáng má xa máy và má gần chìm trong bóng",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Chiếu bên broad làm khuôn mặt trông đầy đặn và phẳng hơn. Chiếu bên short để phần má lớn chìm vào bóng, nên khuôn mặt trông thon và có khối. Loop, Rembrandt hay split đều có thể là broad hoặc short, tùy người mẫu quay mặt về phía nào."
+      },
+      {
+        "t": "callout",
+        "label": "Mẹo",
+        "text": "Muốn đổi từ broad sang short, bạn không cần dời đèn. Hãy nhờ người mẫu quay mặt về phía đèn, qua khỏi trục máy ảnh."
+      },
+      {
+        "t": "h",
+        "text": "Clamshell",
+        "toc": "Clamshell",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Clamshell bắt đầu từ butterfly, rồi thêm một nguồn sáng thấp phía dưới cằm chiếu ngược lên. Hai nguồn mở ra như vỏ sò. Nguồn dưới có thể là softbox thứ hai hoặc chỉ là một tấm hắt trắng hay bạc đặt ngang ngực."
+      },
+      {
+        "t": "figure",
+        "caption": "Thêm nguồn sáng bên dưới, bóng dưới mũi và cằm gần như tan hết, mắt có thêm một đốm sáng.",
+        "src": "/blog/kieu-anh-sang-chan-dung-d3.svg",
+        "alt": "Butterfly một đèn có bóng dưới mũi và cằm, clamshell thêm đèn bên dưới nên bóng được mở sáng",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "p",
+        "text": "Nguồn dưới phải yếu hơn nguồn trên, thường khoảng một stop trở lên. Nếu mạnh bằng nhau, bóng đảo ngược lên trên và khuôn mặt trông lạ. Clamshell hợp với ảnh trang điểm, chăm sóc da, vì da sáng đều."
+      },
+      {
+        "t": "h",
+        "text": "Dựng thử bằng một đèn",
+        "toc": "Dựng bằng một đèn",
+        "icon": "practice"
+      },
+      {
+        "t": "p",
+        "text": "Người mẫu ngồi yên, máy ảnh trên chân máy, chế độ M. Chỉ có đèn di chuyển. Nếu dùng đèn LED, bạn thấy bóng đổi ngay khi bước đi."
+      },
+      {
+        "t": "steps",
+        "caption": "Đi qua các kiểu sáng trong một lượt",
+        "items": [
+          {
+            "text": "Đặt đèn ngay trên máy ảnh, cao hơn mắt, chúc xuống mặt.",
+            "check": "Bóng nhỏ, cân, ngay dưới mũi: butterfly."
+          },
+          {
+            "text": "Dời đèn sang phải khoảng một bước, giữ nguyên độ cao.",
+            "check": "Bóng mũi chéo ngắn, chưa chạm bóng má: loop."
+          },
+          {
+            "text": "Dời thêm và nâng đèn lên một chút.",
+            "check": "Còn tam giác sáng trên má tối: Rembrandt."
+          },
+          {
+            "text": "Đưa đèn ngang vai, hạ xuống ngang mặt.",
+            "check": "Sống mũi chia đôi sáng tối: split."
+          },
+          {
+            "text": "Về lại vị trí Rembrandt, nhờ người mẫu quay mặt sang trái rồi sang phải.",
+            "check": "Quay về phía đèn là short, quay khỏi đèn là broad."
+          },
+          {
+            "text": "Về vị trí butterfly, đặt tấm hắt trắng ngang ngực.",
+            "check": "Bóng dưới cằm sáng lên: clamshell."
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "text": "Chọn kiểu sáng nào",
+        "toc": "Chọn kiểu sáng",
+        "icon": "question"
+      },
+      {
+        "t": "p",
+        "text": "Chọn theo cảm giác bạn muốn trước, rồi chỉnh theo khuôn mặt. Đừng lo sai kiểu: nhiều bức chân dung đẹp nằm giữa hai kiểu."
+      },
+      {
+        "t": "table",
+        "head": [
+          "Kiểu",
+          "Vị trí đèn",
+          "Cảm giác"
+        ],
+        "rows": [
+          [
+            "Butterfly",
+            "Chính diện, cao",
+            "Sang, cổ điển"
+          ],
+          [
+            "Loop",
+            "Chéo 30 đến 45°",
+            "Tự nhiên"
+          ],
+          [
+            "Rembrandt",
+            "Chéo khoảng 45°, cao hơn",
+            "Trầm, có chiều sâu"
+          ],
+          [
+            "Split",
+            "Ngang 90°",
+            "Kịch tính"
+          ],
+          [
+            "Broad",
+            "Phía má gần máy",
+            "Đầy đặn"
+          ],
+          [
+            "Short",
+            "Phía má xa máy",
+            "Thon, nhiều khối"
+          ],
+          [
+            "Clamshell",
+            "Trên và dưới, chính diện",
+            "Sạch, sáng đều"
+          ]
+        ],
+        "caption": "Bảy kiểu sáng và cảm giác chúng tạo ra."
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Rembrandt và loop khác nhau ở điểm nào?",
+            "a": "Ở chỗ bóng mũi có nối với bóng má hay không. Loop có bóng mũi ngắn, đứng riêng, má bên đó vẫn sáng phần lớn. Rembrandt có hai bóng nối liền, chỉ chừa một tam giác sáng dưới mắt. Từ loop, dời đèn thêm sang bên và nâng cao một chút là ra Rembrandt."
+          },
+          {
+            "q": "Người đeo kính nên dùng kiểu sáng nào?",
+            "a": "Loop với đèn cao hơn bình thường là điểm bắt đầu tốt, vì ánh phản chiếu trên mặt kính dội xuống dưới, không vào ống kính. Nếu vẫn lóa, nhờ người mẫu hơi cúi cằm hoặc nâng gọng kính phía sau tai lên một chút. Tránh butterfly với đèn thấp và clamshell."
+          },
+          {
+            "q": "Có dựng được các kiểu này bằng cửa sổ không?",
+            "a": "Được, chỉ là người mẫu di chuyển thay cho đèn. Ngồi ngang cửa sổ là split. Quay mặt về phía cửa sổ khoảng 45° là loop hoặc gần Rembrandt. Đứng quay lưng về cửa sổ thì cửa sổ thành đèn viền. Cửa sổ thấp nên bóng mũi thường đi ngang nhiều hơn đi xuống."
+          },
+          {
+            "q": "Tên Rembrandt lighting từ đâu ra?",
+            "a": "Tên này lấy từ họa sĩ Hà Lan Rembrandt, người hay vẽ chân dung với một bên mặt chìm trong bóng. Cách gọi trong điện ảnh thường được gắn với đạo diễn Cecil B. DeMille khoảng năm 1915, khi ông dùng đèn để tạo bóng đậm trên mặt diễn viên thay vì chiếu sáng đều."
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "authorName": null,
+      "reviewedAt": "2026-12-24",
+      "section": null,
+      "order": null,
+      "concepts": [],
+      "related": [
+        {
+          "kind": "article",
+          "id": "huong-sang-va-ti-le-sang"
+        },
+        {
+          "kind": "article",
+          "id": "ba-den-key-fill-kicker"
+        },
+        {
+          "kind": "article",
+          "id": "modifier-den-studio"
+        },
+        {
+          "kind": "article",
+          "id": "chu-the-chinh"
+        }
+      ],
+      "prerequisites": [
+        "huong-sang-va-ti-le-sang"
+      ],
+      "sources": [
+        {
+          "url": "https://www.routledge.com/Light-Science--Magic-An-Introduction-to-Photographic-Lighting/Hunter-Biver-Fuqua-Reid/p/book/9780367860271",
+          "title": "Light Science & Magic, ấn bản 6 (mục lục và giới thiệu)",
+          "publisher": "Routledge",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Rembrandt_lighting",
+          "title": "Rembrandt lighting",
+          "publisher": "Wikipedia",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001140415.html",
+          "title": "ZV-E10 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002264646.html",
+          "title": "A6400 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/0302C_manual_exposure.html",
+          "title": "ILCE-7CM2 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-24",
+    "category": "ky-nang"
+  },
+  {
+    "id": "ba-den-key-fill-kicker",
+    "kind": "article",
+    "topic": "exposure",
+    "level": "pro",
+    "archetype": "technique",
+    "read": "7 phút đọc",
+    "title": "Ba đèn trong chân dung: key light, fill light và kicker",
+    "dek": "Key tạo khối, fill nâng vùng tối, kicker vẽ viền sáng tách người khỏi nền. Bài này dựng từng đèn một và cho thấy cả ba kết hợp ra sao.",
+    "blocks": [
+      {
+        "t": "tldr",
+        "items": [
+          "Key là đèn chính, quyết định kiểu sáng và độ sáng của khuôn mặt.",
+          "Fill nâng vùng tối nhưng không được tạo bóng thứ hai. Fill luôn yếu hơn key.",
+          "Kicker chiếu từ phía sau, vẽ viền sáng trên má, tóc và vai. Hãy dựng từng đèn một, chụp thử rồi mới bật đèn kế tiếp."
+        ]
+      },
+      {
+        "t": "h",
+        "text": "Mỗi đèn một nhiệm vụ",
+        "toc": "Mỗi đèn một việc",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Three-point lighting là cách dựng ba đèn, mỗi đèn làm đúng một việc. Cách này có từ phim trường và vẫn là nền tảng cho chân dung, phỏng vấn, vlog. Hiểu từng việc rồi, bạn có thể bỏ bớt đèn hoặc thay đèn bằng tấm hắt."
+      },
+      {
+        "t": "figure",
+        "caption": "Bộ ba đèn tự chế từ đèn công trường: key bên phải máy ảnh, fill nửa công suất bên trái, kicker cao phía sau bên phải. Ảnh: Robert Judge · CC BY 2.0 · đã cắt · Wikimedia Commons",
+        "src": "/blog/ba-den-key-fill-kicker-1.jpg",
+        "alt": "Chân dung thanh niên áo xám trên nền sáng, có viền sáng ở tóc và vành tai",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "t": "figure",
+        "caption": "Cùng một khuôn mặt với từng đèn riêng, rồi cả ba đèn. Chỉ khi đủ ba đèn mới vừa có khối, vừa thấy vùng tối, vừa tách nền.",
+        "src": "/blog/ba-den-key-fill-kicker-d1.svg",
+        "alt": "Bốn chân dung nền tối: chỉ key, chỉ fill, chỉ kicker và cả ba đèn cùng lúc",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "h",
+        "text": "Key light: đèn chính",
+        "toc": "Key light",
+        "icon": "person"
+      },
+      {
+        "t": "p",
+        "text": "Key là đèn mạnh nhất chiếu vào mặt và là đèn dựng đầu tiên. Vị trí thường gặp là lệch 30 đến 45° so với trục máy ảnh, cao hơn mắt 30 đến 45°. Vị trí của key quyết định bóng mũi, nên cũng quyết định [[kieu-anh-sang-chan-dung|kiểu ánh sáng]] là loop, Rembrandt hay butterfly."
+      },
+      {
+        "t": "p",
+        "text": "Độ mềm của key đặt cảm giác cho cả tấm ảnh. Hãy chọn [[modifier-den-studio|softbox hay beauty dish]] cho key trước, các đèn còn lại chọn theo nó."
+      },
+      {
+        "t": "h",
+        "text": "Fill light: đèn phụ",
+        "toc": "Fill light",
+        "icon": "levels"
+      },
+      {
+        "t": "p",
+        "text": "Fill chiếu vào vùng tối mà key để lại. Nó đặt ở phía đối diện key hoặc sát máy ảnh, cao ngang ống kính. Fill cần mềm và rộng để không sinh thêm bóng mũi thứ hai. Thấy hai bóng mũi chéo nhau nghĩa là fill quá mạnh hoặc quá cứng."
+      },
+      {
+        "t": "p",
+        "text": "Độ mạnh của fill quyết định [[huong-sang-va-ti-le-sang|tỉ lệ sáng]]. Fill yếu hơn key một stop cho ảnh dịu, tỉ lệ trên mặt khoảng 3:1. Yếu hơn hai stop cho khoảng 5:1, bóng rõ hơn nhiều. Fill không nhất thiết là đèn: một tấm xốp trắng thường đủ."
+      },
+      {
+        "t": "figure",
+        "caption": "Key 300 W, đèn sau 150 W và tấm hắt trắng làm fill, mép tấm hắt lộ ra ở cạnh phải khung. Ảnh: James Jeffrey · CC BY 2.0 · Wikimedia Commons",
+        "src": "/blog/ba-den-key-fill-kicker-2.jpg",
+        "alt": "Chân dung cô gái tóc dài trong lớp học, viền tóc sáng và tấm hắt trắng ở cạnh phải ảnh",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "t": "h",
+        "text": "Kicker: đèn viền từ phía sau",
+        "toc": "Kicker",
+        "icon": "light"
+      },
+      {
+        "t": "p",
+        "text": "Kicker đứng phía sau người mẫu, lệch sang một bên, chiếu sượt qua má, hàm và vai. Vệt sáng này tách người khỏi nền, cần nhất khi tóc tối trên nền tối. Kicker thường ở bên đối diện key, nơi mặt đang chìm trong bóng."
+      },
+      {
+        "t": "p",
+        "text": "Các tên gần nhau hay bị lẫn. Hair light ở trên cao phía sau, chỉ chiếu tóc. Rim light ở phía sau, viền quanh cả người. Kicker thấp hơn và lấn vào má. Nhiều người gọi chung là đèn sau hoặc back light, nên khi làm việc nhóm hãy nói rõ vị trí."
+      },
+      {
+        "t": "figure",
+        "caption": "Vị trí ba đèn quanh người mẫu. Key và fill ở hai bên máy ảnh, kicker ở phía sau, cùng bên với fill.",
+        "src": "/blog/ba-den-key-fill-kicker-d2.svg",
+        "alt": "Phòng chụp có key bên phải phía trước, fill thấp hơn bên trái, kicker phía sau bên trái và máy ảnh ở giữa",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "t": "callout",
+        "label": "Lưu ý",
+        "text": "Kicker hướng về phía máy ảnh nên dễ rọi thẳng vào ống kính, làm ảnh mờ đục. Gắn lưới tổ ong cho đèn hoặc đặt một tấm flag giữa đèn và ống kính."
+      },
+      {
+        "t": "h",
+        "text": "Khi cả ba đèn cùng sáng",
+        "toc": "Kết hợp ba đèn",
+        "icon": "levels"
+      },
+      {
+        "t": "p",
+        "text": "Ba đèn cộng dồn lên nhau. Fill nằm sát máy ảnh thì phủ cả hai bên mặt, nên bên sáng nhận key cộng fill, còn bên tối chỉ nhận fill. Vì vậy bật fill xong, ảnh sáng lên một chút và bạn cần chỉnh lại công suất hoặc khẩu độ."
+      },
+      {
+        "t": "p",
+        "text": "Kicker gần như không đổi độ sáng chung của mặt, nó chỉ chạm vào phần rìa. Đánh giá kicker bằng mắt: viền phải đủ thấy ở kích thước ảnh nhỏ, nhưng da ở viền vẫn còn chi tiết, chưa trắng bệch."
+      },
+      {
+        "t": "table",
+        "head": [
+          "Đèn",
+          "Vị trí",
+          "Độ mạnh bắt đầu"
+        ],
+        "rows": [
+          [
+            "Key",
+            "Lệch 30 đến 45°, cao hơn mắt",
+            "Làm chuẩn, ví dụ f/8"
+          ],
+          [
+            "Fill",
+            "Cạnh máy ảnh, phía đối diện key",
+            "Yếu hơn key 1 đến 2 stop"
+          ],
+          [
+            "Kicker",
+            "Phía sau, bên đối diện key",
+            "Bằng key hoặc yếu hơn 1 stop"
+          ]
+        ],
+        "caption": "Mức khởi đầu để chụp thử, chỉnh tiếp theo tóc và nền."
+      },
+      {
+        "t": "h",
+        "text": "Dựng ba đèn theo thứ tự",
+        "toc": "Dựng từng đèn",
+        "icon": "practice"
+      },
+      {
+        "t": "p",
+        "text": "Đặt máy ở chế độ M, [[ISO]] 100, 1/125 giây, f/8. Mức 1/125 giây nằm trong giới hạn đồng bộ 1/160 giây của [[ZV-E10]], [[A6400]] và [[A7C II]] khi dùng flash Sony. Với flash hãng khác, hãy theo hướng dẫn của đèn. Khóa [[Cân bằng trắng và nhiệt độ màu|cân bằng trắng]] để màu không đổi giữa các tấm."
+      },
+      {
+        "t": "steps",
+        "caption": "Năm tấm thử từ phòng tối đến đủ ba đèn",
+        "items": [
+          {
+            "text": "Chụp một tấm khi chưa bật đèn nào.",
+            "check": "Ảnh gần như đen. Nếu còn sáng, ánh sáng phòng đang lẫn vào."
+          },
+          {
+            "text": "Bật riêng key, chỉnh công suất cho da vừa sáng, dời đèn cho đúng bóng mũi.",
+            "check": "Kiểu sáng rõ, vùng tối còn đậm."
+          },
+          {
+            "text": "Tắt key, bật riêng fill và chụp.",
+            "check": "Mặt đều, tối hơn tấm key 1 đến 2 stop, không có bóng mũi rõ."
+          },
+          {
+            "text": "Tắt fill, bật riêng kicker và chụp.",
+            "check": "Chỉ có viền sáng, không có vệt lóa trong khung."
+          },
+          {
+            "text": "Bật cả ba, giảm key một chút nếu mặt hơi dư sáng.",
+            "check": "Mặt có khối, vùng tối còn chi tiết, tóc tách khỏi nền."
+          }
+        ]
+      },
+      {
+        "t": "p",
+        "text": "Dùng strobe mà màn hình tối đen thì tắt mô phỏng phơi sáng. Trên ZV-E10, vào MENU → (Camera Settings2) → Live View Display → Setting Effect OFF."
+      },
+      {
+        "t": "h",
+        "text": "Lỗi thường gặp",
+        "toc": "Lỗi thường gặp",
+        "icon": "alert"
+      },
+      {
+        "t": "p",
+        "text": "Phần lớn lỗi đến từ việc bật cả ba đèn cùng lúc rồi mới chỉnh. Khi ảnh không ổn, tắt hết và bật lại từng đèn, bạn sẽ thấy ngay đèn nào gây ra lỗi."
+      },
+      {
+        "t": "table",
+        "head": [
+          "Dấu hiệu",
+          "Nguyên nhân",
+          "Cách sửa"
+        ],
+        "rows": [
+          [
+            "Hai bóng mũi",
+            "Fill quá mạnh hoặc quá nhỏ",
+            "Giảm fill, dùng nguồn rộng hơn"
+          ],
+          [
+            "Mặt phẳng",
+            "Fill gần bằng key",
+            "Hạ fill thêm 1 stop"
+          ],
+          [
+            "Viền trắng bệch",
+            "Kicker quá mạnh",
+            "Giảm công suất hoặc lùi đèn"
+          ],
+          [
+            "Mũi có vệt sáng lạ",
+            "Kicker lấn quá nhiều vào mặt",
+            "Đưa kicker lùi ra sau"
+          ],
+          [
+            "Ảnh mờ đục",
+            "Kicker rọi vào ống kính",
+            "Gắn lưới hoặc đặt flag"
+          ]
+        ],
+        "caption": "Năm lỗi hay gặp khi dùng ba đèn."
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Chỉ có một đèn thì bỏ đèn nào?",
+            "a": "Giữ key, thay fill bằng tấm xốp trắng ở phía tối, bỏ kicker. Nếu tóc lẫn vào nền, đổi sang nền sáng hơn hoặc cho người mẫu đứng quay lưng về cửa sổ để có viền sáng. Một đèn và một tấm hắt đủ dựng phần lớn các kiểu chân dung."
+          },
+          {
+            "q": "Có hai đèn thì đèn thứ hai nên làm fill hay kicker?",
+            "a": "Thường nên làm kicker. Tấm xốp trắng thay được fill khá tốt, còn viền sáng từ phía sau thì khó có nếu thiếu đèn. Trường hợp chụp nền sáng, tóc đã tách sẵn khỏi nền, hãy dùng đèn thứ hai làm fill hoặc chiếu cho phông."
+          },
+          {
+            "q": "Kicker nên cùng bên hay khác bên với key?",
+            "a": "Cả hai đều được. Khác bên với key là lựa chọn quen thuộc, vì viền sáng nằm trên phần mặt tối nên nổi rõ. Cùng bên với key thì viền hòa vào phần sáng, ảnh nhẹ hơn. Hãy thử cả hai vị trí với cùng công suất rồi so hai tấm."
+          },
+          {
+            "q": "Đèn thứ tư dùng để làm gì?",
+            "a": "Thường để chiếu phông. Đèn phông đổi độ sáng của nền mà không đụng tới khuôn mặt, tạo khoảng cách giữa người và nền. Một số bộ đèn dùng đèn thứ tư làm hair light. Chỉ thêm đèn khi bạn nói được nó sẽ sửa điều gì trong ảnh."
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "authorName": null,
+      "reviewedAt": "2026-12-24",
+      "section": null,
+      "order": null,
+      "concepts": [],
+      "related": [
+        {
+          "kind": "article",
+          "id": "kieu-anh-sang-chan-dung"
+        },
+        {
+          "kind": "article",
+          "id": "huong-sang-va-ti-le-sang"
+        },
+        {
+          "kind": "article",
+          "id": "modifier-den-studio"
+        },
+        {
+          "kind": "article",
+          "id": "strobe-flash-led"
+        }
+      ],
+      "prerequisites": [
+        "huong-sang-va-ti-le-sang",
+        "strobe-flash-led",
+        "kieu-anh-sang-chan-dung"
+      ],
+      "sources": [
+        {
+          "url": "https://www.routledge.com/Light-Science--Magic-An-Introduction-to-Photographic-Lighting/Hunter-Biver-Fuqua-Reid/p/book/9780367860271",
+          "title": "Light Science & Magic, ấn bản 6 (mục lục và giới thiệu)",
+          "publisher": "Routledge",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Three-point_lighting",
+          "title": "Three-point lighting",
+          "publisher": "Wikipedia",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lighting_ratio",
+          "title": "Lighting ratio",
+          "publisher": "Wikipedia",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP1000201578.html",
+          "title": "ZV-E10 Help Guide: Specifications",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002280326.html",
+          "title": "A6400 Help Guide: Specifications",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/231h_specifications_ilc2360.html",
+          "title": "ILCE-7CM2 Help Guide: Specifications",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001117038.html",
+          "title": "ZV-E10 Help Guide: Live View Display",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP0001140415.html",
+          "title": "ZV-E10 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002264646.html",
+          "title": "A6400 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2360/v1/en/contents/0302C_manual_exposure.html",
+          "title": "ILCE-7CM2 Help Guide: Manual Exposure",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-24"
+        }
+      ]
+    },
+    "updatedAt": "2026-12-24",
+    "category": "ky-nang"
   }
 ]

@@ -127,5 +127,25 @@
     "zve10": "MENU › Cài đặt máy ảnh2 › Proxy Recording › On. Proxy ghi 1280×720 ở 9 Mbps.",
     "a6400": "MENU › Cài đặt máy ảnh2 › Proxy Recording › On. Clip XAVC S 4K chỉ gửi sang điện thoại được bằng bản proxy.",
     "a7c2": "MENU › Chụp › Image Quality/Rec › Proxy Settings. Chọn được proxy 1080p hoặc 720p."
+  },
+  "/blog/anh-sang-cung-va-mem": {
+    "zve10": "Vào MENU › Cài đặt máy ảnh1 › Chế độ chụp › Phơi sáng thủ công, rồi khóa ISO. Bốn tấm thử với đèn bàn sẽ chỉ khác nhau ở ánh sáng.",
+    "a6400": "Xoay bánh chế độ về M và khóa ISO trước khi thử với đèn bàn. Tránh đèn flash liền thân, vì nó nhỏ và cho bóng cứng.",
+    "a7c2": "Xoay bánh chế độ về M và khóa ISO. Bốn tấm thử với đèn bàn sẽ chỉ khác nhau ở ánh sáng."
+  },
+  "/blog/huong-sang-va-ti-le-sang": {
+    "zve10": "Đổi Chế độ đo sáng sang Điểm. Vòng đo nằm giữa khung, nên đưa giữa khung vào từng bên má rồi đọc tốc độ ở chế độ A.",
+    "a6400": "Đổi Chế độ đo sáng sang Điểm, xoay bánh chế độ về A, rồi đọc tốc độ ở từng bên má.",
+    "a7c2": "Đổi Chế độ đo sáng sang Điểm trong tab Phơi sáng/màu, xoay bánh chế độ về A, rồi đọc tốc độ ở từng bên má."
+  },
+  "/blog/strobe-flash-led": {
+    "zve10": "Máy không có đèn liền thân, tốc độ đồng bộ 1/160 giây với flash Sony. Màn hình tối khi dùng strobe: MENU → (Camera Settings2) → Live View Display → Setting Effect OFF.",
+    "a6400": "Đèn liền thân có GN 6, ở f/4 với tới khoảng 1,5 m. Tốc độ đồng bộ 1/160 giây với flash Sony.",
+    "a7c2": "Máy không có đèn liền thân. Đồng bộ 1/160 giây ở full-frame, 1/200 giây ở APS-C với flash Sony. Tắt mô phỏng phơi sáng trong Live View Display Set. của tab Chụp."
+  },
+  "/blog/ba-den-key-fill-kicker": {
+    "zve10": "Chế độ M, ISO 100, 1/125 giây, f/8. Màn hình tối đen khi dùng strobe thì chọn Setting Effect OFF trong Live View Display.",
+    "a6400": "Chế độ M, ISO 100, 1/125 giây, f/8. Không bật đèn liền thân làm fill: nó nhỏ, nằm sát ống kính và cho bóng cứng.",
+    "a7c2": "Chế độ M, ISO 100, 1/125 giây, f/8. Kích đèn không dây ở MENU → (Exposure/Color) → Flash → Wireless Flash → On."
   }
 }

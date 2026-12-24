@@ -6,7 +6,7 @@ const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const norm = (a) => { const l = Math.hypot(...a) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
 const mid = (ps) => ps.reduce((s, p) => [s[0] + p[0] / ps.length, s[1] + p[1] / ps.length, s[2] + p[2] / ps.length], [0, 0, 0]);
-const normal = (p) => { let s = [0, 0, 0]; for (let i = 1; i < p.length - 1; i++) { const c = cross(sub(p[i], p[0]), sub(p[i + 1], p[0])); s = [s[0] + c[0], s[1] + c[1], s[2] + c[2]]; } return norm(s); };
+export const normal = (p) => { let s = [0, 0, 0]; for (let i = 1; i < p.length - 1; i++) { const c = cross(sub(p[i], p[0]), sub(p[i + 1], p[0])); s = [s[0] + c[0], s[1] + c[1], s[2] + c[2]]; } return norm(s); };
 export function rng(seed) { let s = seed; return () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646; }
 
 /* ---------- Khối: { c: màu, f: [đa giác], two: hai mặt } ---------- */
@@ -53,8 +53,8 @@ const rotP = (ax, deg) => { const a = (deg * Math.PI) / 180, c = Math.cos(a), s 
 export const rot = (parts, ax, deg) => map(parts, rotP(ax, deg));
 
 /* ---------- Tô và xuất ---------- */
-const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
-const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+export const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+export const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
 const LIGHT = norm([-0.5, 0.78, 0.62]);
 function shade(c, nrm, j, contrast) {
   const t = Math.max(0, Math.min(1, 0.5 + 0.5 * dot(nrm, LIGHT) + j)), b = hex(c);

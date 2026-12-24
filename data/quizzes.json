@@ -1828,5 +1828,285 @@
       "why": "Với Rear Sync, flash nổ ở cuối. Hạ máy sớm thì chủ thể không đóng băng đúng chỗ.",
       "section": "Giữ máy tới khi flash nổ"
     }
+  ],
+  "/blog/anh-sang-cung-va-mem": [
+    {
+      "q": "Bạn nhìn vào đâu trên ảnh để biết ánh sáng cứng hay mềm?",
+      "options": [
+        "Độ sáng chung của cả tấm ảnh",
+        "Mép của bóng",
+        "Màu của vùng sáng nhất trong khung"
+      ],
+      "answer": 1,
+      "why": "Mép bóng sắc là sáng cứng, mép loang là sáng mềm. Độ sáng không nói lên điều này.",
+      "section": "Nhìn mép bóng"
+    },
+    {
+      "q": "Mặt trời rất lớn, vì sao nắng trưa vẫn cho bóng cứng?",
+      "options": [
+        "Vì nắng trưa có màu trắng hơn nắng chiều",
+        "Vì mặt trời quá sáng so với bầu trời",
+        "Vì ở quá xa nên chỉ chiếm góc nhỏ",
+        "Vì máy ảnh tự tăng tương phản khi trời nắng"
+      ],
+      "answer": 2,
+      "why": "Cỡ nguồn tính theo góc nhìn từ chủ thể. Mặt trời chỉ chiếm khoảng nửa độ.",
+      "section": "Cỡ nguồn sáng"
+    },
+    {
+      "q": "Softbox đang cách mặt 2 m, bóng còn gắt. Việc nào làm bóng mềm hơn?",
+      "options": [
+        "Đưa softbox lại gần",
+        "Giảm công suất đèn xuống một nửa",
+        "Tăng tốc độ màn trập lên hai bậc"
+      ],
+      "answer": 0,
+      "why": "Lại gần thì softbox chiếm góc rộng hơn. Giảm công suất chỉ làm ảnh tối đi.",
+      "section": "Khoảng cách tới đèn"
+    },
+    {
+      "q": "Bạn bật thêm đèn phụ yếu ở phía tối. Bóng của đèn chính thay đổi thế nào?",
+      "options": [
+        "Mép bóng mềm đi, độ đậm giữ nguyên",
+        "Bóng nhạt đi, mép vẫn như cũ",
+        "Bóng đổi sang phía còn lại của mũi"
+      ],
+      "answer": 1,
+      "why": "Đèn phụ đổi độ đậm của bóng. Mép bóng do cỡ nguồn của đèn chính quyết định.",
+      "section": "Mềm khác nhạt bóng"
+    }
+  ],
+  "/blog/huong-sang-va-ti-le-sang": [
+    {
+      "q": "Bạn muốn khuôn mặt có khối cho chân dung hằng ngày. Nên đặt đèn ở đâu trước?",
+      "options": [
+        "Ngay trước mặt, ngang ống kính",
+        "Từ dưới hắt lên",
+        "Chéo khoảng 45°"
+      ],
+      "answer": 2,
+      "why": "Chéo 45° cho bóng ở một bên mũi và má, đủ khối mà vẫn dễ kiểm soát.",
+      "section": "Sáu hướng sáng"
+    },
+    {
+      "q": "Tỉ lệ sáng 4:1 nghĩa là hai bên mặt chênh nhau bao nhiêu?",
+      "options": [
+        "Hai stop",
+        "Bốn stop, vì con số là 4",
+        "Một phần tư stop ở bên tối"
+      ],
+      "answer": 0,
+      "why": "Mỗi lần gấp đôi là một stop: 2:1 là một stop, 4:1 là hai stop.",
+      "section": "Tỉ lệ sáng"
+    },
+    {
+      "q": "Đo điểm ở má sáng được 1/250 giây, má tối được 1/60 giây, cùng khẩu độ và ISO. Tỉ lệ là bao nhiêu?",
+      "options": [
+        "2:1",
+        "4:1",
+        "8:1"
+      ],
+      "answer": 1,
+      "why": "Từ 1/250 xuống 1/60 là hai stop, tức 4:1.",
+      "section": "Đo tỉ lệ sáng"
+    },
+    {
+      "q": "Đèn nhỏ cách người mẫu 1 m, bạn lùi đèn ra 2 m. Ánh sáng tới mặt còn bao nhiêu?",
+      "options": [
+        "Một nửa",
+        "Ba phần tư, vì phòng dội sáng lại",
+        "Bằng cũ nếu giữ nguyên công suất đèn",
+        "Một phần tư"
+      ],
+      "answer": 3,
+      "why": "Ánh sáng loãng theo bình phương khoảng cách: xa gấp đôi thì còn một phần tư, giảm hai stop.",
+      "section": "Khoảng cách đèn"
+    }
+  ],
+  "/blog/strobe-flash-led": [
+    {
+      "q": "Chụp bằng đèn chớp trong phòng tối, bạn đổi từ 1/125 giây xuống 1/60 giây. Điều gì đổi nhiều nhất?",
+      "options": [
+        "Ánh sáng nền",
+        "Độ sáng của đèn chớp trên mặt người mẫu",
+        "Màu của đèn chớp"
+      ],
+      "answer": 0,
+      "why": "Cú chớp ngắn hơn thời gian màn trập mở rất nhiều, nên tốc độ chủ yếu đổi phần ánh sáng nền.",
+      "section": "Tốc độ màn trập"
+    },
+    {
+      "q": "Bạn cần một đèn vừa chụp ảnh vừa quay video. Loại nào dùng được cho cả hai?",
+      "options": [
+        "Strobe có đèn mồi loại mạnh",
+        "Flash rời gắn trên máy",
+        "Đèn LED"
+      ],
+      "answer": 2,
+      "why": "Quay phim cần ánh sáng liên tục. Strobe và flash rời chỉ chớp từng lần.",
+      "section": "Đèn LED"
+    },
+    {
+      "q": "Ảnh chụp flash ở 1/500 giây có dải đen, HSS đang tắt. Sửa thế nào?",
+      "options": [
+        "Tăng công suất đèn lên mức tối đa",
+        "Giảm về 1/160 giây hoặc chậm hơn",
+        "Đổi sang ISO cao hơn hai bậc",
+        "Mở khẩu độ thêm một stop"
+      ],
+      "answer": 1,
+      "why": "Tốc độ đã vượt mức đồng bộ nên khe màn trập che mất một phần cú chớp.",
+      "section": "Tốc độ màn trập"
+    },
+    {
+      "q": "Lắp strobe hãng khác lên ZV-E10, chế độ M, màn hình tối đen. Nên làm gì?",
+      "options": [
+        "Tăng ISO tới khi thấy rõ người mẫu",
+        "Chuyển sang chế độ Auto rồi chụp",
+        "Đặt Live View Display về Setting Effect OFF"
+      ],
+      "answer": 2,
+      "why": "Máy đang mô phỏng phơi sáng theo ánh sáng phòng. Tắt mô phỏng thì màn hình sáng lại.",
+      "section": "Dùng với máy Sony"
+    }
+  ],
+  "/blog/modifier-den-studio": [
+    {
+      "q": "Cùng vị trí đèn, modifier nào cho bóng mũi mềm nhất?",
+      "options": [
+        "Chóa Magnum lòng bạc",
+        "Beauty dish lòng trắng cỡ nhỏ",
+        "Octabox lớn"
+      ],
+      "answer": 2,
+      "why": "Octabox lớn là nguồn sáng rộng nhất trong ba loại nên bóng tan dần.",
+      "section": "Magnum"
+    },
+    {
+      "q": "Đĩa nhỏ ở giữa beauty dish dùng để làm gì?",
+      "options": [
+        "Che bóng đèn, dội sáng ra lòng chảo",
+        "Giữ cho bóng đèn không quá nóng khi chớp nhiều lần",
+        "Lọc bớt màu vàng của đèn"
+      ],
+      "answer": 0,
+      "why": "Ánh sáng đập vào đĩa, dội ra lòng chảo rồi mới tới mặt người mẫu.",
+      "section": "Beauty dish"
+    },
+    {
+      "q": "Phòng nhỏ tường trắng, bóng trên mặt nhạt quá. Bạn đặt gì ở phía tối?",
+      "options": [
+        "V-flat, quay mặt trắng vào người mẫu",
+        "V-flat, quay mặt đen vào người mẫu",
+        "Thêm một softbox yếu hơn đèn chính"
+      ],
+      "answer": 1,
+      "why": "Mặt đen hút ánh sáng dội từ tường nên vùng bóng sâu hơn.",
+      "section": "V-flat"
+    },
+    {
+      "q": "Đèn chính làm phông phía sau sáng theo. Cách nào giữ phông tối mà không đổi vị trí đèn?",
+      "options": [
+        "Gắn lưới tổ ong",
+        "Đổi sang octabox lớn hơn và đặt cùng chỗ",
+        "Giảm tốc độ màn trập xuống 1/30 giây"
+      ],
+      "answer": 0,
+      "why": "Lưới bó hẹp chùm sáng nên ánh sáng ít tràn lên phông.",
+      "section": "Lưới tổ ong, flag"
+    }
+  ],
+  "/blog/kieu-anh-sang-chan-dung": [
+    {
+      "q": "Bóng mũi nối với bóng má, còn một tam giác sáng dưới mắt. Đây là kiểu gì?",
+      "options": [
+        "Loop",
+        "Rembrandt",
+        "Butterfly",
+        "Split"
+      ],
+      "answer": 1,
+      "why": "Loop có bóng mũi đứng riêng. Khi hai bóng nối nhau và chừa tam giác sáng thì là Rembrandt.",
+      "section": "Rembrandt"
+    },
+    {
+      "q": "Người mẫu quay mặt chéo. Bạn muốn mặt trông thon hơn thì chiếu bên nào?",
+      "options": [
+        "Má gần máy ảnh, tức bên broad",
+        "Cả hai má bằng nhau",
+        "Má xa máy ảnh"
+      ],
+      "answer": 2,
+      "why": "Chiếu má xa máy là short: phần má lớn gần máy chìm vào bóng nên mặt thon hơn.",
+      "section": "Broad và short"
+    },
+    {
+      "q": "Clamshell khác butterfly ở điểm nào?",
+      "options": [
+        "Có thêm nguồn sáng dưới cằm",
+        "Đèn chính chuyển sang ngang 90°",
+        "Người mẫu phải quay mặt chéo khỏi máy ảnh"
+      ],
+      "answer": 0,
+      "why": "Nguồn sáng bên dưới mở vùng bóng dưới mũi và cằm.",
+      "section": "Clamshell"
+    },
+    {
+      "q": "Tam giác sáng trên má quá hẹp. Theo bài, nguyên nhân là gì?",
+      "options": [
+        "Đèn quá gần trục máy ảnh",
+        "Đèn đang thấp hơn mắt người mẫu",
+        "Đèn lệch sang bên quá nhiều"
+      ],
+      "answer": 2,
+      "why": "Đèn càng sang ngang thì phần má tối còn được chiếu càng ít.",
+      "section": "Rembrandt"
+    }
+  ],
+  "/blog/ba-den-key-fill-kicker": [
+    {
+      "q": "Đèn nào quyết định bóng mũi và kiểu sáng của khuôn mặt?",
+      "options": [
+        "Fill",
+        "Key",
+        "Kicker"
+      ],
+      "answer": 1,
+      "why": "Key là đèn mạnh nhất chiếu vào mặt, vị trí của nó quyết định bóng mũi.",
+      "section": "Key light"
+    },
+    {
+      "q": "Trên mặt có hai bóng mũi chéo nhau. Bạn kiểm tra đèn nào trước?",
+      "options": [
+        "Fill",
+        "Kicker ở phía sau",
+        "Đèn chiếu phông"
+      ],
+      "answer": 0,
+      "why": "Fill quá mạnh hoặc quá cứng sẽ tạo bóng mũi thứ hai.",
+      "section": "Fill light"
+    },
+    {
+      "q": "Tóc đen lẫn vào phông đen. Đèn nào giải quyết đúng chỗ này?",
+      "options": [
+        "Fill, tăng thêm một stop",
+        "Key, đưa lại gần mặt hơn",
+        "Kicker"
+      ],
+      "answer": 2,
+      "why": "Kicker chiếu từ phía sau, vẽ viền sáng lên tóc và vai nên tách người khỏi nền.",
+      "section": "Kicker"
+    },
+    {
+      "q": "Ảnh ba đèn không ổn mà chưa rõ vì đâu. Cách tìm lỗi trong bài là gì?",
+      "options": [
+        "Tăng cả ba đèn cùng một mức",
+        "Tắt hết rồi bật lại từng đèn",
+        "Đổi hướng người mẫu rồi chụp tiếp"
+      ],
+      "answer": 1,
+      "why": "Bật từng đèn một thì thấy ngay đèn nào gây lỗi.",
+      "section": "Lỗi thường gặp"
+    }
   ]
 }

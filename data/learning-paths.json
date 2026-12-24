@@ -262,13 +262,23 @@
     "slug": "anh-sang-kho",
     "title": "Ánh sáng khó",
     "draft": false,
-    "lead": "Những cảnh sáng dễ làm hỏng ảnh ở Việt Nam: nắng gắt giữa trưa, quán cà phê hai nguồn sáng, phố đèn neon, đèn LED gây sọc và trời đêm.",
+    "lead": "Hai bài đầu giúp bạn đọc ánh sáng: cứng hay mềm, đến từ hướng nào. Sau đó là các cảnh sáng dễ hỏng ảnh ở Việt Nam: nắng gắt giữa trưa, quán cà phê hai nguồn sáng, phố đèn neon, đèn LED gây sọc và trời đêm.",
     "goals": [
       "Chụp chân dung giữa trưa mà bóng trên mặt không gắt.",
       "Giữ màu đèn neon không cháy trắng.",
       "Tránh sọc ngang khi chụp dưới đèn LED."
     ],
     "steps": [
+      {
+        "kind": "blog",
+        "id": "anh-sang-cung-va-mem",
+        "reason": "Nhìn mép bóng để biết sáng cứng hay mềm và biết cách đổi."
+      },
+      {
+        "kind": "blog",
+        "id": "huong-sang-va-ti-le-sang",
+        "reason": "Chọn hướng đèn và mức chênh sáng tối cho khuôn mặt."
+      },
       {
         "kind": "blog",
         "id": "chan-dung-nang-gat-12-gio-trua",
@@ -426,11 +436,11 @@
     "slug": "ky-thuat-nang-cao",
     "title": "Kỹ thuật nâng cao",
     "draft": false,
-    "lead": "Nên học xong chặng 1 đến 3 trước. Chặng này có lấy nét bằng ngón cái, lia máy, phơi sáng dài, chồng ảnh và chụp với flash.",
+    "lead": "Nên học xong chặng 1 đến 3 trước. Chặng này có lấy nét bằng ngón cái, lia máy, phơi sáng dài, chồng ảnh, chụp với flash và dựng đèn studio cho chân dung.",
     "goals": [
       "Tách lấy nét khỏi nút chụp bằng phím dưới ngón cái.",
       "Chọn tốc độ để lia máy và phơi sáng dài.",
-      "Cân độ sáng của flash với nền."
+      "Cân flash với nền và dựng bộ ba đèn key, fill, kicker."
     ],
     "steps": [
       {
@@ -467,6 +477,26 @@
         "kind": "blog",
         "id": "dong-bo-man-sau-voi-flash",
         "reason": "Cài đồng bộ màn sau và cân flash với nền."
+      },
+      {
+        "kind": "blog",
+        "id": "strobe-flash-led",
+        "reason": "Phân biệt ba loại đèn trước khi mua hoặc thuê."
+      },
+      {
+        "kind": "blog",
+        "id": "modifier-den-studio",
+        "reason": "Biết softbox, beauty dish, V-flat hay flag đổi ánh sáng ra sao."
+      },
+      {
+        "kind": "blog",
+        "id": "kieu-anh-sang-chan-dung",
+        "reason": "Nhìn bóng mũi để dựng bảy kiểu sáng với một đèn."
+      },
+      {
+        "kind": "blog",
+        "id": "ba-den-key-fill-kicker",
+        "reason": "Ghép key, fill và kicker thành một bộ sáng hoàn chỉnh."
       }
     ],
     "more": []

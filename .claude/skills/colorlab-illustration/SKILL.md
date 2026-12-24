@@ -79,6 +79,8 @@ Vật dựng sẵn trong `models.mjs`: `bird`, `pine`, `peak`, `ground`, `slab` 
 
 Cảnh dựng sẵn nằm ở `scenes.mjs` (`import * as S from "../scenes.mjs"`), mỗi hàm ghi cỡ khung trong chú thích: phố neon, phố đêm, phố đèn lồng, cắm trại, hải đăng, hồ có tháp, công viên, đường ven biển, thác nước, sân khấu, sàn nhảy, bàn làm việc, cửa sổ họp, người đi xe tay ga (`rider`), máy gắn flash (`flashCam`), tia flash (`burst`). Đọc danh sách này trước khi dựng cảnh mới, và đừng dùng một cảnh cho hai hình trong cùng một bài khi không so sánh.
 
+Bài về ánh sáng và đèn dùng `studio.mjs` (`import * as L from "../studio.mjs"`). `bust()` là đầu người mẫu có mũi và gò má (chủ dự án chọn kiểu mặt này thay cho mặt chibi, 2026-12-24), chỉ dùng khi hình cần thấy bóng trên mặt. `relit(khối, đèn, v)` tính bóng đổ thật theo từng đèn `{ az, el, size, power }`: `az` 0 là phía máy ảnh, 90 là bên phải hình, 180 là sau lưng; `size` là góc nguồn sáng chiếm, nhỏ thì bóng cứng, lớn thì bóng mềm. `portraitBox` đặt chân dung vào khung, `topMap` vẽ sơ đồ nhìn từ trên. Đèn và phụ kiện có sẵn: `strobe`, `reflector`, `speedlight`, `ledPanel`, `softbox`, `octabox`, `beautyDish`, `magnum`, `para`, `vflat`, `stand`. Sáu đầu người trong một hình là sát giới hạn 160 KB: tăng `step`, giảm `sub`.
+
 Dùng `rng(seed)` thay cho `Math.random()`: dựng lại phải ra đúng file cũ.
 
 ## Lỗi hay gặp
