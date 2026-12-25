@@ -36,7 +36,6 @@ extension Color {
     static let alphaAccent = Color(light: .hex(0xC2410C), dark: .hex(0xC2410C))
     static let alphaOnAccent = Color(light: .hex(0xFFFFFF), dark: .hex(0xFFFFFF))
     static let alphaAccentText = Color(light: .hex(0xC2410C), dark: .hex(0xFF8A3D))
-    static let alphaAppConsole = Color(light: .hex(0xC2410C), dark: .hex(0xC2410C))
     static let alphaAppColors = Color(light: .hex(0x0789B0), dark: .hex(0x3AB8E0))
     static let alphaAppWiki = Color(light: .hex(0x0B9468), dark: .hex(0x34C08A))
     static let alphaAppBlog = Color(light: .hex(0x5A55D6), dark: .hex(0x8E8AFF))

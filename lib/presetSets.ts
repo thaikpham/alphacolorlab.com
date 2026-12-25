@@ -13,7 +13,7 @@ export type PresetSet = {
   name: string;
   description: string;
   recommended?: boolean;
-  /** true: ẩn khỏi danh sách chia sẻ (/bo-m1-m4, /console) và trang /bo-m1-m4/[id]; vẫn dùng ở Tạo bộ M1–M4. */
+  /** true: trang /bo-m1-m4/[id] không mở được và bài viết không nhúng được; vẫn sửa ở /admin. */
   unlisted?: boolean;
   author?: PresetAuthor;
   slots: [PresetSlot, PresetSlot, PresetSlot, PresetSlot];

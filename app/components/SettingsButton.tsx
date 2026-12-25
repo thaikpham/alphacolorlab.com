@@ -9,8 +9,8 @@ import type { AppId } from "@/lib/constellation";
 import { IndexViewSwitch } from "./IndexViewSwitch";
 import { PersonalMenuRow } from "./PersonalToggle";
 
-const APP_OF: [string, AppId][] = [["/colors", "colors"], ["/wiki", "wiki"], ["/blog", "blog"], ["/console", "console"], ["/cai-tay", "console"], ["/tao-m1-m4", "console"], ["/bo-m1-m4", "console"]];
-const HOME: Record<AppId, string> = { console: "/console", colors: "/colors", wiki: "/wiki", blog: "/blog" };
+const APP_OF: [string, AppId][] = [["/colors", "colors"], ["/wiki", "wiki"], ["/blog", "blog"]];
+const HOME: Record<AppId, string> = { colors: "/colors", wiki: "/wiki", blog: "/blog" };
 const appName = (href: string) => nav.apps.find((a) => a.href === href)!.label;
 
 /** App đang mở và nút đồ thị ứng với trang đang xem (id nút = đoạn cuối của URL, xem lib/appGraphs). */

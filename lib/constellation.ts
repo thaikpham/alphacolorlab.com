@@ -1,8 +1,8 @@
-// Đồ thị "chòm sao" của 4 app: kiểu dữ liệu chung giữa phần dựng dữ liệu (lib/appGraphs.ts, chạy trên server)
+// Đồ thị "chòm sao" của 3 app: kiểu dữ liệu chung giữa phần dựng dữ liệu (lib/appGraphs.ts, chạy trên server)
 // và phần vẽ (app/components/Constellation.tsx, chạy trên trình duyệt).
 
 /** App sở hữu đồ thị; quyết định màu nút chính (token --color-app-*). */
-export type AppId = "console" | "colors" | "wiki" | "blog";
+export type AppId = "colors" | "wiki" | "blog";
 
 export interface CNode {
   /** Duy nhất trong một đồ thị; dùng trong URL (?n=id). */

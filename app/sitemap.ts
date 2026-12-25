@@ -12,8 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: Entry[] = [
     ["/", 1],
     ["/huong-dan", 0.8],
-    ["/tai-app", 0.7],
-    ["/console", 0.7],
     ["/colors", 0.8],
     ...presets.map((p): Entry => [`/colors/${p.id}`, 0.6]),
     ["/wiki", 0.8],
@@ -26,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...list().map((a): Entry => [`/blog/${a.id}`, 0.7, a.updatedAt]),
     ...posts().map((p): Entry => [`/blog/${p.slug}`, 0.6]),
     ...publishedLearningPaths().map((p): Entry => [`/blog/lo-trinh/${p.slug}`, 0.6]),
-    ...["console", "colors", "wiki", "blog"].map((app): Entry => [`/do-thi/${app}`, 0.4]),
+    ...["colors", "wiki", "blog"].map((app): Entry => [`/do-thi/${app}`, 0.4]),
     ["/search", 0.4],
     ["/skill", 0.5],
   ];

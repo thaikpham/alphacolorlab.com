@@ -1,5 +1,5 @@
-import { cameraModels, sonyBodies, alphaConsole as C, kolSets, presetConsole } from "@/app/content";
-import { UseModelButton } from "./ModelPicker";
+import { cameraModels, sonyBodies, notDecoded as N, kolSets, presetConsole } from "@/app/content";
+import { UseModelButton } from "./UseModelButton";
 import { SaveSetButton } from "./PresetSets";
 import { PresetSetActions } from "./PresetSetActions";
 import { summaryRows } from "@/lib/presetSummary";
@@ -11,7 +11,7 @@ const notDecoded = cameraModels.filter((m) => !decoded.has(m.id));
 const heading = "mb-1.5 px-4 text-footnote font-medium text-secondary";
 const card = "overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator";
 
-/** Nội dung một bộ: mô tả, tác giả, sưu tầm, cài đặt từng ô, tải và dùng (chỉ ZV-E10). */
+/** Nội dung một bộ: mô tả, tác giả, sưu tầm, cài đặt từng ô, tải ZIP (chỉ ZV-E10). */
 export function SetDetail({ set }: { set: PresetSet }) {
   return (
     <section aria-labelledby="set-heading" className="mt-4 max-w-xl">
@@ -79,7 +79,7 @@ export function SetSlots({ set }: { set: PresetSet }) {
   );
 }
 
-/** Tải ZIP và Dùng bộ này (chỉ ZV-E10); máy khác thấy dòng "chỉ ZV-E10" và nút chuyển máy. Dùng chung cho trang bộ và bài viết. */
+/** Tải ZIP (chỉ ZV-E10); máy khác thấy dòng "chỉ ZV-E10" và nút chuyển máy. Dùng chung cho trang bộ và bài viết. */
 export function SetActions({ set }: { set: PresetSet }) {
   return (
     <>
@@ -90,7 +90,7 @@ export function SetActions({ set }: { set: PresetSet }) {
         <section key={m.id} data-model-only={m.id} className="mt-6 max-w-xl rounded-card bg-card p-4 shadow-card sm:p-5">
           <p className="text-body text-secondary text-pretty">{kolSets.onlyZve10}</p>
           <div className="mt-4">
-            <UseModelButton id="zve10">{C.notDecoded.useZve10}</UseModelButton>
+            <UseModelButton id="zve10">{N.useZve10}</UseModelButton>
           </div>
         </section>
       ))}

@@ -170,9 +170,9 @@ export function legacyRedirects(): Redirect[] {
     // Old graph routes → graph pages (opened from the user menu)
     ...anyLocale("/graph", "/do-thi/blog"),
     ...anyLocale("/colors/graph", "/do-thi/colors"),
-    // KOL pages removed 2026-11-20 (no accounts): the manager went to the profile page, public pages to Alpha Console
+    // KOL pages removed 2026-11-20 (no accounts): the manager went to the profile page, public pages go home
     ...anyLocale("/kol/sua", "/tai-khoan"),
-    ...anyLocale("/kol/:handle", "/console"),
+    ...anyLocale("/kol/:handle", "/", false),
     // Gallery removed 2026-12-09: shared links (projects, submit and judging pages) go home. Temporary: the app may come back
     { source: "/gallery", destination: "/", permanent: false },
     { source: "/gallery/:path*", destination: "/", permanent: false },
@@ -185,11 +185,14 @@ export function legacyRedirects(): Redirect[] {
     // The two menu articles merged into one with a variant switch; each old slug opens its variant
     ...anyLocale("/blog/menu-may-anh-toi-uu-nguoi-moi-legacy-menu", "/blog/menu-may-anh-toi-uu-nguoi-moi?menu=legacy"),
     ...anyLocale("/blog/menu-may-anh-toi-uu-nguoi-moi-new-gen-menu", "/blog/menu-may-anh-toi-uu-nguoi-moi?menu=new-gen"),
-    // Alpha Console "Cài tay" chapters moved into the Legacy Menu variant (no anchors: headings have no stable ids)
+    // The old "Cài tay" chapters moved into the Legacy Menu variant (no anchors: headings have no stable ids)
     { source: "/cai-tay/:chuong", destination: "/blog/menu-may-anh-toi-uu-nguoi-moi?menu=legacy", permanent: true },
-    // Alpha Console tools now run in /console (the app); /bo-m1-m4/[id] keeps opening shared sets
-    { source: "/tao-m1-m4", destination: "/console", permanent: true },
-    { source: "/bo-m1-m4", destination: "/console", permanent: true },
+    // Alpha Console removed from the web 2026-12-25 (it is a separate mobile app project). Temporary, like Gallery.
+    // The M1–M4 tools go to the article that has a set to download; /bo-m1-m4/[id] still opens a shared set.
+    { source: "/tao-m1-m4", destination: "/blog/zv-e10-may-hybrid-aps-c", permanent: false },
+    { source: "/bo-m1-m4", destination: "/blog/zv-e10-may-hybrid-aps-c", permanent: false },
+    { source: "/do-thi/console", destination: "/do-thi/blog", permanent: false },
+    ...["/console", "/tai-app", "/console-app", "/console-app/:path*"].map((source): Redirect => ({ source, destination: "/", permanent: false })),
     // Locale prefix dropped where the path still exists here
     { source: "/:locale(vi|en)/blog/:id", destination: "/blog/:id", permanent: true },
     { source: "/:locale(vi|en)/:section(blog|search)", destination: "/:section", permanent: true },

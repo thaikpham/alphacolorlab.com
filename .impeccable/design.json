@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-11-20T00:00:00+00:00",
-  "title": "Design System: Alpha Console",
+  "title": "Design System: alphacolorlab.com",
   "extensions": {
     "colorMeta": {
       "bg": {
@@ -76,12 +76,6 @@
         "displayName": "Chữ cam",
         "value": "#c2410c",
         "usage": "Chữ và link màu nhấn."
-      },
-      "app-console": {
-        "role": "app",
-        "displayName": "Alpha Console",
-        "value": "#c2410c",
-        "usage": "Bằng accent."
       },
       "app-colors": {
         "role": "app",
@@ -420,13 +414,12 @@
     "overview": "Người dùng mang máy ảnh của họ tới, và trang dựng quanh chính bộ máy đó. Mọi nội dung (bước cài, công thức màu, sản phẩm, bài viết) là một nút trong đồ thị; người dùng đi bằng cách chọn nút, không phải đọc danh sách dài. Hình ảnh mượn từ kính ngắm máy Sony: chấm, khung lấy nét bốn góc, bộ đếm số khung. Nền sáng như bàn studio, chữ gần đen, một màu cam Alpha làm tín hiệu.\n\nChỉ có giao diện sáng. Không có chế độ tối.",
     "keyCharacteristics": [
       "Landing \"/\": không có thanh điều hướng, không tiêu đề trang hiển thị (chỉ `h1` cho trình đọc màn hình). Avatar luôn ở góc trên phải mọi màn, kể cả landing (một nút cố định, đặt một lần trong `Landing.tsx`). Một trang cuộn gồm hai màn `h-dvh` (quyết định của chủ dự án 2026-11-19: bỏ \"không cuộn trang\" và bỏ flow 3 bước): màn 1 giới thiệu, màn 2 đồ thị tổng hợp (`LandingGraph`, `allGraph()`, `controls={false}`) toàn màn hình. Đồ thị là lớp cố định dưới cả trang: chưa tới màn 2 thì zoom gần làm nền (`1.3 ** 3`), tới màn 2 (`data-graph=\"on\"` trên `.landing-page`) thì lùi về vừa khung.",
-      "Màn 1, giới thiệu: lớp `.intro-overlay` (trắng 85%, 30% cuối trong dần) phủ trên đồ thị, nội dung nằm giữa màn: tiêu đề \"alphacolorlab.com\" với chữ \"color\" tô dải màu Alpha + 4 app chạy và đổi sắc (`.hue-text`), 2 câu giới thiệu chung cho mọi máy Sony Alpha (`landing.intro.lines`, xuống hàng cố định từ md, không nêu tên mẫu máy), quầng trắng `.intro-glow` và viền chữ `.over-graph`; dưới nội dung là nút cam \"Bắt đầu\" (`landing.start`) cuộn mượt xuống màn 2. Glow, gradient chữ và lớp phủ trong suốt ở đây là ngoại lệ người dùng yêu cầu (2026-11-10), chỉ ở landing; mọi chuyển động tắt khi `prefers-reduced-motion`.",
-      "Màn 2, đồ thị: vừa khung, đã lọc theo túi đồ. Chú giải 4 app ở trên trái; nút avatar (viên tròn `bg-card shadow-thumb`, cùng menu như ở các app, cố định ở `Landing.tsx` cho cả trang) sát góc trên phải, bên trái nó là kính lúp và nút chế độ xem (dưới sm hai nút này xuống hàng thứ hai vì chú giải 2×2 chiếm bề ngang, avatar vẫn ở hàng đầu); ô tìm (`SearchField`, ô tìm duy nhất của landing; mở là con trỏ vào luôn, Esc để đóng) mở ra ngay dưới hai nút đó. Nút chế độ xem (icon khung bốn góc + dot meter 3 chấm) xoay vòng 3 chế độ: (1) toàn bộ đồ thị vừa khung, (2) phóng to 1.6 lần, (3) chỉ một app vừa khung (app xem gần nhất, chưa xem app nào thì Alpha Console). Chế độ 3 chính là lọc theo app của chú giải: bấm một app ở chú giải cũng vào chế độ 3, bấm lại app đó thì về chế độ 1. Đang chọn nút hoặc đã zoom tay thì lần bấm đầu chỉ đưa về chế độ xem hiện tại. Mặt nút cao 32px `bg-card shadow-thumb`, vùng chạm 44px. Khi chờ, mỗi app chỉ hiện nhãn 4 nút chính nhiều liên kết nhất (2 ở màn hẹp hơn 640px; `quietLabels`). Các nút của đồ thị ẩn khi chưa tới màn 2 (`.landing-page:not([data-graph=\"on\"]) .graph-legend`).",
+      "Màn 1, giới thiệu: lớp `.intro-overlay` (trắng 85%, 30% cuối trong dần) phủ trên đồ thị, nội dung nằm giữa màn: tiêu đề \"alphacolorlab.com\" với chữ \"color\" tô dải màu Alpha + 3 app chạy và đổi sắc (`.hue-text`), 2 câu giới thiệu chung cho mọi máy Sony Alpha (`landing.intro.lines`, xuống hàng cố định từ md, không nêu tên mẫu máy), quầng trắng `.intro-glow` và viền chữ `.over-graph`; dưới nội dung là nút cam \"Bắt đầu\" (`landing.start`) cuộn mượt xuống màn 2. Glow, gradient chữ và lớp phủ trong suốt ở đây là ngoại lệ người dùng yêu cầu (2026-11-10), chỉ ở landing; mọi chuyển động tắt khi `prefers-reduced-motion`.",
+      "Màn 2, đồ thị: vừa khung, đã lọc theo túi đồ. Chú giải 3 app ở trên trái; nút avatar (viên tròn `bg-card shadow-thumb`, cùng menu như ở các app, cố định ở `Landing.tsx` cho cả trang) sát góc trên phải, bên trái nó là kính lúp và nút chế độ xem (dưới sm hai nút này xuống hàng thứ hai vì chú giải chiếm bề ngang, avatar vẫn ở hàng đầu); ô tìm (`SearchField`, ô tìm duy nhất của landing; mở là con trỏ vào luôn, Esc để đóng) mở ra ngay dưới hai nút đó. Nút chế độ xem (icon khung bốn góc + dot meter 3 chấm) xoay vòng 3 chế độ: (1) toàn bộ đồ thị vừa khung, (2) phóng to 1.6 lần, (3) chỉ một app vừa khung (app xem gần nhất, chưa xem app nào thì Color Bank). Chế độ 3 chính là lọc theo app của chú giải: bấm một app ở chú giải cũng vào chế độ 3, bấm lại app đó thì về chế độ 1. Đang chọn nút hoặc đã zoom tay thì lần bấm đầu chỉ đưa về chế độ xem hiện tại. Mặt nút cao 32px `bg-card shadow-thumb`, vùng chạm 44px. Khi chờ, mỗi app chỉ hiện nhãn 4 nút chính nhiều liên kết nhất (2 ở màn hẹp hơn 640px; `quietLabels`). Các nút của đồ thị ẩn khi chưa tới màn 2 (`.landing-page:not([data-graph=\"on\"]) .graph-legend`).",
       "Cá nhân hóa theo túi đồ: nút cam của landing khi túi đã lưu có món là \"Tối ưu nội dung và Truy cập\". Segmented \"Của tôi / Tất cả\" (`PersonalToggle`): ở đầu danh sách Blog và Color Bank (Product Wiki không lọc, luôn hiện đủ sản phẩm) là rãnh `bg-fill` núm `bg-card shadow-thumb` kèm nút \"i\". Trên đồ thị không có nút riêng: bật tắt bằng hàng \"Nội dung\" trong menu avatar. Đồ thị ở màn 2 của landing mở ở \"Của tôi\" (lần đầu tới màn 2 mỗi lần tải trang thì bỏ lựa chọn \"Tất cả\" đã lưu, `resetPersonalOff`). Menu avatar có thêm một hàng \"Nội dung hiển thị\" cùng kiểu hàng Danh sách/Lưới (nhãn trái, hai núm chữ `rounded-badge` trong rãnh `bg-fill rounded-control`), hiện khi túi có món kể cả khi chưa từng bật.",
-      "Nút cam của landing (`EnterLink`, nút cam duy nhất của màn 2, góc dưới phải): đích là app đang chọn ở chú giải, chưa chọn thì Alpha Console (túi có máy được hướng dẫn thì vào thẳng máy đó, `/console?model=<id>`; `entryModel` trong `lib/gear.ts`). Chữ đổi theo người dùng: túi đã lưu có món thì \"Tối ưu nội dung và Truy cập\" (bấm thì bật cá nhân hóa); túi trống thì \"Mở <app>\" khi đang chọn app ở chú giải, \"Tiếp tục với <máy>\" cho người đã chọn máy từ lần trước, \"Mở Alpha Console\" cho người mới.",
+      "Nút cam của landing (`EnterLink`, nút cam duy nhất của màn 2, góc dưới phải): đích là app đang chọn ở chú giải, chưa chọn thì Blog. Chữ đổi theo người dùng: túi đã lưu có món thì \"Tối ưu nội dung và Truy cập\" (bấm thì bật cá nhân hóa); túi trống thì \"Mở <app>\".",
       "Không có cổng đăng nhập: mọi trang, kể cả landing, mở tự do bằng đường dẫn trực tiếp. Đăng nhập Google nằm trong menu avatar (mục \"Đăng nhập bằng Google\", có logo G). Đăng nhập Google đồng bộ dữ liệu theo tài khoản (`lib/userState.ts`). Ngoại lệ: `/admin/decode` chỉ hiện bảng khi phiên Google có email trong `ADMIN_EMAILS` (kiểm trên máy chủ, `/admin/decode/data`).",
-      "Mỗi app là danh sách 2 cột: index bên trái, nội dung chi tiết bên phải (`SplitLayout`), trừ `/wiki` và `/blog` khi ở Lưới (mặc định, xem \"Lưới index\"). Alpha Console ở `/console`.",
-      "Cột trái Alpha Console (`ConsoleIndex`): `ModelPicker` không có nhãn trạng thái, chỉ có chữ. Tên máy và dòng phụ mỗi thứ một dòng, cắt bằng `truncate`. Máy đã giải mã có nút phụ \"Tạo bộ M1–M4\" (`h-11 rounded-full bg-fill text-accent-text`) cạnh `details`, là anh em chứ không lồng trong `summary`; hàng hẹp thì nút xuống dòng riêng dưới hàng (`flex-wrap`, `details` `min-w-48`). Mục Công cụ chỉ hiện cho máy đã giải mã (`data-model-only`); máy khác không thấy mục này.",
+      "Mỗi app là danh sách 2 cột: index bên trái, nội dung chi tiết bên phải (`SplitLayout`), trừ `/wiki` và `/blog` khi ở Lưới (mặc định, xem \"Lưới index\").",
       "Đồ thị của từng app còn là trang riêng `/do-thi/[app]`, mở từ menu avatar (\"Xem đồ thị\"). Mọi đồ thị cùng kiểu, cùng chức năng (một component `Constellation`).",
       "Nền `bg` trắng lạnh, thẻ `card` trắng có viền tóc. Không gradient, không phát sáng. Ngoại lệ: glow và gradient chữ của màn 1 landing (xem trên).",
       "Một màu nhấn `accent` (cam Alpha) cho hành động chính, trạng thái chọn và focus. Chữ trên nền cam là `on-accent` (trắng, 5.2:1 trên `accent`).",
@@ -472,7 +465,7 @@
       }
     ],
     "dos": [
-      "Túi đồ của người dùng hiện rõ trên đồ thị (vòng chấm), đồ thị console/wiki mở ở máy của họ.",
+      "Túi đồ của người dùng hiện rõ trên đồ thị (vòng chấm), đồ thị wiki mở ở máy của họ.",
       "Đường đi liền mạch: trang → menu avatar → đồ thị ở đúng nút của trang (`?n=`) → nút khác → trang.",
       "Dùng token cho mọi màu, cỡ chữ, bo góc, bóng.",
       "Viết tiếng Việt ngắn, đúng tên menu trên máy."

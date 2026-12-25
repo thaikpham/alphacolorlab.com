@@ -101,7 +101,7 @@ export interface ConstellationProps {
   graph: CGraph;
   /** Tên của đồ thị cho trình đọc màn hình */
   title: string;
-  /** Nút của người dùng (túi đồ, giỏ màu): vòng chấm ngoài và nhãn luôn hiện */
+  /** Nút của người dùng (túi đồ): vòng chấm ngoài và nhãn luôn hiện */
   mine: string[];
   /** Đặt ở góc trên trái, đè lên canvas */
   header?: React.ReactNode;
@@ -109,7 +109,7 @@ export interface ConstellationProps {
   controls?: boolean;
   /** Hệ số zoom ở trạng thái chờ so với vừa khung (1.3³ ≈ bấm + 3 lần) */
   zoom?: number;
-  /** Chú giải màu ở góc trên trái (đồ thị tổng hợp): 4 chấm + tên app, bấm để làm nổi cụm nút của app đó, bấm lại để bỏ */
+  /** Chú giải màu ở góc trên trái (đồ thị tổng hợp): chấm + tên app, bấm để làm nổi cụm nút của app đó, bấm lại để bỏ */
   legend?: boolean;
   /** Nút đặt ở góc trên phải, chừa chỗ sát mép cho nút avatar của landing (dưới sm: dưới chú giải), trước nút chế độ xem (landing: nút kính lúp mở ô tìm). Có thì hiện cả nút xem toàn bộ. */
   tools?: React.ReactNode;
@@ -121,8 +121,8 @@ export interface ConstellationProps {
 
 /** Mức phóng to của chế độ xem 2 so với vừa khung */
 const ZOOM_IN = 1.6;
-const LEGEND: AppId[] = ["console", "colors", "wiki", "blog"];
-const LEGEND_DOT: Record<AppId, string> = { console: "bg-app-console", colors: "bg-app-colors", wiki: "bg-app-wiki", blog: "bg-app-blog" };
+const LEGEND: AppId[] = ["colors", "wiki", "blog"];
+const LEGEND_DOT: Record<AppId, string> = { colors: "bg-app-colors", wiki: "bg-app-wiki", blog: "bg-app-blog" };
 
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 const ease = (a: number, b: number, k: number) => a + (b - a) * k;
@@ -147,7 +147,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
   // Chế độ 3 chính là lọc theo app (only), nên bấm chú giải cũng vào chế độ 3; lastApp nhớ app xem gần nhất.
   const [zoomed, setZoomed] = useState(false);
   const zoomedRef = useRef(false);
-  const lastApp = useRef<AppId>("console");
+  const lastApp = useRef<AppId>(LEGEND[0]);
   const mode = only ? 3 : zoomed ? 2 : 1;
   useEffect(() => {
     zoomRef.current = zoom;
@@ -171,8 +171,8 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
     const css = getComputedStyle(document.documentElement);
     const v = (k: string) => css.getPropertyValue(`--color-${k}`).trim();
     const color = { bg: v("bg"), label: v("label"), tertiary: v("tertiary"), accent: v("accent") };
-    // Màu tín hiệu: ngẫu nhiên trong bảng màu của trang (cam Alpha + màu 4 app)
-    const palette = ["accent", "app-console", "app-colors", "app-wiki", "app-blog"].map(v);
+    // Màu tín hiệu: ngẫu nhiên trong bảng màu của trang (cam Alpha + màu các app)
+    const palette = ["accent", "app-colors", "app-wiki", "app-blog"].map(v);
     const tones = new Map<string, string>();
     const tone = (app: string) => tones.get(app) ?? (tones.set(app, v(`app-${app}`)), tones.get(app)!);
     const font = getComputedStyle(cv).fontFamily;
@@ -203,7 +203,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
       href: n.href,
       hub: !!n.hub,
       mine: false,
-      tone: tone(n.app ?? (graph.app === "all" ? "console" : graph.app)),
+      tone: tone(n.app ?? (graph.app === "all" ? LEGEND[0] : graph.app)),
       app: n.app,
       x: n.x,
       y: n.y,
@@ -929,7 +929,7 @@ export function Constellation({ graph, title, mine, header, controls = true, zoo
     };
   }, [graph, router]);
 
-  // Nút của tôi đổi (túi đồ đọc sau hydrate, thêm vào giỏ) thì chỉ đổi cờ, không dựng lại engine
+  // Nút của tôi đổi (túi đồ đọc sau hydrate) thì chỉ đổi cờ, không dựng lại engine
   const mineKey = mine.join(" ");
   useEffect(() => {
     api.current?.setMine(new Set(mineKey.split(" ")));

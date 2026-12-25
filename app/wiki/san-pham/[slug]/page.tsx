@@ -7,7 +7,7 @@ import { resolve } from "@/lib/wikilinks";
 import { productSummary, specRows } from "@/lib/productSpecs";
 import { productIntro } from "@/lib/productIntros";
 import { ProductIntro } from "@/app/components/ProductIntro";
-import { wiki, seo, sonyBodies, alphaConsole } from "@/app/content";
+import { wiki, seo } from "@/app/content";
 import { BackLink } from "@/app/components/BackLink";
 import { LinkRow } from "@/app/components/LinkRow";
 import { Markdown } from "@/app/components/Markdown";
@@ -56,8 +56,6 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
   const review = existsSync(reviewPath) ? readFileSync(reviewPath, "utf-8") : null;
   const intro = productIntro(slug);
   const href = productHref(slug);
-  // Cameras with a guide in Alpha Console (sonyBodies id): link there with that camera picked
-  const guided = sonyBodies.find((b) => b.code === product.code && b.id)?.id;
   // Notes whose [[wikilinks]] point at this product
   const mentions = knowledge().filter((k) => [...((k as any).body ?? "").matchAll(/\[\[([^\]|]+)/g)].some(([, t]) => resolve(t)?.href === href));
 
@@ -76,11 +74,6 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
           )}
         </div>
         <p className="mb-6 text-body">{productSummary(product)}</p>
-        {guided && (
-          <Link href={`/console?model=${guided}`} className="mb-6 inline-flex h-11 items-center rounded-full bg-accent/10 px-5 text-subhead font-semibold text-accent-text transition-colors duration-micro ease-ios hover:bg-accent/15">
-            {alphaConsole.productCta}
-          </Link>
-        )}
         {/* Phones: a smaller photo than the summary above, so text stays the LCP (an image LCP waits on all JS in Lighthouse's mobile model) */}
         <div className="relative mb-8 mx-auto w-1/2 aspect-[4/3] rounded-card bg-card shadow-card sm:mx-0 sm:w-full sm:aspect-[21/9]">
           <Image src={product.image} alt={wiki.product.photo(product.name, product.code)} fill loading="eager" fetchPriority="high" sizes="(min-width: 768px) 70vw, (min-width: 640px) 100vw, 50vw" className="object-contain p-3 sm:p-6" />

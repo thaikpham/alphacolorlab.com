@@ -1,6 +1,6 @@
 // How far each body's Memory Recall file format is decoded, computed from the data this site already ships (no hand-set numbers).
 //   All three bodies use one measure: values confirmed out of every enumerated value (catalog and codec-only), read from data/decode-summary.json (written by npm run decode:scan).
-// Module này nằm trong bundle của mọi trang console: chỉ import dữ liệu nhỏ, không kéo planner, ma trận, danh mục hay codec.
+// Chỉ import dữ liệu nhỏ, không kéo planner, ma trận, danh mục hay codec.
 import summaryJson from '../data/decode-summary.json' with { type: 'json' }
 
 export type DecodeState = 'decoded' | 'decoding' | 'none'

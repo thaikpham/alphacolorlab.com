@@ -198,7 +198,6 @@ function contrastReport(rows) {
     '- `tertiary`: chỉ trang trí, không dùng cho chữ.',
     '- `fill`, `fill-strong`, `success-fill`, `warning-fill`, `danger-fill`: bán trong suốt, tỉ lệ phụ thuộc nền.',
     '- `google-*`: chỉ web (logo Google), không đưa vào bộ kiểm tra.',
-    '- `app-console`: alias của `accent`, đã kiểm tra qua `accent`.',
     '',
   ].join('\n');
 }

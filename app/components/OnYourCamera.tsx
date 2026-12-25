@@ -9,13 +9,9 @@ import { Segmented } from "./Segmented";
 
 const O = blog.onCamera;
 
-/** Phần "Trên máy của bạn" ngay sau thân bài: cách làm trên máy đang chọn, công thức màu hợp bài và lối sang Tạo bộ M1–M4 (chỉ ZV-E10 tạo được file). Đổi máy ở đây là đổi "Máy của bạn" trên cả trang. */
+/** Phần "Trên máy của bạn" ngay sau thân bài: cách làm trên máy đang chọn, và công thức màu hợp bài. Đổi máy ở đây là đổi "Máy của bạn" trên cả trang. */
 export function OnYourCamera({ apply }: { apply: Apply }) {
   const model = useModel();
-  const links = [
-    ...apply.recipes.map((r) => ({ ...r, trailing: O.recipe })),
-    ...(apply.console && model === "zve10" ? [{ href: "/console", title: O.console, trailing: O.consoleApp }] : []),
-  ];
   return (
     <section className="mb-12">
       <div className="mb-3 flex items-center gap-1.5">
@@ -27,7 +23,7 @@ export function OnYourCamera({ apply }: { apply: Apply }) {
           <Segmented options={cameraModels.map((m) => ({ value: m.id, label: m.name }))} value={model} onChange={setModel} label={O.title} mode="radio" optionClass="min-h-11 px-3 text-subhead" />
           <p className="mt-4 text-callout text-label text-pretty">{apply.tips[model]}</p>
         </div>
-        {links.map((l) => <LinkRow key={l.href} href={l.href} title={l.title} trailing={l.trailing} />)}
+        {apply.recipes.map((r) => <LinkRow key={r.href} href={r.href} title={r.title} trailing={O.recipe} />)}
       </div>
     </section>
   );

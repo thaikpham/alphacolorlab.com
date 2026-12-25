@@ -52,10 +52,9 @@ export function browseAppOf(pathname: string): IndexApp | null {
   return null;
 }
 
-/** Không có thanh dọc (AppSidebar), chỉ thanh trên cùng: /admin và các trang con (/admin/decode) luôn vậy; /console luôn vậy; Wiki đang ở Lưới cũng vậy. Blog luôn có thanh dọc. */
+/** Không có thanh dọc (AppSidebar), chỉ thanh trên cùng: /admin và các trang con (/admin/decode) luôn vậy; Wiki đang ở Lưới cũng vậy. Blog luôn có thanh dọc. */
 export function wideBrowseOf(pathname: string, wiki: IndexView): boolean {
   if (pathname === "/admin" || pathname.startsWith("/admin/")) return true;
-  if (pathname === "/console") return true;
   return browseAppOf(pathname) === "wiki" && wiki === "grid";
 }
 

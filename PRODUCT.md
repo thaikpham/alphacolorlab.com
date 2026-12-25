@@ -10,13 +10,13 @@ web
 Người Việt dùng máy ảnh Sony Alpha (ZV-E10, A6400 dùng Legacy Menu; A7C II dùng New-gen Menu), phần lớn mới hoặc trung cấp. Họ muốn cài máy đúng, nạp bộ màu M1–M4 (Memory Recall) vào thẻ nhớ từ máy tính hoặc điện thoại, không phải bấm menu tay từng mục. Nhóm phụ: KOL chia sẻ bộ M1–M4, ảnh mẫu và túi đồ của mình. (Chủ dự án xác nhận 2026-11-20.)
 
 ## Product Purpose
-Một trang tiếng Việt gom bốn app quanh chính bộ máy của người dùng: Alpha Console (tạo và ghi bộ M1–M4), Color Bank (công thức màu, bản mod PP riêng), Product Wiki (sản phẩm Sony), Blog (kiến thức, bài hướng dẫn menu). Thành công là người dùng cài xong máy và nạp được bộ màu đúng, không lỗi File Error trên máy.
+Một trang tiếng Việt gom ba app quanh chính bộ máy của người dùng: Color Bank (công thức màu, bản mod PP riêng), Product Wiki (sản phẩm Sony), Blog (kiến thức, bài hướng dẫn menu). Thành công là người dùng cài xong máy và nạp được bộ màu đúng, không lỗi File Error trên máy.
 
 ## Positioning
-Đọc và ghi file Memory Recall `.DAT` đúng từng byte cho từng mẫu máy, ghi thẳng vào thẻ nhớ (File System Access API); kiến thức tiếng Việt nối thành đồ thị quanh túi đồ của chính người dùng. (Chủ dự án xác nhận 2026-11-20.)
+Đọc và ghi file Memory Recall `.DAT` đúng từng byte cho từng mẫu máy; kiến thức tiếng Việt nối thành đồ thị quanh túi đồ của chính người dùng. (Chủ dự án xác nhận 2026-11-20.)
 
 ## Operating Context
-- Người dùng mang máy ảnh và thẻ nhớ tới; Alpha Console chạy trong iframe `/console` (bản export web của App) để ghi thẻ trên Chrome/Edge máy tính.
+- Bộ M1–M4 cho ZV-E10 tải bằng ZIP trong bài viết rồi chép vào thẻ. Alpha Console (tạo và ghi bộ) là dự án app mobile riêng, đã gỡ khỏi web 2026-12-25.
 - Tên menu theo đúng chữ trên máy; đối chiếu Help Guide chính thức của Sony.
 - Máy bán ở Việt Nam mặc định PAL (`CAMPR0xP.DAT`).
 - Không có tài khoản hay đăng nhập (gỡ 2026-11-20): mọi trang mở tự do, dữ liệu người dùng chỉ lưu trên máy.
@@ -29,7 +29,7 @@ Một trang tiếng Việt gom bốn app quanh chính bộ máy của người d
 - Không nhắc "giải mã" ở giao diện khách hàng.
 
 ## Brand Commitments
-- Tên: alphacolorlab.com, Alpha Console. Logo trong `brand/`.
+- Tên: alphacolorlab.com. Logo trong `brand/`.
 - Một màu nhấn cam Alpha; font Noto Sans tự host; chỉ giao diện sáng (giữ sau quyết định 2026-11-20).
 - Giọng: tiếng Việt ngắn, hướng dẫn, không quảng cáo ("Khám phá ngay", "Mở khóa" bị cấm).
 

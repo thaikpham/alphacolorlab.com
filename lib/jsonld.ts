@@ -1,6 +1,6 @@
 // schema.org JSON-LD for search engines and AI answers. Rendered by app/components/JsonLdScript.tsx.
 // No Product schema: Google flags it invalid without offers or reviews, and the site shows no prices.
-import { nav, seo } from "../app/content.ts";
+import { seo } from "../app/content.ts";
 import { SITE_URL } from "./site.ts";
 
 const abs = (path: string) => new URL(path, SITE_URL).href;
@@ -25,7 +25,7 @@ export const webSiteLd = () => ({
 export const breadcrumbLd = (...crumbs: [name: string, path: string][]) => ({
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  itemListElement: [[nav.apps[0].label, "/"], ...crumbs].map(([name, path], i) => ({
+  itemListElement: [[seo.siteName, "/"], ...crumbs].map(([name, path], i) => ({
     "@type": "ListItem",
     position: i + 1,
     name,

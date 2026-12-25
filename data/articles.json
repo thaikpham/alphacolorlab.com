@@ -12106,7 +12106,7 @@
       },
       {
         "t": "p",
-        "text": "Khối trên là chính bộ sẽ nạp vào máy: bấm vào từng ô để xem đủ cài đặt của ô đó. Muốn đổi cài đặt hay thay công thức màu, bấm Dùng bộ này để mở [Tạo bộ M1–M4](/tao-m1-m4?set=zv-e10-hybrid) trong Alpha Console, chỉnh từng ô và đưa bản mod Picture Profile của bạn vào. Ba mục tiếp theo đi đúng thứ tự làm: nạp bộ vào máy, gọi ô M4, rồi chụp với đèn flash."
+        "text": "Khối trên là chính bộ sẽ nạp vào máy: bấm vào từng ô để xem đủ cài đặt của ô đó. Muốn đổi cài đặt hay thay công thức màu, gọi ô đó ra trên máy, chỉnh lại rồi lưu đè bằng mục Camera Set. Memory. Ba mục tiếp theo đi đúng thứ tự làm: nạp bộ vào máy, gọi ô M4, rồi chụp với đèn flash."
       },
       {
         "t": "h",
@@ -12189,7 +12189,7 @@
       },
       {
         "t": "p",
-        "text": "Dùng Chrome hoặc Edge trên máy tính thì không cần tải ZIP và chép tay: mở [Tạo bộ M1–M4](/tao-m1-m4?set=zv-e10-hybrid), cắm thẻ nhớ rồi ghi thẳng bộ vào thẻ. Công cụ sao lưu bộ cũ trước khi ghi đè và đọc lại để so từng byte; ghi xong vẫn tháo thẻ an toàn và khởi động lại máy. Gọi một ô là cài đặt trong ô thay cho những gì bạn vừa chỉnh trên máy, vì vậy hãy gọi ô trước rồi mới chỉnh khẩu độ và bù sáng."
+        "text": "Gọi một ô là cài đặt trong ô thay cho những gì bạn vừa chỉnh trên máy, vì vậy hãy gọi ô trước rồi mới chỉnh khẩu độ và bù sáng."
       },
       {
         "t": "h",
@@ -12597,7 +12597,7 @@
           },
           {
             "q": "Bộ M1–M4 ZV-E10 Hybrid gồm những gì?",
-            "a": "Bộ gồm bốn file Memory Recall cho ZV-E10: M1 Đời thường, M2 Chân dung, M3 Livestream và M4 Chụp với flash. Mỗi ô lưu chế độ chụp, lấy nét, đo sáng, làm mịn da và một công thức Picture Profile của Color Bank. Tải ZIP về, chép vào thẻ nhớ rồi gọi lại trên máy, hoặc mở Tạo bộ M1–M4 để chỉnh trước khi tải."
+            "a": "Bộ gồm bốn file Memory Recall cho ZV-E10: M1 Đời thường, M2 Chân dung, M3 Livestream và M4 Chụp với flash. Mỗi ô lưu chế độ chụp, lấy nét, đo sáng, làm mịn da và một công thức Picture Profile của Color Bank. Tải ZIP về, chép vào thẻ nhớ rồi gọi lại trên máy."
           },
           {
             "q": "ZV-E10 có chống rung trên thân máy không?",

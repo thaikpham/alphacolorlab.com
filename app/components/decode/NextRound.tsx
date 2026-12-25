@@ -3,7 +3,7 @@
 // Lượt giải mã tiếp theo và nút chạy một lượt (RoundRunner). Chỉ dùng ở /admin/decode, có nút lưu lượt vào dự án khi npm run dev. Không có bảng tham số ở đây.
 // Lượt lập trên server (/admin/decode/plan): trình duyệt chỉ nhận đúng một lượt, không tải bảng trạng thái.
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import { alphaConsole, cameraModels, decodeConsole, sonyBodies } from "@/app/content";
+import { notDecoded, cameraModels, decodeConsole, sonyBodies } from "@/app/content";
 import { RoundRunner } from "@/app/components/decode/RoundRunner";
 import { getLocalRaw, parseLocal, subscribeLocal } from "@/app/components/decode/localStore";
 import { fetchPlan } from "@/app/components/decode/planClient";
@@ -113,7 +113,7 @@ export function NextRound({
             </div>
           </div>
         ) : (
-          <p className="mt-4 text-footnote text-secondary">{alphaConsole.notDecoded.text(camera)}</p>
+          <p className="mt-4 text-footnote text-secondary">{notDecoded.text(camera)}</p>
         )}
       </section>
 

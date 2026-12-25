@@ -1,4 +1,4 @@
-const VERSION = "1.2.3"; // tăng khi đổi danh sách precache hoặc chiến lược cache
+const VERSION = "1.2.4"; // tăng khi đổi danh sách precache hoặc chiến lược cache
 const CACHE_NAME = `zve10-pwa-${VERSION}`;
 
 const PRECACHE_URLS = [

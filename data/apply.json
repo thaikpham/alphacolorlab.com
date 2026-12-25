@@ -71,14 +71,12 @@
     "zve10": "MENU › Cài đặt máy ảnh1 › Picture Profile. Chọn một PP rồi bấm cạnh phải bánh xe điều khiển để vào từng mục.",
     "a6400": "MENU › Cài đặt máy ảnh1 › Picture Profile. Chọn một PP rồi bấm cạnh phải bánh xe điều khiển để vào từng mục.",
     "a7c2": "MENU › Phơi sáng/màu › Màu/tông màu › Picture Profile. PP11 mặc định là S-Cinetone.",
-    "recipes": ["pp-049", "pp-001", "pp-015"],
-    "console": true
+    "recipes": ["pp-049", "pp-001", "pp-015"]
   },
   "/blog/kien-thuc/bo-nho-cai-dat-va-memory-recall": {
     "zve10": "Gọi lại bằng MENU › Cài đặt máy ảnh1 › Chế độ chụp › MR. Mục MR Memory là để lưu, chọn nhầm sẽ ghi đè.",
-    "a6400": "Lưu và gọi lại bằng bộ nhớ của chính máy. Trang chưa tạo được file M1–M4 cho máy này.",
-    "a7c2": "Thân máy lưu 3 bộ, gọi bằng vòng chế độ 1, 2, 3. Lưu ở MENU › Chụp › Chế độ chụp › Bộ nhớ cài đặt.",
-    "console": true
+    "a6400": "Lưu và gọi lại bằng bộ nhớ của chính máy.",
+    "a7c2": "Thân máy lưu 3 bộ, gọi bằng vòng chế độ 1, 2, 3. Lưu ở MENU › Chụp › Chế độ chụp › Bộ nhớ cài đặt."
   },
   "/blog/loc-anh-sau-buoi-chup": {
     "zve10": "Đánh sao ở MENU › Playback › Rating, hoặc gán Rating cho một nút bằng Custom Key.",

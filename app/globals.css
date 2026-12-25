@@ -31,7 +31,6 @@
   --color-accent: #c2410c; /* Một màu nhấn. Light: nền nút chính, chọn, focus. Dark: chỉ nền nút chính (chữ trắng); viền chọn, focus và icon nhấn dùng accent-text. */
   --color-on-accent: #ffffff; /* Chữ và icon trên nền accent. */
   --color-accent-text: #c2410c; /* Chữ và link màu nhấn. */
-  --color-app-console: #c2410c; /* Bằng accent. */
   --color-app-colors: #0789b0; /* Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền. */
   --color-app-wiki: #0b9468; /* Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền. */
   --color-app-blog: #5a55d6; /* Màu nhận diện app. Chỉ trang trí, ≥3:1 trên nền. */
@@ -129,12 +128,6 @@
   --color-google-red: #ea4335;
   --color-google-yellow: #fbbc05;
   --color-google-green: #34a853;
-
-  /* Khung iPhone (PhoneFrame): màu phần cứng, không thuộc token giao diện. Đổi finish ở --device-metal. */
-  --device-black: #0a0a0b; /* viền màn hình và Dynamic Island */
-  --device-metal: var(--color-bg); /* khung cùng màu nền trang để điện thoại liền với web (seamless) */
-  --device-rim: rgb(0 0 0 / 0.06); /* viền tóc rất nhạt, chỉ đủ thấy mép khung trên nền cùng màu */
-  --device-shadow: 0 0 #0000; /* không bóng (giữ dạng shadow vì ghép chung với inset trong PhoneFrame): khung chìm vào nền */
 
   /* Bố cục */
   --container-page: 100%; /* full width (chủ trang, 2026-11-09); đoạn văn dài tự giới hạn bằng max-w-2xl */
@@ -443,7 +436,7 @@ details.disclosure > summary::-webkit-details-marker {
     right: max(1.5rem, calc((100% - var(--container-page)) / 2 + 1.5rem));
   }
 }
-/* Launcher (nút logo): popover 4 app ngay dưới thanh h-14, thẳng logo ở lề trái */
+/* Launcher (nút logo): popover 3 app ngay dưới thanh h-14, thẳng logo ở lề trái */
 .app-launcher {
   inset: auto;
   top: 3.5rem;
@@ -700,7 +693,7 @@ dialog[open][data-closing]::backdrop {
   }
 }
 
-/* Chữ "color" trong tiêu đề giới thiệu: dải màu Alpha + 4 app chạy ngang và đổi sắc độ. Ngoại lệ "không gradient", người dùng yêu cầu. */
+/* Chữ "color" trong tiêu đề giới thiệu: dải màu Alpha + 3 app chạy ngang và đổi sắc độ. Ngoại lệ "không gradient", người dùng yêu cầu. */
 .hue-text {
   background-image: linear-gradient(90deg, var(--color-accent), var(--color-app-colors), var(--color-app-wiki), var(--color-app-blog), var(--color-accent));
   background-size: 200% 100%;

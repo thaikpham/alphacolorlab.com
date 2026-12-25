@@ -1,7 +1,6 @@
 import { colorBank } from "@/app/content";
 import { SplitLayout } from "@/app/components/SplitLayout";
 import { ColorsIndex } from "@/app/components/ColorsIndex";
-import { CartTray } from "@/app/components/CartTray";
 import presets from "@/lib/zve10/presets";
 
 export default function ColorsSplitLayout({
@@ -14,15 +13,8 @@ export default function ColorsSplitLayout({
   );
 
   return (
-    <>
-      <SplitLayout
-        header={header}
-        index={<ColorsIndex presets={presets} />}
-       
-      >
-        {children}
-      </SplitLayout>
-      <CartTray />
-    </>
+    <SplitLayout header={header} index={<ColorsIndex presets={presets} />}>
+      {children}
+    </SplitLayout>
   );
 }

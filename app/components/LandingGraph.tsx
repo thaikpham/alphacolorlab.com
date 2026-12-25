@@ -8,7 +8,7 @@ import { SearchField } from "./SearchField";
 import { EnterLink } from "./EnterLink";
 
 /** Đồ thị tổng hợp ở trang chủ, lớp cố định nằm dưới cả trang (Landing). Chưa tới màn đồ thị (`on` = false): zoom gần làm nền (1.3³),
- * mọi nút điều khiển ẩn (.graph-legend). Tới màn đồ thị (`on`): vừa khung, đã lọc theo túi đồ; góc trên trái là chú giải 4 app,
+ * mọi nút điều khiển ẩn (.graph-legend). Tới màn đồ thị (`on`): vừa khung, đã lọc theo túi đồ; góc trên trái là chú giải các app,
  * góc trên phải là kính lúp (mở ô tìm ngay bên dưới; ô tìm duy nhất của trang vì trang chủ không có thanh điều hướng) và nút chế độ xem,
  * góc dưới phải là nút cam vào dự án (EnterLink, vào app đang chọn ở chú giải). */
 export function LandingGraph({ graph, on }: { graph: CGraph; on: boolean }) {

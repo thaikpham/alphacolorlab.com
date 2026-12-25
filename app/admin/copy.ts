@@ -15,7 +15,7 @@ export const adminCopy = {
   noMatch: "Không có bộ nào khớp.",
   moveUp: (name: string) => `Đưa "${name}" lên trên`,
   moveDown: (name: string) => `Đưa "${name}" xuống dưới`,
-  orderTip: "Thứ tự trong danh sách là thứ tự hiện ở Alpha Console và trang bộ chia sẻ.",
+  orderTip: "Thứ tự trong danh sách là thứ tự trong data/preset-sets.json.",
 
   // Tạo bộ
   createTitle: "Tạo bộ mới",

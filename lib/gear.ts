@@ -84,14 +84,6 @@ export function pickModel(bag: GearBag, current: ModelId): ModelId | null {
   return null;
 }
 
-/** Máy mà nút vào dự án ở landing nên mở: máy có hướng dẫn trong túi đồ (ưu tiên máy đang chọn nếu nó nằm trong túi,
- * không thì máy thêm sau cùng), không có thì máy người dùng đã chọn từ lần trước (stored). Người mới chưa có gì: null. */
-export function entryModel(bag: GearBag, stored: ModelId | null): { model: ModelId; fromBag: boolean } | null {
-  const guides = bag.body.flatMap((id) => GUIDE_TO_MODEL[id] ?? []);
-  if (guides.length) return { model: stored && guides.includes(stored) ? stored : guides[guides.length - 1], fromBag: true };
-  return stored ? { model: stored, fromBag: false } : null;
-}
-
 export function toggleGear(
   bag: GearBag,
   cat: keyof GearBag,

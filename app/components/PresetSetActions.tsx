@@ -1,13 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { kolSets, glossary, recallGuideText } from "@/app/content";
 import type { PresetSet } from "@/lib/presetSets";
 import type { PresetSystem } from "@/lib/presetDownload";
 import { InfoTip } from "./InfoTip";
 
-/** Tải ZIP 4 file của bộ (theo hệ PAL/NTSC đã chọn) và nút "Dùng bộ này" mở Tạo bộ M1–M4 với bộ đó. Chỉ hiện cho ZV-E10. */
+/** Tải ZIP 4 file của bộ (theo hệ PAL/NTSC đã chọn). Chỉ hiện cho ZV-E10. */
 export function PresetSetActions({ set }: { set: PresetSet }) {
   const [system, setSystem] = useState<PresetSystem>("pal");
   const [failed, setFailed] = useState(false);
@@ -55,9 +54,6 @@ export function PresetSetActions({ set }: { set: PresetSet }) {
         >
           {kolSets.download}
         </button>
-        <Link href="/console" className="inline-flex h-11 items-center rounded-full bg-fill px-5 text-subhead font-semibold text-label transition-colors duration-micro ease-ios hover:bg-fill-strong">
-          {kolSets.use}
-        </Link>
       </div>
       {failed && <p role="alert" className="text-footnote text-danger">{kolSets.downloadError}</p>}
     </div>

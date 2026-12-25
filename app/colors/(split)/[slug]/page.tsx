@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import presets from "@/lib/zve10/presets";
-import { colorBank, nav } from "@/app/content";
+import { colorBank } from "@/app/content";
 import { RecipeDetailContent } from "@/app/components/RecipeDetailContent";
 import { ShareSection } from "@/app/components/ShareBar";
 import { BackLink } from "@/app/components/BackLink";
@@ -43,7 +43,7 @@ export default async function RecipeDetailPage({ params }: { params: Promise<{ s
         <h1 className="text-display font-light mt-4 mb-8 md:mt-0">{preset.name}</h1>
 
         <RecipeDetailContent preset={preset} />
-        <JsonLdScript schema={breadcrumbLd([nav.apps[1].label, "/colors"], [preset.name, `/colors/${preset.id}`])} />
+        <JsonLdScript schema={breadcrumbLd([colorBank.list.title, "/colors"], [preset.name, `/colors/${preset.id}`])} />
         <ShareSection title={preset.name} />
       </div>
     </div>

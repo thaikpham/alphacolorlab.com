@@ -58,49 +58,19 @@ export const hero = {
   title: "Tối ưu cài đặt và màu sắc trên menu máy ảnh",
 };
 
-// Chữ của Alpha Console (/console) dùng ngoài trang đó: máy chưa giải mã, nút tạo bộ, nút trên Product Wiki
-export const alphaConsole = {
-  makeSet: "Tạo bộ M1–M4",
-  tools: "Công cụ",
-  cartCount: (k: number) => `${k} công thức`,
-  sources: "Nguồn",
-  sourcesTail: "tên menu theo bộ nhớ dịch ILDC · bộ slide \"10 bước\"",
-  preset: {
-    title: "Tạo bộ 4 Memory Recall",
-    lead: "Không cần nhập tay từng mục. Chọn cài đặt cho M1–M4, tải file, chép vào thẻ nhớ, rồi gọi lại trên máy.",
-  },
-  notDecoded: {
-    title: "Công cụ này dùng cho ZV-E10",
-    text: (name: string) => `${name} chưa tạo được file M1–M4 trên trang này. Bạn vẫn cài tay được theo bài hướng dẫn menu trong Blog.`,
-    useZve10: "Tôi dùng ZV-E10",
-  },
-  // Nút trên trang sản phẩm Product Wiki (máy có hướng dẫn) → /?model=<id>
-  productCta: "Cài máy này trong Alpha Console",
+// Máy chưa có file M1–M4: khối bộ trong bài viết, trang bộ (SetDetail) và /admin/decode
+export const notDecoded = {
+  text: (name: string) => `${name} chưa tạo được file M1–M4 trên trang này. Bạn vẫn cài tay được theo bài hướng dẫn menu trong Blog.`,
+  useZve10: "Tôi dùng ZV-E10",
 };
 
-// Trang /console: ứng dụng (bản web, public/console-app/) chạy trong khung điện thoại; cột bên phải tải app (AppDownloadCompact)
-export const consoleApp = {
-  title: "Alpha Console",
-  frameTitle: "Ứng dụng Alpha Console",
-  download: {
-    title: "Tải Alpha Console",
-    version: "Phiên bản",
-    androidName: "Android",
-    iosName: "iOS",
-    androidCta: "Tải APK",
-    androidQrAlt: "Mã QR tải APK Alpha Console",
-    iosSoon: "Coming soon",
-  },
-};
-
-// Bộ M1–M4 chia sẻ (/bo-m1-m4, /bo-m1-m4/[id]): bộ lấy từ data/preset-sets.json. Chỉ hiện tên tác giả khi bộ có ghi tên.
+// Bộ M1–M4 chia sẻ (/bo-m1-m4/[id]): bộ lấy từ data/preset-sets.json. Chỉ hiện tên tác giả khi bộ có ghi tên.
 export const kolSets = {
   title: "Bộ M1–M4 chia sẻ",
   authorLink: "Mở liên kết tác giả",
   system: "Hệ của máy",
   download: "Tải ZIP 4 file",
   downloadError: "Không tải được file mẫu. Kiểm tra mạng rồi thử lại.",
-  use: "Dùng bộ này",
   save: "Sưu tầm",
   saved: "Đã sưu tầm",
   remove: "Bỏ sưu tầm",
@@ -116,30 +86,18 @@ export const kolSets = {
 };
 
 // Đường dẫn cũ của trang chủ một trang (/#…) → route mới; may-cua-ban ở lại "/"
-export const LEGACY_MENU_ARTICLE = "/blog/menu-may-anh-toi-uu-nguoi-moi?menu=legacy";
-export const consoleHashRoutes: Record<string, string> = {
+export const MENU_ARTICLE = "/blog/menu-may-anh-toi-uu-nguoi-moi";
+export const LEGACY_MENU_ARTICLE = `${MENU_ARTICLE}?menu=legacy`;
+// Bài có bộ M1–M4 tải được (khối "set") và các bước chép vào thẻ
+export const SET_ARTICLE = "/blog/zv-e10-may-hybrid-aps-c";
+export const legacyHashRoutes: Record<string, string> = {
   "phoi-sang": LEGACY_MENU_ARTICLE,
   "lay-net": LEGACY_MENU_ARTICLE,
   "mau-da": LEGACY_MENU_ARTICLE,
   "man-hinh": LEGACY_MENU_ARTICLE,
   "tom-tat": LEGACY_MENU_ARTICLE,
   "huong-dan": LEGACY_MENU_ARTICLE,
-  "tao-preset": "/console",
-};
-
-export const guide = {
-  modelPicker: {
-    label: "Máy của bạn",
-    groups: [
-      { menu: "legacy" as const, title: "Legacy Menu", footer: "Menu theo tab Cài đặt máy ảnh1, Cài đặt máy ảnh2 như ZV-E10, A6400; máy đời trước có menu cũ hơn nữa." },
-      { menu: "new" as const, title: "New-gen Menu", footer: "Bắt đầu từ A7S III (2020): tab Chụp, Phơi sáng/màu, Lấy nét, Cài đặt." },
-    ],
-    infoTermMenu: "Hệ menu",
-    decoded: "Đã giải mã",
-    decoding: "Đang giải mã",
-    notDecoded: "Chưa giải mã",
-    hasGuide: "Có hướng dẫn",
-  },
+  "tao-preset": SET_ARTICLE,
 };
 
 // Số bước của một máy (bỏ các bước máy đó không có); không truyền model thì đếm mọi bước
@@ -171,7 +129,7 @@ export const presetSupport: PresetSupport[] = [
   { item: "Chất lượng hiển thị", status: "khong", note: "máy không lưu mục này vào ô nhớ, cài tay một lần" },
   { item: "Nhiệt độ tự tắt nguồn", status: "khong", note: "máy không lưu mục này vào ô nhớ, cài tay một lần" },
   { item: "Cân bằng trắng AWB / Nhiệt độ màu + Shift A-B, G-M", status: "co", note: "WB đặt sẵn Daylight/Cloudy chưa xác nhận" },
-  { item: "Picture Profile PP1 25 mục, hoặc Tắt PP", status: "co", note: "PP2–PP10 nạp từ giỏ Color Bank; chưa thử gọi lại trên máy thật" },
+  { item: "Picture Profile PP1 25 mục, hoặc Tắt PP", status: "co", note: "chưa thử gọi lại trên máy thật" },
   { item: "Khẩu / Tốc / ISO cố định", status: "co" },
 ];
 
@@ -579,7 +537,6 @@ export function recallGuideText(opts?: { setName: string; labels: string[] }): s
   return lines.join("\n");
 }
 
-// Console tạo preset: 4 bước, chữ hiển thị trên thanh bước và nút điều hướng
 // Chữ hiện của từng giá trị ZV-E10. Dùng chung cho lựa chọn trong ô và nhãn "Mặc định" (SlotCard).
 export const apertureLabel = (value: string) => `F${value}`;
 
@@ -631,20 +588,6 @@ export const keepCopy = {
 };
 
 export const presetConsole = {
-  steps: [
-    { title: "Máy ảnh", short: "Máy ảnh" },
-    { title: "Bốn ô nhớ", short: "Ô nhớ" },
-    { title: "Kiểm tra và tải về", short: "Tải về" },
-    { title: "Nạp vào máy", short: "Nạp máy" },
-  ],
-  back: "Quay lại",
-  next: "Tiếp tục",
-  toPreview: "Kiểm tra bốn ô",
-  toInstall: "Nạp vào máy",
-  setPicker: "Chọn bộ cài đặt",
-  setPickerHint: "Người mới nên dùng bộ cơ bản theo các bước. Bộ nào có đánh dấu Khuyên dùng sẽ mở mặc định.",
-  recommended: "Khuyên dùng",
-  resetSlot: "Về mặc định của bộ",
   copySlot: "Chép từ ô khác",
   copyFrom: (n: number) => `M${n}`,
   slotEditor: "Nhóm cài đặt của ô",
@@ -677,49 +620,7 @@ export const presetConsole = {
     keep: "Giữ nguyên",
     custom: "Tùy chỉnh",
   },
-  status: {
-    loadingBase: "Đang tải file mẫu…",
-    template: (system: "pal" | "ntsc") => `${system === "pal" ? "PAL" : "NTSC"} · file mẫu`,
-    downloaded: "Đã tải ZIP",
-    notDownloaded: "Chưa tải",
-    checklist: (done: number, total: number) => `${done}/${total} việc`,
-    allDone: "Hoàn tất",
-  },
-  slotEdited: "Đã chỉnh",
-  supportTitle: "Mục nào ghi được vào file?",
   notStoredTitle: "Các bước không lưu được vào ô nhớ",
-  noBase: "Chưa tải được file mẫu. Kiểm tra kết nối mạng rồi quay lại bước Hệ máy.",
-  downloadZip: "Tải ZIP (4 file)",
-  downloadOne: (n: number) => `Tải M${n}`,
-  // Ghi thẳng vào thẻ (File System Access, Chrome/Edge trên máy tính)
-  card: {
-    write: "Ghi vào thẻ",
-    rewrite: "Ghi lại vào thẻ",
-    writing: "Đang ghi…",
-    hintPath: ["MENU", "Setup", "USB Connection", "Mass Storage"],
-    hint: "Đặt máy ảnh ở chế độ trên, cắm cáp USB vào máy tính, bấm nút rồi chọn thư mục gốc của thẻ hoặc thư mục PRIVATE.",
-    orZip: "Hoặc tải ZIP và chép tay:",
-    unsupported: "Ghi thẳng vào thẻ cần Chrome hoặc Edge trên máy tính. Trình duyệt này dùng cách tải ZIP.",
-    doneTitle: "Đã ghi vào thẻ",
-    done: (n: number) => `${n} file đã ghi vào PRIVATE/SONY/SETTING/E10 và đọc lại khớp từng byte. Tiếp theo: tháo thẻ an toàn rồi khởi động lại máy ảnh.`,
-    backup: (n: number) => `Đã tải về máy tính ${n} file M1–M4 cũ trên thẻ để sao lưu.`,
-    errorTitle: "Chưa ghi được",
-    errors: {
-      notCard: "Thư mục này không giống thẻ nhớ máy ảnh (không có PRIVATE hay DCIM). Chọn thư mục gốc của thẻ hoặc thư mục PRIVATE.",
-      blocked: "Trình duyệt không cho chọn thư mục gốc này. Mở thẻ và chọn thư mục PRIVATE bên trong.",
-      denied: "Chưa có quyền ghi. Bấm lại và chọn Cho phép khi trình duyệt hỏi.",
-      readOnly: "Thẻ đang ở chế độ chỉ đọc. Kiểm tra lẫy LOCK trên thẻ SD, hoặc đổi kết nối USB của máy ảnh sang Mass Storage.",
-      verify: "File đọc lại không khớp với file vừa tạo. Đừng dùng thẻ này cho tới khi ghi lại thành công.",
-      generic: (msg: string) => `Lỗi khi ghi: ${msg}`,
-    },
-    statusWritten: "Đã ghi vào thẻ",
-  },
-  modelLine: (name: string) => `Máy: ${name}.`,
-  changeModel: "Đổi máy",
-  unsupported: {
-    title: "Tạo file Memory Recall hiện chỉ dành cho ZV-E10.",
-    hint: (model: string) => `Với ${model}, cài tay theo hướng dẫn các bước rồi quay lại bước Hệ máy.`,
-  },
 };
 
 // PP2–PP10 banks (Color Bank recipes for M1–M4; max 9 per slot)
@@ -736,16 +637,15 @@ export const ppBanksUI = {
 };
 
 // Thanh tab trên cùng. match: các đường dẫn làm tab sáng lên ("/" chỉ khớp đúng trang chủ)
-// Thanh điều hướng: launcher 4 app, tìm kiếm, túi đồ, cài đặt.
+// Thanh điều hướng: launcher các app, tìm kiếm, túi đồ, cài đặt.
 export const nav = {
   siteName: "alphacolorlab.com",
   tabBarLabel: "Ứng dụng",
   skipLink: "Bỏ qua đến nội dung",
   apps: [
-    { href: "/console", label: "Alpha Console", match: ["/console", "/bo-m1-m4", "/do-thi/console"] },
     { href: "/colors", label: "Color Bank", match: ["/colors", "/do-thi/colors"] },
     { href: "/wiki", label: "Product Wiki", match: ["/wiki", "/do-thi/wiki"] },
-    { href: "/blog", label: "Blog", match: ["/blog", "/do-thi/blog"] },
+    { href: "/blog", label: "Blog", match: ["/blog", "/bo-m1-m4", "/do-thi/blog"] },
   ] as { href: string; label: string; match: string[] }[],
 };
 
@@ -770,12 +670,12 @@ export const help = {
       items: [
         {
           q: "Máy ảnh nào được hỗ trợ?",
-          link: { href: "/console", label: "Mở Alpha Console" },
-          a: "Hướng dẫn menu hỗ trợ ZV-E10, A6400 và A7C II, đường dẫn menu theo đúng từng máy, trong bài Menu máy ảnh tối ưu cho người mới ở chặng 1 của Blog. Tạo file Memory Recall M1–M4 hiện chỉ dành cho ZV-E10.",
+          link: { href: MENU_ARTICLE, label: "Mở bài menu máy ảnh" },
+          a: "Hướng dẫn menu hỗ trợ ZV-E10, A6400 và A7C II, đường dẫn menu theo đúng từng máy, trong bài Menu máy ảnh tối ưu cho người mới ở chặng 1 của Blog. Bộ Memory Recall M1–M4 tải sẵn hiện chỉ dành cho ZV-E10.",
         },
         {
           q: "\"Của tôi\" và \"Tất cả\" khác nhau thế nào?",
-          a: "Thêm máy và ống kính vào túi đồ ở menu cài đặt (bánh răng) › Hồ sơ và túi đồ, rồi cuộn xuống đồ thị ở trang chủ và bấm Tối ưu nội dung và Truy cập. Từ đó Color Bank và các đồ thị chỉ hiện nội dung nối với sản phẩm của bạn: bài viết, bước cài, công thức màu. Giáo trình Blog luôn hiện đủ bài để bạn học theo thứ tự. Product Wiki luôn hiện đủ sản phẩm. Chọn Tất cả ở đầu danh sách hoặc trong menu cài đặt để xem toàn bộ. Mục nào không có nội dung nối với túi đồ thì vẫn hiện đủ.",
+          a: "Thêm máy và ống kính vào túi đồ ở menu cài đặt (bánh răng) › Hồ sơ và túi đồ, rồi cuộn xuống đồ thị ở trang chủ và bấm Tối ưu nội dung và Truy cập. Từ đó Color Bank và các đồ thị chỉ hiện nội dung nối với sản phẩm của bạn: bài viết, kiến thức, công thức màu. Giáo trình Blog luôn hiện đủ bài để bạn học theo thứ tự. Product Wiki luôn hiện đủ sản phẩm. Chọn Tất cả ở đầu danh sách hoặc trong menu cài đặt để xem toàn bộ. Mục nào không có nội dung nối với túi đồ thì vẫn hiện đủ.",
         },
         {
           q: "Người mới nên đọc Blog từ đâu?",
@@ -797,7 +697,7 @@ export const help = {
         },
         {
           q: "Có cần đăng nhập Google không?",
-          a: "Không. Mọi trang, kể cả Color Bank, Product Wiki, Blog, đồ thị và Alpha Console, mở tự do, không cần tài khoản. Túi đồ, giỏ M1–M4, danh sách so sánh, hồ sơ và máy đang chọn lưu trên trình duyệt của máy này. Cài đặt nằm ở nút bánh răng góc trên phải.",
+          a: "Không. Mọi trang, kể cả Color Bank, Product Wiki, Blog và đồ thị, mở tự do, không cần tài khoản. Túi đồ, bản mod màu, danh sách so sánh, hồ sơ và máy đang chọn lưu trên trình duyệt của máy này. Cài đặt nằm ở nút bánh răng góc trên phải.",
         },
       ],
     },
@@ -810,7 +710,7 @@ export const help = {
         },
         {
           q: "Cách điều khiển đồ thị?",
-          link: { href: "/do-thi/console", label: "Mở đồ thị Alpha Console" },
+          link: { href: "/do-thi/wiki", label: "Mở đồ thị Product Wiki" },
           a: "Kéo nền để xoay, kéo một nút để dời nó, chụm hai ngón hoặc lăn chuột để zoom (ở trang chủ dùng Ctrl/⌘ + lăn). Bấm nền hoặc Esc để về toàn cảnh. Phím mũi tên đi qua các nút kề, Enter để chọn rồi mở.",
         },
       ],
@@ -828,18 +728,13 @@ export const help = {
         },
         {
           q: "Cách chép file vào thẻ?",
-          link: { href: "/console", label: "Mở Alpha Console" },
-          a: "Trên Chrome hoặc Edge máy tính, bấm Ghi vào thẻ rồi chọn thư mục gốc của thẻ hoặc thư mục PRIVATE; trang tự sao lưu bộ cũ và đọc lại so từng byte. Trình duyệt khác thì tải ZIP, chép thư mục PRIVATE vào gốc thẻ và chọn gộp khi máy tính hỏi.",
-        },
-        {
-          q: "Nạp file máy đã lưu vào công cụ thế nào?",
-          link: { href: "/console", label: "Mở Alpha Console" },
-          a: "Mục Đọc file đã lưu trên máy (ở Tạo bộ M1–M4) đọc file CAMPR0xP.DAT mà máy đã lưu. File ZV-E10 ảnh nạp được vào ô M1–M4 đang sửa; mục không nạp được hiện ở dòng Không nạp được. File phim (CAMPR05–08) chỉ đọc để xem.",
+          link: { href: SET_ARTICLE, label: "Mở bài có bộ M1–M4" },
+          a: "Bấm Tải ZIP 4 file ở bộ M1–M4, giải nén, chép thư mục PRIVATE vào gốc thẻ và chọn gộp khi máy tính hỏi. Tháo thẻ an toàn rồi tắt và bật lại máy ảnh. Muốn giữ bộ cũ thì sao lưu thư mục PRIVATE/SONY/SETTING/E10 trước.",
         },
         {
           q: "Bộ M1–M4 chia sẻ là gì và lấy ở đâu?",
-          link: { href: "/console", label: "Mở Alpha Console" },
-          a: "Các bộ cài sẵn do người khác chia sẻ và đang hiện, mở ở Alpha Console. Bộ bị ẩn khỏi danh sách thì không hiện ở đó. Mỗi bộ ghi tên người tạo. Bấm Tải ZIP 4 file để lấy bộ đó, hoặc Dùng bộ này để chỉnh từng ô trong Tạo bộ M1–M4 trước khi tải.",
+          link: { href: SET_ARTICLE, label: "Mở bài có bộ M1–M4" },
+          a: "Bộ cài sẵn bốn ô nhớ cho ZV-E10, nằm trong bài viết của Blog. Mỗi bộ hiện đủ cài đặt của từng ô. Chọn hệ PAL hoặc NTSC rồi bấm Tải ZIP 4 file để lấy bộ đó.",
         },
         {
           q: "Sưu tầm bộ để làm gì?",
@@ -867,7 +762,7 @@ export const help = {
 
 // Trang chủ "/" (Landing): màn 1 giới thiệu với nút Bắt đầu; màn 2 đồ thị tổng hợp toàn màn hình, nút vào dự án ở góc dưới phải
 export const landing = {
-  graphLabel: "Đồ thị tổng hợp: máy, ống kính, bước cài đặt, công thức màu, bài viết và kiến thức, nối với nhau",
+  graphLabel: "Đồ thị tổng hợp: máy, ống kính, công thức màu, bài viết và kiến thức, nối với nhau",
   // Tiêu đề lớp giới thiệu: "color" tô dải màu đổi sắc
   intro: {
     title: ["alpha", "color", "lab.com"] as const,
@@ -880,7 +775,6 @@ export const landing = {
   start: "Bắt đầu",
 };
 
-// Landing: nút vào dự án (Alpha Console) và h1 cho trình đọc màn hình
 // Cá nhân hóa theo túi đồ: nút bật/tắt trên đồ thị và đầu các danh sách
 export const personal = {
   label: "Nội dung hiển thị",
@@ -891,20 +785,18 @@ export const personal = {
   tip: {
     term: "Của tôi",
     lines: [
-      { t: "Chỉ hiện nội dung nối với sản phẩm trong túi đồ của bạn: bài viết, bước cài, công thức màu. Product Wiki luôn hiện đủ sản phẩm." },
+      { t: "Chỉ hiện nội dung nối với sản phẩm trong túi đồ của bạn: bài viết, kiến thức, công thức màu. Product Wiki luôn hiện đủ sản phẩm." },
       { t: "Chọn Tất cả để xem toàn bộ. Đổi túi đồ ở trang Hồ sơ và túi đồ." },
     ],
   },
 };
 
+// Landing: nút vào dự án và h1 cho trình đọc màn hình
 export const access = {
-  enter: "Mở Alpha Console",
   // Túi đồ có món: bật cá nhân hóa rồi vào dự án
   optimize: "Tối ưu nội dung và Truy cập",
-  // Túi trống mà đang xem một app ở chú giải: mở thẳng app đó
+  // Túi trống: mở app đang xem ở chú giải, chưa chọn thì Blog
   open: (app: string) => `Mở ${app}`,
-  // Người quay lại (đã chọn máy từ trước, túi trống): tiếp tục với máy đó
-  resume: (camera: string) => `Tiếp tục với ${camera}`,
   pageTitle: "Bản đồ kiến thức máy ảnh Sony",
 };
 
@@ -1379,7 +1271,6 @@ export const datImport = {
 // Trang đồ thị /do-thi/[app] (mở từ menu người dùng): tên app, nút về danh sách, tên đồ thị cho trình đọc màn hình
 export const appHome = {
   views: { graph: "Đồ thị", list: "Danh sách" },
-  console: { title: "Alpha Console", graph: "Đồ thị Alpha Console: máy, chương hướng dẫn menu, bước và công cụ" },
   colors: { title: "Color Bank", graph: "Đồ thị Color Bank: công thức màu, Gamma và Chế độ màu" },
   wiki: { title: "Product Wiki", graph: "Đồ thị Product Wiki: máy ảnh, ống kính, phụ kiện" },
   blog: { title: "Blog", graph: "Đồ thị Blog: bài viết, kiến thức và sản phẩm" },
@@ -1404,8 +1295,7 @@ export const constellation = {
 export const colorBank = {
   list: {
     title: "Color Bank",
-    lead: (n: number) => `${n} công thức Picture Profile kèm cân bằng trắng. ZV-E10 nạp thẳng vào M1–M4. A6400 cài tay theo giá trị của từng công thức.`,
-    blocked: "Chỉ cài tay",
+    lead: (n: number) => `${n} công thức Picture Profile kèm cân bằng trắng cho ZV-E10 và A6400, cài tay trên máy theo giá trị của từng công thức.`,
   },
   // Bộ lọc tình huống ở đầu danh sách. Nhãn của từng công thức nằm ở lib/recipeScenes.ts
   filter: {
@@ -1440,8 +1330,6 @@ export const colorBank = {
     shift: (type: "A" | "B" | "G" | "M", value: number) => `${type}${Math.abs(value)}`,
     pictureProfile: "Picture Profile (PP1)",
     menuPath: ["MENU", "Cài đặt máy ảnh1", "Picture Profile"],
-    useForSlots: "Dùng cho M1–M4",
-    blocked: (reason: string) => `Chưa tạo được file Memory Recall cho công thức này. ${reason} Cài tay theo các giá trị ở trên.`,
   },
   graph: {
     title: "Đồ thị công thức",
@@ -1453,15 +1341,6 @@ export const colorBank = {
     usedBy: (n: number) => `${n} công thức dùng giá trị này.`,
     neighbors: "Liên kết",
   },
-  cart: {
-    addButton: (name: string, slot: number) => `Thêm ${name} vào M${slot}`,
-    removeButton: (name: string, slot: number) => `Bỏ ${name} khỏi M${slot}`,
-    slotLabel: (slot: number, count: number) => `M${slot} · ${count}/10`,
-    createFile: "Tạo file M1–M4",
-    clearCart: "Xóa giỏ",
-    noteTerm: "Giỏ M1–M4",
-    note: "Mỗi ô M1–M4 nhận tối đa 10 công thức, xếp lần lượt vào PP1–PP10. Máy chỉ lưu một cân bằng trắng cho mỗi ô: của công thức PP1.",
-  },
   // Bản mod PP: chỉnh một công thức, lưu riêng trên máy
   mod: {
     create: "Tạo bản mod",
@@ -1472,7 +1351,6 @@ export const colorBank = {
     noChange: "Chưa đổi giá trị nào so với công thức gốc.",
     invalid: "Có giá trị không hợp lệ. Sửa lại rồi lưu.",
     mine: "Bản mod của tôi",
-    useForSlots: "Dùng cho M1–M4",
     edit: "Sửa",
     remove: "Xóa",
     removeAsk: "Xóa bản mod này?",
@@ -1597,7 +1475,7 @@ export const blog = {
     merged: "Đã gộp. Bài học tiếp theo ở đầu trang Blog.",
     bad: "Link này không có tiến độ đọc được. Hãy chép lại link ở máy kia, nhớ lấy đủ cả phần cuối.",
   },
-  // Trên máy của bạn: cách làm theo máy, công thức màu, Tạo bộ M1–M4 (OnYourCamera). Nội dung từng bài ở data/apply.json
+  // Trên máy của bạn: cách làm theo máy, công thức màu (OnYourCamera). Nội dung từng bài ở data/apply.json
   onCamera: {
     title: "Trên máy của bạn",
     tip: {
@@ -1608,8 +1486,6 @@ export const blog = {
       ],
     },
     recipe: "Color Bank",
-    console: "Tạo bộ M1–M4 cho thẻ nhớ",
-    consoleApp: "Alpha Console",
   },
   // Thử ngay: mô phỏng ảnh trong bài (PhotoSim, lib/sim.ts)
   sim: {
@@ -2198,7 +2074,6 @@ export const search = {
     article: "Bài viết",
     product: "Sản phẩm",
     recipe: "Công thức",
-    guide: "Alpha Console",
   },
 };
 
@@ -2224,42 +2099,6 @@ export const seo = {
   wikiSuffix: " · Product Wiki",
   ogImageSubtitle: "Tối ưu cài đặt máy ảnh Sony · Thư viện công thức màu",
   faqLabel: "Câu hỏi thường gặp",
-};
-
-// Trang tải app (/tai-app) và AppDownload. Phiên bản, dung lượng, SHA-256 lấy từ data/app-release.json lúc build.
-export const appDownload = {
-  title: "Tải Alpha Console",
-  description: "Tải Alpha Console cho Android bằng file APK. iPhone và iPad mở bản beta trên web.",
-  lead: "Cài Alpha Console lên điện thoại. Android tải file APK trực tiếp; iPhone và iPad mở bản beta trên web.",
-  android: {
-    name: "Android",
-    version: "Phiên bản",
-    size: "Dung lượng",
-    requires: "Yêu cầu",
-    minSdk: "Android 7.0+",
-    cta: "Tải APK",
-    sideload: "Lần đầu, Android sẽ hỏi. Chọn cho phép cài từ nguồn không xác định, rồi mở file APK vừa tải.",
-    sha256: "SHA-256",
-    qrHint: "Quét bằng camera điện thoại Android để tải APK ngay.",
-    qrAlt: "Mã QR tải APK Alpha Console",
-  },
-  ios: {
-    name: "iOS",
-    label: "Bản beta trên web",
-    qrAlt: "Mã QR mở bản beta Alpha Console",
-    steps: [
-      "Mở bằng Safari",
-      "Chạm Chia sẻ",
-      "Chọn Thêm vào Màn hình chính",
-    ],
-    cta: "Mở bản beta",
-    appStoreNote: "App Store và TestFlight đang được chuẩn bị.",
-    limits: [
-      "Đọc thẻ: chọn file DAT trong app Tệp.",
-      "Ghi: bấm Lưu vào Tệp, không ghi thẳng vào thẻ nhớ.",
-      "Chưa có xem trước trực tiếp.",
-    ],
-  },
 };
 
 // Alphaskill: Dịch menu + viết blog Sony

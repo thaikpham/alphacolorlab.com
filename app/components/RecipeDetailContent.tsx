@@ -4,29 +4,17 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import presets from "@/lib/zve10/presets";
 import { PP_FIELDS } from "@/lib/zve10/dat";
-import { colorBank, presetConsole, cameraModels } from "@/app/content";
-import { useModel } from "@/lib/model";
+import { colorBank } from "@/app/content";
 import { hubIdFromValue } from "@/lib/hubId";
 import { MOD_LIMITS, changesOf, cleanPatch, newModId, patchOf, useMods, writeMods, type PpMod } from "@/lib/ppMods";
 import { InfoTip } from "./InfoTip";
 import { PpForm } from "./PpForm";
 import { ChevronIcon } from "./ChevronIcon";
 
-const InfoIcon = () => (
-  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="flex-shrink-0">
-    <circle cx="8" cy="8" r="7" stroke="currentColor" strokeWidth="1.5" />
-    <path d="M8 5.5v3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    <circle cx="8" cy="11" r="0.5" fill="currentColor" />
-  </svg>
-);
-
 const grey = "inline-flex h-11 items-center justify-center rounded-full bg-fill px-4 text-subhead font-semibold text-label transition duration-micro ease-ios hover:bg-fill-strong";
 const danger = "inline-flex h-11 items-center justify-center rounded-full bg-danger-fill px-4 text-subhead font-semibold text-danger transition duration-micro ease-ios hover:opacity-80";
 
 export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] }) {
-  const model = useModel() || "zve10";
-  const isZVE10 = model === "zve10";
-  const isBlocked = !!preset.blocked;
   // Mod PP: mọi mod đều nằm trong một danh sách, lọc theo công thức đang mở. Giới hạn tính trên tất cả.
   const allMods = useMods();
   const mods = allMods.filter((m) => m.base === preset.id);
@@ -181,41 +169,12 @@ export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] })
 
       {/* Action */}
       <section className="mb-8 xl:col-start-1">
-        <div className="flex flex-col gap-2">
-          {/* Một nút cam mỗi màn: khi đang sửa mod, nút cam là Lưu trong form */}
-          {isZVE10 && !isBlocked && !editor && (
-            <Link
-              href="/console"
-              className="h-12 px-6 rounded-full bg-accent text-on-accent text-subhead font-semibold hover:bg-accent/90 active:scale-98 transition duration-micro ease-ios inline-flex w-full items-center justify-center"
-            >
-              {colorBank.recipe.useForSlots}
-            </Link>
-          )}
-          {!isBlocked && (
-            <div className="flex items-center gap-2">
-              <button type="button" disabled={full} onClick={(e) => openEditor(null, e.currentTarget)} className={`${grey} flex-1 disabled:opacity-50`}>
-                {colorBank.mod.create}
-              </button>
-              {full && <InfoTip entry={colorBank.mod.limit} />}
-            </div>
-          )}
+        <div className="flex items-center gap-2">
+          <button type="button" disabled={full} onClick={(e) => openEditor(null, e.currentTarget)} className={`${grey} flex-1 disabled:opacity-50`}>
+            {colorBank.mod.create}
+          </button>
+          {full && <InfoTip entry={colorBank.mod.limit} />}
         </div>
-        {isZVE10 && isBlocked && preset.blocked && (
-          <div className="mt-2 rounded-control px-3 py-2.5 text-footnote text-label flex gap-2 bg-fill">
-            <span className="flex-shrink-0 mt-0.5 text-secondary">
-              <InfoIcon />
-            </span>
-            <p className="text-pretty">{colorBank.recipe.blocked(preset.blocked)}</p>
-          </div>
-        )}
-        {!isZVE10 && (
-          <div className="mt-2 rounded-control px-3 py-2.5 text-footnote text-label flex gap-2 bg-fill">
-            <span className="flex-shrink-0 mt-0.5 text-secondary">
-              <InfoIcon />
-            </span>
-            <p className="text-pretty">{presetConsole.unsupported.title} {presetConsole.unsupported.hint(cameraModels.find((m) => m.id === model)!.name)}</p>
-          </div>
-        )}
       </section>
 
       {/* Mod editor: đặt tên rồi sửa PP ngay trong trang */}
@@ -274,11 +233,6 @@ export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] })
                   </div>
                 ) : (
                   <div className="mt-3 flex flex-wrap gap-2">
-                    {isZVE10 && !isBlocked && (
-                      <Link href="/console" className={grey}>
-                        {colorBank.mod.useForSlots}
-                      </Link>
-                    )}
                     <button type="button" onClick={(e) => openEditor(mod, e.currentTarget)} className={grey}>
                       {colorBank.mod.edit}
                     </button>

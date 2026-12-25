@@ -5,7 +5,7 @@ import type { AppId, CGraph } from "@/lib/constellation";
 import { appHome, nav } from "@/app/content";
 import { MineConstellation } from "./MineConstellation";
 
-const HOME: Record<AppId, string> = { console: "/console", colors: "/colors", wiki: "/wiki", blog: "/blog" };
+const HOME: Record<AppId, string> = { colors: "/colors", wiki: "/wiki", blog: "/blog" };
 
 /** Sân khấu đồ thị toàn màn hình của một app (/do-thi/[app]). */
 export function AppGraph({ app, graph }: { app: AppId; graph: CGraph }) {

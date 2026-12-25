@@ -12,7 +12,6 @@ const isActive = (pathname: string, match: string[]) =>
   match.some((m) => pathname === m || pathname.startsWith(`${m}/`));
 
 const appColors = {
-  "/console": "bg-app-console",
   "/colors": "bg-app-colors",
   "/wiki": "bg-app-wiki",
   "/blog": "bg-app-blog",
@@ -31,7 +30,7 @@ const useLg = () =>
     () => false,
   );
 
-/** Nút launcher: logo chấm 3×3 (chấm giữa cam) + tên app đang dùng (chưa ở app nào thì tên dự án, ẩn dưới sm cho khỏi bị cắt), bấm bung popover 4 app (chấm màu + tên).
+/** Nút launcher: logo chấm 3×3 (chấm giữa cam) + tên app đang dùng (chưa ở app nào thì tên dự án, ẩn dưới sm cho khỏi bị cắt), bấm bung popover các app (chấm màu + tên).
  * Dưới lg đây là lối đổi app duy nhất (không có thanh tab ở đáy), nên tên app hiện cả trên điện thoại. */
 function Logo({ className }: { className?: string }) {
   const id = useId(); // thanh trên và thanh dọc cùng mount một launcher, id phải khác nhau
@@ -119,14 +118,5 @@ export function AppSidebar() {
         </div>
       )}
     </>
-  );
-}
-
-/** /console không có thanh trên và không có nút cài đặt của web (cài đặt nằm trong app, bánh răng ở header): chỉ launcher (không nền) nổi ở góc trên trái, nằm trên lớp nền (z-0) dưới khung điện thoại, để điện thoại cao hết màn hình. */
-export function ConsoleLauncher() {
-  return (
-    <div className="fixed top-3 left-3 z-0">
-      <Logo />
-    </div>
   );
 }

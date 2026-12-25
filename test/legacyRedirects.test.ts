@@ -9,8 +9,8 @@ const redirects = legacyRedirects();
 
 // Every page path this app serves that a redirect may point at.
 const pages = new Set([
-  "/", "/blog", "/search", "/colors", "/wiki", "/wiki/san-pham/so-sanh", "/tai-khoan", "/console",
-  ...["console", "colors", "wiki", "blog"].map((app) => `/do-thi/${app}`),
+  "/", "/blog", "/search", "/colors", "/wiki", "/wiki/san-pham/so-sanh", "/tai-khoan",
+  ...["colors", "wiki", "blog"].map((app) => `/do-thi/${app}`),
   ...list().map((a) => `/blog/${a.id}`),
   ...posts().map((p) => `/blog/${p.slug}`),
   ...products().map((p) => `/wiki/san-pham/${p.slug}`),
@@ -34,6 +34,19 @@ test("the menu article's old slugs and /cai-tay/:chuong are permanent redirects 
     assert.equal(rule(source)?.destination, destination, source);
     assert.equal(rule(source)?.permanent, true, source);
   }
+});
+
+test("Alpha Console left the web 2026-12-25: its old links still open a page, and the installed app keeps its update link", () => {
+  const rule = (source: string) => redirects.find((r) => r.source === source);
+  for (const [source, destination] of [
+    ["/console", "/"], ["/tai-app", "/"], ["/console-app", "/"], ["/console-app/:path*", "/"], ["/do-thi/console", "/do-thi/blog"],
+    ["/tao-m1-m4", "/blog/zv-e10-may-hybrid-aps-c"], ["/bo-m1-m4", "/blog/zv-e10-may-hybrid-aps-c"],
+  ]) {
+    assert.equal(rule(source)?.destination, destination, source);
+    assert.equal(rule(source)?.permanent, false, source);
+  }
+  // /tai-app/android.apk is a rule of next.config.ts: nothing here may catch it
+  assert.equal(redirects.some((r) => r.source.startsWith("/tai-app/")), false);
 });
 
 test("pattern destinations only reuse params their source captures", () => {

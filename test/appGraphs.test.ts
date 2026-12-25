@@ -1,14 +1,12 @@
 import { describe, it } from "node:test";
 import assert from "node:assert";
-import { consoleGraph, colorsGraph, wikiGraph, blogGraph, graphFor } from "../lib/appGraphs.ts";
-import { sections, LEGACY_MENU_ARTICLE } from "../app/content.ts";
+import { allGraph, colorsGraph, wikiGraph, blogGraph, graphFor } from "../lib/appGraphs.ts";
 import { products } from "../lib/wiki.ts";
 import presets from "../lib/zve10/presets.ts";
 import { RADIUS } from "../lib/layout3d.ts";
 
 describe("appGraphs", () => {
   const graphs = [
-    { name: "console", builder: consoleGraph },
     { name: "colors", builder: colorsGraph },
     { name: "wiki", builder: wikiGraph },
     { name: "blog", builder: blogGraph },
@@ -106,93 +104,6 @@ describe("appGraphs", () => {
       it("app field is correct", () => {
         assert.strictEqual(graph.app, name);
       });
-    });
-  });
-
-  describe("consoleGraph specifics", () => {
-    const graph = consoleGraph();
-
-    it("contains the 3 guide camera slugs", () => {
-      const cameraIds = new Set(graph.nodes.filter((n) => n.kind === "camera").map((n) => n.id));
-      assert(cameraIds.has("zv-e10"), "zv-e10 not found");
-      assert(cameraIds.has("a6400"), "a6400 not found");
-      assert(cameraIds.has("a7c-ii"), "a7c-ii not found");
-      assert.strictEqual(cameraIds.size, 3, `Expected 3 cameras, got ${cameraIds.size}`);
-    });
-
-    it("contains all chapter ids", () => {
-      const chapterIds = new Set(graph.nodes.filter((n) => n.kind === "chapter").map((n) => n.id));
-      for (const section of sections) {
-        assert(chapterIds.has(section.id), `Missing chapter ${section.id}`);
-      }
-      assert(chapterIds.has("tom-tat"), "Missing summary chapter");
-    });
-
-    it("contains all step ids with correct section", () => {
-      const stepIds = new Set(graph.nodes.filter((n) => n.kind === "step").map((n) => n.id));
-      for (const section of sections) {
-        for (const step of section.steps) {
-          const stepId = `step-${section.id}-${step.n}`;
-          assert(stepIds.has(stepId), `Missing step ${stepId}`);
-        }
-      }
-    });
-
-    it("contains the M1–M4 tool", () => {
-      const toolIds = new Set(graph.nodes.filter((n) => n.kind === "tool").map((n) => n.id));
-      assert(toolIds.has("tao-m1-m4"), "Missing M1–M4 tool");
-    });
-
-    it("chapter hrefs point to the Legacy Menu article", () => {
-      for (const node of graph.nodes) {
-        if (node.kind === "chapter") {
-          assert(node.id === "tom-tat" || sections.some((s) => s.id === node.id), `Chapter ${node.id} has invalid section`);
-          assert.strictEqual(node.href, LEGACY_MENU_ARTICLE);
-        }
-      }
-    });
-
-    it("tool hrefs are correct", () => {
-      const m1m4 = graph.nodes.find((n) => n.id === "tao-m1-m4");
-      assert.strictEqual(m1m4?.href, "/console");
-      const shared = graph.nodes.find((n) => n.id === "bo-m1-m4");
-      assert.strictEqual(shared?.href, "/console");
-      assert(graph.edges.some((e) => (e[0] === "zv-e10" && e[1] === "bo-m1-m4") || (e[1] === "zv-e10" && e[0] === "bo-m1-m4")), "Bộ M1–M4 chia sẻ không nối với ZV-E10");
-    });
-
-    it("camera node ids match product slugs", () => {
-      for (const node of graph.nodes) {
-        if (node.kind === "camera") {
-          assert(products().some((p) => p.slug === node.id), `Camera node ${node.id} not in products`);
-        }
-      }
-    });
-
-    it("step hrefs point to the Legacy Menu article", () => {
-      for (const node of graph.nodes) {
-        if (node.kind === "step") {
-          assert(/^step-(.+)-(\d+)$/.test(node.id), `Step id ${node.id} doesn't match pattern`);
-          assert.strictEqual(node.href, LEGACY_MENU_ARTICLE);
-        }
-      }
-    });
-
-    it("M1–M4 tool is linked to PP1 step", () => {
-      const hasEdge = graph.edges.some((e) => (e[0] === "tao-m1-m4" && e[1] === "step-mau-da-14") || (e[0] === "step-mau-da-14" && e[1] === "tao-m1-m4"));
-      assert(hasEdge, "M1–M4 tool not linked to PP1 step");
-    });
-
-    it("M1–M4 tool is only linked to ZV-E10 camera", () => {
-      const m1m4Edges = graph.edges.filter(
-        (e) =>
-          (e[0] === "tao-m1-m4" && e[1].startsWith("")) ||
-          (e[1] === "tao-m1-m4" && (e[0] === "zv-e10" || e[0] === "a6400" || e[0] === "a7c-ii")),
-      );
-      const cameraEdges = m1m4Edges.filter((e) => ["zv-e10", "a6400", "a7c-ii"].includes(e[0]) || ["zv-e10", "a6400", "a7c-ii"].includes(e[1]));
-      assert(
-        cameraEdges.every((e) => e[0] === "zv-e10" || e[1] === "zv-e10"),
-        "M1–M4 tool linked to camera other than ZV-E10",
-      );
     });
   });
 
@@ -424,16 +335,21 @@ describe("appGraphs", () => {
 
   describe("graphFor", () => {
     it("returns correct graph for each app", () => {
-      assert.strictEqual(graphFor("console").app, "console");
       assert.strictEqual(graphFor("colors").app, "colors");
       assert.strictEqual(graphFor("wiki").app, "wiki");
       assert.strictEqual(graphFor("blog").app, "blog");
     });
 
     it("returns same instance on multiple calls", () => {
-      const g1 = graphFor("console");
-      const g2 = graphFor("console");
+      const g1 = graphFor("colors");
+      const g2 = graphFor("colors");
       assert.strictEqual(g1, g2);
+    });
+
+    it("the combined graph holds the three apps, and nothing of Alpha Console (removed 2026-12-25)", () => {
+      const { nodes } = allGraph();
+      assert.deepStrictEqual([...new Set(nodes.map((n) => n.app))].sort(), ["blog", "colors", "wiki"]);
+      assert.deepStrictEqual(nodes.filter((n) => /^\/(console|tao-m1-m4)/.test(n.href ?? "")), []);
     });
   });
 });

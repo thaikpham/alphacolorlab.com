@@ -24,11 +24,11 @@ test("personal: keepRelated never empties a list", () => {
   assert.equal(keepRelated(items, (i) => i.id, new Set()), items);
 });
 
-test("personal: a camera in the combined graph reaches its guide chapters and blog posts", async () => {
+test("personal: a camera in the combined graph reaches blog posts and other products", async () => {
   const { allGraph } = await import("../lib/appGraphs.ts");
   const g = allGraph();
   const ids = relatedIds(g.edges, ["a7c-ii"]);
   const apps = new Set(g.nodes.filter((n) => ids.has(n.id)).map((n) => n.app));
   assert.ok(ids.size > 50 && ids.size < g.nodes.length, `reach ${ids.size}/${g.nodes.length}`);
-  for (const app of ["console", "blog", "wiki"]) assert.ok(apps.has(app as never), app);
+  for (const app of ["blog", "wiki"]) assert.ok(apps.has(app as never), app);
 });

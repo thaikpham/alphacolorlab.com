@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { consoleApp, kolSets } from "@/app/content";
+import { appHome, kolSets } from "@/app/content";
 import { BackLink } from "@/app/components/BackLink";
 import { SetDetail } from "@/app/components/SetDetail";
 import { listedSets, validatePresetSets } from "@/lib/presetSets";
@@ -26,7 +26,7 @@ export default async function SharedSetPage({ params }: { params: Promise<{ id: 
 
   return (
     <div className="px-4 sm:px-6 md:px-8 pt-6 pb-16 sm:pt-8 md:pt-6">
-      <BackLink href="/console">{consoleApp.title}</BackLink>
+      <BackLink href="/blog">{appHome.blog.title}</BackLink>
       {/* Không có bộ để hiện: h1 ẩn để trang vẫn có đúng một h1 (SetDetail tự có h1) */}
       {set ? <SetDetail set={set} /> : (
         <>

@@ -10,11 +10,10 @@ test('browseAppOf: chỉ /wiki và trang con có núm Danh sách / Lưới; Blog
   assert.equal(browseAppOf('/wikipedia'), null)
   assert.equal(browseAppOf('/'), null)
   assert.equal(browseAppOf('/colors'), null)
-  assert.equal(browseAppOf('/console'), null)
   assert.equal(browseAppOf(''), null)
 })
 
-test('wideBrowseOf: /admin, /console và trang con luôn rộng; Wiki rộng khi ở Lưới; Blog không bao giờ rộng', () => {
+test('wideBrowseOf: /admin và trang con luôn rộng; Wiki rộng khi ở Lưới; Blog không bao giờ rộng', () => {
   assert.equal(wideBrowseOf('/admin', 'list'), true)
   assert.equal(wideBrowseOf('/admin/decode', 'list'), true)
   assert.equal(wideBrowseOf('/administrator', 'grid'), false)
@@ -22,7 +21,6 @@ test('wideBrowseOf: /admin, /console và trang con luôn rộng; Wiki rộng khi
   assert.equal(wideBrowseOf('/blog/lo-trinh/lay-net-chac-tay', 'grid'), false)
   assert.equal(wideBrowseOf('/wiki/a7c-ii', 'grid'), true)
   assert.equal(wideBrowseOf('/wiki', 'list'), false)
-  assert.equal(wideBrowseOf('/console', 'list'), true)
   assert.equal(wideBrowseOf('/', 'grid'), false)
 })
 

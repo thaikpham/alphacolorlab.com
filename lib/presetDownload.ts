@@ -1,4 +1,4 @@
-// Ghép 4 file M1–M4 đúng cấu trúc thẻ nhớ rồi zip để tải về. Dùng chung cho PresetBuilder (tạo bộ, sao lưu thẻ) và trang /bo-m1-m4/[id].
+// Ghép 4 file M1–M4 đúng cấu trúc thẻ nhớ rồi zip để tải về. Dùng chung cho khối bộ trong bài viết, trang /bo-m1-m4/[id] và /admin.
 // Không import app/content.ts ở đây (chữ hướng dẫn truyền vào từ ngoài) để test node chạy được.
 import { buildSet, type BuiltSet, type SlotSettings } from "./zve10/dat.ts";
 import { makeZip, type ZipEntry } from "./zve10/zip.ts";

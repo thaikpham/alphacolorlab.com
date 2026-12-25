@@ -1,5 +1,4 @@
 // Thao tác thuần trên danh sách bộ M1–M4 cho trang /admin: thêm, nhân bản, xóa, khôi phục, đổi thứ tự, kiểm lỗi từng ô.
-// Không thuộc lõi dùng chung với App (lib/app-core/sync-files.json), nên sửa file này không làm đổi coreHash.
 import { PRESET_LIMITS, type PresetSet, type SlotDraft } from "./presetSets.ts";
 import { toSlug } from "./slug.ts";
 

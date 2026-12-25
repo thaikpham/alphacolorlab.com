@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseGear, toggleGear, pickModel, entryModel, EMPTY_BAG, type GearBag } from "../lib/gear.ts";
+import { parseGear, toggleGear, pickModel, EMPTY_BAG, type GearBag } from "../lib/gear.ts";
 import { gearCatalog, compatible, nearGear, validIdsByCategory } from "../lib/gearCatalog.ts";
 import type { ModelId } from "../lib/model.ts";
 
@@ -163,16 +163,4 @@ test("nearGear: typo trims until it finds close matches", () => {
   assert.ok(hits.length > 0 && hits.length <= 3);
   assert.ok(hits.some((h) => /A7 IV/i.test(h.item.name)), hits.map((h) => h.item.name).join(", "));
   assert.deepEqual(nearGear("zz"), []);
-});
-
-test("gear: entryModel prefers a guide camera in the bag, then the stored model, else null", () => {
-  const bag = (body: string[]): GearBag => ({ body, lens: [], acc: [] });
-  assert.equal(entryModel(EMPTY_BAG, null), null);
-  assert.deepEqual(entryModel(EMPTY_BAG, "a6400"), { model: "a6400", fromBag: false });
-  assert.deepEqual(entryModel(bag(["a5000"]), null), null);
-  // last guide camera added wins when the stored model is not in the bag
-  assert.deepEqual(entryModel(bag(["zv-e10", "a7c-ii"]), null), { model: "a7c2", fromBag: true });
-  assert.deepEqual(entryModel(bag(["zv-e10", "a7c-ii"]), "a6400"), { model: "a7c2", fromBag: true });
-  // the stored model stays when it is one of the cameras in the bag
-  assert.deepEqual(entryModel(bag(["zv-e10", "a7c-ii"]), "zve10"), { model: "zve10", fromBag: true });
 });

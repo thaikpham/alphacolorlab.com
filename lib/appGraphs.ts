@@ -3,134 +3,12 @@ import { layout3d } from "./layout3d.ts";
 import { generateSiteGraph } from "./graph.ts";
 import { hubIdFromValue } from "./hubId.ts";
 import { entryHref, productHref, products } from "./wiki.ts";
-import { sections, sonyBodies, cameraModels, colorBank, wiki, LEGACY_MENU_ARTICLE } from "../app/content.ts";
+import { colorBank, wiki } from "../app/content.ts";
 import { fold } from "./fold.ts";
 import presets from "./zve10/presets.ts";
 
 // Sony gọi GM là G Master trên trang sản phẩm
 const SERIES_LABELS: Record<string, string> = { GM: "G Master", G: "Ống kính G", ZEISS: "ZEISS" };
-
-/**
- * Alpha Console: Sections (chapters) as hubs, cameras, steps, and tools.
- * Data: sections + sonyBodies + cameraModels from content.ts.
- * Cameras are the 3 guide cameras linked to chapters.
- * Steps are linked to their chapter. Model-restricted steps linked to their camera.
- * Chapters and steps link to the menu article's Legacy variant (the menu guide now lives there).
- */
-function buildConsoleGraph(): CGraph {
-  const edges: CEdge[] = [];
-  const nodeMap = new Map<string, CNode>();
-
-  // Helper to add node with lazy initialization
-  const addNode = (id: string, label: string, kind: string, hub?: boolean, href?: string) => {
-    if (!nodeMap.has(id)) {
-      nodeMap.set(id, { id, label, kind, hub, href, x: 0, y: 0, z: 0 });
-    }
-  };
-
-  const addEdge = (a: string, b: string) => {
-    edges.push([a, b]);
-  };
-
-  // Map camera codes to slugs
-  const codeToSlug = new Map<string, string>();
-  for (const body of sonyBodies) {
-    if (body.id) {
-      const product = products().find((p) => p.code === body.code);
-      if (product) {
-        codeToSlug.set(body.id, product.slug);
-      }
-    }
-  }
-
-  // Add the 3 guide cameras as hubs
-  const cameraIds = ["zv-e10", "a6400", "a7c-ii"]; // From sonyBodies with id field
-  for (const modelId of ["zve10", "a6400", "a7c2"] as const) {
-    const cameraModel = cameraModels.find((m) => m.id === modelId);
-    if (cameraModel) {
-      const slug = codeToSlug.get(modelId);
-      if (slug) {
-        addNode(slug, cameraModel.name, "camera", true, productHref(slug));
-      }
-    }
-  }
-
-  // Add chapter hubs
-  for (const section of sections) {
-    const chapterId = section.id;
-    addNode(chapterId, section.title, "chapter", true, LEGACY_MENU_ARTICLE);
-  }
-
-  // Add summary chapter
-  addNode("tom-tat", "Tóm tắt", "chapter", true, LEGACY_MENU_ARTICLE);
-
-  // Add tool hubs
-  addNode("tao-m1-m4", "Tạo bộ M1–M4", "tool", true, "/console");
-  addNode("bo-m1-m4", "Bộ M1–M4 chia sẻ", "tool", true, "/console");
-
-  // Add steps
-  for (const section of sections) {
-    for (const step of section.steps) {
-      const stepId = `step-${section.id}-${step.n}`;
-      addNode(stepId, step.title, "step", false, LEGACY_MENU_ARTICLE);
-    }
-  }
-
-  // Add edges: cameras to chapters (all)
-  for (const cameraId of cameraIds) {
-    for (const section of sections) {
-      const chapterId = section.id;
-      addEdge(cameraId, chapterId);
-    }
-    // Also link cameras to the summary chapter
-    addEdge(cameraId, "tom-tat");
-  }
-
-  // Add edges: chapters to their steps, and camera→step for model-restricted steps
-  for (const section of sections) {
-    const chapterId = section.id;
-    for (const step of section.steps) {
-      const stepId = `step-${section.id}-${step.n}`;
-      addEdge(chapterId, stepId);
-
-      // Model-specific edges: camera→step
-      if (step.only) {
-        for (const modelId of step.only) {
-          const slug = codeToSlug.get(modelId);
-          if (slug) {
-            addEdge(slug, stepId);
-          }
-        }
-      }
-    }
-  }
-
-  // Add edges: cameras to tools
-  for (const cameraId of cameraIds) {
-    // M1–M4 tool linked to ZV-E10 only (decoded: true)
-    if (cameraId === "zv-e10") {
-      addEdge(cameraId, "tao-m1-m4");
-      addEdge(cameraId, "bo-m1-m4");
-    }
-  }
-
-  // Link M1–M4 tool to PP1 step (step n=14 in mau-da section)
-  addEdge("tao-m1-m4", "step-mau-da-14");
-  // Bộ chia sẻ và tạo bộ đều mở ở /console
-  addEdge("bo-m1-m4", "tao-m1-m4");
-
-  // Collect nodes in order
-  const nodesList = Array.from(nodeMap.values());
-
-  // Apply layout3d
-  const layoutNodes = layout3d(nodesList, edges);
-
-  return {
-    app: "console",
-    nodes: layoutNodes,
-    edges,
-  };
-}
 
 /**
  * Color Bank: Recipes linked to gamma/color mode hubs and white balance note.
@@ -419,17 +297,9 @@ function buildBlogGraph(): CGraph {
 }
 
 // Memoized graph builders (computed once per process)
-let consoleGraphMemo: CGraph | null = null;
 let colorsGraphMemo: CGraph | null = null;
 let wikiGraphMemo: CGraph | null = null;
 let blogGraphMemo: CGraph | null = null;
-
-export function consoleGraph(): CGraph {
-  if (!consoleGraphMemo) {
-    consoleGraphMemo = buildConsoleGraph();
-  }
-  return consoleGraphMemo;
-}
 
 export function colorsGraph(): CGraph {
   if (!colorsGraphMemo) {
@@ -452,10 +322,8 @@ export function blogGraph(): CGraph {
   return blogGraphMemo;
 }
 
-export function graphFor(app: "console" | "colors" | "wiki" | "blog"): CGraph {
+export function graphFor(app: AppId): CGraph {
   switch (app) {
-    case "console":
-      return consoleGraph();
     case "colors":
       return colorsGraph();
     case "wiki":
@@ -466,15 +334,14 @@ export function graphFor(app: "console" | "colors" | "wiki" | "blog"): CGraph {
 }
 
 /**
- * Landing: one graph of all four apps. Shared ids (product slugs, the white-balance note) merge into one node, which is
+ * Landing: one graph of all apps. Shared ids (product slugs, the white-balance note) merge into one node, which is
  * what ties the apps together; each node keeps the app it came from (`app`) for its colour. An id that means two different
- * pages in two apps (the console chapter "lay-net" and the knowledge note "lay-net") gets the later app as prefix, and the
- * two are linked: same topic, two places.
+ * pages in two apps gets the later app as prefix, and the two are linked: same topic, two places.
  */
 let allGraphMemo: CGraph | null = null;
 export function allGraph(): CGraph {
   if (allGraphMemo) return allGraphMemo;
-  const order: AppId[] = ["wiki", "console", "colors", "blog"];
+  const order: AppId[] = ["wiki", "colors", "blog"];
   const nodes = new Map<string, CNode>();
   const edges = new Map<string, CEdge>();
   for (const app of order) {

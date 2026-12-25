@@ -43,7 +43,6 @@ Mỗi luật có mã để người duyệt đánh dấu đạt/không đạt.
 
 - **P1 iOS**: kính native (`expo-glass-effect`: `GlassView`, `GlassContainer`), tự theo thanh trượt Liquid Glass của iOS 27; không tự cố định độ trong. Control hệ thống qua `@expo/ui` (SwiftUI) khi có. Giữ cử chỉ vuốt mép để quay lại.
 - **P2 Android (ColorOS)**: kính bằng `BlurView` + Contour rim + tint thích ứng độ sáng; control qua `@expo/ui` (Jetpack Compose); Back hệ thống luôn chạy; vùng chạm 48dp.
-- **P3 Console web (RN web)**: kính giả lập CSS, giao diện sáng; không phụ thuộc module chỉ có native.
 - **P4 Web**: utility kính duy nhất từ token; chỉ dùng ở các file thuộc danh sách lớp điều hướng/lớp nổi trong `scripts/check-design.mjs`. Spring CSS là `linear()` sinh từ token. Chuyển cảnh bằng View Transitions khi trình duyệt hỗ trợ, không có thì đổi ngay.
 
 ## Khoảnh khắc chính (focal moment)
@@ -54,6 +53,6 @@ Mỗi luật có mã để người duyệt đánh dấu đạt/không đạt.
 ## Không làm
 
 - Không kính trên nội dung, không thẻ kính trong thẻ.
-- Không chế độ tối cho Web (giữ sau 2026-11-20). App: iOS/Android theo hệ thống, console web sáng.
+- Không chế độ tối cho Web (giữ sau 2026-11-20). App: iOS/Android theo hệ thống.
 - Không thư viện motion/UI mới cho Web. App chỉ thêm `react-native-reanimated`, `react-native-gesture-handler`, `expo-haptics`, `@expo/ui`.
 - Không đổi chữ nội dung, không thêm câu quảng cáo.

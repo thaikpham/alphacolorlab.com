@@ -5,7 +5,7 @@ import type { GlossaryEntry } from "../content";
 
 // Nút "i" mở bảng giải thích thuật ngữ. Chuột: rê vào là hiện, rời ra là ẩn; bấm thì ghim lại.
 // Chạm/bàn phím: bấm để mở, bấm lại, chạm ra ngoài hoặc Esc để đóng.
-// Dùng Popover API: bảng nằm ở top layer nên không bị khung console (overflow-clip) cắt.
+// Dùng Popover API: bảng nằm ở top layer nên không bị khung có overflow-clip cắt.
 export function InfoTip({ entry }: { entry: GlossaryEntry }) {
   const id = useId();
   const btn = useRef<HTMLButtonElement>(null);

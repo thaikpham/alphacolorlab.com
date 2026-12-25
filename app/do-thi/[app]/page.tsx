@@ -6,7 +6,7 @@ import { graphFor } from "@/lib/appGraphs";
 import type { AppId } from "@/lib/constellation";
 import { AppGraph } from "@/app/components/AppGraph";
 
-const APPS: AppId[] = ["console", "colors", "wiki", "blog"];
+const APPS: AppId[] = ["colors", "wiki", "blog"];
 
 export const generateStaticParams = () => APPS.map((app) => ({ app }));
 
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ app: stri
 }
 
 /** Đồ thị của một app, mở từ menu người dùng ("Xem đồ thị"). Trang chính của app vẫn là danh sách 2 cột. */
-// Route chặn: notFound() chạy trước khi phản hồi bắt đầu, app lạ vẫn trả 404; bốn trang đã dựng tĩnh nên không cần shell tức thì.
+// Route chặn: notFound() chạy trước khi phản hồi bắt đầu, app lạ vẫn trả 404; ba trang đã dựng tĩnh nên không cần shell tức thì.
 export const instant = false;
 
 export default async function GraphPage({ params }: { params: Promise<{ app: string }> }) {
