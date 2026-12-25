@@ -23,6 +23,14 @@ test("check-sources", async (t) => {
     ]);
   });
 
+  await t.test("collectSources adds the Help Guide page of every camera that has a menu name", () => {
+    const menu = { id: "format", en: "Format", vi: "Định dạng", what: "Xóa thẻ.", guide: { zve10: "contents/TP1.html", a7c2: "contents/x_1.html" } };
+    assert.deepStrictEqual(collectSources([], [], [menu]), [
+      { url: "https://helpguide.sony.net/ilc/2070/v1/en/contents/TP1.html", where: ["menu-names/format"] },
+      { url: "https://helpguide.sony.net/ilc/2360/v1/en/contents/x_1.html", where: ["menu-names/format"] },
+    ]);
+  });
+
   await t.test("classify: 2xx and 3xx ok, 404 and 410 dead, everything else unverified", () => {
     assert.strictEqual(classify(200), "ok");
     assert.strictEqual(classify(301), "ok");

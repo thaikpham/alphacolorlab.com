@@ -1,9 +1,10 @@
-// Server side of search: one SearchItem per note, article, product and recipe. Served as /search-index.json.
+// Server side of search: one SearchItem per note, article, product, recipe and menu name. Served as /search-index.json.
 import knowledge from '../data/knowledge.json' with { type: 'json' }
 import articles from '../data/articles.json' with { type: 'json' }
 import products from '../data/products.json' with { type: 'json' }
 import presets from './zve10/presets.json' with { type: 'json' }
 import { blog } from '../app/content.ts'
+import { MENU_NAMES_HREF, menuNames } from './menuNames.ts'
 import { entryHref, productHref } from './wiki.ts'
 import type { SearchItem } from './search.ts'
 
@@ -42,6 +43,9 @@ export function buildIndex(): SearchItem[] {
   }
 
   for (const p of presets) items.push({ kind: 'recipe', title: p.name, extra: p.group, summary: p.description_vi, href: `/colors/${p.id}` })
+
+  // Tên menu Anh–Việt: tên tiếng Anh là tiêu đề, dẫn thẳng tới mục đó trong trang tra
+  for (const m of menuNames()) items.push({ kind: 'menu', title: m.en, extra: [m.vi, m.also].filter(Boolean).join(', '), summary: `${m.vi}: ${m.what}`, href: `${MENU_NAMES_HREF}#${m.id}` })
 
   return items
 }

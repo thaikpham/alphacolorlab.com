@@ -1,0 +1,1151 @@
+[
+  {
+    "id": "chup",
+    "title": "Chụp",
+    "items": [
+      {
+        "id": "shoot-mode",
+        "en": "Shoot Mode",
+        "vi": "Chế độ chụp",
+        "what": "Chọn phần nào của phơi sáng do bạn chỉnh, phần nào để máy lo: Auto, P, A, S, M.",
+        "href": "/blog/kien-thuc/che-do-chup-p-a-s-m",
+        "guide": {
+          "zve10": "contents/TP1000201559.html",
+          "a7c2": "contents/221h_shootingmode_sq_tl_modedial.html"
+        }
+      },
+      {
+        "id": "intelligent-auto",
+        "en": "Intelligent Auto",
+        "vi": "Tự động thông minh",
+        "what": "Máy nhận cảnh rồi tự chọn toàn bộ thông số.",
+        "href": "/blog/kien-thuc/che-do-chup-p-a-s-m",
+        "guide": {
+          "zve10": "contents/TP0001116932.html",
+          "a6400": "contents/TP0002241165.html",
+          "a7c2": "contents/0301B_shooting_still_images.html"
+        }
+      },
+      {
+        "id": "program-auto",
+        "en": "Program Auto",
+        "vi": "Chương trình tự động",
+        "what": "Chế độ P: máy tự chọn cả tốc độ lẫn khẩu độ, các mục khác bạn vẫn chỉnh được.",
+        "href": "/blog/kien-thuc/che-do-chup-p-a-s-m",
+        "guide": {
+          "zve10": "contents/TP0001140411.html",
+          "a6400": "contents/TP0002264642.html",
+          "a7c2": "contents/0302B_program_auto.html"
+        }
+      },
+      {
+        "id": "aperture-priority",
+        "en": "Aperture Priority",
+        "vi": "Ưu tiên khẩu độ",
+        "what": "Chế độ A: bạn chọn khẩu độ, máy chọn tốc độ cho đủ sáng.",
+        "href": "/blog/che-do-a-cho-ngay-dau",
+        "guide": {
+          "zve10": "contents/TP0001140414.html",
+          "a6400": "contents/TP0002264645.html",
+          "a7c2": "contents/0302B_aperture_priority.html"
+        }
+      },
+      {
+        "id": "shutter-priority",
+        "en": "Shutter Priority",
+        "vi": "Ưu tiên tốc độ màn trập",
+        "what": "Chế độ S: bạn chọn tốc độ để bắt đứng hoặc kéo vệt chuyển động, máy chọn khẩu độ.",
+        "href": "/blog/kien-thuc/toc-do-man-trap",
+        "guide": {
+          "zve10": "contents/TP0001116938.html",
+          "a6400": "contents/TP0002241171.html",
+          "a7c2": "contents/0302_shutter_priority.html"
+        }
+      },
+      {
+        "id": "manual-exposure",
+        "en": "Manual Exposure",
+        "vi": "Phơi sáng thủ công",
+        "what": "Chế độ M: bạn tự chọn cả khẩu độ và tốc độ.",
+        "href": "/blog/che-do-m-ba-buoc",
+        "guide": {
+          "zve10": "contents/TP0001140415.html",
+          "a6400": "contents/TP0002264646.html",
+          "a7c2": "contents/0302C_manual_exposure.html"
+        }
+      },
+      {
+        "id": "scene-selection",
+        "en": "Scene Selection",
+        "vi": "Chọn cảnh",
+        "what": "Bộ cài đặt có sẵn theo cảnh, ví dụ chân dung, phong cảnh, hoàng hôn.",
+        "guide": {
+          "zve10": "contents/TP0001140413.html",
+          "a6400": "contents/TP0002264644.html",
+          "a7c2": "contents/221h_scene_selection_modedial.html"
+        }
+      },
+      {
+        "id": "drive-mode",
+        "en": "Drive Mode",
+        "vi": "Kiểu chụp",
+        "what": "Chọn chụp một ảnh, chụp liên tục, hẹn giờ hoặc chụp bù trừ.",
+        "guide": {
+          "zve10": "contents/TP0001140448.html",
+          "a6400": "contents/TP0002264679.html",
+          "a7c2": "contents/0407C_drive_mode.html"
+        }
+      },
+      {
+        "id": "cont-shooting",
+        "en": "Cont. Shooting",
+        "vi": "Chụp liên tục",
+        "what": "Giữ nút chụp thì máy chụp liền nhiều ảnh, dùng khi chủ thể di chuyển.",
+        "guide": {
+          "zve10": "contents/TP0001140449.html",
+          "a6400": "contents/TP0002264680.html",
+          "a7c2": "contents/0407C_drivemode_continuous.html"
+        }
+      },
+      {
+        "id": "self-timer",
+        "en": "Self-timer",
+        "vi": "Hẹn giờ",
+        "what": "Máy chờ vài giây sau khi bấm rồi mới chụp, để bạn kịp vào khung hoặc máy hết rung.",
+        "guide": {
+          "zve10": "contents/TP0001116990.html",
+          "a6400": "contents/TP0002241223.html",
+          "a7c2": "contents/211h_movie_selftimer.html"
+        }
+      },
+      {
+        "id": "interval-shoot-func",
+        "en": "Interval Shoot Func.",
+        "vi": "Chụp cách quãng",
+        "what": "Tự chụp một loạt ảnh theo khoảng nghỉ và số ảnh đặt trước, dùng để ghép video tua nhanh.",
+        "guide": {
+          "zve10": "contents/TP0002053238.html",
+          "a6400": "contents/TP0002280327.html",
+          "a7c2": "contents/0407P_interval_shoot_setting.html"
+        }
+      },
+      {
+        "id": "cont-bracket",
+        "en": "Cont. Bracket",
+        "vi": "Bù trừ liên tục",
+        "what": "Giữ nút chụp để có một loạt ảnh cùng khung nhưng sáng tối khác nhau.",
+        "guide": {
+          "zve10": "contents/TP0001116992.html",
+          "a6400": "contents/TP0002241225.html",
+          "a7c2": "contents/0407_drivemode_cont_bracket.html"
+        }
+      },
+      {
+        "id": "single-bracket",
+        "en": "Single Bracket",
+        "vi": "Bù trừ đơn",
+        "what": "Cũng chụp loạt ảnh sáng tối khác nhau, nhưng mỗi lần bấm chỉ ra một ảnh.",
+        "guide": {
+          "zve10": "contents/TP0001140450.html",
+          "a6400": "contents/TP0002264681.html",
+          "a7c2": "contents/0407_single_bracket.html"
+        }
+      },
+      {
+        "id": "focus-bracket",
+        "en": "Focus Bracket",
+        "vi": "Bù trừ lấy nét",
+        "what": "Chụp một loạt ảnh, mỗi ảnh nét ở một khoảng cách, để ghép thành ảnh nét sâu.",
+        "href": "/blog/chong-anh",
+        "guide": {
+          "a7c2": "contents/211h_focus_bracket.html"
+        }
+      },
+      {
+        "id": "file-format",
+        "en": "File Format",
+        "vi": "Định dạng tập tin",
+        "what": "Chọn kiểu file lưu vào thẻ, ví dụ RAW, JPEG hoặc cả hai khi chụp ảnh.",
+        "href": "/blog/raw-hay-jpeg-cho-nguoi-moi",
+        "guide": {
+          "zve10": "contents/TP0001552912.html",
+          "a6400": "contents/TP0002279217.html",
+          "a7c2": "contents/0404M_file_format.html"
+        }
+      },
+      {
+        "id": "raw-file-type",
+        "en": "RAW File Type",
+        "vi": "Loại tập tin RAW",
+        "what": "Chọn RAW không nén, nén không mất dữ liệu hoặc nén. File càng nén càng nhẹ.",
+        "href": "/blog/kien-thuc/raw-jpeg-va-heif",
+        "guide": {
+          "a7c2": "contents/0404I_raw_file_type.html"
+        }
+      },
+      {
+        "id": "aspect-ratio",
+        "en": "Aspect Ratio",
+        "vi": "Tỷ lệ khung hình",
+        "what": "Chọn tỷ lệ giữa cạnh ngang và cạnh dọc của ảnh, ví dụ 3:2 hoặc 16:9.",
+        "guide": {
+          "zve10": "contents/TP0001140431.html",
+          "a6400": "contents/TP0002264662.html",
+          "a7c2": "contents/0404B_aspect_ratio.html"
+        }
+      },
+      {
+        "id": "e-front-curtain-shutter",
+        "en": "e-Front Curtain Shutter",
+        "vi": "Màn trập trước điện tử",
+        "what": "Mở màn trập bằng điện tử để rút ngắn độ trễ từ lúc bấm tới lúc chụp.",
+        "guide": {
+          "zve10": "contents/TP0001117042.html",
+          "a6400": "contents/TP0002241275.html"
+        }
+      },
+      {
+        "id": "shutter-type",
+        "en": "Shutter Type",
+        "vi": "Loại màn trập",
+        "what": "Chọn chụp bằng màn trập cơ hoặc màn trập điện tử.",
+        "href": "/blog/chup-im-lang-va-soc-ngang-duoi-den",
+        "guide": {
+          "a7c2": "contents/0414H_shutter_type.html"
+        }
+      },
+      {
+        "id": "release-w-o-lens",
+        "en": "Release w/o Lens",
+        "vi": "Chụp không ống kính",
+        "what": "Cho phép bấm chụp khi máy không nhận thấy ống kính, ví dụ lúc gắn vào kính thiên văn.",
+        "guide": {
+          "zve10": "contents/TP0001117041.html",
+          "a6400": "contents/TP0002241274.html",
+          "a7c2": "contents/0414_release_without_lens.html"
+        }
+      },
+      {
+        "id": "long-exposure-nr",
+        "en": "Long Exposure NR",
+        "vi": "Giảm nhiễu phơi sáng dài",
+        "what": "Khử nhiễu cho ảnh phơi từ 1 giây. Máy xử lý thêm một khoảng bằng thời gian phơi rồi mới chụp tiếp được.",
+        "href": "/blog/phoi-sang-dai-tren-sony",
+        "guide": {
+          "zve10": "contents/TP0002410458.html",
+          "a6400": "contents/TP0002241265.html",
+          "a7c2": "contents/0414_long_exposure_nr.html"
+        }
+      },
+      {
+        "id": "high-iso-nr",
+        "en": "High ISO NR",
+        "vi": "Giảm nhiễu ISO cao",
+        "what": "Khử hạt nhiễu khi chụp ở ISO cao. Mục này không tác động lên file RAW.",
+        "href": "/blog/kien-thuc/iso",
+        "guide": {
+          "zve10": "contents/TP0001140474.html",
+          "a6400": "contents/TP0002264705.html",
+          "a7c2": "contents/0414C_high_iso_nr.html"
+        }
+      },
+      {
+        "id": "steadyshot",
+        "en": "SteadyShot",
+        "vi": "SteadyShot",
+        "what": "Chống rung khi cầm máy trên tay. Nên tắt khi đặt máy lên chân máy.",
+        "href": "/blog/anh-mo-vi-rung-tay",
+        "guide": {
+          "zve10": "contents/TP0001117031.html",
+          "a6400": "contents/TP0002273522.html",
+          "a7c2": "contents/0414_still_image_steadyshot.html"
+        }
+      },
+      {
+        "id": "lens-comp",
+        "en": "Lens Comp.",
+        "also": "Lens Compensation",
+        "vi": "Hiệu chỉnh ống kính",
+        "what": "Tự sửa góc ảnh bị tối, viền lệch màu và hình bị méo do ống kính.",
+        "guide": {
+          "zve10": "contents/TP0001553083.html",
+          "a6400": "contents/TP0002279238.html",
+          "a7c2": "contents/0414M_lens_comp.html"
+        }
+      },
+      {
+        "id": "clear-image-zoom",
+        "en": "Clear Image Zoom",
+        "also": "ClearImage Zoom",
+        "vi": "Zoom rõ nét",
+        "what": "Phóng to bằng xử lý ảnh khi hết tầm zoom của ống, ít giảm chất lượng hơn zoom số.",
+        "href": "/blog/clear-image-zoom-ong-fix-thanh-hai-tieu-cu",
+        "guide": {
+          "zve10": "contents/TP0001140419.html",
+          "a6400": "contents/TP0002241178.html",
+          "a7c2": "contents/0401B_available_zoom.html"
+        }
+      },
+      {
+        "id": "grid-line",
+        "en": "Grid Line",
+        "also": "Grid Line Display",
+        "vi": "Đường lưới",
+        "what": "Hiện đường kẻ trên màn hình để canh bố cục và đường chân trời.",
+        "href": "/blog/bat-luoi-1-3-va-bon-bo-cuc",
+        "guide": {
+          "zve10": "contents/TP0001140475.html",
+          "a6400": "contents/TP0002264706.html",
+          "a7c2": "contents/0414B_grid_line.html"
+        }
+      },
+      {
+        "id": "live-view-display",
+        "en": "Live View Display",
+        "also": "Live View Display Set.",
+        "vi": "Hiển thị Live View",
+        "what": "Chọn màn hình có hiện trước tác động của bù sáng, cân bằng trắng và màu hay không.",
+        "guide": {
+          "zve10": "contents/TP0001117038.html",
+          "a6400": "contents/TP0002241271.html",
+          "a7c2": "contents/0414_live_view_disp_set.html"
+        }
+      },
+      {
+        "id": "auto-review",
+        "en": "Auto Review",
+        "vi": "Tự động xem lại",
+        "what": "Hiện ảnh vừa chụp lên màn hình ngay sau khi bấm, trong thời gian bạn đặt.",
+        "guide": {
+          "zve10": "contents/TP0001117037.html",
+          "a6400": "contents/TP0002241270.html",
+          "a7c2": "contents/0414_auto_review.html"
+        }
+      },
+      {
+        "id": "bright-monitoring",
+        "en": "Bright Monitoring",
+        "vi": "Tăng sáng Live View",
+        "what": "Làm sáng màn hình để canh khung trong chỗ rất tối. Bật bằng nút tùy chỉnh.",
+        "href": "/blog/bright-monitoring-chup-sao-va-canh-dem",
+        "guide": {
+          "zve10": "contents/TP0001140476.html",
+          "a6400": "contents/TP0002264707.html",
+          "a7c2": "contents/0414H_bright_monitoring.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "phoi-sang-mau",
+    "title": "Phơi sáng và màu",
+    "items": [
+      {
+        "id": "iso-range-limit",
+        "en": "ISO Range Limit",
+        "vi": "Giới hạn dải ISO",
+        "what": "Đặt mức ISO thấp nhất và cao nhất được phép chọn.",
+        "href": "/blog/kien-thuc/iso",
+        "guide": {
+          "a6400": "contents/TP0002280317.html",
+          "a7c2": "contents/0408P_iso_range_limit.html"
+        }
+      },
+      {
+        "id": "iso-auto-min-ss",
+        "en": "ISO AUTO Min. SS",
+        "vi": "ISO AUTO tốc độ tối thiểu",
+        "what": "Đặt tốc độ chậm nhất trước khi ISO AUTO bắt đầu tăng ISO, dùng ở chế độ P và A.",
+        "href": "/blog/iso-auto-min-ss",
+        "guide": {
+          "a6400": "contents/TP0002264687.html",
+          "a7c2": "contents/0408H_ISO_auto_minimun_SS.html"
+        }
+      },
+      {
+        "id": "exposure-comp",
+        "en": "Exposure Comp.",
+        "vi": "Bù sáng",
+        "what": "Làm cả ảnh sáng hơn hoặc tối hơn mức máy tự đo.",
+        "href": "/blog/anh-toi-anh-chay-bu-sang",
+        "guide": {
+          "zve10": "contents/TP0001140445.html",
+          "a6400": "contents/TP0002264676.html",
+          "a7c2": "contents/0406B_exposure_compensation.html"
+        }
+      },
+      {
+        "id": "exposure-step",
+        "en": "Exposure step",
+        "vi": "Bước phơi sáng",
+        "what": "Chọn mỗi nấc xoay của tốc độ, khẩu độ và bù sáng là 0.3 EV hay 0.5 EV.",
+        "href": "/blog/xoay-1-3-stop-tren-sony",
+        "guide": {
+          "zve10": "contents/TP0001116985.html",
+          "a6400": "contents/TP0002241218.html",
+          "a7c2": "contents/0406_exposure_step_value.html"
+        }
+      },
+      {
+        "id": "exp-comp-set",
+        "en": "Exp.comp.set",
+        "vi": "Cài đặt bù sáng",
+        "what": "Chọn bù sáng tác động lên cả đèn flash và ánh sáng có sẵn, hay chỉ ánh sáng có sẵn.",
+        "href": "/blog/body-ev-vs-flash-ev-sony-flash-ttl",
+        "guide": {
+          "zve10": "contents/TP0001116982.html",
+          "a6400": "contents/TP0002241215.html",
+          "a7c2": "contents/0406_exp_comp_set.html"
+        }
+      },
+      {
+        "id": "dial-wheel-ev-comp",
+        "en": "Dial/Wheel Ev Comp",
+        "vi": "Vòng xoay/bánh xe bù sáng",
+        "what": "Giao việc bù sáng cho một vòng xoay để chỉnh không cần mở menu.",
+        "href": "/blog/anh-toi-anh-chay-bu-sang",
+        "guide": {
+          "zve10": "contents/TP0001212162.html",
+          "a6400": "contents/TP0002273553.html"
+        }
+      },
+      {
+        "id": "metering-mode",
+        "en": "Metering Mode",
+        "vi": "Chế độ đo sáng",
+        "what": "Chọn vùng khung hình mà máy dựa vào để đo độ sáng.",
+        "href": "/blog/chon-metering-mode",
+        "guide": {
+          "zve10": "contents/TP0001116979.html",
+          "a6400": "contents/TP0002241212.html",
+          "a7c2": "contents/0406_metering_mode.html"
+        }
+      },
+      {
+        "id": "multi",
+        "en": "Multi",
+        "vi": "Đa điểm",
+        "what": "Kiểu đo sáng chia khung thành nhiều vùng rồi tính mức sáng chung. Hợp với đa số cảnh.",
+        "href": "/blog/chon-metering-mode",
+        "guide": {
+          "zve10": "contents/TP0001116979.html",
+          "a6400": "contents/TP0002241212.html",
+          "a7c2": "contents/0406_metering_mode.html"
+        }
+      },
+      {
+        "id": "entire-screen-avg",
+        "en": "Entire Screen Avg.",
+        "vi": "Trung bình toàn khung",
+        "what": "Kiểu đo sáng lấy độ sáng trung bình của cả khung, ít đổi khi bạn đổi bố cục.",
+        "href": "/blog/chon-metering-mode",
+        "guide": {
+          "zve10": "contents/TP0001116979.html",
+          "a6400": "contents/TP0002241212.html",
+          "a7c2": "contents/0406_metering_mode.html"
+        }
+      },
+      {
+        "id": "highlight",
+        "en": "Highlight",
+        "vi": "Vùng sáng",
+        "what": "Kiểu đo sáng ưu tiên phần sáng nhất trong khung để tránh cháy sáng.",
+        "href": "/blog/chon-metering-mode",
+        "guide": {
+          "zve10": "contents/TP0001116979.html",
+          "a6400": "contents/TP0002241212.html",
+          "a7c2": "contents/0406_metering_mode.html"
+        }
+      },
+      {
+        "id": "face-priority-in-multi-metering",
+        "en": "Face Priority in Multi Metering",
+        "vi": "Ưu tiên mặt khi đo đa điểm",
+        "what": "Khi đo sáng Đa điểm, máy đo theo khuôn mặt tìm thấy trong khung.",
+        "href": "/blog/chon-metering-mode",
+        "guide": {
+          "zve10": "contents/TP0001552914.html",
+          "a6400": "contents/TP0002279219.html",
+          "a7c2": "contents/0406M_face_prty_in_mlti_mtr.html"
+        }
+      },
+      {
+        "id": "spot-metering-point",
+        "en": "Spot Metering Point",
+        "vi": "Điểm đo sáng",
+        "what": "Chọn điểm đo sáng nằm ở giữa khung hay đi theo điểm lấy nét.",
+        "href": "/blog/chon-metering-mode",
+        "guide": {
+          "a6400": "contents/TP0002273498.html",
+          "a7c2": "contents/0406L_spotmetering_link_focus_point.html"
+        }
+      },
+      {
+        "id": "flash-mode",
+        "en": "Flash Mode",
+        "vi": "Chế độ flash",
+        "what": "Chọn khi nào đèn flash nháy và nháy theo kiểu nào.",
+        "href": "/blog/dong-bo-man-sau-voi-flash",
+        "guide": {
+          "zve10": "contents/TP0001140424.html",
+          "a6400": "contents/TP0002264655.html",
+          "a7c2": "contents/0402B_flash_mode.html"
+        }
+      },
+      {
+        "id": "fill-flash",
+        "en": "Fill-flash",
+        "vi": "Flash cưỡng bức",
+        "what": "Đèn nháy ở mọi lần bấm chụp, kể cả khi trời sáng.",
+        "href": "/blog/dong-bo-man-sau-voi-flash",
+        "guide": {
+          "zve10": "contents/TP0001140424.html",
+          "a6400": "contents/TP0002264655.html",
+          "a7c2": "contents/0402B_flash_mode.html"
+        }
+      },
+      {
+        "id": "slow-sync",
+        "en": "Slow Sync.",
+        "vi": "Đồng bộ chậm",
+        "what": "Nháy đèn kèm tốc độ chậm để cả người và nền phía sau đều đủ sáng.",
+        "href": "/blog/dong-bo-man-sau-voi-flash",
+        "guide": {
+          "zve10": "contents/TP0001140424.html",
+          "a6400": "contents/TP0002264655.html",
+          "a7c2": "contents/0402B_flash_mode.html"
+        }
+      },
+      {
+        "id": "rear-sync",
+        "en": "Rear Sync.",
+        "vi": "Đồng bộ sau",
+        "what": "Đèn nháy ngay trước khi màn trập đóng, nên vệt chuyển động nằm phía sau chủ thể.",
+        "href": "/blog/dong-bo-man-sau-voi-flash",
+        "guide": {
+          "zve10": "contents/TP0001140424.html",
+          "a6400": "contents/TP0002264655.html",
+          "a7c2": "contents/0402B_flash_mode.html"
+        }
+      },
+      {
+        "id": "flash-comp",
+        "en": "Flash Comp.",
+        "vi": "Bù flash",
+        "what": "Tăng hoặc giảm riêng lượng sáng của đèn flash.",
+        "href": "/blog/body-ev-vs-flash-ev-sony-flash-ttl",
+        "guide": {
+          "zve10": "contents/TP0001140425.html",
+          "a6400": "contents/TP0002264656.html",
+          "a7c2": "contents/0402B_flash_comp.html"
+        }
+      },
+      {
+        "id": "fel-lock",
+        "en": "FEL lock",
+        "vi": "Khóa FEL",
+        "what": "Khóa mức sáng của đèn flash đã đo để đổi bố cục mà đèn vẫn đúng.",
+        "guide": {
+          "zve10": "contents/TP0001211781.html",
+          "a6400": "contents/TP0002273531.html",
+          "a7c2": "contents/0402D_fel_lock.html"
+        }
+      },
+      {
+        "id": "red-eye-reduction",
+        "en": "Red Eye Reduction",
+        "vi": "Giảm đỏ mắt",
+        "what": "Đèn nháy trước vài lần để mắt người trong ảnh bớt bị đỏ.",
+        "guide": {
+          "a6400": "contents/TP0002241262.html",
+          "a7c2": "contents/0414_red_eye_reduction.html"
+        }
+      },
+      {
+        "id": "white-balance",
+        "en": "White Balance",
+        "vi": "Cân bằng trắng",
+        "what": "Chỉnh màu theo nguồn sáng để vật màu trắng ra đúng màu trắng.",
+        "href": "/blog/khi-nao-roi-awb",
+        "guide": {
+          "zve10": "contents/TP0001140459.html",
+          "a6400": "contents/TP0002264690.html",
+          "a7c2": "contents/0410C_white_balance.html"
+        }
+      },
+      {
+        "id": "priority-set-in-awb",
+        "en": "Priority Set in AWB",
+        "vi": "Ưu tiên trong AWB",
+        "what": "Khi cân bằng trắng tự động gặp đèn vàng, chọn giữ sắc ấm hay kéo về trắng.",
+        "href": "/blog/khi-nao-roi-awb",
+        "guide": {
+          "zve10": "contents/TP0001211740.html",
+          "a6400": "contents/TP0002273491.html",
+          "a7c2": "contents/0410L_auto_white_balance_priority.html"
+        }
+      },
+      {
+        "id": "d-range-optimizer",
+        "en": "D-Range Optimizer",
+        "vi": "Tối ưu dải động (DRO)",
+        "what": "Cân lại vùng sáng và vùng tối trong cảnh tương phản mạnh.",
+        "guide": {
+          "zve10": "contents/TP0001140457.html",
+          "a6400": "contents/TP0002264688.html",
+          "a7c2": "contents/0409B_d_range_optimizer.html"
+        }
+      },
+      {
+        "id": "picture-profile",
+        "en": "Picture Profile",
+        "vi": "Picture Profile",
+        "what": "Bộ chỉnh tông và màu chi tiết, dùng nhiều khi quay phim. Công thức Color Bank nhập ở đây.",
+        "href": "/blog/kien-thuc/picture-profile",
+        "guide": {
+          "zve10": "contents/TP0001211745.html",
+          "a6400": "contents/TP0002273496.html",
+          "a7c2": "contents/0412D_picture_profile.html"
+        }
+      },
+      {
+        "id": "soft-skin-effect",
+        "en": "Soft Skin Effect",
+        "vi": "Làm mịn da",
+        "what": "Làm mịn da trên khuôn mặt máy nhận ra.",
+        "guide": {
+          "zve10": "contents/TP1000201565.html",
+          "a6400": "contents/TP0002241258.html",
+          "a7c2": "contents/202h_softskin_effect.html"
+        }
+      },
+      {
+        "id": "zebra-display",
+        "en": "Zebra Display",
+        "vi": "Hiển thị sọc vằn",
+        "what": "Hiện sọc trên vùng đạt mức sáng bạn đặt, để biết chỗ nào sắp cháy sáng.",
+        "guide": {
+          "zve10": "contents/TP0001552915.html",
+          "a6400": "contents/TP0002279220.html",
+          "a7c2": "contents/0406M_zebra_display.html"
+        }
+      },
+      {
+        "id": "background-defocus",
+        "en": "Background Defocus",
+        "vi": "Xóa phông",
+        "what": "Một nút đổi nhanh giữa nền mờ và nền rõ khi quay phim hoặc chụp ảnh.",
+        "href": "/blog/kien-thuc/do-sau-truong-anh-va-xoa-phong",
+        "guide": {
+          "zve10": "contents/TP1000201561.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lay-net",
+    "title": "Lấy nét",
+    "items": [
+      {
+        "id": "focus-mode",
+        "en": "Focus Mode",
+        "vi": "Chế độ lấy nét",
+        "what": "Chọn cách lấy nét theo chủ thể: đứng yên, di chuyển hoặc tự vặn tay.",
+        "href": "/blog/af-s-af-c-dmf-chon-mot",
+        "guide": {
+          "zve10": "contents/TP0001211730.html",
+          "a6400": "contents/TP0002273481.html",
+          "a7c2": "contents/0405C_focus_mode.html"
+        }
+      },
+      {
+        "id": "focus-area",
+        "en": "Focus Area",
+        "vi": "Vùng lấy nét",
+        "what": "Chọn phần khung hình mà máy tìm nét trong đó.",
+        "href": "/blog/kien-thuc/lay-net",
+        "guide": {
+          "zve10": "contents/TP0001140434.html",
+          "a6400": "contents/TP0002264665.html",
+          "a7c2": "contents/0405C_autofocus_area.html"
+        }
+      },
+      {
+        "id": "zone",
+        "en": "Zone",
+        "vi": "Vùng",
+        "what": "Chọn một mảng của khung, máy tự tìm điểm nét trong mảng đó.",
+        "href": "/blog/kien-thuc/lay-net",
+        "guide": {
+          "zve10": "contents/TP0001140434.html",
+          "a6400": "contents/TP0002264665.html",
+          "a7c2": "contents/0405C_autofocus_area.html"
+        }
+      },
+      {
+        "id": "flexible-spot",
+        "en": "Flexible Spot",
+        "vi": "Điểm linh hoạt",
+        "what": "Một điểm nhỏ bạn tự đặt vào chỗ cần nét, dùng khi chủ thể nhỏ hoặc bị che.",
+        "href": "/blog/kien-thuc/lay-net",
+        "guide": {
+          "zve10": "contents/TP0001140434.html",
+          "a6400": "contents/TP0002264665.html"
+        }
+      },
+      {
+        "id": "expand-flexible-spot",
+        "en": "Expand Flexible Spot",
+        "also": "Expand Spot",
+        "vi": "Điểm mở rộng",
+        "what": "Lấy nét vào một điểm. Điểm đó không bắt được nét thì máy dùng các điểm quanh nó.",
+        "href": "/blog/kien-thuc/lay-net",
+        "guide": {
+          "zve10": "contents/TP0001140434.html",
+          "a6400": "contents/TP0002264665.html",
+          "a7c2": "contents/0405C_autofocus_area.html"
+        }
+      },
+      {
+        "id": "tracking",
+        "en": "Tracking",
+        "vi": "Theo dõi",
+        "what": "Ở AF-C, giữ nửa nút chụp thì khung nét bám theo chủ thể đang di chuyển.",
+        "href": "/blog/af-c-tracking-eye-af",
+        "guide": {
+          "zve10": "contents/TP0001140434.html",
+          "a6400": "contents/TP0002264665.html",
+          "a7c2": "contents/0405C_autofocus_area.html"
+        }
+      },
+      {
+        "id": "focus-area-limit",
+        "en": "Focus Area Limit",
+        "vi": "Giới hạn vùng lấy nét",
+        "what": "Chỉ giữ lại các vùng lấy nét hay dùng để chọn nhanh hơn.",
+        "guide": {
+          "zve10": "contents/TP0002053239.html",
+          "a6400": "contents/TP0002280328.html",
+          "a7c2": "contents/0405P_focusarea_limit.html"
+        }
+      },
+      {
+        "id": "pre-af",
+        "en": "Pre-AF",
+        "vi": "Pre-AF",
+        "what": "Máy tự chỉnh nét trước khi bạn nhấn nửa nút chụp.",
+        "guide": {
+          "zve10": "contents/TP0001140438.html",
+          "a6400": "contents/TP0002264669.html",
+          "a7c2": "contents/0405_pre_af.html"
+        }
+      },
+      {
+        "id": "af-w-shutter",
+        "en": "AF w/ shutter",
+        "vi": "AF khi chụp",
+        "what": "Chọn nhấn nửa nút chụp có lấy nét hay không. Tắt khi muốn lấy nét bằng nút khác.",
+        "href": "/blog/back-button-af",
+        "guide": {
+          "zve10": "contents/TP0001116975.html",
+          "a6400": "contents/TP0002241208.html",
+          "a7c2": "contents/0405_shutter_button_af.html"
+        }
+      },
+      {
+        "id": "priority-set-in-af-s",
+        "en": "Priority Set in AF-S",
+        "vi": "Ưu tiên trong AF-S",
+        "what": "Khi chụp chủ thể đứng yên, chọn chờ nét rồi mới chụp hay bấm là chụp ngay.",
+        "guide": {
+          "a6400": "contents/TP0002264674.html",
+          "a7c2": "contents/0405H_AF-S_priority_setup.html"
+        }
+      },
+      {
+        "id": "priority-set-in-af-c",
+        "en": "Priority Set in AF-C",
+        "vi": "Ưu tiên trong AF-C",
+        "what": "Khi chụp chủ thể di chuyển, chọn chờ nét rồi mới chụp hay bấm là chụp ngay.",
+        "guide": {
+          "a6400": "contents/TP0002264675.html",
+          "a7c2": "contents/0405H_AF-C_priority_setup.html"
+        }
+      },
+      {
+        "id": "af-illuminator",
+        "en": "AF Illuminator",
+        "vi": "Đèn hỗ trợ AF",
+        "what": "Máy bật đèn chiếu vào chủ thể để lấy nét dễ hơn trong chỗ tối.",
+        "guide": {
+          "a6400": "contents/TP0002264670.html",
+          "a7c2": "contents/0405B_af_illuminator.html"
+        }
+      },
+      {
+        "id": "right-left-eye-select",
+        "en": "Right/Left Eye Select",
+        "vi": "Chọn mắt phải/trái",
+        "what": "Chọn mắt mà máy lấy nét vào: phải, trái hoặc để máy tự chọn.",
+        "href": "/blog/af-c-tracking-eye-af",
+        "guide": {
+          "zve10": "contents/TP0002053240.html",
+          "a6400": "contents/TP0002280329.html",
+          "a7c2": "contents/211h_right_left_eye_select.html"
+        }
+      },
+      {
+        "id": "recognition-target",
+        "en": "Recognition Target",
+        "vi": "Đối tượng nhận dạng",
+        "what": "Chọn thứ máy tìm để lấy nét, ví dụ người hoặc động vật.",
+        "href": "/blog/af-c-tracking-eye-af",
+        "guide": {
+          "a7c2": "contents/211h_recognition_target.html"
+        }
+      },
+      {
+        "id": "focus-magnifier",
+        "en": "Focus Magnifier",
+        "vi": "Phóng to lấy nét",
+        "what": "Phóng to hình trên màn hình trước khi chụp để kiểm tra nét.",
+        "guide": {
+          "zve10": "contents/TP0001116973.html",
+          "a6400": "contents/TP0002241206.html",
+          "a7c2": "contents/0405_focus_magni.html"
+        }
+      },
+      {
+        "id": "peaking-display",
+        "en": "Peaking Display",
+        "vi": "Viền hỗ trợ lấy nét",
+        "what": "Tô viền màu quanh vùng đang nét khi bạn lấy nét bằng tay.",
+        "href": "/blog/af-s-af-c-dmf-chon-mot",
+        "guide": {
+          "zve10": "contents/TP0001552909.html",
+          "a6400": "contents/TP0002279214.html",
+          "a7c2": "contents/0405M_peaking_display.html"
+        }
+      },
+      {
+        "id": "dmf",
+        "en": "DMF",
+        "vi": "DMF",
+        "what": "Máy lấy nét tự động xong, bạn vặn vòng nét để chỉnh thêm bằng tay.",
+        "href": "/blog/af-s-af-c-dmf-chon-mot",
+        "guide": {
+          "zve10": "contents/TP0001116962.html",
+          "a6400": "contents/TP0002241195.html",
+          "a7c2": "contents/0405_dmf.html"
+        }
+      },
+      {
+        "id": "touch-operation",
+        "en": "Touch Operation",
+        "vi": "Thao tác cảm ứng",
+        "what": "Bật hoặc tắt việc chạm vào màn hình.",
+        "guide": {
+          "zve10": "contents/TP0001212155.html",
+          "a6400": "contents/TP0002273547.html",
+          "a7c2": "contents/0601E_touch_operation.html"
+        }
+      },
+      {
+        "id": "touch-focus",
+        "en": "Touch Focus",
+        "vi": "Chạm lấy nét",
+        "what": "Chạm vào chỗ nào trên màn hình thì máy lấy nét ở đó.",
+        "guide": {
+          "zve10": "contents/TP0001212156.html",
+          "a6400": "contents/TP0002273548.html",
+          "a7c2": "contents/0601L_touch_focus.html"
+        }
+      },
+      {
+        "id": "touch-tracking",
+        "en": "Touch Tracking",
+        "vi": "Chạm theo dõi",
+        "what": "Chạm vào chủ thể để máy bám nét theo.",
+        "href": "/blog/af-c-tracking-eye-af",
+        "guide": {
+          "zve10": "contents/TP0002088738.html",
+          "a6400": "contents/TP0002280339.html",
+          "a7c2": "contents/0601P_touch_tracking.html"
+        }
+      },
+      {
+        "id": "touch-shutter",
+        "en": "Touch Shutter",
+        "vi": "Chạm chụp",
+        "what": "Chạm vào màn hình thì máy lấy nét vào điểm đó rồi chụp ảnh.",
+        "guide": {
+          "zve10": "contents/TP0001212157.html",
+          "a6400": "contents/TP0002273549.html",
+          "a7c2": "contents/202h_touch_shutter.html"
+        }
+      },
+      {
+        "id": "focus-map",
+        "en": "Focus Map",
+        "vi": "Bản đồ lấy nét",
+        "what": "Khi quay phim, tô màu khác nhau cho vùng nằm trước và sau vùng nét.",
+        "guide": {
+          "a7c2": "contents/202h_focus_map.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quay-phim",
+    "title": "Quay phim",
+    "items": [
+      {
+        "id": "record-setting",
+        "en": "Record Setting",
+        "vi": "Cài đặt ghi hình",
+        "what": "Chọn tốc độ khung hình và mức dữ liệu ghi mỗi giây.",
+        "href": "/blog/kien-thuc/do-phan-giai-va-toc-do-khung-hinh-video",
+        "guide": {
+          "zve10": "contents/TP0001140465.html",
+          "a6400": "contents/TP0002264696.html",
+          "a7c2": "contents/0412B_movie_setting.html"
+        }
+      },
+      {
+        "id": "movie-settings",
+        "en": "Movie Settings",
+        "vi": "Cài đặt phim",
+        "what": "Nhóm chọn tốc độ khung hình, mức dữ liệu và thông tin màu cho video.",
+        "href": "/blog/kien-thuc/do-phan-giai-va-toc-do-khung-hinh-video",
+        "guide": {
+          "a7c2": "contents/0412B_movie_setting.html"
+        }
+      },
+      {
+        "id": "proxy-recording",
+        "en": "Proxy Recording",
+        "vi": "Ghi proxy",
+        "what": "Ghi thêm một file nhẹ song song với video chính để gửi hoặc dựng nháp nhanh.",
+        "href": "/blog/proxy-recording-tren-sony",
+        "guide": {
+          "zve10": "contents/TP0001509356.html",
+          "a6400": "contents/TP0002278969.html",
+          "a7c2": "contents/0412M_proxy_rec.html"
+        }
+      },
+      {
+        "id": "audio-recording",
+        "en": "Audio Recording",
+        "vi": "Ghi âm",
+        "what": "Bật hoặc tắt ghi tiếng khi quay phim.",
+        "guide": {
+          "zve10": "contents/TP0001117006.html",
+          "a6400": "contents/TP0002241239.html",
+          "a7c2": "contents/0412_audio_recording.html"
+        }
+      },
+      {
+        "id": "audio-rec-level",
+        "en": "Audio Rec Level",
+        "vi": "Mức ghi âm",
+        "what": "Chỉnh độ lớn của tiếng thu vào, vừa chỉnh vừa xem thước đo.",
+        "guide": {
+          "zve10": "contents/TP0001117007.html",
+          "a6400": "contents/TP0002241240.html",
+          "a7c2": "contents/0412_recording_level.html"
+        }
+      },
+      {
+        "id": "wind-noise-reduct",
+        "en": "Wind Noise Reduct.",
+        "vi": "Giảm tiếng gió",
+        "what": "Giảm tiếng gió của micro trong máy bằng cách cắt bớt tiếng trầm.",
+        "guide": {
+          "zve10": "contents/TP0001117009.html",
+          "a6400": "contents/TP0002241242.html",
+          "a7c2": "contents/0412_wind_noise_reduction.html"
+        }
+      },
+      {
+        "id": "usb-streaming",
+        "en": "USB Streaming",
+        "vi": "Truyền phát USB",
+        "what": "Dùng máy ảnh làm webcam qua dây USB.",
+        "href": "/blog/dung-may-sony-lam-webcam-qua-usb",
+        "guide": {
+          "zve10": "contents/TP1000201566.html",
+          "a7c2": "contents/211h_usb_streaming.html"
+        }
+      },
+      {
+        "id": "auto-framing",
+        "en": "Auto Framing",
+        "vi": "Tự động căn khung",
+        "what": "Máy đứng yên, khung hình tự cắt và di chuyển theo người đang quay.",
+        "guide": {
+          "a7c2": "contents/221h_auto_framing.html"
+        }
+      },
+      {
+        "id": "framing-stabilizer",
+        "en": "Framing Stabilizer",
+        "vi": "Ổn định căn khung",
+        "what": "Giữ chủ thể ở nguyên một chỗ trong khung khi quay. Cần phần mềm máy từ bản 2.00.",
+        "guide": {
+          "a7c2": "contents/221h_framing_stabilizer.html"
+        }
+      },
+      {
+        "id": "product-showcase-set",
+        "en": "Product Showcase Set",
+        "vi": "Giới thiệu sản phẩm",
+        "what": "Khi quay phim, máy chuyển nét sang món đồ bạn đưa lại gần ống kính.",
+        "guide": {
+          "zve10": "contents/TP1000201560.html"
+        }
+      },
+      {
+        "id": "log-shooting",
+        "en": "Log Shooting",
+        "vi": "Quay Log",
+        "what": "Quay video nhạt màu, giữ nhiều chi tiết sáng tối hơn để chỉnh màu sau.",
+        "href": "/blog/kien-thuc/picture-profile",
+        "guide": {
+          "a7c2": "contents/211h_s_log_shooting.html"
+        }
+      },
+      {
+        "id": "gamma-disp-assist",
+        "en": "Gamma Disp. Assist",
+        "also": "Gamma Display Assist",
+        "vi": "Hỗ trợ hiển thị gamma",
+        "what": "Khi quay S-Log hoặc HLG, cho màn hình hiện tương phản bình thường để dễ xem. File quay không đổi.",
+        "href": "/blog/kien-thuc/picture-profile",
+        "guide": {
+          "zve10": "contents/TP0001211782.html",
+          "a6400": "contents/TP0002273532.html",
+          "a7c2": "contents/0601I_gamma_disp_assist.html"
+        }
+      },
+      {
+        "id": "var-shutter",
+        "en": "Var. Shutter",
+        "vi": "Màn trập biến thiên",
+        "what": "Chỉnh tốc độ màn trập theo bước rất nhỏ để bớt nhấp nháy dưới đèn LED.",
+        "href": "/blog/den-led-nhap-nhay-khi-quay-video",
+        "guide": {
+          "a7c2": "contents/201h_anti_flicker_setting.html"
+        }
+      },
+      {
+        "id": "photo-capture",
+        "en": "Photo Capture",
+        "vi": "Trích ảnh",
+        "what": "Lưu một khung hình của video thành ảnh ngay trên máy.",
+        "guide": {
+          "zve10": "contents/TP0001211722.html",
+          "a6400": "contents/TP0002273473.html",
+          "a7c2": "contents/0503K_photo_capture.html"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nut-bam-than-may",
+    "title": "Nút bấm và thân máy",
+    "items": [
+      {
+        "id": "custom-key",
+        "en": "Custom Key",
+        "also": "Custom Key/Dial Set.",
+        "vi": "Nút tùy chỉnh",
+        "what": "Gán chức năng hay dùng vào các nút trên thân máy.",
+        "href": "/blog/back-button-af",
+        "guide": {
+          "zve10": "contents/TP0001552923.html",
+          "a6400": "contents/TP0002279228.html",
+          "a7c2": "contents/0413M_custom_key.html"
+        }
+      },
+      {
+        "id": "function-menu-set",
+        "en": "Function Menu Set.",
+        "also": "Fn Menu Settings",
+        "vi": "Menu Fn",
+        "what": "Chọn 12 mục hiện ra khi bấm nút Fn.",
+        "guide": {
+          "zve10": "contents/TP0001117014.html",
+          "a6400": "contents/TP0002241247.html",
+          "a7c2": "contents/0413_using_function_menu.html"
+        }
+      },
+      {
+        "id": "my-menu",
+        "en": "My Menu",
+        "vi": "Menu của tôi",
+        "what": "Thẻ menu riêng để gom các mục hay mở.",
+        "guide": {
+          "zve10": "contents/TP0001310617.html",
+          "a6400": "contents/TP0002278037.html",
+          "a7c2": "contents/0414L_add_mymenu_item.html"
+        }
+      },
+      {
+        "id": "my-dial-settings",
+        "en": "My Dial Settings",
+        "vi": "Cài đặt vòng xoay",
+        "what": "Lưu tối đa ba cách gán chức năng cho vòng xoay, bấm một nút để đổi qua lại.",
+        "guide": {
+          "a6400": "contents/TP0002280322.html",
+          "a7c2": "contents/0413P_mydial.html"
+        }
+      },
+      {
+        "id": "finder-monitor",
+        "en": "FINDER/MONITOR",
+        "also": "Select Finder/Monitor",
+        "vi": "Ống ngắm/màn hình",
+        "what": "Chọn cách chuyển hình giữa ống ngắm và màn hình: tự động hoặc bằng tay.",
+        "guide": {
+          "a6400": "contents/TP0002241273.html",
+          "a7c2": "contents/0414_finder_lcd_set.html"
+        }
+      },
+      {
+        "id": "power-save-start-time",
+        "en": "Power Save Start Time",
+        "vi": "Thời gian bắt đầu tiết kiệm pin",
+        "what": "Đặt thời gian máy chờ trước khi vào chế độ tiết kiệm pin.",
+        "href": "/blog/kien-thuc/pin-may-anh-sony",
+        "guide": {
+          "zve10": "contents/TP1000201571.html",
+          "a6400": "contents/TP0002264717.html",
+          "a7c2": "contents/0601B_power_save_start_time.html"
+        }
+      },
+      {
+        "id": "auto-power-off-temp",
+        "en": "Auto Power OFF Temp.",
+        "also": "Auto Pwr OFF Temp.",
+        "vi": "Nhiệt độ tự tắt nguồn",
+        "what": "Mức High cho phép quay tiếp khi máy nóng hơn mức thường. Khi đó nên đặt máy lên chân máy.",
+        "guide": {
+          "zve10": "contents/TP1000201571.html",
+          "a6400": "contents/TP0002278042.html",
+          "a7c2": "contents/0601L_auto_power_off_temperature.html"
+        }
+      },
+      {
+        "id": "format",
+        "en": "Format",
+        "vi": "Định dạng",
+        "what": "Xóa sạch thẻ nhớ và chuẩn bị thẻ cho máy. Chép ảnh ra trước, vì dữ liệu mất hẳn.",
+        "guide": {
+          "zve10": "contents/TP0001117088.html",
+          "a6400": "contents/TP0002241321.html",
+          "a7c2": "contents/0601_memory_format.html"
+        }
+      }
+    ]
+  }
+]

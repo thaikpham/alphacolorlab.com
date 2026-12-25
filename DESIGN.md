@@ -298,6 +298,9 @@ Trong bài học, thứ tự sau thân bài là **Trên máy của bạn** (`OnY
 - **Thử ngay**: tranh mô phỏng 3:2 tràn mép thẻ (canvas 600×400, màu lấy từ tranh `public/sim/`, không viết màu trong `.tsx`), một dòng kết quả `text-callout font-semibold`, các thanh kéo gốc của trình duyệt `h-11 accent-accent` (nhãn trái, giá trị phải `tabular-nums`; 1 cột, 2 cột từ sm), cuối thẻ là nhiệm vụ với vòng tròn thành dấu kiểm `success` khi làm được. Ảnh đổi ngay theo tay kéo, không chuyển động riêng.
 - **Thực hành**: đề bài, nút chọn ảnh `bg-fill`, ảnh vừa chọn, dòng thông số `text-footnote text-secondary`, rồi mỗi tiêu chí một hàng: dấu tròn 28px (`success`, `danger`, hoặc xám khi file không ghi), tên tiêu chí, số đo được, cách sửa khi chưa đạt. Trạng thái luôn có chữ cho trình đọc màn hình.
 
+### Tra tên menu Anh–Việt
+`/blog/ten-menu`: tiêu đề kèm nút "i" (nguồn của tên), một hàng nút nhảy tới nhóm (`h-11 rounded-full bg-fill px-4 text-subhead`, không đếm số mục), rồi mỗi nhóm là `h2` `text-title3 font-medium` và một thẻ `dl` `divide-y`. Mỗi mục 2 cột từ sm (`grid-cols-[2fr_3fr]`), dưới sm xếp dọc: trái là tên tiếng Anh `text-callout font-semibold` (`lang="en"`), cách viết khác `text-footnote text-secondary`, tên tiếng Việt `text-callout`, tên máy `text-footnote text-secondary` chỉ khi mục không có trên cả ba máy; phải là câu giải thích và link bài liên quan `text-subhead text-accent-text` cao 44px, không đậm và chỉ gạch chân khi rê chuột vì lặp lại ở nhiều mục. Không có nút cam. Lối vào là hàng cuối cây giáo trình (`ToolLink`).
+
 ### Mang tiến độ sang máy khác
 `/blog/tien-do` (`ProgressTransfer`): mỗi phần là một thẻ `rounded-card bg-card`, ba con số `text-title3 tabular-nums` với nhãn `text-footnote text-secondary` ở dưới, rồi một nút. Nút cam là "Gộp vào máy này" khi mở từ link, còn lại là "Chép link tiến độ".
 

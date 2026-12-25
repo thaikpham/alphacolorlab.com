@@ -1,9 +1,10 @@
-// Kiểm tra link nguồn: meta.sources[].url (data/articles.json) và source (data/products.json).
+// Kiểm tra link nguồn: meta.sources[].url (data/articles.json), source (data/products.json) và trang Help Guide của từng tên menu (data/menu-names.json).
 //   npm run check:sources      cần mạng; in link chết, thoát 1 nếu có link chết
 // Chỉ báo cáo, không thay link. Link chết = HTTP 404/410 hoặc tên miền không phân giải.
 // Lỗi tạm (5xx, timeout, 401/403/429 do bị chặn) ghi là "unverified", không làm lỗi.
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
+import { guideUrls, menuNames, type MenuName } from '../lib/menuNames.ts'
 
 const TIMEOUT_MS = 15_000
 const CONCURRENCY = 8
@@ -14,7 +15,7 @@ export type Result = { url: string; verdict: Verdict; status?: number; error?: s
 export type Fetcher = (url: string, method: 'HEAD' | 'GET') => Promise<{ status: number }>
 
 /** Gom mọi link nguồn, mỗi link một lần, kèm nơi dùng. Ảnh sản phẩm không phải nguồn nên bỏ qua. */
-export function collectSources(articles: any[], products: any[]): Source[] {
+export function collectSources(articles: any[], products: any[], menus: MenuName[] = []): Source[] {
   const byUrl = new Map<string, string[]>()
   const add = (url: string, where: string) => byUrl.set(url, [...(byUrl.get(url) ?? []), where])
   for (const a of articles) {
@@ -22,6 +23,7 @@ export function collectSources(articles: any[], products: any[]): Source[] {
     sources.forEach((s, i) => add(s.url, `articles/${a.id} sources[${i}]`))
   }
   for (const p of products) if (p.source) add(p.source, `products/${p.code}`)
+  for (const m of menus) for (const url of guideUrls(m)) add(url, `menu-names/${m.id}`)
   return [...byUrl].map(([url, where]) => ({ url, where }))
 }
 
@@ -85,7 +87,7 @@ if (process.argv[1]?.endsWith('check-sources.ts')) {
   const root = path.resolve(import.meta.dirname, '..')
   const articles = JSON.parse(readFileSync(path.join(root, 'data/articles.json'), 'utf8'))
   const products = JSON.parse(readFileSync(path.join(root, 'data/products.json'), 'utf8'))
-  const sources = collectSources(articles, products)
+  const sources = collectSources(articles, products, menuNames())
   console.log(`Checking ${sources.length} unique source URLs...`)
 
   const results = await checkAll(sources)

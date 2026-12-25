@@ -9,7 +9,7 @@ const index = buildIndex()
 
 test('buildIndex returns all categories', () => {
   const kinds = new Set(index.map((i) => i.kind))
-  assert.deepEqual(kinds, new Set(['note', 'article', 'product', 'recipe']))
+  assert.deepEqual(kinds, new Set(['note', 'article', 'product', 'recipe', 'menu']))
   assert(index.length > 0, 'index should not be empty')
 })
 

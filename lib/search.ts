@@ -4,14 +4,14 @@ import { fold } from './fold.ts'
 import { ROMAN, synonymGroups } from './searchSynonyms.ts'
 
 export type SearchItem = {
-  kind: 'note' | 'article' | 'product' | 'recipe'
+  kind: 'note' | 'article' | 'product' | 'recipe' | 'menu'
   title: string
   extra: string
   summary: string
   href: string
 }
 
-// ---- Matching. Everything below runs in the browser on each keystroke over ~225 items.
+// ---- Matching. Everything below runs in the browser on each keystroke over ~310 items.
 
 const words = (s: string) => fold(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean)
 /** "ZV-E10 II" → "zve10ii", "ILCE-7M4" → "ilce7m4": model codes typed without spaces or dashes. */
@@ -101,7 +101,7 @@ function alternatives(tokens: string[]): string[][] {
   return out
 }
 
-const KIND_ORDER = { product: 0, note: 2, article: 3, recipe: 4 }
+const KIND_ORDER = { product: 0, note: 2, article: 3, recipe: 4, menu: 5 }
 
 export function searchIndex(items: SearchItem[], query: string): SearchItem[] {
   const tokens = words(query)
@@ -117,7 +117,8 @@ export function searchIndex(items: SearchItem[], query: string): SearchItem[] {
   for (const p of prepare(items)) {
     const own = queryScore(tokens, p) + (codes.length ? codeScore(codes, p) : 0)
     const alt = Math.max(0, ...alts.map((a) => queryScore(a, p)))
-    const score = own + 0.9 * alt
+    // Tên menu có cả tên Anh lẫn Việt nên khớp cả câu gõ lẫn từ đồng nghĩa: lấy một điểm, để bài giải thích đứng trước
+    const score = p.item.kind === 'menu' ? Math.max(own, 0.9 * alt) : own + 0.9 * alt
     if (score > 0) scored.push({ item: p.item, score })
   }
   return scored

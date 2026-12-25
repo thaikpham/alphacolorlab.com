@@ -156,7 +156,7 @@ export function SearchField() {
                 <span className="text-callout text-label font-medium">{o.item.title}</span>
                 <span className="text-footnote text-secondary">
                   {search.kindLabels[o.item.kind]}
-                  {o.item.kind === 'product' && ` · ${o.item.extra}`}
+                  {(o.item.kind === 'product' || o.item.kind === 'menu') && ` · ${o.item.extra}`}
                 </span>
               </>
             ) : (

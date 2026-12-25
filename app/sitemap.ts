@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ["/wiki/san-pham/so-sanh", 0.6],
     ...(ADVISOR_OPEN ? [["/wiki/tu-van", 0.7] as Entry] : []),
     ["/blog", 0.8],
+    ["/blog/ten-menu", 0.7],
     // Notes merged into an article live at that article's URL, already listed below.
     ...knowledge().filter((n) => n.home === "knowledge").map((n): Entry => [entryHref(n.slug), 0.6]),
     ...list().map((a): Entry => [`/blog/${a.id}`, 0.7, a.updatedAt]),

@@ -678,6 +678,11 @@ export const help = {
           a: "Thêm máy và ống kính vào túi đồ ở menu cài đặt (bánh răng) › Hồ sơ và túi đồ, rồi cuộn xuống đồ thị ở trang chủ và bấm Tối ưu nội dung và Truy cập. Từ đó Color Bank và các đồ thị chỉ hiện nội dung nối với sản phẩm của bạn: bài viết, kiến thức, công thức màu. Giáo trình Blog luôn hiện đủ bài để bạn học theo thứ tự. Product Wiki luôn hiện đủ sản phẩm. Chọn Tất cả ở đầu danh sách hoặc trong menu cài đặt để xem toàn bộ. Mục nào không có nội dung nối với túi đồ thì vẫn hiện đủ.",
         },
         {
+          q: "Máy để tiếng Anh, tra tên menu tiếng Việt ở đâu?",
+          link: { href: "/blog/ten-menu", label: "Tra tên menu Anh–Việt" },
+          a: "Gõ tên tiếng Anh trên máy vào ô tìm kiếm, hoặc mở trang Tra tên menu Anh–Việt trong Blog. Mỗi mục có tên tiếng Anh, tên tiếng Việt, một câu giải thích và bài liên quan nếu có. Trang gồm các mục chụp ảnh và quay phim hay dùng trên ZV-E10, A6400 và A7C II, không phải toàn bộ menu.",
+        },
+        {
           q: "Người mới nên đọc Blog từ đâu?",
           link: { href: "/blog", label: "Mở Blog" },
           a: "Blog là một giáo trình 9 chặng, đi từ ngày đầu cầm máy tới phơi sáng, lấy nét, bố cục, màu sắc, ánh sáng khó, thông số máy, quay phim và kỹ thuật nâng cao. Bấm Bắt đầu ở đầu trang Blog để mở bài đầu tiên. Bài nào cần kiến thức khác thì ghi ở ô Cần biết trước đầu bài. Danh sách kiểm trong bài tick được khi bạn làm theo. Cuối mỗi bài chính có vài câu hỏi, trả lời đúng hết thì bài được tính là đã học. Câu từng trả lời sai hiện lại ở phần Ôn tập sau 1, 3 và 7 ngày. Cuối mỗi chặng có bài kiểm tối đa 10 câu. Nút Học tiếp luôn đưa bạn tới bài chính đầu tiên chưa học. Tiến độ và dấu tick chỉ lưu trên trình duyệt này.",
@@ -1452,6 +1457,20 @@ export const blog = {
       ],
     },
   },
+  // Tra tên menu Anh–Việt: /blog/ten-menu (lib/menuNames.ts). Từng mục ở data/menu-names.json
+  menuNames: {
+    title: "Tra tên menu Anh–Việt",
+    description: (n: number) => `${n} tên menu chụp ảnh và quay phim trên máy ảnh Sony ZV-E10, A6400 và A7C II: tên tiếng Anh, tên tiếng Việt, một câu giải thích và bài hướng dẫn liên quan.`,
+    groups: "Nhóm menu",
+    tip: {
+      term: "Tra tên menu Anh–Việt",
+      lines: [
+        { t: "Tên tiếng Anh theo Help Guide của Sony cho ZV-E10, A6400 và A7C II. Mục không ghi tên máy thì cả ba máy đều có." },
+        { t: "Sony không có Help Guide tiếng Việt cho ba máy này. Tên tiếng Việt theo bộ thuật ngữ của trang, nên vài mục trên máy bạn có thể viết hơi khác." },
+        { t: "Gõ tên tiếng Anh vào ô tìm kiếm cũng dẫn tới đúng mục ở đây." },
+      ],
+    },
+  },
   // Mang tiến độ sang máy khác: /blog/tien-do (ProgressTransfer, lib/progress.ts)
   transfer: {
     title: "Mang tiến độ sang máy khác",
@@ -2074,6 +2093,7 @@ export const search = {
     article: "Bài viết",
     product: "Sản phẩm",
     recipe: "Công thức",
+    menu: "Tên menu",
   },
 };
 

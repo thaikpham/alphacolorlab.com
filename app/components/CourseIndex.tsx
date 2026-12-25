@@ -87,16 +87,24 @@ export function CourseTree({ chapters }: { chapters: Chapter[] }) {
           );
         })}
       </ol>
-      {learned.length > 0 && (
-        <Link
-          href="/blog/tien-do"
-          aria-current={pathname === "/blog/tien-do" ? "page" : undefined}
-          className={`mt-4 flex min-h-11 items-center rounded-control px-3 py-2 text-subhead text-label transition-colors duration-micro ease-ios hover:bg-fill ${pathname === "/blog/tien-do" ? "bg-fill font-semibold" : ""}`}
-        >
-          {blog.transfer.title}
-        </Link>
-      )}
+      <div className="mt-4 space-y-1">
+        <ToolLink href="/blog/ten-menu" active={pathname === "/blog/ten-menu"}>{blog.menuNames.title}</ToolLink>
+        {learned.length > 0 && <ToolLink href="/blog/tien-do" active={pathname === "/blog/tien-do"}>{blog.transfer.title}</ToolLink>}
+      </div>
     </nav>
+  );
+}
+
+/** Trang tiện ích ở cuối cây giáo trình, không thuộc chặng nào. */
+function ToolLink({ href, active, children }: { href: string; active: boolean; children: string }) {
+  return (
+    <Link
+      href={href}
+      aria-current={active ? "page" : undefined}
+      className={`flex min-h-11 items-center rounded-control px-3 py-2 text-subhead text-label transition-colors duration-micro ease-ios hover:bg-fill ${active ? "bg-fill font-semibold" : ""}`}
+    >
+      {children}
+    </Link>
   );
 }
 
