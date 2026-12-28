@@ -1,5 +1,5 @@
 // Tra tên menu Anh–Việt (/blog/ten-menu). Dữ liệu ở data/menu-names.json: mỗi mục có tên tiếng Anh đúng chữ trong Help Guide của Sony,
-// tên tiếng Việt theo bộ thuật ngữ Alphaskill hoặc bài menu của trang, một câu giải thích, bài liên quan (href, nếu có) và trang Help Guide theo từng máy (guide).
+// tên tiếng Việt theo bộ thuật ngữ Alphaskill, bài menu của trang hoặc tên chủ dự án gửi, một câu giải thích, bài liên quan (href, nếu có) và trang Help Guide theo từng máy (guide).
 import data from '../data/menu-names.json' with { type: 'json' }
 import { cameraModels } from '../app/content.ts'
 import { list } from './blog.ts'

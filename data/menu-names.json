@@ -215,6 +215,19 @@
         }
       },
       {
+        "id": "silent-shooting",
+        "en": "Silent Shooting",
+        "also": "Silent Mode Settings",
+        "vi": "Chụp yên tĩnh",
+        "what": "Chụp không có tiếng màn trập. Máy vẫn còn tiếng nhỏ của khẩu độ và lấy nét.",
+        "href": "/blog/chup-im-lang-va-soc-ngang-duoi-den",
+        "guide": {
+          "zve10": "contents/TP0001211759.html",
+          "a6400": "contents/TP0002273510.html",
+          "a7c2": "contents/0414D_silent_mode_setting.html"
+        }
+      },
+      {
         "id": "release-w-o-lens",
         "en": "Release w/o Lens",
         "vi": "Chụp không ống kính",
@@ -586,6 +599,17 @@
         }
       },
       {
+        "id": "color-space",
+        "en": "Color Space",
+        "vi": "Không gian màu",
+        "what": "Chọn dải màu của ảnh. sRGB hợp với hầu hết ảnh, AdobeRGB cần phần mềm và máy in hỗ trợ.",
+        "guide": {
+          "zve10": "contents/TP0001117035.html",
+          "a6400": "contents/TP0002241268.html",
+          "a7c2": "contents/0414_color_space.html"
+        }
+      },
+      {
         "id": "d-range-optimizer",
         "en": "D-Range Optimizer",
         "vi": "Tối ưu dải động (DRO)",
@@ -750,6 +774,18 @@
           "zve10": "contents/TP0001116975.html",
           "a6400": "contents/TP0002241208.html",
           "a7c2": "contents/0405_shutter_button_af.html"
+        }
+      },
+      {
+        "id": "af-on",
+        "en": "AF On",
+        "vi": "AF On",
+        "what": "Lấy nét bằng nút AF-ON hoặc nút đã gán, không cần nhấn nửa nút chụp.",
+        "href": "/blog/back-button-af",
+        "guide": {
+          "zve10": "contents/TP0001116976.html",
+          "a6400": "contents/TP0002241209.html",
+          "a7c2": "contents/0405_af_on.html"
         }
       },
       {

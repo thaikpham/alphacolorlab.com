@@ -11,8 +11,8 @@ const all = menuNames();
 const index = buildIndex();
 const top = (q: string, n: number) => searchIndex(index, q).slice(0, n).map((i) => i.href);
 
-test("bản nhỏ: 80 đến 100 mục, id của mục và nhóm không trùng nhau", () => {
-  assert.ok(all.length >= 80 && all.length <= 100, String(all.length));
+test("bản nhỏ: 80 đến 120 mục, id của mục và nhóm không trùng nhau", () => {
+  assert.ok(all.length >= 80 && all.length <= 120, String(all.length));
   const ids = [...menuGroups().map((g) => g.id), ...all.map((m) => m.id)];
   assert.equal(new Set(ids).size, ids.length);
   for (const id of ids) assert.match(id, /^[a-z0-9-]+$/);
