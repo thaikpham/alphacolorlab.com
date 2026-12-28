@@ -10,10 +10,12 @@ import { jobOf, painsOf } from "@/lib/advisor/kits";
 import type { CameraFacts } from "@/lib/advisor/fit";
 import { photoOf, questionsFor, toHash } from "@/lib/advisor/questions";
 import type { Saved } from "@/lib/advisor/store";
+import { menuHref } from "@/lib/bodies";
 import { compareHref } from "@/lib/compare";
+import { hasGear, ownGear, useGear } from "@/lib/gear";
 import { CameraGrid, useLineup } from "./AdvisorLineup";
 import { BeforeAfter } from "./BeforeAfter";
-import { Button } from "./Button";
+import { Button, buttonClass } from "./Button";
 import { InfoTip } from "./InfoTip";
 import { LinkRow } from "./LinkRow";
 import { useWikiItems, type IndexItem } from "./ProductIndex";
@@ -119,8 +121,9 @@ export function AdvisorResult({ saved: { advice, request }, titles, pool, priceD
                   <Point label={R.gain[level]} text={tier.gain} />
                   <Point label={R.stop} text={tier.stopIf} />
                 </div>
-                <div className="p-4">
+                <div className="space-y-2 p-4">
                   <Button variant={level === advice.pick ? "primary" : "secondary"} className="w-full justify-center" onClick={() => copyList(level)}><span aria-live="polite">{done === level ? R.copied : R.copy}</span></Button>
+                  {body && <OwnKit body={body} items={tier.items.flatMap((i) => find(i.slug) ?? [])} />}
                 </div>
               </article>
             );
@@ -195,6 +198,20 @@ export function AdvisorResult({ saved: { advice, request }, titles, pool, priceD
         </ul>
       </section>
     </div>
+  );
+}
+
+/** Khách đã có đúng bộ này: thêm cả bộ vào túi đồ, chọn máy đó làm "Máy của bạn", rồi nút thành lối vào bài menu của máy. */
+function OwnKit({ body, items }: { body: IndexItem; items: IndexItem[] }) {
+  const cats = { camera: "body", lens: "lens", accessory: "acc" } as const;
+  const kit = [body, ...items].map((p) => ({ cat: cats[p.kind], id: p.slug }));
+  const owned = hasGear(useGear(), kit);
+  const menu = menuHref(body.slug);
+  const wide = "w-full justify-center";
+  return owned ? (
+    <Link href={menu ?? "/tai-khoan"} className={buttonClass("secondary", wide)}>{menu ? R.ownNext(body.name) : R.ownBag}</Link>
+  ) : (
+    <Button className={wide} onClick={() => ownGear(kit)}>{R.own}</Button>
   );
 }
 

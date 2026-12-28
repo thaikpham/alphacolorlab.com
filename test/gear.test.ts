@@ -1,9 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseGear, toggleGear, pickModel, EMPTY_BAG, type GearBag } from "../lib/gear.ts";
+import { addGear, hasGear, parseGear, toggleGear, pickModel, EMPTY_BAG, type GearBag } from "../lib/gear.ts";
 import { gearCatalog, compatible, nearGear, validIdsByCategory } from "../lib/gearCatalog.ts";
-import type { ModelId } from "../lib/model.ts";
+import { cameraModels } from "../app/content.ts";
 
 const accessories = JSON.parse(readFileSync(new URL("../data/accessories.json", import.meta.url), "utf8"));
 const gearIds = validIdsByCategory();
@@ -78,13 +78,9 @@ test("gear: catalog has 82 lenses", () => {
   assert.equal(cat.lens.length, 82);
 });
 
-test("gear: catalog has guide flag on 3 cameras", () => {
-  const cat = gearCatalog();
-  const guides = cat.body.filter((b) => b.guide);
-  assert.equal(guides.length, 3);
-  assert.ok(guides.some((g) => g.id === "zv-e10"));
-  assert.ok(guides.some((g) => g.id === "a6400"));
-  assert.ok(guides.some((g) => g.id === "a7c-ii"));
+test("gear: catalog flags exactly the cameras with their own guide", () => {
+  const guides = gearCatalog().body.filter((b) => b.guide).map((b) => b.id);
+  assert.deepEqual(guides.sort(), cameraModels.map((m) => m.slug as string).sort());
 });
 
 test("gear: guide cameras are first in body list", () => {
@@ -130,22 +126,41 @@ test("gear: accessories.json has valid structure", () => {
   }
 });
 
-test("gear: pickModel returns first guide camera slug if current is not a guide", () => {
-  const bag: GearBag = { body: ["zv-e10", "a6400"], lens: [], acc: [] };
-  const model = pickModel(bag, "a5000" as ModelId);
-  assert.equal(model, "zve10");
+const bagOf = (...body: string[]): GearBag => ({ body, lens: [], acc: [] });
+
+test("gear: adding a camera makes it the chosen one when the chosen one is not owned", () => {
+  assert.equal(pickModel(bagOf("a7c-ii"), "zve10"), "a7c2");
+  assert.equal(pickModel(bagOf("a7-v"), "zve10"), "a7v");
+  assert.equal(pickModel(bagOf("zv-e10", "a6400"), "a7c2"), "zve10", "first of several");
 });
 
-test("gear: pickModel returns null if current is already a guide camera", () => {
-  const bag: GearBag = { body: ["zv-e10"], lens: [], acc: [] };
-  const model = pickModel(bag, "zve10" as ModelId);
-  assert.equal(model, null);
+test("gear: a camera without its own guide opens the closest guide with the same menu", () => {
+  assert.equal(pickModel(bagOf("a7-iv"), "zve10"), "a7c2");
+  assert.equal(pickModel(bagOf("a7c"), "zve10"), "a6400");
+  assert.equal(pickModel(bagOf("rx100-vii"), "zve10"), null, "compact: no guide for that menu");
 });
 
-test("gear: pickModel returns null if bag has no guide cameras", () => {
-  const bag: GearBag = { body: ["a5000"], lens: [], acc: [] };
-  const model = pickModel(bag, "a6400" as ModelId);
-  assert.equal(model, null);
+test("gear: the chosen camera stays while it is still in the bag", () => {
+  assert.equal(pickModel(bagOf("zv-e10"), "zve10"), null);
+  assert.equal(pickModel(bagOf("zv-e10", "a7c-ii"), "zve10", bagOf("zv-e10")), null);
+});
+
+test("gear: writing the bag for another reason keeps a hand-picked camera", () => {
+  const before = bagOf("zv-e10");
+  assert.equal(pickModel({ ...before, lens: ["fe-50mm-f1-8"] }, "a6400", before), null);
+});
+
+test("gear: removing the chosen camera falls back to one still owned", () => {
+  assert.equal(pickModel(bagOf("a7c-ii"), "zve10", bagOf("zv-e10", "a7c-ii")), "a7c2");
+  assert.equal(pickModel(bagOf(), "zve10", bagOf("zv-e10")), null);
+});
+
+test("gear: addGear adds a whole kit once and hasGear sees it", () => {
+  const kit = [{ cat: "body", id: "a7-v" }, { cat: "lens", id: "l1" }, { cat: "acc", id: "a1" }] as const;
+  const bag = addGear(bagOf("a7-v"), [...kit]);
+  assert.deepEqual(bag, { body: ["a7-v"], lens: ["l1"], acc: ["a1"] });
+  assert.ok(hasGear(bag, [...kit]));
+  assert.ok(!hasGear(bagOf("a7-v"), [...kit]));
 });
 
 test("gear: findGear matches name or code loosely, unknown products return null", async () => {

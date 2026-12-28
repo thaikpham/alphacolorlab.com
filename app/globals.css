@@ -532,7 +532,13 @@ html[data-model="zve10"] [data-model-only]:not([data-model-only~="zve10"]) {
 html[data-model="a6400"] [data-model-only]:not([data-model-only~="a6400"]) {
   display: none;
 }
+html[data-model="a6700"] [data-model-only]:not([data-model-only~="a6700"]) {
+  display: none;
+}
 html[data-model="a7c2"] [data-model-only]:not([data-model-only~="a7c2"]) {
+  display: none;
+}
+html[data-model="a7v"] [data-model-only]:not([data-model-only~="a7v"]) {
   display: none;
 }
 
@@ -716,7 +722,7 @@ dialog[open][data-closing]::backdrop {
 .over-graph {
   text-shadow: 0 0 2px var(--color-card), 0 0 6px var(--color-card), 0 0 12px var(--color-card);
 }
-/* Lớp giới thiệu (màn 1 của trang chủ): trắng 85% phủ đồ thị, 30% cuối trong dần để đồ thị hiện lại ngay bên dưới (không có vạch cắt) */
+/* Lớp ba lối theo nhu cầu (màn 2 của trang chủ, màn 1 phủ đều bg-card/85): trắng 85% phủ đồ thị, 30% cuối trong dần để đồ thị hiện lại ngay bên dưới (không có vạch cắt) */
 .intro-overlay {
   background-image: linear-gradient(
     to bottom,

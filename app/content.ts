@@ -1,30 +1,37 @@
-export type ModelId = "zve10" | "a6400" | "a7c2";
+export type ModelId = (typeof cameraModels)[number]["id"];
 
 // menu: "legacy" = Legacy Menu (tab Cài đặt máy ảnh1/2), "new" = menu mới (tab Chụp, Phơi sáng/màu, Lấy nét, Cài đặt)
 export const cameraModels = [
-  { id: "zve10" as const, name: "ZV-E10", menu: "legacy" as const, helpGuide: "https://helpguide.sony.net/ilc/2070/v1/en/index.html" },
-  { id: "a6400" as const, name: "A6400", menu: "legacy" as const, helpGuide: "https://helpguide.sony.net/ilc/1810/v1/en/index.html" },
-  { id: "a7c2" as const, name: "A7C II", menu: "new" as const, helpGuide: "https://helpguide.sony.net/ilc/2360/v1/en/index.html" },
+  { id: "zve10" as const, slug: "zv-e10", name: "ZV-E10", menu: "legacy" as const, dat: true as const, helpGuide: "https://helpguide.sony.net/ilc/2070/v1/en/index.html" },
+  { id: "a6400" as const, slug: "a6400", name: "A6400", menu: "legacy" as const, dat: true as const, helpGuide: "https://helpguide.sony.net/ilc/1810/v1/en/index.html" },
+  { id: "a6700" as const, slug: "a6700", name: "A6700", menu: "new" as const, dat: false as const, helpGuide: "https://helpguide.sony.net/ilc/2320/v1/en/index.html" },
+  { id: "a7c2" as const, slug: "a7c-ii", name: "A7C II", menu: "new" as const, dat: true as const, helpGuide: "https://helpguide.sony.net/ilc/2360/v1/en/index.html" },
+  { id: "a7v" as const, slug: "a7-v", name: "A7 V", menu: "new" as const, dat: false as const, helpGuide: "https://helpguide.sony.net/ilc/2540/v1/en/index.html" },
 ] as const;
 
-// Máy Sony ngàm E chụp ảnh đang kinh doanh (Alpha ILCE và ZV-E), nhóm theo hệ menu. id: máy có hướng dẫn (chọn được).
+// dat: máy có trong dự án đọc file Memory Recall (/admin/decode, lib/decode). Máy còn lại chỉ có hướng dẫn menu.
+export type DatModelId = Extract<(typeof cameraModels)[number], { dat: true }>["id"];
+export const datModels = cameraModels.filter((m): m is Extract<(typeof cameraModels)[number], { dat: true }> => m.dat);
+
+// Máy Sony ngàm E chụp ảnh đang kinh doanh (Alpha ILCE và ZV-E), nhóm theo hệ menu. id: máy có hướng dẫn riêng (chọn được).
+// like: máy chưa có hướng dẫn riêng thì "Máy của bạn" mở theo máy này, vì cùng hệ menu (lib/bodies.ts).
 // decoded: trang tạo được file Memory Recall M1–M4 cho máy này.
-export const sonyBodies: { name: string; code: string; menu: "legacy" | "new"; id?: ModelId; decoded?: true }[] = [
-  { name: "ZV-E10", code: "ZV-E10", menu: "legacy", id: "zve10", decoded: true },
-  { name: "A6400", code: "ILCE-6400", menu: "legacy", id: "a6400" },
-  { name: "A7C", code: "ILCE-7C", menu: "legacy" },
-  { name: "A7C II", code: "ILCE-7CM2", menu: "new", id: "a7c2" },
-  { name: "ZV-E10 II", code: "ZV-E10M2", menu: "new" },
-  { name: "ZV-E1", code: "ZV-E1", menu: "new" },
-  { name: "A6700", code: "ILCE-6700", menu: "new" },
-  { name: "A7 IV", code: "ILCE-7M4", menu: "new" },
-  { name: "A7 V", code: "ILCE-7M5", menu: "new" },
-  { name: "A7CR", code: "ILCE-7CR", menu: "new" },
-  { name: "A7R V", code: "ILCE-7RM5", menu: "new" },
-  { name: "A7R VI", code: "ILCE-7RM6", menu: "new" },
-  { name: "A7S III", code: "ILCE-7SM3", menu: "new" },
-  { name: "A9 III", code: "ILCE-9M3", menu: "new" },
-  { name: "A1 II", code: "ILCE-1M2", menu: "new" },
+export const sonyBodies: { slug: string; name: string; code: string; menu: "legacy" | "new"; id?: ModelId; like?: ModelId; decoded?: true }[] = [
+  { slug: "zv-e10", name: "ZV-E10", code: "ZV-E10", menu: "legacy", id: "zve10", decoded: true },
+  { slug: "a6400", name: "A6400", code: "ILCE-6400", menu: "legacy", id: "a6400" },
+  { slug: "a7c", name: "A7C", code: "ILCE-7C", menu: "legacy", like: "a6400" },
+  { slug: "a7c-ii", name: "A7C II", code: "ILCE-7CM2", menu: "new", id: "a7c2" },
+  { slug: "zv-e10-ii", name: "ZV-E10 II", code: "ZV-E10M2", menu: "new", like: "a6700" },
+  { slug: "zv-e1", name: "ZV-E1", code: "ZV-E1", menu: "new", like: "a7c2" },
+  { slug: "a6700", name: "A6700", code: "ILCE-6700", menu: "new", id: "a6700" },
+  { slug: "a7-iv", name: "A7 IV", code: "ILCE-7M4", menu: "new", like: "a7c2" },
+  { slug: "a7-v", name: "A7 V", code: "ILCE-7M5", menu: "new", id: "a7v" },
+  { slug: "a7cr", name: "A7CR", code: "ILCE-7CR", menu: "new", like: "a7c2" },
+  { slug: "a7r-v", name: "A7R V", code: "ILCE-7RM5", menu: "new", like: "a7c2" },
+  { slug: "a7r-vi", name: "A7R VI", code: "ILCE-7RM6", menu: "new", like: "a7c2" },
+  { slug: "a7s-iii", name: "A7S III", code: "ILCE-7SM3", menu: "new", like: "a7c2" },
+  { slug: "a9-iii", name: "A9 III", code: "ILCE-9M3", menu: "new", like: "a7c2" },
+  { slug: "a1-ii", name: "A1 II", code: "ILCE-1M2", menu: "new", like: "a7c2" },
 ];
 
 export type Step = {
@@ -671,7 +678,7 @@ export const help = {
         {
           q: "Máy ảnh nào được hỗ trợ?",
           link: { href: MENU_ARTICLE, label: "Mở bài menu máy ảnh" },
-          a: "Hướng dẫn menu hỗ trợ ZV-E10, A6400 và A7C II, đường dẫn menu theo đúng từng máy, trong bài Menu máy ảnh tối ưu cho người mới ở chặng 1 của Blog. Bộ Memory Recall M1–M4 tải sẵn hiện chỉ dành cho ZV-E10.",
+          a: "Hướng dẫn menu có riêng cho ZV-E10, A6400, A6700, A7C II và A7 V, trong bài Menu máy ảnh tối ưu cho người mới ở chặng 1 của Blog. Máy Sony khác thì trang mở sẵn đường menu của máy cùng kiểu menu, nên vài mục có thể khác. Bộ Memory Recall M1–M4 tải sẵn hiện chỉ dành cho ZV-E10.",
         },
         {
           q: "\"Của tôi\" và \"Tất cả\" khác nhau thế nào?",
@@ -680,7 +687,7 @@ export const help = {
         {
           q: "Máy để tiếng Anh, tra tên menu tiếng Việt ở đâu?",
           link: { href: "/blog/ten-menu", label: "Tra tên menu Anh–Việt" },
-          a: "Gõ tên tiếng Anh trên máy vào ô tìm kiếm, hoặc mở trang Tra tên menu Anh–Việt trong Blog. Mỗi mục có tên tiếng Anh, tên tiếng Việt, một câu giải thích và bài liên quan nếu có. Trang gồm các mục chụp ảnh và quay phim hay dùng trên ZV-E10, A6400 và A7C II, không phải toàn bộ menu.",
+          a: "Gõ tên tiếng Anh trên máy vào ô tìm kiếm, hoặc mở trang Tra tên menu Anh–Việt trong Blog. Mỗi mục có tên tiếng Anh, tên tiếng Việt, một câu giải thích và bài liên quan nếu có. Trang gồm các mục chụp ảnh và quay phim hay dùng trên ZV-E10, A6400, A6700, A7C II và A7 V, không phải toàn bộ menu.",
         },
         {
           q: "Người mới nên đọc Blog từ đâu?",
@@ -697,8 +704,8 @@ export const help = {
           a: "Được. Mở trang Mang tiến độ sang máy khác, bấm Chép link tiến độ rồi mở link đó trên máy kia và bấm Gộp vào máy này. Bài đã học, câu cần ôn và dấu tick được gộp thêm, không xóa gì đang có. Hai máy không tự đồng bộ.",
         },
         {
-          q: "Trang có theo dõi việc học của tôi không?",
-          a: "Trang không biết ai đang học. Thống kê của giáo trình, khi được bật, chỉ đếm số lần mở một bài, số lần sai một câu và số lần đạt quiz, không kèm tài khoản, cookie, địa chỉ IP hay mã nhận dạng nào. Trình duyệt bật Do Not Track hoặc Global Privacy Control thì không được đếm. Ảnh trong phần Thực hành không bao giờ rời máy bạn.",
+          q: "Trang có theo dõi tôi không?",
+          a: "Trang không biết bạn là ai. Thống kê, khi được bật, chỉ đếm số lần: mở một bài, sai một câu, đạt quiz, chọn một lối ở trang chủ, xem kết quả tư vấn, bấm Tôi có máy này và tải bộ M1–M4. Thống kê không ghi câu trả lời tư vấn, không kèm tài khoản, cookie, địa chỉ IP hay mã nhận dạng nào. Trình duyệt bật Do Not Track hoặc Global Privacy Control thì không được đếm. Ảnh trong phần Thực hành không bao giờ rời máy bạn.",
         },
         {
           q: "Có cần đăng nhập Google không?",
@@ -752,6 +759,11 @@ export const help = {
       title: "Túi đồ và hồ sơ",
       items: [
         {
+          q: "Tôi vừa có máy, bắt đầu từ đâu?",
+          link: { href: "/", label: "Mở trang chủ" },
+          a: "Ở trang chủ, bấm Bắt đầu, chọn Tôi vừa có máy rồi chọn tên máy. Trang thêm máy vào túi đồ và mở bài menu đúng kiểu menu của máy. Ở trang sản phẩm của một máy ảnh, nút Tôi có máy này làm việc tương tự.",
+        },
+        {
           q: "Cách thêm máy, ống kính hay phụ kiện vào túi đồ?",
           a: "Nhập tên hoặc mã Sony (ví dụ A6400, FE 50mm F1.8) vào ô Túi đồ và bấm Thêm. Gõ sai có gợi ý các sản phẩm gần giống. Bỏ một món có nút Hoàn tác 5 giây để phục hồi.",
         },
@@ -765,7 +777,7 @@ export const help = {
   ],
 };
 
-// Trang chủ "/" (Landing): màn 1 giới thiệu với nút Bắt đầu; màn 2 đồ thị tổng hợp toàn màn hình, nút vào dự án ở góc dưới phải
+// Trang chủ "/" (Landing): màn 1 giới thiệu với nút Bắt đầu; màn 2 ba lối theo nhu cầu; màn 3 đồ thị tổng hợp toàn màn hình, nút vào dự án ở góc dưới phải
 export const landing = {
   graphLabel: "Đồ thị tổng hợp: máy, ống kính, công thức màu, bài viết và kiến thức, nối với nhau",
   // Tiêu đề lớp giới thiệu: "color" tô dải màu đổi sắc
@@ -778,6 +790,14 @@ export const landing = {
     ],
   },
   start: "Bắt đầu",
+  needs: {
+    title: "Bạn đang cần gì?",
+    buy: { title: "Tôi sắp mua máy", href: "/wiki/tu-van", photo: "/advisor/start-phone.webp" },
+    // Bấm thì hiện danh sách máy; chọn máy là thêm vào túi đồ và mở bài menu đúng máy
+    own: { title: "Tôi vừa có máy", photo: "/advisor/worry-hard.webp", pick: "Bạn có máy nào?", other: { title: "Máy khác", href: "/wiki" } },
+    color: { title: "Tôi muốn tìm màu", href: "/colors", photo: "/advisor/tone-warm.webp" },
+    graph: "Xem đồ thị",
+  },
 };
 
 // Cá nhân hóa theo túi đồ: nút bật/tắt trên đồ thị và đầu các danh sách
@@ -1300,7 +1320,7 @@ export const constellation = {
 export const colorBank = {
   list: {
     title: "Color Bank",
-    lead: (n: number) => `${n} công thức Picture Profile kèm cân bằng trắng cho ZV-E10 và A6400, cài tay trên máy theo giá trị của từng công thức.`,
+    lead: (n: number) => `${n} công thức Picture Profile kèm cân bằng trắng, chỉnh trên ZV-E10. Máy Sony khác nhập tay theo giá trị của từng công thức.`,
   },
   // Bộ lọc tình huống ở đầu danh sách. Nhãn của từng công thức nằm ở lib/recipeScenes.ts
   filter: {
@@ -1334,7 +1354,32 @@ export const colorBank = {
     kelvin: (k: number) => `${k}K`,
     shift: (type: "A" | "B" | "G" | "M", value: number) => `${type}${Math.abs(value)}`,
     pictureProfile: "Picture Profile (PP1)",
-    menuPath: ["MENU", "Cài đặt máy ảnh1", "Picture Profile"],
+  },
+  // Phần "Nhập vào máy" ở trang công thức: đường menu theo hệ menu của máy đang chọn
+  enter: {
+    title: "Nhập vào máy",
+    tip: {
+      term: "Nhập vào máy",
+      lines: [
+        { t: "Công thức được chỉnh trên ZV-E10. Máy khác nhập được các mục cùng tên, màu có thể khác một chút." },
+        { t: "Đổi máy ở đây là đổi máy của bạn trên cả trang." },
+      ],
+    },
+    camera: "Máy của bạn",
+    paths: {
+      legacy: { wb: "MENU › Cài đặt máy ảnh1 › Cân bằng trắng", pp: "MENU › Cài đặt máy ảnh1 › Picture Profile" },
+      new: { wb: "MENU › Phơi sáng/màu › Cân bằng trắng › Cân bằng trắng", pp: "MENU › Phơi sáng/màu › Màu/tông màu › Picture Profile" },
+    },
+    wb: (path: string, item: string) => `Mở ${path}, chọn ${item}, rồi chỉnh theo bảng Cân bằng trắng.`,
+    wbItem: { awb: "Auto", ctemp: "C.Temp./Filter" },
+    pp: (path: string) => `Mở ${path}, chọn PP1 rồi bấm cạnh phải bánh xe điều khiển.`,
+    values: "Chỉnh lần lượt từng mục theo bảng Picture Profile.",
+    // Help Guide của ZV-E10 và A6400 không có S-Cinetone trong Gamma và Chế độ màu
+    noCinetone: (name: string) => `${name} không có S-Cinetone trong Gamma và Chế độ màu, nên không nhập đủ được công thức này. Chọn một công thức dùng Cine1 hoặc Cine2.`,
+    learn: [
+      { href: "/blog/kien-thuc/picture-profile", title: "Từng mục trong Picture Profile làm gì" },
+      { href: "/blog/kien-thuc/can-bang-trang-va-nhiet-do-mau", title: "Cân bằng trắng và nhiệt độ màu" },
+    ],
   },
   graph: {
     title: "Đồ thị công thức",
@@ -1460,13 +1505,14 @@ export const blog = {
   // Tra tên menu Anh–Việt: /blog/ten-menu (lib/menuNames.ts). Từng mục ở data/menu-names.json
   menuNames: {
     title: "Tra tên menu Anh–Việt",
-    description: (n: number) => `${n} tên menu chụp ảnh và quay phim trên máy ảnh Sony ZV-E10, A6400 và A7C II: tên tiếng Anh, tên tiếng Việt, một câu giải thích và bài hướng dẫn liên quan.`,
+    description: (n: number) => `${n} tên menu chụp ảnh và quay phim trên máy ảnh Sony ZV-E10, A6400, A6700, A7C II và A7 V: tên tiếng Anh, tên tiếng Việt, một câu giải thích và bài hướng dẫn liên quan.`,
+    missing: (models: string) => `Không có trên ${models}`,
     groups: "Nhóm menu",
     tip: {
       term: "Tra tên menu Anh–Việt",
       lines: [
-        { t: "Tên tiếng Anh theo Help Guide của Sony cho ZV-E10, A6400 và A7C II. Mục không ghi tên máy thì cả ba máy đều có." },
-        { t: "Sony không có Help Guide tiếng Việt cho ba máy này. Tên tiếng Việt theo bộ thuật ngữ của trang, nên vài mục trên máy bạn có thể viết hơi khác." },
+        { t: "Tên tiếng Anh theo Help Guide của Sony cho ZV-E10, A6400, A6700, A7C II và A7 V. Mục không ghi tên máy thì cả năm máy đều có." },
+        { t: "Sony không có Help Guide tiếng Việt cho các máy này. Tên tiếng Việt theo bộ thuật ngữ của trang, nên vài mục trên máy bạn có thể viết hơi khác." },
         { t: "Gõ tên tiếng Anh vào ô tìm kiếm cũng dẫn tới đúng mục ở đây." },
       ],
     },
@@ -1846,6 +1892,19 @@ export const wiki = {
     tabs: { camera: "Máy ảnh", lens: "Ống kính", accessory: "Phụ kiện" },
     photo: (name: string, code: string) => `${name} (${code}), ảnh của Sony Nhật Bản`,
     // Chọn và so sánh tối đa 4 sản phẩm cùng loại
+    // Nút ở trang một thân máy: thêm vào túi đồ và chọn luôn làm "Máy của bạn"
+    own: {
+      add: "Tôi có máy này",
+      added: "Đã có trong túi đồ",
+      title: (name: string) => `Bắt đầu với ${name}`,
+      tip: { term: "Máy của bạn", lines: [{ t: "Máy đã được thêm vào túi đồ trên trình duyệt này. Phần Trên máy của bạn trong các bài học mở sẵn theo máy này." }, { t: "Bấm lại nút Đã có trong túi đồ để bỏ." }] },
+      menu: (name: string) => `Cài menu cho ${name}`,
+      like: (name: string, other: string) => `Chưa có hướng dẫn riêng cho ${name}. Trang mở sẵn đường menu của ${other} vì hai máy cùng kiểu menu, nên vài mục có thể khác.`,
+      set: "Bộ M1–M4 cài sẵn cho ZV-E10",
+      bag: "Xem túi đồ",
+    },
+    // Cuối trang một máy ảnh: hai lối đi tiếp
+    next: { title: "Đi tiếp", advisor: "Trả lời vài câu, xem máy nào hợp với bạn" },
     compare: {
       add: "So sánh",
       added: "Đã chọn",
@@ -2026,6 +2085,10 @@ export const wiki = {
       need: "Bạn cần gì",
       copy: "Chép danh sách món",
       copied: "Đã chép",
+      // Khách đã mua đúng bộ đó: thêm cả bộ vào túi đồ rồi dẫn tới bài menu của máy
+      own: "Tôi đã có bộ này",
+      ownNext: (name: string) => `Cài menu cho ${name}`,
+      ownBag: "Xem túi đồ",
       share: "Gửi link kết quả",
       listTitle: (tier: string) => `Combo Sony, mức ${tier}`,
       path: "Đường nâng cấp",
@@ -2094,7 +2157,21 @@ export const search = {
     product: "Sản phẩm",
     recipe: "Công thức",
     menu: "Tên menu",
+    tool: "Công cụ",
   },
+  // Trang công cụ trong kết quả tìm kiếm. words: cách khách hay gõ, không hiện ra
+  pages: [
+    { href: "/wiki/tu-van", title: "Tư vấn mua máy ảnh và ống kính", summary: "Trả lời vài câu, xem ba mức mua hợp với bạn kèm giá đề xuất.", words: ["combo", "mua máy nào", "nên mua máy gì", "chọn mua máy ảnh", "chọn máy ảnh", "mua máy ảnh cho người mới", "mua ống kính nào", "nên mua ống gì", "máy quay vlog", "ngân sách", "giá máy ảnh", "bao nhiêu tiền"] },
+    { href: "/colors", title: "Color Bank: công thức màu", summary: "Công thức Picture Profile kèm cân bằng trắng, lọc theo tình huống chụp.", words: ["preset màu", "tìm màu", "màu phim", "màu film", "tone màu", "tông màu đẹp", "màu da đẹp", "tải màu"] },
+    { href: "/blog", title: "Giáo trình chụp ảnh cho người mới", summary: "9 chặng theo thứ tự, từ ngày đầu cầm máy tới kỹ thuật nâng cao.", words: ["học chụp ảnh", "tự học nhiếp ảnh", "khóa học", "lộ trình học", "bắt đầu từ đâu", "học từ đầu"] },
+    { href: "/wiki/san-pham/so-sanh", title: "So sánh sản phẩm", summary: "Đặt thông số tối đa 4 máy ảnh hoặc 4 ống kính cạnh nhau.", words: ["so sánh máy ảnh", "so sánh ống kính", "khác nhau chỗ nào", "máy nào tốt hơn"] },
+    { href: "/blog/ten-menu", title: "Tra tên menu Anh–Việt", summary: "Tên tiếng Anh trên máy, tên tiếng Việt và một câu giải thích.", words: ["dịch menu", "máy tiếng anh", "menu tiếng việt", "đổi tiếng việt"] },
+    { href: "/blog/tien-do", title: "Mang tiến độ sang máy khác", summary: "Chép link tiến độ học rồi mở trên máy kia.", words: ["đồng bộ tiến độ", "chuyển sang điện thoại khác"] },
+    { href: "/tai-khoan", title: "Hồ sơ và túi đồ", summary: "Máy, ống kính và phụ kiện của bạn, lưu trên trình duyệt này.", words: ["thêm máy của tôi", "đổi máy", "máy của tôi"] },
+    { href: "/huong-dan", title: "Hướng dẫn dùng trang", summary: "Câu hỏi thường gặp về máy hỗ trợ, đồ thị, bộ M1–M4 và túi đồ.", words: ["câu hỏi thường gặp", "trợ giúp", "hỗ trợ máy nào"] },
+  ],
+  // Bộ M1–M4 công khai cũng là một mục tìm được
+  set: { title: (name: string) => `Bộ M1–M4 ${name}`, summary: "Bốn ô nhớ cài sẵn, tải ZIP rồi chép vào thẻ.", words: ["preset", "tải preset", "chép file vào thẻ", "file DAT", "Memory Recall", "cài sẵn", "nạp file vào máy", "tải bộ cài đặt"] },
 };
 
 // Thanh chia sẻ dưới mỗi sản phẩm, công thức, bài blog, lộ trình và ghi chú kiến thức

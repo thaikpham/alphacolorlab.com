@@ -4,7 +4,7 @@ import { fold } from './fold.ts'
 import { ROMAN, synonymGroups } from './searchSynonyms.ts'
 
 export type SearchItem = {
-  kind: 'note' | 'article' | 'product' | 'recipe' | 'menu'
+  kind: 'note' | 'article' | 'product' | 'recipe' | 'menu' | 'tool'
   title: string
   extra: string
   summary: string
@@ -36,7 +36,7 @@ const near = (t: string, w: string) => {
   return max > 0 && Math.abs(t.length - w.length) <= max && distance(t, w) <= max
 }
 
-type Prepared = { item: SearchItem; title: string[]; extra: string[]; summary: Set<string>; line: string; compacts: string[] }
+type Prepared = { item: SearchItem; title: string[]; extra: string[]; summary: Set<string>; line: string; compacts: string[]; phrases: string[][] }
 const cache = new WeakMap<SearchItem[], Prepared[]>()
 const prepare = (items: SearchItem[]) => {
   let p = cache.get(items)
@@ -50,6 +50,7 @@ const prepare = (items: SearchItem[]) => {
         summary: new Set(words(item.summary)),
         line: title.join(' '),
         compacts: [item.title, ...item.extra.split(',')].map(compact).filter(Boolean),
+        phrases: item.kind === 'menu' ? [] : item.extra.split(',').map(words).filter((w) => w.length > 1),
       }
     })
     cache.set(items, p)
@@ -81,6 +82,17 @@ function queryScore(tokens: string[], p: Prepared): number {
   return sum + (p.line === q ? 50 : p.line.startsWith(q) ? 20 : 0)
 }
 
+/** Cả câu trùng một cụm trong từ khóa ("ảnh bị nhiễu"), hoặc câu dài chứa trọn cụm đó ("sao ảnh chụp ra bị nhiễu"). */
+function phraseScore(tokens: string[], p: Prepared): number {
+  let best = 0
+  const q = tokens.join(' ')
+  for (const ph of p.phrases)
+    if (ph.length < 3) continue
+    else if (ph.join(' ') === q) best = Math.max(best, 50)
+    else if (ph.every((w) => tokens.includes(w))) best = Math.max(best, 10 * ph.length)
+  return best
+}
+
 function codeScore(variants: string[], p: Prepared): number {
   let best = 0
   for (const v of variants)
@@ -101,11 +113,39 @@ function alternatives(tokens: string[]): string[][] {
   return out
 }
 
-const KIND_ORDER = { product: 0, note: 2, article: 3, recipe: 4, menu: 5 }
+const KIND_ORDER = { product: 0, tool: 1, note: 2, article: 3, recipe: 4, menu: 5 }
+
+/** Từ đệm trong câu hỏi thường ngày ("ảnh bị mờ thì làm sao"): bỏ đi khi câu đầy đủ tìm được quá ít. */
+const FILLER = new Set('bi sao nao gi lam cach cho toi minh khi vi tai thi la nhu duoc voi va cua o nen muon phai giup hoi the ma cai qua ra'.split(' '))
+/** Dưới ngần này kết quả thì tìm rộng hơn. */
+const FEW = 3
+
+/** Khớp phần lớn các từ (từ 60%), từ hiếm nặng hơn từ có ở khắp nơi ("ảnh", "chụp"): dùng khi không mục nào có đủ mọi từ. */
+function partial(items: SearchItem[], tokens: string[]): SearchItem[] {
+  const rows = prepare(items).map((p) => ({ item: p.item, hits: tokens.map((t, i) => tokenScore(t, i === tokens.length - 1, p)) }))
+  const weight = tokens.map((_, i) => 1 / Math.log2(2 + rows.filter((r) => r.hits[i]).length))
+  const need = Math.ceil(tokens.length * 0.6)
+  return byScore(rows.map(({ item, hits }) => ({ item, score: hits.filter(Boolean).length >= need ? hits.reduce((sum, h, i) => sum + h * weight[i], 0) : 0 })))
+}
 
 export function searchIndex(items: SearchItem[], query: string): SearchItem[] {
   const tokens = words(query)
   if (!tokens.length) return []
+  const found = rank(items, query, tokens)
+  const core = tokens.filter((t) => !FILLER.has(t))
+  const more = (extra: SearchItem[]) => found.push(...extra.filter((i) => !found.includes(i)))
+  if (found.length < FEW && core.length && core.length < tokens.length) more(rank(items, core.join(' '), core))
+  if (!found.length && core.length >= 3) more(partial(items, core))
+  return found
+}
+
+const byScore = (scored: { item: SearchItem; score: number }[]) =>
+  scored
+    .filter((s) => s.score > 0)
+    .sort((a, b) => b.score - a.score || KIND_ORDER[a.item.kind] - KIND_ORDER[b.item.kind] || a.item.title.localeCompare(b.item.title, 'vi'))
+    .map((s) => s.item)
+
+function rank(items: SearchItem[], query: string, tokens: string[]): SearchItem[] {
   const qc = compact(query)
   // Codes need a digit: "a7m4" → also "a7iv"; "zve10m2" → also "zve10ii"; shorthand "a74", "a7c2", "a7r5" → "a7iv", "a7cii", "a7rv"
   const codes = qc.length >= 3 && /\d/.test(qc)
@@ -113,17 +153,13 @@ export function searchIndex(items: SearchItem[], query: string): SearchItem[] {
     : []
   const alts = alternatives(tokens)
 
-  const scored: { item: SearchItem; score: number }[] = []
-  for (const p of prepare(items)) {
-    const own = queryScore(tokens, p) + (codes.length ? codeScore(codes, p) : 0)
+  return byScore(prepare(items).map((p) => {
+    const own = queryScore(tokens, p) + phraseScore(tokens, p) + (codes.length ? codeScore(codes, p) : 0)
     const alt = Math.max(0, ...alts.map((a) => queryScore(a, p)))
     // Tên menu có cả tên Anh lẫn Việt nên khớp cả câu gõ lẫn từ đồng nghĩa: lấy một điểm, để bài giải thích đứng trước
     const score = p.item.kind === 'menu' ? Math.max(own, 0.9 * alt) : own + 0.9 * alt
-    if (score > 0) scored.push({ item: p.item, score })
-  }
-  return scored
-    .sort((a, b) => b.score - a.score || KIND_ORDER[a.item.kind] - KIND_ORDER[b.item.kind] || a.item.title.localeCompare(b.item.title, 'vi'))
-    .map((s) => s.item)
+    return { item: p.item, score }
+  }))
 }
 
 /** Vocabulary of titles and aliases: folded word → its most common written form (with diacritics). */

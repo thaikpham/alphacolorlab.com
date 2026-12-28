@@ -4,6 +4,7 @@ import { useState } from "react";
 import { kolSets, glossary, recallGuideText } from "@/app/content";
 import type { PresetSet } from "@/lib/presetSets";
 import type { PresetSystem } from "@/lib/presetDownload";
+import { track } from "@/lib/stats";
 import { InfoTip } from "./InfoTip";
 
 /** Tải ZIP 4 file của bộ (theo hệ PAL/NTSC đã chọn). Chỉ hiện cho ZV-E10. */
@@ -17,6 +18,7 @@ export function PresetSetActions({ set }: { set: PresetSet }) {
       // Import động: codec .DAT chỉ tải khi bấm, không nằm trong JS của bài viết
       const { downloadSetZip } = await import("@/lib/presetDownload");
       await downloadSetZip(set.slots.map((s) => s.settings), system, recallGuideText({ setName: set.name, labels: set.slots.map((s) => s.label) }));
+      track({ e: "zip", h: set.id });
     } catch {
       setFailed(true);
     }

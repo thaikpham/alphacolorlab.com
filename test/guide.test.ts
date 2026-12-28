@@ -1,11 +1,14 @@
 import { test } from "node:test";
 import assert from "node:assert";
-import { sections, cameraModels } from "../app/content.ts";
+import { sections, cameraModels, datModels } from "../app/content.ts";
+
+// sections phục vụ trình soạn M1–M4 (SlotCard), nên chỉ cần đủ cho máy đọc được file .DAT.
+// Các bước menu của mọi máy khác nằm ở bài menu máy ảnh (test/bodies.test.ts, test/variants.test.ts).
 
 // Máy menu mới dùng tab khác hẳn Legacy Menu: bước nào cũng phải có đường dẫn riêng, hoặc ghi rõ bỏ qua
 test("every guide step gives each new-menu camera its own path or a skip note", () => {
   const missing: string[] = [];
-  for (const { id } of cameraModels.filter((m) => m.menu === "new")) {
+  for (const { id } of datModels.filter((m) => m.menu === "new")) {
     for (const step of sections.flatMap((s) => s.steps)) {
       const skipped = step.only && !step.only.includes(id);
       if (skipped ? !step.skipNote?.[id] : !step.pathBy?.[id]) missing.push(`${id} step ${step.n}`);
@@ -18,7 +21,7 @@ test("legacy-only notes have a replacement note for the cameras they hide from",
   const missing: string[] = [];
   for (const step of sections.flatMap((s) => s.steps)) {
     if (!step.noteFor) continue;
-    for (const { id } of cameraModels) if (!step.noteFor.includes(id) && !step.noteBy?.[id]) missing.push(`${id} step ${step.n}`);
+    for (const { id } of datModels) if (!step.noteFor.includes(id) && !step.noteBy?.[id]) missing.push(`${id} step ${step.n}`);
   }
   assert.deepStrictEqual(missing, []);
 });

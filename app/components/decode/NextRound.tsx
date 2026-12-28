@@ -8,7 +8,7 @@ import { RoundRunner } from "@/app/components/decode/RoundRunner";
 import { getLocalRaw, parseLocal, subscribeLocal } from "@/app/components/decode/localStore";
 import { fetchPlan } from "@/app/components/decode/planClient";
 import type { PlanResponse } from "@/app/components/decode/planClient";
-import { useModel } from "@/lib/model";
+import { useDatModel } from "@/lib/model";
 import { labelOf, settingOf } from "@/lib/decode/catalog";
 import type { DecodeModel, SlotStep } from "@/lib/decode/types";
 
@@ -33,11 +33,11 @@ export function NextRound({
   focus,
   showDevSave,
 }: {
-  model?: DecodeModel; // mặc định: máy đang chọn (useModel)
+  model?: DecodeModel; // mặc định: máy đang chọn (useDatModel)
   focus?: string[];
   showDevSave?: boolean; // nút lưu lượt vào dự án: chỉ trang admin, và chỉ khi npm run dev
 } = {}) {
-  const current = useModel();
+  const current = useDatModel();
   const model = modelProp ?? current;
   const n = decodeConsole.next;
   const raw = useSyncExternalStore(subscribeLocal, getLocalRaw, () => "");

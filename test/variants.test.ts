@@ -7,7 +7,7 @@ const menu = byId('menu-may-anh-toi-uu-nguoi-moi')!
 const [legacy, newGen] = menu.variants!
 
 test('bài menu có hai bản: Legacy (mặc định) rồi New-gen', () => {
-  assert.deepEqual(menu.variants!.map((v) => [v.id, v.models]), [['legacy', ['zve10', 'a6400']], ['new-gen', ['a7c2']]])
+  assert.deepEqual(menu.variants!.map((v) => [v.id, v.models]), [['legacy', ['zve10', 'a6400']], ['new-gen', ['a7c2', 'a6700', 'a7v']]])
   assert.equal(menu.blocks, undefined)
 })
 

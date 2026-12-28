@@ -9,7 +9,7 @@ import { hubIdFromValue } from "@/lib/hubId";
 import { MOD_LIMITS, changesOf, cleanPatch, newModId, patchOf, useMods, writeMods, type PpMod } from "@/lib/ppMods";
 import { InfoTip } from "./InfoTip";
 import { PpForm } from "./PpForm";
-import { ChevronIcon } from "./ChevronIcon";
+import { EnterRecipe } from "./EnterRecipe";
 
 const grey = "inline-flex h-11 items-center justify-center rounded-full bg-fill px-4 text-subhead font-semibold text-label transition duration-micro ease-ios hover:bg-fill-strong";
 const danger = "inline-flex h-11 items-center justify-center rounded-full bg-danger-fill px-4 text-subhead font-semibold text-danger transition duration-micro ease-ios hover:opacity-80";
@@ -94,10 +94,15 @@ export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] })
 
   // xl+: description, WB, action on the left; the long Picture Profile list on the right. DOM order unchanged for phones.
   return (
-    <div className="xl:grid xl:grid-cols-2 xl:grid-rows-[auto_auto_auto_1fr] xl:gap-x-10">
+    <div className="xl:grid xl:grid-cols-2 xl:grid-rows-[auto_auto_auto_auto_1fr] xl:gap-x-10">
       {/* Description */}
       <section className="mb-8 xl:col-start-1">
         <p className="text-body text-secondary text-pretty">{preset.description_vi}</p>
+      </section>
+
+      {/* Nhập vào máy: đường menu của máy đang chọn, trước bảng giá trị */}
+      <section className="mb-8 xl:col-start-1">
+        <EnterRecipe gamma={preset.pp.gamma} wbMode={preset.wb.mode === "awb" ? "awb" : "ctemp"} />
       </section>
 
       {/* White Balance */}
@@ -130,20 +135,8 @@ export function RecipeDetailContent({ preset }: { preset: (typeof presets)[0] })
       </section>
 
       {/* Picture Profile */}
-      <section className="mb-8 xl:col-start-2 xl:row-span-4 xl:row-start-1">
+      <section className="mb-8 xl:col-start-2 xl:row-span-5 xl:row-start-1">
         <h2 className="text-title3 font-medium mb-3">{colorBank.recipe.pictureProfile}</h2>
-        <div className="flex flex-wrap items-center gap-x-1 gap-y-0.5 text-footnote text-secondary mb-3">
-          {colorBank.recipe.menuPath.map((segment, idx) => (
-            <span key={idx} className="inline-flex items-center gap-1">
-              {idx > 0 && (
-                <span className="text-tertiary">
-                  <ChevronIcon />
-                </span>
-              )}
-              <span>{segment}</span>
-            </span>
-          ))}
-        </div>
         <div className="rounded-card bg-card shadow-card divide-y divide-separator">
           {PP_FIELDS.map((field) => {
             const value = preset.pp[field.key];

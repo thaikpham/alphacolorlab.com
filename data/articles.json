@@ -12753,7 +12753,7 @@
     "archetype": "setup-guide",
     "read": "11 phút đọc",
     "title": "Menu máy ảnh tối ưu cho người mới sử dụng máy ảnh",
-    "dek": "Đặt menu cho ZV-E10, A6400 và A7C II theo bốn chương: phơi sáng, lấy nét, màu và da, màn hình, kèm đường dẫn MENU hoặc nút bấm cho từng bước.",
+    "dek": "Đặt menu cho ZV-E10, A6400, A7C II, A6700 và A7 V theo bốn chương: phơi sáng, lấy nét, màu và da, màn hình, kèm đường dẫn MENU cho từng bước.",
     "variants": [
       {
         "id": "legacy",
@@ -13232,22 +13232,58 @@
       },
       {
         "id": "new-gen",
-        "label": "New-gen Menu · A7C II",
+        "label": "New-gen Menu · A7C II, A6700, A7 V",
         "models": [
-          "a7c2"
+          "a7c2",
+          "a6700",
+          "a7v"
         ],
         "blocks": [
           {
             "t": "tldr",
             "items": [
-              "Bài này đặt 18 mục menu cho [[A7C II]], chia thành bốn chương: phơi sáng, lấy nét, màu và da, màn hình.",
-              "Bước 1 dùng vòng chế độ, không có đường dẫn MENU. Bước 6 và 7 chỉ có trên ZV-E10 và A6400, nên bỏ qua.",
-              "Bảng cuối bài liệt kê giá trị của cả 18 bước để bạn đối chiếu với máy."
+              "Bài này đặt menu cho [[A7C II]], [[A6700]] và [[A7 V]], chia thành bốn chương: phơi sáng, lấy nét, màu và da, màn hình.",
+              "Ba máy dùng chung đường dẫn MENU. Màn trập trước điện tử, Pre-AF và cách bù sáng thì khác nhau giữa các máy.",
+              "Bảng cuối bài liệt kê giá trị của từng bước để bạn đối chiếu với máy."
             ]
           },
           {
             "t": "p",
-            "text": "Cài tay là đặt các mục menu bằng tay để máy chụp đúng ý bạn ngay từ đầu. Mỗi chương có một bảng gồm tên trên máy, giá trị và đường dẫn MENU, rồi ghi chú cho từng bước. Bảng tóm tắt ở cuối liệt kê giá trị của cả 18 bước."
+            "text": "Cài tay là đặt các mục menu bằng tay để máy chụp đúng ý bạn ngay từ đầu. Mỗi chương có một bảng gồm tên trên máy, giá trị và đường dẫn MENU, rồi ghi chú cho từng bước. Bảng tóm tắt ở cuối liệt kê giá trị của từng bước."
+          },
+          {
+            "t": "p",
+            "text": "Các bước dưới đây dùng chung cho ba máy, trừ ba chỗ trong bảng này. Máy menu mới khác, như A7 IV hay ZV-E1, có cùng kiểu menu nhưng trang chưa đối chiếu từng mục, nên vài mục có thể khác tên."
+          },
+          {
+            "t": "table",
+            "head": [
+              "Mục",
+              "A7C II",
+              "A6700",
+              "A7 V"
+            ],
+            "rows": [
+              [
+                "6. Màn trập trước điện tử",
+                "Không có mục này",
+                "Có",
+                "Có"
+              ],
+              [
+                "7. Bù sáng",
+                "Xoay vòng xoay sau R",
+                "Nhấn phía bù sáng trên bánh xe điều khiển rồi xoay",
+                "Mở khóa vòng xoay sau R rồi xoay"
+              ],
+              [
+                "8. Pre-AF",
+                "Có",
+                "Có",
+                "Không có mục này"
+              ]
+            ],
+            "caption": "Ba chỗ khác nhau giữa A7C II, A6700 và A7 V"
           },
           {
             "t": "h",
@@ -13305,13 +13341,19 @@
                 "Exp.comp.set: Ambient&flash",
                 "Môi trường & flash",
                 "MENU → Phơi sáng/màu → Đèn flash → Cài đặt bù sáng"
+              ],
+              [
+                "6. Màn trập trước điện tử (A6700, A7 V)",
+                "e-Front Curtain Shut.: On",
+                "Bật",
+                "MENU → Chụp → Shutter/Silent → Màn trập trước điện tử"
               ]
             ],
-            "caption": "Năm bước của chương Phơi sáng"
+            "caption": "Các bước của chương Phơi sáng"
           },
           {
             "t": "p",
-            "text": "**Chế độ chụp:** A7C II: gạt vòng Ảnh tĩnh/Phim/S&Q về ảnh tĩnh, rồi xoay vòng chế độ sang A."
+            "text": "**Chế độ chụp:** Gạt vòng Ảnh tĩnh/Phim/S&Q về ảnh tĩnh, rồi xoay vòng chế độ sang A. Trên A7 V, giữ nút mở khóa ở phía trước vòng khi gạt."
           },
           {
             "t": "p",
@@ -13319,7 +13361,7 @@
           },
           {
             "t": "p",
-            "text": "**Chế độ flash:** Đồng bộ sau: flash nháy ngay trước khi kết thúc phơi sáng, nên vệt chuyển động trông tự nhiên. A7C II không có flash tích hợp: cài đặt này dùng với flash ngoài gắn trên giày Multi Interface."
+            "text": "**Chế độ flash:** Đồng bộ sau: flash nháy ngay trước khi kết thúc phơi sáng, nên vệt chuyển động trông tự nhiên. Ba máy đều không có flash tích hợp: cài đặt này dùng với flash ngoài gắn trên giày Multi Interface."
           },
           {
             "t": "p",
@@ -13327,7 +13369,11 @@
           },
           {
             "t": "p",
-            "text": "Bước 6 và bước 7 bỏ qua trên A7C II. A7C II không có mục Màn trập trước điện tử, vì Loại màn trập chỉ có Màn trập cơ và Màn trập điện tử. A7C II đã gán bù sáng cho vòng xoay sau R từ đầu, không cần cài."
+            "text": "**Màn trập trước điện tử:** Trên A6700 và A7 V, mục này rút ngắn độ trễ từ lúc nhấn nút chụp đến lúc màn trập mở. Đặt Tắt khi dùng ống kính hãng khác, hoặc khi vùng bokeh bị cắt ở tốc độ cao với ống kính khẩu lớn. A7C II không có mục này, vì Loại màn trập chỉ có Màn trập cơ và Màn trập điện tử."
+          },
+          {
+            "t": "p",
+            "text": "**Bù sáng:** Bước 7 không cần cài. A7C II và A7 V đã gán bù sáng cho vòng xoay sau R. Trên A7 V, nhấn nút khóa giữa vòng cho nút nổi lên rồi mới xoay được. A6700 bù sáng bằng bánh xe điều khiển: nhấn phía bù sáng rồi xoay."
           },
           {
             "t": "h",
@@ -13365,7 +13411,7 @@
             ],
             "rows": [
               [
-                "8. Pre-AF",
+                "8. Pre-AF (A7C II, A6700)",
                 "Pre-AF (still image): On",
                 "Bật",
                 "MENU → Lấy nét → AF/MF → Pre-AF"
@@ -13399,7 +13445,7 @@
           },
           {
             "t": "p",
-            "text": "**Pre-AF:** Máy lấy nét sẵn trước khi bạn nhấn nửa nút chụp, nên bắt nét nhanh hơn. Chỉ có khi gắn ống kính ngàm E."
+            "text": "**Pre-AF:** Máy lấy nét sẵn trước khi bạn nhấn nửa nút chụp, nên bắt nét nhanh hơn. Chỉ có khi gắn ống kính ngàm E. A7 V không có mục này."
           },
           {
             "t": "p",
@@ -13411,11 +13457,11 @@
           },
           {
             "t": "p",
-            "text": "**Tách lấy nét khỏi nút chụp (tùy chọn):** A7C II có sẵn nút AF-ON: chỉ cần tắt AF khi chụp, rồi giữ AF-ON bằng ngón cái để lấy nét."
+            "text": "**Tách lấy nét khỏi nút chụp (tùy chọn):** Cả ba máy có sẵn nút AF-ON: chỉ cần tắt AF khi chụp, rồi giữ AF-ON bằng ngón cái để lấy nét."
           },
           {
             "t": "p",
-            "text": "**SteadyShot:** A7C II có chống rung trên thân. Gắn ống có công tắc SteadyShot thì chỉ đổi được bằng công tắc trên ống. Sony khuyên tắt khi dùng chân máy."
+            "text": "**SteadyShot:** Cả ba máy có chống rung trên thân. Gắn ống có công tắc SteadyShot thì chỉ đổi được bằng công tắc trên ống. Sony khuyên tắt khi dùng chân máy."
           },
           {
             "t": "h",
@@ -13477,11 +13523,11 @@
           },
           {
             "t": "p",
-            "text": "Trang này chỉnh màu hoàn toàn bằng Picture Profile. A7C II áp Picture Profile cho cả ảnh tĩnh và phim: chọn PP1, nhấn cạnh phải bánh xe điều khiển để vào từng mục."
+            "text": "Trang này chỉnh màu hoàn toàn bằng Picture Profile. Cả ba máy áp Picture Profile cho ảnh tĩnh và phim: chọn PP1, nhấn cạnh phải bánh xe điều khiển để vào từng mục."
           },
           {
             "t": "p",
-            "text": "**Làm mịn da:** Không áp dụng cho file RAW, không hoạt động khi dùng Zoom số. A7C II: áp dụng cả khi quay phim."
+            "text": "**Làm mịn da:** Áp dụng cả khi quay phim. Không áp dụng cho file RAW, không hoạt động khi dùng Zoom số lúc chụp ảnh."
           },
           {
             "t": "p",
@@ -13557,7 +13603,7 @@
           },
           {
             "t": "p",
-            "text": "Bảng dưới đây liệt kê giá trị của 18 bước. Bước 6 và bước 7 không có trên A7C II, nên không nằm trong bảng."
+            "text": "Bảng dưới đây liệt kê giá trị của từng bước. Bước 6 chỉ có trên A6700 và A7 V, bước 8 chỉ có trên A7C II và A6700. Bước 7 không cần cài."
           },
           {
             "t": "table",
@@ -13587,7 +13633,11 @@
                 "Môi trường & flash"
               ],
               [
-                "8. Pre-AF",
+                "6. Màn trập trước điện tử (A6700, A7 V)",
+                "Bật"
+              ],
+              [
+                "8. Pre-AF (A7C II, A6700)",
                 "Bật"
               ],
               [
@@ -13639,30 +13689,30 @@
                 "Bật hiệu ứng cài đặt"
               ]
             ],
-            "caption": "Giá trị của 18 bước trên A7C II"
+            "caption": "Giá trị của từng bước trên A7C II, A6700 và A7 V"
           },
           {
             "t": "faq",
             "items": [
               {
-                "q": "Vì sao bước 1 không có đường dẫn MENU trên A7C II?",
-                "a": "Chế độ chụp trên A7C II đặt bằng vòng chế độ trên thân máy. Trước khi xoay vòng sang A, bạn gạt vòng Ảnh tĩnh/Phim/S&Q về ảnh tĩnh. Trên ZV-E10 và A6400, bước này nằm trong MENU → Cài đặt máy ảnh1 → Chế độ chụp."
+                "q": "Vì sao bước 1 không có đường dẫn MENU trên máy menu mới?",
+                "a": "A7C II, A6700 và A7 V đặt chế độ chụp bằng vòng chế độ trên thân máy. Trước khi xoay vòng sang A, bạn gạt vòng Ảnh tĩnh/Phim/S&Q về ảnh tĩnh. Trên ZV-E10, bước này nằm trong MENU → Cài đặt máy ảnh1 → Chế độ chụp."
               },
               {
-                "q": "Vì sao bài này không có bước Màn trập trước điện tử?",
-                "a": "A7C II không có mục Màn trập trước điện tử, vì Loại màn trập chỉ có Màn trập cơ và Màn trập điện tử. Bước bù sáng bằng vòng xoay cũng không cần cài, vì A7C II đã gán bù sáng cho vòng xoay sau R từ đầu. Hai bước này chỉ có trên ZV-E10 và A6400."
+                "q": "Máy của tôi có mục Màn trập trước điện tử không?",
+                "a": "A6700 và A7 V có mục này ở MENU → Chụp → Shutter/Silent, đặt Bật. A7C II không có, vì Loại màn trập chỉ có Màn trập cơ và Màn trập điện tử. Dùng ống kính hãng khác thì đặt mục này về Tắt để ảnh không bị sáng tối không đều."
               },
               {
-                "q": "Làm sao tách lấy nét khỏi nút chụp trên A7C II?",
-                "a": "Đặt AF khi chụp trong MENU → Lấy nét → AF/MF về Tắt. A7C II có sẵn nút AF-ON, nên sau đó bạn chỉ cần giữ AF-ON bằng ngón cái để lấy nét. Đây là bước tùy chọn trong bài."
+                "q": "Làm sao tách lấy nét khỏi nút chụp trên máy menu mới?",
+                "a": "Đặt AF khi chụp trong MENU → Lấy nét → AF/MF về Tắt. A7C II, A6700 và A7 V có sẵn nút AF-ON, nên sau đó bạn chỉ cần giữ AF-ON bằng ngón cái để lấy nét. Đây là bước tùy chọn trong bài."
               },
               {
-                "q": "Vì sao cần flash ngoài để dùng Đồng bộ sau trên A7C II?",
-                "a": "A7C II không có flash tích hợp, nên cài đặt Đồng bộ sau dùng với flash ngoài gắn trên giày Multi Interface. Đồng bộ sau làm flash nháy ngay trước khi kết thúc phơi sáng, nên vệt chuyển động trông tự nhiên. Chế độ flash nằm trong MENU → Phơi sáng/màu → Đèn flash."
+                "q": "Vì sao cần flash ngoài để dùng Đồng bộ sau?",
+                "a": "A7C II, A6700 và A7 V không có flash tích hợp, nên cài đặt Đồng bộ sau dùng với flash ngoài gắn trên giày Multi Interface. Đồng bộ sau làm flash nháy ngay trước khi kết thúc phơi sáng, nên vệt chuyển động trông tự nhiên. Chế độ flash nằm trong MENU → Phơi sáng/màu → Đèn flash."
               },
               {
-                "q": "Làm mịn da có áp dụng khi quay phim trên A7C II không?",
-                "a": "Có. Trên A7C II, Làm mịn da áp dụng cả khi quay phim, với mức Trung bình đặt trong Phơi sáng/màu, Màu/tông màu. Mục này không áp dụng cho file RAW và không hoạt động khi dùng Zoom số. Nếu muốn đổi mức, chỉnh ở bước 15 của bài."
+                "q": "Làm mịn da có áp dụng khi quay phim không?",
+                "a": "Có. Trên A7C II, A6700 và A7 V, Làm mịn da áp dụng cả khi quay phim, với mức Trung bình đặt trong Phơi sáng/màu, Màu/tông màu. Mục này không áp dụng cho file RAW và không hoạt động khi dùng Zoom số lúc chụp ảnh. Nếu muốn đổi mức, chỉnh ở bước 15 của bài."
               }
             ]
           }
@@ -13873,14 +13923,92 @@
           "title": "ILCE-7CM2 | Help Guide | Monitor Brightness",
           "publisher": "Sony",
           "checkedAt": "2026-11-11"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2320/v1/en/contents/0302B_aperture_priority.html",
+          "title": "ILCE-6700 | Help Guide | Aperture Priority",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2320/v1/en/contents/0414_electronic_front_curtain.html",
+          "title": "ILCE-6700 | Help Guide | e-Front Curtain Shut.",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2320/v1/en/contents/0406B_exposure_compensation.html",
+          "title": "ILCE-6700 | Help Guide | Exposure Comp.",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2320/v1/en/contents/0405C_autofocus_area.html",
+          "title": "ILCE-6700 | Help Guide | Focus Area",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2320/v1/en/contents/0412D_picture_profile.html",
+          "title": "ILCE-6700 | Help Guide | Picture Profile",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2320/v1/en/contents/202h_softskin_effect.html",
+          "title": "ILCE-6700 | Help Guide | Soft Skin Effect",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/0302B_aperture_priority.html",
+          "title": "ILCE-7M5 | Help Guide | Aperture Priority",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/0414_electronic_front_curtain.html",
+          "title": "ILCE-7M5 | Help Guide | e-Front Curtain Shut.",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/0406B_exposure_compensation.html",
+          "title": "ILCE-7M5 | Help Guide | Exposure Comp.",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/0405C_autofocus_area.html",
+          "title": "ILCE-7M5 | Help Guide | Focus Area",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/0412D_picture_profile.html",
+          "title": "ILCE-7M5 | Help Guide | Picture Profile",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/202h_softskin_effect.html",
+          "title": "ILCE-7M5 | Help Guide | Soft Skin Effect",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
+        },
+        {
+          "url": "https://helpguide.sony.net/ilc/2320/v1/en/contents/0405_pre_af.html",
+          "title": "ILCE-6700 | Help Guide | Pre-AF",
+          "publisher": "Sony",
+          "checkedAt": "2026-12-28"
         }
       ],
       "authorName": null,
-      "reviewedAt": "2026-11-19",
+      "reviewedAt": "2026-12-28",
       "section": null,
       "order": null
     },
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-28",
     "category": "ky-nang"
   },
   {

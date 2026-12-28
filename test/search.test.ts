@@ -4,12 +4,15 @@ import { searchIndex } from '../lib/search.ts'
 import { buildIndex } from '../lib/searchIndex.ts'
 import { fold } from '../lib/wikilinks.ts'
 import { synonymGroups } from '../lib/searchSynonyms.ts'
+import { existsSync, readFileSync } from 'node:fs'
+import { search } from '../app/content.ts'
+import { listedSets, validatePresetSets } from '../lib/presetSets.ts'
 
 const index = buildIndex()
 
 test('buildIndex returns all categories', () => {
   const kinds = new Set(index.map((i) => i.kind))
-  assert.deepEqual(kinds, new Set(['note', 'article', 'product', 'recipe', 'menu']))
+  assert.deepEqual(kinds, new Set(['note', 'article', 'product', 'recipe', 'menu', 'tool']))
   assert(index.length > 0, 'index should not be empty')
 })
 
@@ -40,7 +43,7 @@ test('every href is unique and valid', () => {
   for (const item of index) {
     assert(!hrefs.has(item.href), `duplicate href: ${item.href}`)
     assert(
-      item.href.startsWith('/wiki/') || item.href.startsWith('/blog/') || item.href.startsWith('/colors/') || item.href.startsWith('/#'),
+      item.kind === 'tool' || item.href.startsWith('/wiki/') || item.href.startsWith('/blog/') || item.href.startsWith('/colors/') || item.href.startsWith('/#'),
       `invalid href: ${item.href}`
     )
     hrefs.add(item.href)
@@ -135,5 +138,20 @@ test('article topic label is searchable: quay phim, video, quay video find every
   for (const q of ['quay phim', 'video', 'quay video']) {
     const hrefs = searchIndex(index, q).map((r) => r.href)
     for (const href of videoHrefs) assert.ok(hrefs.includes(href), `"${q}" should find ${href}`)
+  }
+})
+
+test('every tool page in search exists, and every shared M1–M4 set is one', () => {
+  const tools = index.filter((i) => i.kind === 'tool').map((i) => i.href)
+  for (const p of search.pages) assert.ok(existsSync(`app${p.href}/page.tsx`) || existsSync(`app${p.href}/(split)/page.tsx`), p.href)
+  for (const s of listedSets(validatePresetSets(JSON.parse(readFileSync('data/preset-sets.json', 'utf8'))))) assert.ok(tools.includes(`/bo-m1-m4/${s.id}`), s.id)
+})
+
+test('everyday phrases belong to a page that is in the index', () => {
+  const phrases = JSON.parse(readFileSync('data/search-phrases.json', 'utf8')) as Record<string, string[]>
+  const hrefs = new Set(index.map((i) => i.href))
+  for (const [href, list] of Object.entries(phrases)) {
+    assert.ok(hrefs.has(href), href)
+    assert.ok(list.length > 0 && new Set(list).size === list.length, href)
   }
 })
