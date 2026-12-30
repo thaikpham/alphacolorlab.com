@@ -3,7 +3,7 @@
 // Bảng tham số giải mã. Chỉ dùng trong AdminDecode (sau cổng /admin/decode).
 // Nhận rows và summaries qua props (dữ liệu do trang /admin/decode tính trên server), không đọc lib/decode lúc chạy.
 import { Fragment, useState } from "react";
-import { cameraModels, codecSettingLabels, decodeConsole } from "@/app/content";
+import { datModels, codecSettingLabels, decodeConsole } from "@/app/content";
 import type { TableCell, TableRow } from "@/lib/decode/table";
 import { ROUNDS_CAP } from "@/lib/decode/cap";
 import { groupDecodeRows } from "@/lib/decode/groups";
@@ -81,7 +81,7 @@ function RowDetail({
   return (
     <div className="space-y-3 pb-3">
       <div className="grid gap-4 md:grid-cols-3">
-        {cameraModels.map((c) => {
+        {datModels.map((c) => {
           const cell = row.cells[c.id];
           return (
             <div key={c.id} className="min-w-0 space-y-2">
@@ -175,7 +175,7 @@ export function DecodeTable({
             </button>
             <span id={hintId} hidden>{t.detailsOf(rowLabel(row))}</span>
           </th>
-          {cameraModels.map((c) => (
+          {datModels.map((c) => (
             <td key={c.id} className="px-1 py-1 text-center align-middle">
               <CellBadge cell={row.cells[c.id]} name={rowLabel(row)} camera={c.name} />
             </td>
@@ -196,7 +196,7 @@ export function DecodeTable({
     <section aria-labelledby="decode-table" className="rounded-card bg-card p-4 shadow-card sm:p-5">
       <h2 id="decode-table" className="text-subhead font-semibold">{t.title}</h2>
       <ul className="mt-3 divide-y divide-separator">
-        {cameraModels.map((c) => {
+        {datModels.map((c) => {
           const s = summaries[c.id];
           return (
             <li key={c.id} aria-current={c.id === current ? "true" : undefined} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3">
@@ -241,7 +241,7 @@ export function DecodeTable({
           <thead>
             <tr className="text-secondary">
               <th scope="col" className="py-2 pr-2 text-left font-medium">{t.setting}</th>
-              {cameraModels.map((c) => (
+              {datModels.map((c) => (
                 <th
                   key={c.id}
                   scope="col"

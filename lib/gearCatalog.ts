@@ -1,4 +1,5 @@
 import { fold } from "./fold.ts";
+import { cameraModels } from "../app/content.ts";
 import products from "../data/products.json" with { type: "json" };
 import accessories from "../data/accessories.json" with { type: "json" };
 
@@ -19,7 +20,7 @@ export interface Catalog {
   acc: Item[];
 }
 
-const GUIDE_SLUGS = ["zv-e10", "a6400", "a7c-ii"];
+const GUIDE_SLUGS: string[] = cameraModels.map((m) => m.slug);
 
 export function gearCatalog(): Catalog {
   const cameras = products.filter((p) => p.kind === "camera");

@@ -1,7 +1,7 @@
 // Tra tên menu Anh–Việt (/blog/ten-menu). Dữ liệu ở data/menu-names.json: mỗi mục có tên tiếng Anh đúng chữ trong Help Guide của Sony,
 // tên tiếng Việt theo bộ thuật ngữ Alphaskill, bài menu của trang hoặc tên chủ dự án gửi, một câu giải thích, bài liên quan (href, nếu có) và trang Help Guide theo từng máy (guide).
 import data from '../data/menu-names.json' with { type: 'json' }
-import { cameraModels } from '../app/content.ts'
+import { blog, cameraModels } from '../app/content.ts'
 import { list } from './blog.ts'
 import { entryHref, knowledge } from './wiki.ts'
 
@@ -15,10 +15,11 @@ export const menuGroups = (): MenuGroup[] => data
 
 export const menuNames = (): MenuName[] => menuGroups().flatMap((g) => g.items)
 
-/** Tên các máy có mục này; rỗng khi cả ba máy đều có. */
+/** Mục này có trên máy nào: rỗng khi mọi máy đều có, thiếu ở một hoặc hai máy thì ghi máy thiếu cho ngắn. */
 export function onlyOn(m: MenuName): string {
   const on = cameraModels.filter((c) => m.guide[c.id])
-  return on.length === cameraModels.length ? '' : on.map((c) => c.name).join(', ')
+  const off = cameraModels.filter((c) => !m.guide[c.id])
+  return !off.length ? '' : off.length < on.length ? blog.menuNames.missing(off.map((c) => c.name).join(', ')) : on.map((c) => c.name).join(', ')
 }
 
 /** Link Help Guide của một mục, theo từng máy. */

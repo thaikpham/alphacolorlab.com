@@ -8,6 +8,7 @@ import { isAdvice } from "@/lib/advisor/advice";
 import type { CameraFacts } from "@/lib/advisor/fit";
 import { fromHash, photoOf, pickOption, questionsFor, relevant, type AdvisorRequest, type Answers, type Owned, type Question } from "@/lib/advisor/questions";
 import { readDraft, saveAdvice, saveDraft, useSavedAdvice, type Saved } from "@/lib/advisor/store";
+import { track } from "@/lib/stats";
 import { useGear } from "@/lib/gear";
 import { AdvisorLineup, useLineup } from "./AdvisorLineup";
 import { AdvisorResult, type LinkTitles } from "./AdvisorResult";
@@ -58,7 +59,10 @@ export function Advisor({ titles, pool, lenses, priceDate }: { titles: LinkTitle
       if (isAdvice(end.advice)) {
         const result = { advice: end.advice, request: req };
         setShared(link ? result : null);
-        if (!link) saveAdvice(result);
+        if (!link) {
+          saveAdvice(result);
+          track({ e: "advice", h: "advice" });
+        }
         setEditing(false);
         setFresh(false);
         saveDraft(null);

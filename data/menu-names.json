@@ -11,7 +11,9 @@
         "href": "/blog/kien-thuc/che-do-chup-p-a-s-m",
         "guide": {
           "zve10": "contents/TP1000201559.html",
-          "a7c2": "contents/221h_shootingmode_sq_tl_modedial.html"
+          "a7c2": "contents/221h_shootingmode_sq_tl_modedial.html",
+          "a6700": "contents/221h_shootingmode_sq_tl_modedial.html",
+          "a7v": "contents/221h_shootingmode_sq_tl_modedial.html"
         }
       },
       {
@@ -23,7 +25,9 @@
         "guide": {
           "zve10": "contents/TP0001116932.html",
           "a6400": "contents/TP0002241165.html",
-          "a7c2": "contents/0301B_shooting_still_images.html"
+          "a7c2": "contents/0301B_shooting_still_images.html",
+          "a6700": "contents/0301B_shooting_still_images.html",
+          "a7v": "contents/0301B_shooting_still_images.html"
         }
       },
       {
@@ -35,7 +39,9 @@
         "guide": {
           "zve10": "contents/TP0001140411.html",
           "a6400": "contents/TP0002264642.html",
-          "a7c2": "contents/0302B_program_auto.html"
+          "a7c2": "contents/0302B_program_auto.html",
+          "a6700": "contents/0302B_program_auto.html",
+          "a7v": "contents/0302B_program_auto.html"
         }
       },
       {
@@ -47,7 +53,9 @@
         "guide": {
           "zve10": "contents/TP0001140414.html",
           "a6400": "contents/TP0002264645.html",
-          "a7c2": "contents/0302B_aperture_priority.html"
+          "a7c2": "contents/0302B_aperture_priority.html",
+          "a6700": "contents/0302B_aperture_priority.html",
+          "a7v": "contents/0302B_aperture_priority.html"
         }
       },
       {
@@ -59,7 +67,9 @@
         "guide": {
           "zve10": "contents/TP0001116938.html",
           "a6400": "contents/TP0002241171.html",
-          "a7c2": "contents/0302_shutter_priority.html"
+          "a7c2": "contents/0302_shutter_priority.html",
+          "a6700": "contents/0302_shutter_priority.html",
+          "a7v": "contents/0302_shutter_priority.html"
         }
       },
       {
@@ -71,7 +81,9 @@
         "guide": {
           "zve10": "contents/TP0001140415.html",
           "a6400": "contents/TP0002264646.html",
-          "a7c2": "contents/0302C_manual_exposure.html"
+          "a7c2": "contents/0302C_manual_exposure.html",
+          "a6700": "contents/0302C_manual_exposure.html",
+          "a7v": "contents/0302C_manual_exposure.html"
         }
       },
       {
@@ -82,7 +94,8 @@
         "guide": {
           "zve10": "contents/TP0001140413.html",
           "a6400": "contents/TP0002264644.html",
-          "a7c2": "contents/221h_scene_selection_modedial.html"
+          "a7c2": "contents/221h_scene_selection_modedial.html",
+          "a6700": "contents/221h_scene_selection_modedial.html"
         }
       },
       {
@@ -93,7 +106,9 @@
         "guide": {
           "zve10": "contents/TP0001140448.html",
           "a6400": "contents/TP0002264679.html",
-          "a7c2": "contents/0407C_drive_mode.html"
+          "a7c2": "contents/0407C_drive_mode.html",
+          "a6700": "contents/0407C_drive_mode.html",
+          "a7v": "contents/0407C_drive_mode.html"
         }
       },
       {
@@ -104,7 +119,9 @@
         "guide": {
           "zve10": "contents/TP0001140449.html",
           "a6400": "contents/TP0002264680.html",
-          "a7c2": "contents/0407C_drivemode_continuous.html"
+          "a7c2": "contents/0407C_drivemode_continuous.html",
+          "a6700": "contents/0407C_drivemode_continuous.html",
+          "a7v": "contents/0407C_drivemode_continuous.html"
         }
       },
       {
@@ -115,7 +132,9 @@
         "guide": {
           "zve10": "contents/TP0001116990.html",
           "a6400": "contents/TP0002241223.html",
-          "a7c2": "contents/211h_movie_selftimer.html"
+          "a7c2": "contents/211h_movie_selftimer.html",
+          "a6700": "contents/211h_movie_selftimer.html",
+          "a7v": "contents/211h_movie_selftimer.html"
         }
       },
       {
@@ -126,7 +145,9 @@
         "guide": {
           "zve10": "contents/TP0002053238.html",
           "a6400": "contents/TP0002280327.html",
-          "a7c2": "contents/0407P_interval_shoot_setting.html"
+          "a7c2": "contents/0407P_interval_shoot_setting.html",
+          "a6700": "contents/0407P_interval_shoot_setting.html",
+          "a7v": "contents/0407P_interval_shoot_setting.html"
         }
       },
       {
@@ -137,7 +158,9 @@
         "guide": {
           "zve10": "contents/TP0001116992.html",
           "a6400": "contents/TP0002241225.html",
-          "a7c2": "contents/0407_drivemode_cont_bracket.html"
+          "a7c2": "contents/0407_drivemode_cont_bracket.html",
+          "a6700": "contents/0407_drivemode_cont_bracket.html",
+          "a7v": "contents/0407_drivemode_cont_bracket.html"
         }
       },
       {
@@ -148,7 +171,9 @@
         "guide": {
           "zve10": "contents/TP0001140450.html",
           "a6400": "contents/TP0002264681.html",
-          "a7c2": "contents/0407_single_bracket.html"
+          "a7c2": "contents/0407_single_bracket.html",
+          "a6700": "contents/0407_single_bracket.html",
+          "a7v": "contents/0407_single_bracket.html"
         }
       },
       {
@@ -158,7 +183,9 @@
         "what": "Chụp một loạt ảnh, mỗi ảnh nét ở một khoảng cách, để ghép thành ảnh nét sâu.",
         "href": "/blog/chong-anh",
         "guide": {
-          "a7c2": "contents/211h_focus_bracket.html"
+          "a7c2": "contents/211h_focus_bracket.html",
+          "a6700": "contents/211h_focus_bracket.html",
+          "a7v": "contents/211h_focus_bracket.html"
         }
       },
       {
@@ -170,7 +197,9 @@
         "guide": {
           "zve10": "contents/TP0001552912.html",
           "a6400": "contents/TP0002279217.html",
-          "a7c2": "contents/0404M_file_format.html"
+          "a7c2": "contents/0404M_file_format.html",
+          "a6700": "contents/0404M_file_format.html",
+          "a7v": "contents/201h_file_format.html"
         }
       },
       {
@@ -180,7 +209,9 @@
         "what": "Chọn RAW không nén, nén không mất dữ liệu hoặc nén. File càng nén càng nhẹ.",
         "href": "/blog/kien-thuc/raw-jpeg-va-heif",
         "guide": {
-          "a7c2": "contents/0404I_raw_file_type.html"
+          "a7c2": "contents/0404I_raw_file_type.html",
+          "a6700": "contents/0404I_raw_file_type.html",
+          "a7v": "contents/251h_raw_file_type.html"
         }
       },
       {
@@ -191,7 +222,9 @@
         "guide": {
           "zve10": "contents/TP0001140431.html",
           "a6400": "contents/TP0002264662.html",
-          "a7c2": "contents/0404B_aspect_ratio.html"
+          "a7c2": "contents/0404B_aspect_ratio.html",
+          "a6700": "contents/0404B_aspect_ratio.html",
+          "a7v": "contents/0404B_aspect_ratio.html"
         }
       },
       {
@@ -201,8 +234,11 @@
         "what": "Mở màn trập bằng điện tử để rút ngắn độ trễ từ lúc bấm tới lúc chụp.",
         "guide": {
           "zve10": "contents/TP0001117042.html",
-          "a6400": "contents/TP0002241275.html"
-        }
+          "a6400": "contents/TP0002241275.html",
+          "a6700": "contents/0414_electronic_front_curtain.html",
+          "a7v": "contents/0414_electronic_front_curtain.html"
+        },
+        "also": "e-Front Curtain Shut."
       },
       {
         "id": "shutter-type",
@@ -211,7 +247,9 @@
         "what": "Chọn chụp bằng màn trập cơ hoặc màn trập điện tử.",
         "href": "/blog/chup-im-lang-va-soc-ngang-duoi-den",
         "guide": {
-          "a7c2": "contents/0414H_shutter_type.html"
+          "a7c2": "contents/0414H_shutter_type.html",
+          "a6700": "contents/0414H_shutter_type.html",
+          "a7v": "contents/0414H_shutter_type.html"
         }
       },
       {
@@ -224,7 +262,9 @@
         "guide": {
           "zve10": "contents/TP0001211759.html",
           "a6400": "contents/TP0002273510.html",
-          "a7c2": "contents/0414D_silent_mode_setting.html"
+          "a7c2": "contents/0414D_silent_mode_setting.html",
+          "a6700": "contents/0414D_silent_mode_setting.html",
+          "a7v": "contents/0414D_silent_mode_setting.html"
         }
       },
       {
@@ -235,7 +275,9 @@
         "guide": {
           "zve10": "contents/TP0001117041.html",
           "a6400": "contents/TP0002241274.html",
-          "a7c2": "contents/0414_release_without_lens.html"
+          "a7c2": "contents/0414_release_without_lens.html",
+          "a6700": "contents/0414_release_without_lens.html",
+          "a7v": "contents/0414_release_without_lens.html"
         }
       },
       {
@@ -247,7 +289,9 @@
         "guide": {
           "zve10": "contents/TP0002410458.html",
           "a6400": "contents/TP0002241265.html",
-          "a7c2": "contents/0414_long_exposure_nr.html"
+          "a7c2": "contents/0414_long_exposure_nr.html",
+          "a6700": "contents/0414_long_exposure_nr.html",
+          "a7v": "contents/0414_long_exposure_nr.html"
         }
       },
       {
@@ -259,7 +303,9 @@
         "guide": {
           "zve10": "contents/TP0001140474.html",
           "a6400": "contents/TP0002264705.html",
-          "a7c2": "contents/0414C_high_iso_nr.html"
+          "a7c2": "contents/0414C_high_iso_nr.html",
+          "a6700": "contents/0414C_high_iso_nr.html",
+          "a7v": "contents/0414C_high_iso_nr.html"
         }
       },
       {
@@ -271,7 +317,9 @@
         "guide": {
           "zve10": "contents/TP0001117031.html",
           "a6400": "contents/TP0002273522.html",
-          "a7c2": "contents/0414_still_image_steadyshot.html"
+          "a7c2": "contents/0414_still_image_steadyshot.html",
+          "a6700": "contents/0414_still_image_steadyshot.html",
+          "a7v": "contents/0414_still_image_steadyshot.html"
         }
       },
       {
@@ -283,7 +331,9 @@
         "guide": {
           "zve10": "contents/TP0001553083.html",
           "a6400": "contents/TP0002279238.html",
-          "a7c2": "contents/0414M_lens_comp.html"
+          "a7c2": "contents/0414M_lens_comp.html",
+          "a6700": "contents/0414M_lens_comp.html",
+          "a7v": "contents/0414M_lens_comp.html"
         }
       },
       {
@@ -296,7 +346,9 @@
         "guide": {
           "zve10": "contents/TP0001140419.html",
           "a6400": "contents/TP0002241178.html",
-          "a7c2": "contents/0401B_available_zoom.html"
+          "a7c2": "contents/0401B_available_zoom.html",
+          "a6700": "contents/0401B_available_zoom.html",
+          "a7v": "contents/0401B_available_zoom.html"
         }
       },
       {
@@ -309,7 +361,9 @@
         "guide": {
           "zve10": "contents/TP0001140475.html",
           "a6400": "contents/TP0002264706.html",
-          "a7c2": "contents/0414B_grid_line.html"
+          "a7c2": "contents/0414B_grid_line.html",
+          "a6700": "contents/0414B_grid_line.html",
+          "a7v": "contents/0414B_grid_line.html"
         }
       },
       {
@@ -321,7 +375,9 @@
         "guide": {
           "zve10": "contents/TP0001117038.html",
           "a6400": "contents/TP0002241271.html",
-          "a7c2": "contents/0414_live_view_disp_set.html"
+          "a7c2": "contents/0414_live_view_disp_set.html",
+          "a6700": "contents/0414_live_view_disp_set.html",
+          "a7v": "contents/0414_live_view_disp_set.html"
         }
       },
       {
@@ -332,7 +388,9 @@
         "guide": {
           "zve10": "contents/TP0001117037.html",
           "a6400": "contents/TP0002241270.html",
-          "a7c2": "contents/0414_auto_review.html"
+          "a7c2": "contents/0414_auto_review.html",
+          "a6700": "contents/0414_auto_review.html",
+          "a7v": "contents/0414_auto_review.html"
         }
       },
       {
@@ -344,7 +402,9 @@
         "guide": {
           "zve10": "contents/TP0001140476.html",
           "a6400": "contents/TP0002264707.html",
-          "a7c2": "contents/0414H_bright_monitoring.html"
+          "a7c2": "contents/0414H_bright_monitoring.html",
+          "a6700": "contents/0414H_bright_monitoring.html",
+          "a7v": "contents/0414H_bright_monitoring.html"
         }
       }
     ]
@@ -361,7 +421,9 @@
         "href": "/blog/kien-thuc/iso",
         "guide": {
           "a6400": "contents/TP0002280317.html",
-          "a7c2": "contents/0408P_iso_range_limit.html"
+          "a7c2": "contents/0408P_iso_range_limit.html",
+          "a6700": "contents/0408P_iso_range_limit.html",
+          "a7v": "contents/0408P_iso_range_limit.html"
         }
       },
       {
@@ -372,7 +434,9 @@
         "href": "/blog/iso-auto-min-ss",
         "guide": {
           "a6400": "contents/TP0002264687.html",
-          "a7c2": "contents/0408H_ISO_auto_minimun_SS.html"
+          "a7c2": "contents/0408H_ISO_auto_minimun_SS.html",
+          "a6700": "contents/0408H_ISO_auto_minimun_SS.html",
+          "a7v": "contents/0408H_ISO_auto_minimun_SS.html"
         }
       },
       {
@@ -384,7 +448,9 @@
         "guide": {
           "zve10": "contents/TP0001140445.html",
           "a6400": "contents/TP0002264676.html",
-          "a7c2": "contents/0406B_exposure_compensation.html"
+          "a7c2": "contents/0406B_exposure_compensation.html",
+          "a6700": "contents/0406B_exposure_compensation.html",
+          "a7v": "contents/0406B_exposure_compensation.html"
         }
       },
       {
@@ -396,7 +462,9 @@
         "guide": {
           "zve10": "contents/TP0001116985.html",
           "a6400": "contents/TP0002241218.html",
-          "a7c2": "contents/0406_exposure_step_value.html"
+          "a7c2": "contents/0406_exposure_step_value.html",
+          "a6700": "contents/0406_exposure_step_value.html",
+          "a7v": "contents/0406_exposure_step_value.html"
         }
       },
       {
@@ -408,7 +476,9 @@
         "guide": {
           "zve10": "contents/TP0001116982.html",
           "a6400": "contents/TP0002241215.html",
-          "a7c2": "contents/0406_exp_comp_set.html"
+          "a7c2": "contents/0406_exp_comp_set.html",
+          "a6700": "contents/0406_exp_comp_set.html",
+          "a7v": "contents/0406_exp_comp_set.html"
         }
       },
       {
@@ -431,7 +501,9 @@
         "guide": {
           "zve10": "contents/TP0001116979.html",
           "a6400": "contents/TP0002241212.html",
-          "a7c2": "contents/0406_metering_mode.html"
+          "a7c2": "contents/0406_metering_mode.html",
+          "a6700": "contents/0406_metering_mode.html",
+          "a7v": "contents/0406_metering_mode.html"
         }
       },
       {
@@ -443,7 +515,9 @@
         "guide": {
           "zve10": "contents/TP0001116979.html",
           "a6400": "contents/TP0002241212.html",
-          "a7c2": "contents/0406_metering_mode.html"
+          "a7c2": "contents/0406_metering_mode.html",
+          "a6700": "contents/0406_metering_mode.html",
+          "a7v": "contents/0406_metering_mode.html"
         }
       },
       {
@@ -455,7 +529,9 @@
         "guide": {
           "zve10": "contents/TP0001116979.html",
           "a6400": "contents/TP0002241212.html",
-          "a7c2": "contents/0406_metering_mode.html"
+          "a7c2": "contents/0406_metering_mode.html",
+          "a6700": "contents/0406_metering_mode.html",
+          "a7v": "contents/0406_metering_mode.html"
         }
       },
       {
@@ -467,7 +543,9 @@
         "guide": {
           "zve10": "contents/TP0001116979.html",
           "a6400": "contents/TP0002241212.html",
-          "a7c2": "contents/0406_metering_mode.html"
+          "a7c2": "contents/0406_metering_mode.html",
+          "a6700": "contents/0406_metering_mode.html",
+          "a7v": "contents/0406_metering_mode.html"
         }
       },
       {
@@ -479,7 +557,9 @@
         "guide": {
           "zve10": "contents/TP0001552914.html",
           "a6400": "contents/TP0002279219.html",
-          "a7c2": "contents/0406M_face_prty_in_mlti_mtr.html"
+          "a7c2": "contents/0406M_face_prty_in_mlti_mtr.html",
+          "a6700": "contents/0406M_face_prty_in_mlti_mtr.html",
+          "a7v": "contents/0406M_face_prty_in_mlti_mtr.html"
         }
       },
       {
@@ -490,7 +570,9 @@
         "href": "/blog/chon-metering-mode",
         "guide": {
           "a6400": "contents/TP0002273498.html",
-          "a7c2": "contents/0406L_spotmetering_link_focus_point.html"
+          "a7c2": "contents/0406L_spotmetering_link_focus_point.html",
+          "a6700": "contents/0406L_spotmetering_link_focus_point.html",
+          "a7v": "contents/0406L_spotmetering_link_focus_point.html"
         }
       },
       {
@@ -502,7 +584,9 @@
         "guide": {
           "zve10": "contents/TP0001140424.html",
           "a6400": "contents/TP0002264655.html",
-          "a7c2": "contents/0402B_flash_mode.html"
+          "a7c2": "contents/0402B_flash_mode.html",
+          "a6700": "contents/0402B_flash_mode.html",
+          "a7v": "contents/0402B_flash_mode.html"
         }
       },
       {
@@ -514,7 +598,9 @@
         "guide": {
           "zve10": "contents/TP0001140424.html",
           "a6400": "contents/TP0002264655.html",
-          "a7c2": "contents/0402B_flash_mode.html"
+          "a7c2": "contents/0402B_flash_mode.html",
+          "a6700": "contents/0402B_flash_mode.html",
+          "a7v": "contents/0402B_flash_mode.html"
         }
       },
       {
@@ -526,7 +612,9 @@
         "guide": {
           "zve10": "contents/TP0001140424.html",
           "a6400": "contents/TP0002264655.html",
-          "a7c2": "contents/0402B_flash_mode.html"
+          "a7c2": "contents/0402B_flash_mode.html",
+          "a6700": "contents/0402B_flash_mode.html",
+          "a7v": "contents/0402B_flash_mode.html"
         }
       },
       {
@@ -538,7 +626,9 @@
         "guide": {
           "zve10": "contents/TP0001140424.html",
           "a6400": "contents/TP0002264655.html",
-          "a7c2": "contents/0402B_flash_mode.html"
+          "a7c2": "contents/0402B_flash_mode.html",
+          "a6700": "contents/0402B_flash_mode.html",
+          "a7v": "contents/0402B_flash_mode.html"
         }
       },
       {
@@ -550,7 +640,9 @@
         "guide": {
           "zve10": "contents/TP0001140425.html",
           "a6400": "contents/TP0002264656.html",
-          "a7c2": "contents/0402B_flash_comp.html"
+          "a7c2": "contents/0402B_flash_comp.html",
+          "a6700": "contents/0402B_flash_comp.html",
+          "a7v": "contents/0402B_flash_comp.html"
         }
       },
       {
@@ -561,7 +653,9 @@
         "guide": {
           "zve10": "contents/TP0001211781.html",
           "a6400": "contents/TP0002273531.html",
-          "a7c2": "contents/0402D_fel_lock.html"
+          "a7c2": "contents/0402D_fel_lock.html",
+          "a6700": "contents/0402D_fel_lock.html",
+          "a7v": "contents/0402D_fel_lock.html"
         }
       },
       {
@@ -571,7 +665,9 @@
         "what": "Đèn nháy trước vài lần để mắt người trong ảnh bớt bị đỏ.",
         "guide": {
           "a6400": "contents/TP0002241262.html",
-          "a7c2": "contents/0414_red_eye_reduction.html"
+          "a7c2": "contents/0414_red_eye_reduction.html",
+          "a6700": "contents/0414_red_eye_reduction.html",
+          "a7v": "contents/0414_red_eye_reduction.html"
         }
       },
       {
@@ -583,7 +679,9 @@
         "guide": {
           "zve10": "contents/TP0001140459.html",
           "a6400": "contents/TP0002264690.html",
-          "a7c2": "contents/0410C_white_balance.html"
+          "a7c2": "contents/0410C_white_balance.html",
+          "a6700": "contents/0410C_white_balance.html",
+          "a7v": "contents/0410C_white_balance.html"
         }
       },
       {
@@ -595,7 +693,9 @@
         "guide": {
           "zve10": "contents/TP0001211740.html",
           "a6400": "contents/TP0002273491.html",
-          "a7c2": "contents/0410L_auto_white_balance_priority.html"
+          "a7c2": "contents/0410L_auto_white_balance_priority.html",
+          "a6700": "contents/0410L_auto_white_balance_priority.html",
+          "a7v": "contents/0410L_auto_white_balance_priority.html"
         }
       },
       {
@@ -606,7 +706,9 @@
         "guide": {
           "zve10": "contents/TP0001117035.html",
           "a6400": "contents/TP0002241268.html",
-          "a7c2": "contents/0414_color_space.html"
+          "a7c2": "contents/0414_color_space.html",
+          "a6700": "contents/0414_color_space.html",
+          "a7v": "contents/0414_color_space.html"
         }
       },
       {
@@ -617,7 +719,9 @@
         "guide": {
           "zve10": "contents/TP0001140457.html",
           "a6400": "contents/TP0002264688.html",
-          "a7c2": "contents/0409B_d_range_optimizer.html"
+          "a7c2": "contents/0409B_d_range_optimizer.html",
+          "a6700": "contents/0409B_d_range_optimizer.html",
+          "a7v": "contents/0409B_d_range_optimizer.html"
         }
       },
       {
@@ -629,7 +733,9 @@
         "guide": {
           "zve10": "contents/TP0001211745.html",
           "a6400": "contents/TP0002273496.html",
-          "a7c2": "contents/0412D_picture_profile.html"
+          "a7c2": "contents/0412D_picture_profile.html",
+          "a6700": "contents/0412D_picture_profile.html",
+          "a7v": "contents/0412D_picture_profile.html"
         }
       },
       {
@@ -640,7 +746,9 @@
         "guide": {
           "zve10": "contents/TP1000201565.html",
           "a6400": "contents/TP0002241258.html",
-          "a7c2": "contents/202h_softskin_effect.html"
+          "a7c2": "contents/202h_softskin_effect.html",
+          "a6700": "contents/202h_softskin_effect.html",
+          "a7v": "contents/202h_softskin_effect.html"
         }
       },
       {
@@ -651,7 +759,9 @@
         "guide": {
           "zve10": "contents/TP0001552915.html",
           "a6400": "contents/TP0002279220.html",
-          "a7c2": "contents/0406M_zebra_display.html"
+          "a7c2": "contents/0406M_zebra_display.html",
+          "a6700": "contents/0406M_zebra_display.html",
+          "a7v": "contents/0406M_zebra_display.html"
         }
       },
       {
@@ -679,7 +789,9 @@
         "guide": {
           "zve10": "contents/TP0001211730.html",
           "a6400": "contents/TP0002273481.html",
-          "a7c2": "contents/0405C_focus_mode.html"
+          "a7c2": "contents/0405C_focus_mode.html",
+          "a6700": "contents/0405C_focus_mode.html",
+          "a7v": "contents/0405C_focus_mode.html"
         }
       },
       {
@@ -691,7 +803,9 @@
         "guide": {
           "zve10": "contents/TP0001140434.html",
           "a6400": "contents/TP0002264665.html",
-          "a7c2": "contents/0405C_autofocus_area.html"
+          "a7c2": "contents/0405C_autofocus_area.html",
+          "a6700": "contents/0405C_autofocus_area.html",
+          "a7v": "contents/0405C_autofocus_area.html"
         }
       },
       {
@@ -703,7 +817,9 @@
         "guide": {
           "zve10": "contents/TP0001140434.html",
           "a6400": "contents/TP0002264665.html",
-          "a7c2": "contents/0405C_autofocus_area.html"
+          "a7c2": "contents/0405C_autofocus_area.html",
+          "a6700": "contents/0405C_autofocus_area.html",
+          "a7v": "contents/0405C_autofocus_area.html"
         }
       },
       {
@@ -727,7 +843,9 @@
         "guide": {
           "zve10": "contents/TP0001140434.html",
           "a6400": "contents/TP0002264665.html",
-          "a7c2": "contents/0405C_autofocus_area.html"
+          "a7c2": "contents/0405C_autofocus_area.html",
+          "a6700": "contents/0405C_autofocus_area.html",
+          "a7v": "contents/0405C_autofocus_area.html"
         }
       },
       {
@@ -739,7 +857,9 @@
         "guide": {
           "zve10": "contents/TP0001140434.html",
           "a6400": "contents/TP0002264665.html",
-          "a7c2": "contents/0405C_autofocus_area.html"
+          "a7c2": "contents/0405C_autofocus_area.html",
+          "a6700": "contents/0405C_autofocus_area.html",
+          "a7v": "contents/0405C_autofocus_area.html"
         }
       },
       {
@@ -750,7 +870,9 @@
         "guide": {
           "zve10": "contents/TP0002053239.html",
           "a6400": "contents/TP0002280328.html",
-          "a7c2": "contents/0405P_focusarea_limit.html"
+          "a7c2": "contents/0405P_focusarea_limit.html",
+          "a6700": "contents/0405P_focusarea_limit.html",
+          "a7v": "contents/0405P_focusarea_limit.html"
         }
       },
       {
@@ -761,7 +883,8 @@
         "guide": {
           "zve10": "contents/TP0001140438.html",
           "a6400": "contents/TP0002264669.html",
-          "a7c2": "contents/0405_pre_af.html"
+          "a7c2": "contents/0405_pre_af.html",
+          "a6700": "contents/0405_pre_af.html"
         }
       },
       {
@@ -773,7 +896,9 @@
         "guide": {
           "zve10": "contents/TP0001116975.html",
           "a6400": "contents/TP0002241208.html",
-          "a7c2": "contents/0405_shutter_button_af.html"
+          "a7c2": "contents/0405_shutter_button_af.html",
+          "a6700": "contents/0405_shutter_button_af.html",
+          "a7v": "contents/0405_shutter_button_af.html"
         }
       },
       {
@@ -785,7 +910,9 @@
         "guide": {
           "zve10": "contents/TP0001116976.html",
           "a6400": "contents/TP0002241209.html",
-          "a7c2": "contents/0405_af_on.html"
+          "a7c2": "contents/0405_af_on.html",
+          "a6700": "contents/0405_af_on.html",
+          "a7v": "contents/0405_af_on.html"
         }
       },
       {
@@ -795,7 +922,9 @@
         "what": "Khi chụp chủ thể đứng yên, chọn chờ nét rồi mới chụp hay bấm là chụp ngay.",
         "guide": {
           "a6400": "contents/TP0002264674.html",
-          "a7c2": "contents/0405H_AF-S_priority_setup.html"
+          "a7c2": "contents/0405H_AF-S_priority_setup.html",
+          "a6700": "contents/0405H_AF-S_priority_setup.html",
+          "a7v": "contents/0405H_AF-S_priority_setup.html"
         }
       },
       {
@@ -805,7 +934,9 @@
         "what": "Khi chụp chủ thể di chuyển, chọn chờ nét rồi mới chụp hay bấm là chụp ngay.",
         "guide": {
           "a6400": "contents/TP0002264675.html",
-          "a7c2": "contents/0405H_AF-C_priority_setup.html"
+          "a7c2": "contents/0405H_AF-C_priority_setup.html",
+          "a6700": "contents/0405H_AF-C_priority_setup.html",
+          "a7v": "contents/0405H_AF-C_priority_setup.html"
         }
       },
       {
@@ -815,7 +946,9 @@
         "what": "Máy bật đèn chiếu vào chủ thể để lấy nét dễ hơn trong chỗ tối.",
         "guide": {
           "a6400": "contents/TP0002264670.html",
-          "a7c2": "contents/0405B_af_illuminator.html"
+          "a7c2": "contents/0405B_af_illuminator.html",
+          "a6700": "contents/0405B_af_illuminator.html",
+          "a7v": "contents/0405B_af_illuminator.html"
         }
       },
       {
@@ -827,7 +960,9 @@
         "guide": {
           "zve10": "contents/TP0002053240.html",
           "a6400": "contents/TP0002280329.html",
-          "a7c2": "contents/211h_right_left_eye_select.html"
+          "a7c2": "contents/211h_right_left_eye_select.html",
+          "a6700": "contents/211h_right_left_eye_select.html",
+          "a7v": "contents/211h_right_left_eye_select.html"
         }
       },
       {
@@ -837,7 +972,9 @@
         "what": "Chọn thứ máy tìm để lấy nét, ví dụ người hoặc động vật.",
         "href": "/blog/af-c-tracking-eye-af",
         "guide": {
-          "a7c2": "contents/211h_recognition_target.html"
+          "a7c2": "contents/211h_recognition_target.html",
+          "a6700": "contents/211h_recognition_target.html",
+          "a7v": "contents/211h_recognition_target.html"
         }
       },
       {
@@ -848,7 +985,9 @@
         "guide": {
           "zve10": "contents/TP0001116973.html",
           "a6400": "contents/TP0002241206.html",
-          "a7c2": "contents/0405_focus_magni.html"
+          "a7c2": "contents/0405_focus_magni.html",
+          "a6700": "contents/0405_focus_magni.html",
+          "a7v": "contents/0405_focus_magni.html"
         }
       },
       {
@@ -860,7 +999,9 @@
         "guide": {
           "zve10": "contents/TP0001552909.html",
           "a6400": "contents/TP0002279214.html",
-          "a7c2": "contents/0405M_peaking_display.html"
+          "a7c2": "contents/0405M_peaking_display.html",
+          "a6700": "contents/0405M_peaking_display.html",
+          "a7v": "contents/0405M_peaking_display.html"
         }
       },
       {
@@ -872,7 +1013,9 @@
         "guide": {
           "zve10": "contents/TP0001116962.html",
           "a6400": "contents/TP0002241195.html",
-          "a7c2": "contents/0405_dmf.html"
+          "a7c2": "contents/0405_dmf.html",
+          "a6700": "contents/0405_dmf.html",
+          "a7v": "contents/0405_dmf.html"
         }
       },
       {
@@ -883,7 +1026,9 @@
         "guide": {
           "zve10": "contents/TP0001212155.html",
           "a6400": "contents/TP0002273547.html",
-          "a7c2": "contents/0601E_touch_operation.html"
+          "a7c2": "contents/0601E_touch_operation.html",
+          "a6700": "contents/0601E_touch_operation.html",
+          "a7v": "contents/0601E_touch_operation.html"
         }
       },
       {
@@ -894,7 +1039,9 @@
         "guide": {
           "zve10": "contents/TP0001212156.html",
           "a6400": "contents/TP0002273548.html",
-          "a7c2": "contents/0601L_touch_focus.html"
+          "a7c2": "contents/0601L_touch_focus.html",
+          "a6700": "contents/0601L_touch_focus.html",
+          "a7v": "contents/0601L_touch_focus.html"
         }
       },
       {
@@ -906,7 +1053,9 @@
         "guide": {
           "zve10": "contents/TP0002088738.html",
           "a6400": "contents/TP0002280339.html",
-          "a7c2": "contents/0601P_touch_tracking.html"
+          "a7c2": "contents/0601P_touch_tracking.html",
+          "a6700": "contents/0601P_touch_tracking.html",
+          "a7v": "contents/0601P_touch_tracking.html"
         }
       },
       {
@@ -917,7 +1066,9 @@
         "guide": {
           "zve10": "contents/TP0001212157.html",
           "a6400": "contents/TP0002273549.html",
-          "a7c2": "contents/202h_touch_shutter.html"
+          "a7c2": "contents/202h_touch_shutter.html",
+          "a6700": "contents/202h_touch_shutter.html",
+          "a7v": "contents/202h_touch_shutter.html"
         }
       },
       {
@@ -926,7 +1077,9 @@
         "vi": "Bản đồ lấy nét",
         "what": "Khi quay phim, tô màu khác nhau cho vùng nằm trước và sau vùng nét.",
         "guide": {
-          "a7c2": "contents/202h_focus_map.html"
+          "a7c2": "contents/202h_focus_map.html",
+          "a6700": "contents/202h_focus_map.html",
+          "a7v": "contents/202h_focus_map.html"
         }
       }
     ]
@@ -944,7 +1097,9 @@
         "guide": {
           "zve10": "contents/TP0001140465.html",
           "a6400": "contents/TP0002264696.html",
-          "a7c2": "contents/0412B_movie_setting.html"
+          "a7c2": "contents/0412B_movie_setting.html",
+          "a6700": "contents/0412B_movie_setting.html",
+          "a7v": "contents/0412B_movie_setting.html"
         }
       },
       {
@@ -954,7 +1109,9 @@
         "what": "Nhóm chọn tốc độ khung hình, mức dữ liệu và thông tin màu cho video.",
         "href": "/blog/kien-thuc/do-phan-giai-va-toc-do-khung-hinh-video",
         "guide": {
-          "a7c2": "contents/0412B_movie_setting.html"
+          "a7c2": "contents/0412B_movie_setting.html",
+          "a6700": "contents/0412B_movie_setting.html",
+          "a7v": "contents/0412B_movie_setting.html"
         }
       },
       {
@@ -966,7 +1123,9 @@
         "guide": {
           "zve10": "contents/TP0001509356.html",
           "a6400": "contents/TP0002278969.html",
-          "a7c2": "contents/0412M_proxy_rec.html"
+          "a7c2": "contents/0412M_proxy_rec.html",
+          "a6700": "contents/0412M_proxy_rec.html",
+          "a7v": "contents/0412M_proxy_rec.html"
         }
       },
       {
@@ -977,7 +1136,9 @@
         "guide": {
           "zve10": "contents/TP0001117006.html",
           "a6400": "contents/TP0002241239.html",
-          "a7c2": "contents/0412_audio_recording.html"
+          "a7c2": "contents/0412_audio_recording.html",
+          "a6700": "contents/0412_audio_recording.html",
+          "a7v": "contents/0412_audio_recording.html"
         }
       },
       {
@@ -988,7 +1149,9 @@
         "guide": {
           "zve10": "contents/TP0001117007.html",
           "a6400": "contents/TP0002241240.html",
-          "a7c2": "contents/0412_recording_level.html"
+          "a7c2": "contents/0412_recording_level.html",
+          "a6700": "contents/0412_recording_level.html",
+          "a7v": "contents/0412_recording_level.html"
         }
       },
       {
@@ -999,7 +1162,8 @@
         "guide": {
           "zve10": "contents/TP0001117009.html",
           "a6400": "contents/TP0002241242.html",
-          "a7c2": "contents/0412_wind_noise_reduction.html"
+          "a7c2": "contents/0412_wind_noise_reduction.html",
+          "a6700": "contents/0412_wind_noise_reduction.html"
         }
       },
       {
@@ -1010,7 +1174,9 @@
         "href": "/blog/dung-may-sony-lam-webcam-qua-usb",
         "guide": {
           "zve10": "contents/TP1000201566.html",
-          "a7c2": "contents/211h_usb_streaming.html"
+          "a7c2": "contents/211h_usb_streaming.html",
+          "a6700": "contents/211h_usb_streaming.html",
+          "a7v": "contents/211h_usb_streaming.html"
         }
       },
       {
@@ -1019,7 +1185,9 @@
         "vi": "Tự động căn khung",
         "what": "Máy đứng yên, khung hình tự cắt và di chuyển theo người đang quay.",
         "guide": {
-          "a7c2": "contents/221h_auto_framing.html"
+          "a7c2": "contents/221h_auto_framing.html",
+          "a6700": "contents/221h_auto_framing.html",
+          "a7v": "contents/221h_auto_framing.html"
         }
       },
       {
@@ -1028,7 +1196,8 @@
         "vi": "Ổn định căn khung",
         "what": "Giữ chủ thể ở nguyên một chỗ trong khung khi quay. Cần phần mềm máy từ bản 2.00.",
         "guide": {
-          "a7c2": "contents/221h_framing_stabilizer.html"
+          "a7c2": "contents/221h_framing_stabilizer.html",
+          "a7v": "contents/221h_framing_stabilizer.html"
         }
       },
       {
@@ -1047,7 +1216,9 @@
         "what": "Quay video nhạt màu, giữ nhiều chi tiết sáng tối hơn để chỉnh màu sau.",
         "href": "/blog/kien-thuc/picture-profile",
         "guide": {
-          "a7c2": "contents/211h_s_log_shooting.html"
+          "a7c2": "contents/211h_s_log_shooting.html",
+          "a6700": "contents/211h_s_log_shooting.html",
+          "a7v": "contents/211h_s_log_shooting.html"
         }
       },
       {
@@ -1060,7 +1231,9 @@
         "guide": {
           "zve10": "contents/TP0001211782.html",
           "a6400": "contents/TP0002273532.html",
-          "a7c2": "contents/0601I_gamma_disp_assist.html"
+          "a7c2": "contents/0601I_gamma_disp_assist.html",
+          "a6700": "contents/0601I_gamma_disp_assist.html",
+          "a7v": "contents/0601I_gamma_disp_assist.html"
         }
       },
       {
@@ -1070,7 +1243,9 @@
         "what": "Chỉnh tốc độ màn trập theo bước rất nhỏ để bớt nhấp nháy dưới đèn LED.",
         "href": "/blog/den-led-nhap-nhay-khi-quay-video",
         "guide": {
-          "a7c2": "contents/201h_anti_flicker_setting.html"
+          "a7c2": "contents/201h_anti_flicker_setting.html",
+          "a6700": "contents/201h_anti_flicker_setting.html",
+          "a7v": "contents/201h_anti_flicker_setting.html"
         }
       },
       {
@@ -1081,7 +1256,9 @@
         "guide": {
           "zve10": "contents/TP0001211722.html",
           "a6400": "contents/TP0002273473.html",
-          "a7c2": "contents/0503K_photo_capture.html"
+          "a7c2": "contents/0503K_photo_capture.html",
+          "a6700": "contents/0503K_photo_capture.html",
+          "a7v": "contents/0503K_photo_capture.html"
         }
       }
     ]
@@ -1100,7 +1277,9 @@
         "guide": {
           "zve10": "contents/TP0001552923.html",
           "a6400": "contents/TP0002279228.html",
-          "a7c2": "contents/0413M_custom_key.html"
+          "a7c2": "contents/0413M_custom_key.html",
+          "a6700": "contents/0413M_custom_key.html",
+          "a7v": "contents/0413M_custom_key.html"
         }
       },
       {
@@ -1112,7 +1291,9 @@
         "guide": {
           "zve10": "contents/TP0001117014.html",
           "a6400": "contents/TP0002241247.html",
-          "a7c2": "contents/0413_using_function_menu.html"
+          "a7c2": "contents/0413_using_function_menu.html",
+          "a6700": "contents/0413_using_function_menu.html",
+          "a7v": "contents/0413_using_function_menu.html"
         }
       },
       {
@@ -1123,7 +1304,9 @@
         "guide": {
           "zve10": "contents/TP0001310617.html",
           "a6400": "contents/TP0002278037.html",
-          "a7c2": "contents/0414L_add_mymenu_item.html"
+          "a7c2": "contents/0414L_add_mymenu_item.html",
+          "a6700": "contents/0414L_add_mymenu_item.html",
+          "a7v": "contents/0414L_add_mymenu_item.html"
         }
       },
       {
@@ -1133,7 +1316,9 @@
         "what": "Lưu tối đa ba cách gán chức năng cho vòng xoay, bấm một nút để đổi qua lại.",
         "guide": {
           "a6400": "contents/TP0002280322.html",
-          "a7c2": "contents/0413P_mydial.html"
+          "a7c2": "contents/0413P_mydial.html",
+          "a6700": "contents/0413P_mydial.html",
+          "a7v": "contents/0413P_mydial.html"
         }
       },
       {
@@ -1144,7 +1329,9 @@
         "what": "Chọn cách chuyển hình giữa ống ngắm và màn hình: tự động hoặc bằng tay.",
         "guide": {
           "a6400": "contents/TP0002241273.html",
-          "a7c2": "contents/0414_finder_lcd_set.html"
+          "a7c2": "contents/0414_finder_lcd_set.html",
+          "a6700": "contents/0414_finder_lcd_set.html",
+          "a7v": "contents/0414_finder_lcd_set.html"
         }
       },
       {
@@ -1156,7 +1343,9 @@
         "guide": {
           "zve10": "contents/TP1000201571.html",
           "a6400": "contents/TP0002264717.html",
-          "a7c2": "contents/0601B_power_save_start_time.html"
+          "a7c2": "contents/0601B_power_save_start_time.html",
+          "a6700": "contents/0601B_power_save_start_time.html",
+          "a7v": "contents/0601B_power_save_start_time.html"
         }
       },
       {
@@ -1168,7 +1357,9 @@
         "guide": {
           "zve10": "contents/TP1000201571.html",
           "a6400": "contents/TP0002278042.html",
-          "a7c2": "contents/0601L_auto_power_off_temperature.html"
+          "a7c2": "contents/0601L_auto_power_off_temperature.html",
+          "a6700": "contents/0601L_auto_power_off_temperature.html",
+          "a7v": "contents/0601L_auto_power_off_temperature.html"
         }
       },
       {
@@ -1179,7 +1370,9 @@
         "guide": {
           "zve10": "contents/TP0001117088.html",
           "a6400": "contents/TP0002241321.html",
-          "a7c2": "contents/0601_memory_format.html"
+          "a7c2": "contents/0601_memory_format.html",
+          "a6700": "contents/0601_memory_format.html",
+          "a7v": "contents/0601_memory_format.html"
         }
       }
     ]

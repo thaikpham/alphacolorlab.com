@@ -3,10 +3,10 @@
 // Nội dung /admin/decode: chọn máy, bảng tham số, ứng viên, rồi lượt tiếp theo có nút lưu lượt vào dự án.
 // rows, summaries và candidates do page.tsx tính trên server (chỉ npm run dev); trang công khai không có dữ liệu này.
 import { useState } from "react";
-import { cameraModels, decodeConsole } from "@/app/content";
+import { datModels, decodeConsole } from "@/app/content";
 import { DecodeTable, segment } from "@/app/components/decode/DecodeTable";
 import { NextRound } from "@/app/components/decode/NextRound";
-import { setModel, useModel } from "@/lib/model";
+import { setModel, useDatModel } from "@/lib/model";
 import type { TableRow } from "@/lib/decode/table";
 import type { ModelSummary } from "@/lib/decode/matrix";
 import type { DecodeModel } from "@/lib/decode/types";
@@ -20,7 +20,7 @@ export type AdminData = {
 };
 
 export function AdminDecode({ rows, summaries, candidates }: AdminData) {
-  const model = useModel();
+  const model = useDatModel();
   const a = decodeConsole.admin;
   const [focus, setFocus] = useState<string[]>([]);
   const toggleFocus = (settingId: string) =>
@@ -29,7 +29,7 @@ export function AdminDecode({ rows, summaries, candidates }: AdminData) {
   return (
     <div className="space-y-8">
       <div role="group" aria-label={a.camera} className="inline-flex rounded-control bg-fill p-1">
-        {cameraModels.map((c) => (
+        {datModels.map((c) => (
           <button
             key={c.id}
             type="button"

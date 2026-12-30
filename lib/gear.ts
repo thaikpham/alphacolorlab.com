@@ -4,6 +4,8 @@ import { useSyncExternalStore } from "react";
 import type { ModelId } from "./model.ts";
 import { setModel } from "./model.ts";
 import { cameraModels } from "../app/content.ts";
+import { modelOf } from "./bodies.ts";
+import { track } from "./stats.ts";
 
 function readCurrentModel(): ModelId {
   if (typeof window === "undefined") return "zve10";
@@ -20,13 +22,6 @@ export interface GearBag {
 const STORAGE_KEY = "gear-bag";
 const EVENT = "gear-bag";
 export const EMPTY_BAG: GearBag = { body: [], lens: [], acc: [] };
-
-// Map product slugs to ModelId for guide cameras
-const GUIDE_TO_MODEL: Record<string, ModelId> = {
-  "zv-e10": "zve10",
-  "a6400": "a6400",
-  "a7c-ii": "a7c2",
-};
 
 export interface GearIds {
   body: Set<string>;
@@ -70,18 +65,14 @@ export function parseGear(raw: string | null, valid: GearIds | null): GearBag {
   }
 }
 
-export function pickModel(bag: GearBag, current: ModelId): ModelId | null {
-  // Find first guide camera in bag
-  for (const bodyId of bag.body) {
-    const modelId = GUIDE_TO_MODEL[bodyId];
-    if (modelId) {
-      // Only change if current model is not a guide camera
-      const currentIsGuide = Object.values(GUIDE_TO_MODEL).includes(current);
-      if (!currentIsGuide) return modelId;
-      return null;
-    }
-  }
-  return null;
+/** "Máy của bạn" cần đổi sang máy nào khi túi đồ đổi từ before sang bag; null là giữ nguyên.
+ * Máy đang chọn còn trong túi thì giữ. Vừa thêm một thân máy thì theo máy đó. Vừa bỏ đúng máy đang chọn thì theo máy còn lại. */
+export function pickModel(bag: GearBag, current: ModelId, before: GearBag = EMPTY_BAG): ModelId | null {
+  const models = (ids: string[]) => ids.flatMap((id) => modelOf(id) ?? []);
+  const own = models(bag.body);
+  if (own.includes(current)) return null;
+  const added = models(bag.body.filter((id) => !before.body.includes(id)))[0];
+  return added ?? (models(before.body).includes(current) ? own[0] ?? null : null);
 }
 
 export function toggleGear(
@@ -93,6 +84,13 @@ export function toggleGear(
   const list = bag[cat];
   return { ...bag, [cat]: list.includes(id) ? list.filter((x) => x !== id) : [...list, id] };
 }
+
+/** Thêm nhiều món một lần, món đã có thì giữ nguyên. */
+export function addGear(bag: GearBag, items: { cat: keyof GearBag; id: string }[]): GearBag {
+  return items.reduce((b, { cat, id }) => (b[cat].includes(id) ? b : toggleGear(b, cat, id)), bag);
+}
+
+export const hasGear = (bag: GearBag, items: { cat: keyof GearBag; id: string }[]) => items.every(({ cat, id }) => bag[cat].includes(id));
 
 let raw: string | null | undefined;
 let rawIds: GearIds | null = null;
@@ -121,11 +119,19 @@ function subscribe(callback: () => void) {
 
 export function writeGear(bag: GearBag) {
   if (typeof window === "undefined") return;
+  const before = parseGear(localStorage.getItem(STORAGE_KEY), null);
   localStorage.setItem(STORAGE_KEY, JSON.stringify(bag));
-  // Sync model if bag has a guide camera
-  const newModel = pickModel(bag, readCurrentModel());
+  const newModel = pickModel(bag, readCurrentModel(), before);
   if (newModel) setModel(newModel);
   window.dispatchEvent(new Event(EVENT));
+}
+
+/** Người dùng nói "tôi có máy này" (trang sản phẩm, kết quả tư vấn): thêm vào túi đồ và chọn luôn máy đó làm "Máy của bạn". */
+export function ownGear(items: { cat: keyof GearBag; id: string }[]) {
+  for (const i of items) if (i.cat === "body") track({ e: "own", h: i.id });
+  writeGear(addGear(snapshot(), items));
+  const model = items.flatMap((i) => (i.cat === "body" ? (modelOf(i.id) ?? []) : []))[0];
+  if (model) setModel(model);
 }
 
 export function useGear(): GearBag {

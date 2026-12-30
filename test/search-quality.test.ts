@@ -48,6 +48,29 @@ const cases: [query: string, href: string, within: number][] = [
   ['a7cii', '/wiki/san-pham/a7c-ii', 1],
   ['afc', '/blog/af-s-af-c-dmf-chon-mot', 2], // the AF-C article now leads with "AF-C" in its title
   ['afs', '/blog/af-s-af-c-dmf-chon-mot', 1],
+  // Cách khách hay gõ: nhu cầu và sự cố, không phải thuật ngữ
+  ['mua máy nào', '/wiki/tu-van', 1],
+  ['nen mua may gi', '/wiki/tu-van', 1],
+  ['nên mua máy ảnh gì cho người mới', '/wiki/tu-van', 2],
+  ['tư vấn', '/wiki/tu-van', 1],
+  ['combo', '/wiki/tu-van', 1],
+  ['tải preset', '/bo-m1-m4/zv-e10-hybrid', 1],
+  ['tải preset zv-e10', '/bo-m1-m4/zv-e10-hybrid', 1],
+  ['bo m1 m4', '/bo-m1-m4/zv-e10-hybrid', 1],
+  ['nạp file vào máy', '/bo-m1-m4/zv-e10-hybrid', 1],
+  ['lấy nét', '/blog/kien-thuc/lay-net', 1],
+  ['ảnh bị mờ', '/blog/anh-mo-vi-rung-tay', 1],
+  ['ảnh bị mờ thì làm sao', '/blog/anh-mo-vi-rung-tay', 1],
+  ['anh bi nhoe', '/blog/anh-mo-vi-rung-tay', 1],
+  ['sao ảnh chụp ra bị vàng', '/blog/khi-nao-roi-awb', 1],
+  ['ảnh bị nhiễu', '/blog/kien-thuc/iso', 1],
+  ['chụp con chạy nhảy bị nhòe', '/blog/af-c-tracking-eye-af', 1],
+  ['quay video bị rung', '/blog/active-steadyshot-cat-bao-nhieu-khung-hinh', 1],
+  ['gửi ảnh sang điện thoại', '/blog/chuyen-anh-tu-may-sony-sang-dien-thoai', 1],
+  ['chụp ban đêm', '/blog/chup-pho-dem-den-neon-bien-led', 1],
+  ['học chụp ảnh', '/blog', 1],
+  ['công thức màu', '/colors', 1],
+  ['màu film', '/colors', 1],
 ]
 
 for (const [q, href, within] of cases)
@@ -56,6 +79,7 @@ for (const [q, href, within] of cases)
 test('nonsense finds nothing and suggests nothing', () => {
   assert.deepEqual(searchIndex(index, 'xyzxyz'), [])
   assert.equal(suggestQuery(index, 'xyzxyz'), null)
+  assert.deepEqual(searchIndex(index, 'xyzxyz qwqwqw vbvbvb'), [])
 })
 
 test('a typo gets a corrected query with diacritics', () => {

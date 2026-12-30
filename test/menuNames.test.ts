@@ -35,15 +35,16 @@ test("mỗi mục có trang Help Guide của ít nhất một máy, link đúng 
     assert.ok(on.length > 0 && on.every((id) => ids.includes(id)), m.id);
     const urls = guideUrls(m);
     assert.equal(urls.length, on.length, m.id);
-    for (const u of urls) assert.match(u, /^https:\/\/helpguide\.sony\.net\/ilc\/(2070|1810|2360)\/v1\/en\/contents\/[\w-]+\.html$/, m.id);
+    for (const u of urls) assert.match(u, /^https:\/\/helpguide\.sony\.net\/ilc\/(2070|1810|2360|2320|2540)\/v1\/en\/contents\/[\w-]+\.html$/, m.id);
   }
 });
 
-test("tên máy chỉ hiện khi mục không có trên cả ba máy", () => {
+test("tên máy chỉ hiện khi có máy thiếu mục đó", () => {
   const by = (id: string) => onlyOn(all.find((m) => m.id === id)!);
   assert.equal(by("metering-mode"), "");
-  assert.equal(by("e-front-curtain-shutter"), "ZV-E10, A6400");
-  assert.equal(by("focus-bracket"), "A7C II");
+  assert.equal(by("e-front-curtain-shutter"), "Không có trên A7C II");
+  assert.equal(by("pre-af"), "Không có trên A7 V");
+  assert.equal(by("dial-wheel-ev-comp"), "ZV-E10, A6400");
 });
 
 test("bài liên quan là bài viết hoặc ghi chú đang có", () => {

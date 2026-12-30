@@ -6,6 +6,7 @@ import { AppSidebar } from "./components/AppNav";
 import { SiteHeader } from "./components/SiteHeader";
 import { SITE_URL } from "@/lib/site";
 import { webSiteLd } from "@/lib/jsonld";
+import { modelBoot } from "@/lib/modelBoot";
 import { JsonLdScript } from "./components/JsonLdScript";
 
 
@@ -52,7 +53,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(()=>{const h=document.documentElement,stored=localStorage.getItem('camera-model');h.dataset.model=['a6400','a7c2'].includes(stored)?stored:'zve10';})()`,
+            __html: modelBoot,
           }}
         />
         <link rel="preload" href="/fonts/noto-sans-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />

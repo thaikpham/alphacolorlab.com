@@ -13,6 +13,8 @@ import { LinkRow } from "@/app/components/LinkRow";
 import { Markdown } from "@/app/components/Markdown";
 import { NotePage } from "@/app/components/NotePage";
 import { CompareToggle } from "@/app/components/Compare";
+import { OwnCamera } from "@/app/components/OwnCamera";
+import { menuHref } from "@/lib/bodies";
 import { ShareSection } from "@/app/components/ShareBar";
 import Image from "next/image";
 import { SITE_URL } from "@/lib/site";
@@ -55,6 +57,9 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
   const reviewPath = join(process.cwd(), `data/reviews/${slug}.md`);
   const review = existsSync(reviewPath) ? readFileSync(reviewPath, "utf-8") : null;
   const intro = productIntro(slug);
+  // Máy quay Cinema Line không vào túi đồ (lib/gearCatalog.ts) và không có trong phần tư vấn
+  const ownable = product.kind === "camera" && product.group !== "cinema";
+  const menu = menuHref(slug);
   const href = productHref(slug);
   // Notes whose [[wikilinks]] point at this product
   const mentions = knowledge().filter((k) => [...((k as any).body ?? "").matchAll(/\[\[([^\]|]+)/g)].some(([, t]) => resolve(t)?.href === href));
@@ -69,7 +74,8 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
             <h1 className="text-display font-light">{product.name}</h1>
             <p className="text-subhead text-secondary">{product.code}</p>
           </div>
-          {(product.kind === "camera" || product.kind === "lens") && (
+          {ownable && <OwnCamera slug={product.slug} name={product.name} />}
+          {!ownable && (product.kind === "camera" || product.kind === "lens") && (
             <CompareToggle item={{ slug: product.slug, kind: product.kind, name: product.name }} />
           )}
         </div>
@@ -119,6 +125,15 @@ export default async function ProductSlugPage({ params }: { params: Promise<{ sl
               {mentions.map((n) => (
                 <LinkRow key={n.slug} href={entryHref(n.slug)} title={n.title} detail={n.summary} />
               ))}
+            </div>
+          </section>
+        )}
+        {ownable && (
+          <section className="mt-8">
+            <h2 className="text-title3 font-medium mb-3">{wiki.product.next.title}</h2>
+            <div className="rounded-card bg-card shadow-card divide-y divide-separator overflow-hidden">
+              {menu && <LinkRow href={menu} title={wiki.product.own.menu(product.name)} />}
+              <LinkRow href="/wiki/tu-van" title={wiki.product.next.advisor} />
             </div>
           </section>
         )}

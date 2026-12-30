@@ -1,11 +1,11 @@
 "use client";
 
-import { blog, cameraModels } from "@/app/content";
+import { blog } from "@/app/content";
 import type { Apply } from "@/lib/apply";
-import { setModel, useModel } from "@/lib/model";
+import { useModel } from "@/lib/model";
 import { InfoTip } from "./InfoTip";
 import { LinkRow } from "./LinkRow";
-import { Segmented } from "./Segmented";
+import { ModelPicker } from "./ModelPicker";
 
 const O = blog.onCamera;
 
@@ -20,7 +20,7 @@ export function OnYourCamera({ apply }: { apply: Apply }) {
       </div>
       <div className="overflow-hidden rounded-card bg-card shadow-card divide-y divide-separator">
         <div className="px-4 py-4">
-          <Segmented options={cameraModels.map((m) => ({ value: m.id, label: m.name }))} value={model} onChange={setModel} label={O.title} mode="radio" optionClass="min-h-11 px-3 text-subhead" />
+          <ModelPicker label={O.title} />
           <p className="mt-4 text-callout text-label text-pretty">{apply.tips[model]}</p>
         </div>
         {apply.recipes.map((r) => <LinkRow key={r.href} href={r.href} title={r.title} trailing={O.recipe} />)}

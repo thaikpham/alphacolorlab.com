@@ -1,7 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { cameraModels, type ModelId } from "../app/content.ts";
+import { cameraModels, datModels, type DatModelId, type ModelId } from "../app/content.ts";
 
 export type { ModelId };
 
@@ -39,4 +39,10 @@ export function setModel(id: ModelId) {
 
 export function useModel(): ModelId {
   return useSyncExternalStore(subscribe, getSnapshot, () => "zve10");
+}
+
+/** Máy đang chọn trong các máy đọc được file Memory Recall (/admin/decode); máy khác thì về ZV-E10. */
+export function useDatModel(): DatModelId {
+  const model = useModel();
+  return datModels.find((m) => m.id === model)?.id ?? "zve10";
 }

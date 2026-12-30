@@ -7,7 +7,7 @@ import { cameraModels } from "../app/content.ts";
 
 const rules = JSON.parse(readFileSync(new URL("../data/article-rules.json", import.meta.url), "utf8"));
 
-test("phần Trên máy của bạn: bài có thật, đủ ba máy, công thức có thật, chữ theo article-rules", () => {
+test("phần Trên máy của bạn: bài có thật, đủ mọi máy có hướng dẫn, công thức có thật, chữ theo article-rules", () => {
   const all = new Set(course().flatMap((c) => c.lessons.map((l) => l.href)));
   for (const href of Object.keys(rawApply)) {
     assert.ok(all.has(href), href);
